@@ -1,7 +1,9 @@
-; eco: the spike 0 test program for the factory node. Inside the seal.
+; ECO. Prints back what is typed at the teleprinter.
+; P. Hillier, Santiago.
 ;
-; Assembled by hand. The bytes on the left of the bar are the program.
-; The mnemonics on the right are how it was worked out.
+; Assembled by hand. The bytes on the left of the bar are the program,
+; and they are what goes to the PROM programmer. The mnemonics on the
+; right are how it was worked out.
 ;
 ; It waits for a character on the teleprinter line, keeps its five bits
 ; in RAM, and prints them back. The bits are taken as they come. No
@@ -10,7 +12,7 @@
 ; Price: 57 bytes of the first PROM. Five RAM characters. One level of
 ; the address stack.
 ;
-; The line, as the node is wired for spike 0:
+; The line, as the node is wired:
 ;   in    TEST is 1 while the line is at space.
 ;   out   bit 0 of the port of RAM chip 0. A 1 puts the line to space.
 ;         Reset leaves the port at 0, so the line rests at mark.

@@ -1,0 +1,82 @@
+#!/usr/bin/env python3
+"""Thirty nodes at once, the size of the phase 1 pilot. Outside the seal.
+
+Each node is a whole emulator process. This boots thirty of them together,
+types every five-bit character at each one, and prints what it cost the room
+in time and memory. One node alone is measured first, for comparison.
+
+Exits non-zero if any node prints back anything but what was typed.
+"""
+import os
+import sys
+import time
+from concurrent.futures import ThreadPoolExecutor
+from contextlib import ExitStack
+
+HERE = os.path.dirname(os.path.abspath(__file__))
+sys.path.insert(0, HERE)
+
+from harness.node import Node  # noqa: E402
+from harness.prom import burn  # noqa: E402
+
+LISTING = os.path.join(HERE, "..", "inside", "node", "eco.lst")
+PILOT = 30
+TYPED = list(range(32))
+
+
+def megabytes(pid, field):
+    """One line of the kernel's own account of a process, in megabytes."""
+    with open(f"/proc/{pid}/smaps_rollup") as account:
+        for line in account:
+            if line.startswith(field + ":"):
+                return int(line.split()[1]) / 1024
+    raise LookupError(field)
+
+
+def echo(node):
+    return [node.teleprinter.type_and_read(character) for character in TYPED]
+
+
+def measure(count, proms):
+    with ExitStack() as bench, ThreadPoolExecutor(max_workers=count) as hands:
+        began = time.monotonic()
+        nodes = list(hands.map(lambda _: bench.enter_context(Node(proms)), range(count)))
+        booted = time.monotonic()
+        printed = list(hands.map(echo, nodes))
+        echoed = time.monotonic()
+        resident = sum(megabytes(node.pid, "Rss") for node in nodes)
+        proportional = sum(megabytes(node.pid, "Pss") for node in nodes)
+    return {
+        "right": sum(1 for page in printed if page == TYPED),
+        "boot": booted - began,
+        "echo": echoed - booted,
+        "rss": resident,
+        "pss": proportional,
+    }
+
+
+def report(count, found):
+    emulated = len(TYPED) * 2 * 0.15  # in and out, 7.5 units of 20 ms each
+    print(f"{count:>2} node(s) on {os.cpu_count()} processors")
+    print(f"   all up and on the line after    {found['boot']:6.2f} s")
+    print(f"   32 characters echoed by each in {found['echo']:6.2f} s"
+          f"  ({emulated:.1f} s of line time each, at least)")
+    print(f"   memory, resident                {found['rss']:6.0f} MB"
+          f"  ({found['rss'] / count:.0f} MB a node)")
+    print(f"   memory, shared pages split      {found['pss']:6.0f} MB"
+          f"  ({found['pss'] / count:.0f} MB a node)")
+    print(f"   nodes that echoed correctly     {found['right']} of {count}")
+
+
+def main():
+    proms = burn(LISTING)
+    failed = False
+    for count in (1, PILOT):
+        found = measure(count, proms)
+        report(count, found)
+        failed = failed or found["right"] != count
+    return 1 if failed else 0
+
+
+if __name__ == "__main__":
+    sys.exit(main())

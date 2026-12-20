@@ -69,6 +69,11 @@ class Node:
         self.teleprinter = Teleprinter(connection)
         return self
 
+    @property
+    def pid(self):
+        """The emulator process that is this node, for the room's own accounts."""
+        return self._process.pid
+
     def __exit__(self, *exc):
         self._connection.close()
         self._stop()

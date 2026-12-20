@@ -103,8 +103,21 @@ Nothing inside the system may know more economics than the team could.
   2. Conformance is a period program nobody here wrote. The recovered Busicom calculator ROM is the first candidate.
   3. A second, independent emulator runs the work before any phase is called done.
 - **[settled]** The pinned core is MAME's `mcs40`, at release tag `mame0289`. The second emulator is inside4004 by Patrick LeBoutillier. Ruled on 20 December 2026, after the survey in section 10.
+- **[settled]** The second emulator is fetched at setup and never vendored. Its licence does not allow more. Ruled by Christopher on 20 December 2026.
 - **[settled]** The sector machine is SIMH's PDP-8, pinned and unmodified, standing in for Santiago's own copy.
+- **[settled]** The tree keeps the two sides apart as `inside/` and `outside/`. Ruled by Christopher on 20 December 2026.
 - **[proposed]** Do not lean on an emulator quirk. Record it as a finding.
+
+### Two voices
+
+- **[settled]** Peter lives inside the seal and does not know he is emulated.
+- **[proposed]** There are two voices from now on. They are never mixed in one statement.
+- **[proposed]** Inside the seal Claude Code is Peter. It is Santiago, at the date of the release in force. The node is on his bench, the line belongs to the telephone company, and the parts came in a suitcase. He writes what runs on the machines, argues design with the cast, keeps the ledger and reports to Flores.
+- **[proposed]** Peter knows nothing later than the seal: no emulator, no harness, no git, no checks, no dice, no spikes. He meets the dice only as events.
+- **[proposed]** Outside the seal Claude Code is itself, unnamed: the room. The room pins and builds the emulators, writes the harness and the checks, makes the draws, and records findings about the emulation. It makes no design decision for the system and does no work on its behalf.
+- **[proposed]** The same split applies to Christopher. Inside he is Flores: budget, delivery, design. Outside he is Christopher: emulators, pinning, licences, tooling, the repository.
+- **[proposed]** Every report says at its top which voice it is in. Each question goes to the right one of the two.
+- **[proposed]** Nothing inside the seal mentions anything outside it. A file under `inside/` names no spike, no emulator and no check.
 
 ## 5. The stack
 
@@ -114,7 +127,9 @@ Nothing inside the system may know more economics than the team could.
 - **[settled]** A plant with no node yet has a teleprinter only. That is the interim state, not a design.
 - **[settled]** There is one place where code is made. The sector machine hosts the assembler for the factory nodes.
 - **[open]** Which PDP-8 model Santiago copies. One Cuban source describes Havana's machine as following the slow serial 8/S.
-- **[open]** The toolchain in phase 0, before any sector machine exists. See section 11.
+- **[settled]** The toolchain in phase 0 is assembly by hand. The listing is the source. The PROM programmer copies bytes and never reads mnemonics. From phase 1 the sector machine hosts the assembler. Ruled by Flores on 20 December 2026.
+- **[settled]** The node's teleprinter port, for phases 0 and 1. The line comes in on TEST. It goes out on bit 0 of the output port of the first RAM chip. A 1 means space on both. Reset leaves the line at mark. Ruled by Flores on 20 December 2026.
+- What the port forecloses. TEST is the node's only input that costs no chips. Fifteen output lines are still spare on the four RAM chips. A second input needs a ROM port, and with PROMs a ROM port is built from TTL (section 10).
 - **[open]** The message format, and how a node handles the five-bit telegraph code.
 
 ## 6. Scope and phases
@@ -159,13 +174,15 @@ Order of magnitude only. Most lines rest on one or two period prices and an esti
 
 | Line | Basis | Dollars |
 |---|---|---|
-| Factory nodes, 400 | About $500 a node | 100,000 to 400,000 |
+| Factory nodes, 400 | About $540 a node: $500, and about $40 for the logic that puts the PROMs on the bus | 100,000 to 400,000 |
 | Sector machines, about 25 | About $2,000 in parts | 40,000 to 75,000 |
 | Tools and spares | PROM programmer, test gear, 20% spares | 30,000 to 80,000 |
 | Beer | Four ten-day visits a year at $500 a day | about 35,000 |
 | British consultants | One contract on the historical scale | about 85,000 |
 | Couriers and travel | A dozen return trips | about 15,000 |
 | **Total** | | **300,000 to 750,000** |
+
+The PROM logic is eleven packages and six transistors a node, counted from Intel's SIM4-01 (section 10). The $40 is an estimate with no price list behind it: small TTL at about 25 cents, larger TTL at three or four dollars, and a guess of five to ten dollars for each of Intel's three bipolar parts. 400 nodes make about $16,000. The range above is wide enough to hold it, so the total stands. In phase 2 the 4008 and 4009 replace all eleven. Their price is not known.
 
 For scale: net reserves fell from about $378 million at the 1970 election to about $40 million by the end of 1971.
 
@@ -186,6 +203,7 @@ The project is played under fragile political and economic conditions. Part of t
 - No peeking. Peter learns what is in the suitcase when it is opened, not before he plans.
 - The draw is made in the room. These are events in the world, not in the machine, so the harness draws.
 - There is no draw for people.
+- The part draw covers every package on the node. That includes the eleven that put the PROMs on the bus, though the emulator has none of them.
 
 ## 9. The first thing to build [proposed]
 
@@ -206,7 +224,7 @@ It is the smallest thing that puts Emilia in the operator's seat, exercises the 
 
 ## 10. What is already known
 
-Spike 0 has run. No other spike has. Outside spike 0 the groundwork is still reading, not proof.
+Spike 0 has run. Spike 1 was closed by a ruling, and nothing was run for it. No other spike has run. Outside spike 0 the groundwork is still reading, not proof.
 
 ### Spike 0: the loop on a factory node
 
@@ -243,7 +261,7 @@ Seven 4004 cores were read before one was pinned. All of this is finding: none o
 #### The node as wired for the spike
 
 - Verified. Four PROM sockets of 256 bytes at 000 to 3FF. Four 4002s on CM-RAM0. A 740 kHz clock, so one bit at 50 baud is 1,850 machine cycles.
-- **[proposed]** The teleprinter port costs no chips at the processor. The line comes in on TEST. It goes out on bit 0 of the output port of the first 4002. A 1 means space on both. Reset leaves the line at mark.
+- Verified. The teleprinter port costs no chips at the processor. The line comes in on TEST. It goes out on bit 0 of the output port of the first 4002. A 1 means space on both. Reset leaves the line at mark. This wiring was settled for phases 0 and 1 on 20 December 2026. See section 5.
 - Verified. The far end of the line is MAME's own serial receiver, set to 50 baud, five bits and one and a half stop bits. Somebody else's part judges our timing.
 - Not done. The parts catalogue is not enforced. No release exists yet and the technical seal is still proposed. The spike's node was not assembled from catalogue entries.
 
@@ -270,14 +288,99 @@ Seven 4004 cores were read before one was pinned. All of this is finding: none o
 #### Not done
 
 - The second emulator has not been run. That is spike 4.
-- Unfilled PROM cells and empty sockets read as 00 here, which the 4004 takes as no operation. What an erased 1702 reads was not checked.
+- Unfilled PROM cells and empty sockets read as 00 here, which the 4004 takes as no operation. An erased 1702 has since been looked up, below. An empty socket has not.
+
+### Spike 1: the phase 0 toolchain
+
+Closed by ruling on 20 December 2026. The ruling is in section 5. Nothing was built for it.
+
+- Verified. The harness already works this way. It takes the address and the bytes to the left of the bar and never reads a mnemonic. `inside/node/eco.lst` went through it in spike 0.
+- Not done. Nothing checks the mnemonics against the bytes. If the two disagree, the bytes run.
+- Finding. Intel's own programming system works the same way. It takes one word for each byte, from tape or from the keyboard: a B, eight letters P or N, and an F. It is told a first and a last address in decimal. It reads each location back and tries again up to four times. (MCS-4 Users Manual, February 1973, pages 82 to 88.)
+- Finding. P is a high level at the PROM and N is a low one. The MCS-4 calls a low level 1. So a 1 in the listing is typed N and a 0 is typed P. (The same manual, page 56.)
+- Finding. That system is a SIM4-01 or SIM4-02 board with a programmer card and control PROMs, worked from a Teletype at 110 baud. It is not a five-bit machine at 50. This bears on the programmer priced under tools in section 7.
+
+### After spike 0: corrections and lookups
+
+Worked on 20 December 2026, after the rulings on spike 0.
+
+#### The PROMs on the bus
+
+All of this is finding. It was read from Intel's MCS-4 Users Manual of February 1973, pages 56 to 69. Nothing was run and nothing is modelled.
+
+- A 4004 puts its twelve-bit address on four bus lines in three steps. It takes the byte back in two. The bus is at MOS levels. A 4001 does all of this inside itself. A 1702 does none of it.
+- Intel's SIM4-01 board is the period answer. It holds one 4004, four 4002s, four sockets for 1701s or 1702s, and 28 other packages: 37 in all. The count was made from the schematic (figure 19) and agrees with the board drawing (figure 20).
+- Eleven of the 28 put the PROMs on the bus. A 9316 counter and a 3205 decoder tell the eight steps of the cycle apart. Two 3404 six-bit latches hold the address. An 8234 gates the byte back four bits at a time. Three 7400s and three 7404s make the strobes, the chip select and the levels. Six transistors and four diodes drive the bus.
+- Thirteen more make the ROM ports a 4001 would have had: four in and four out. The node as ruled uses none of them.
+- Four more make the clock, reset and TEST signals, with eight transistors. Every 4004 machine needs a clock, with PROMs or without. The emulator gives the node its clock as a number. These parts are in no price yet.
+- The split into three groups is a reading of a scanned drawing, and some packages are shared between groups. The total of 28 is firm.
+- Two part numbers on the drawing, 3003 and 3060, were not identified. Both are in the ROM port group.
+- Intel's own count agrees. The 4008 and 4009 "can replace more than twelve packages of standard TTL logic in systems similar to either the SIM4-01 or SIM4-02" (page 61).
+- The 3205 and the 3404 are Intel's own bipolar parts, not 7400-series. Whether they count as ordinary TTL in the catalogue is not settled.
+- The board carries Intel's own teleprinter interface. Data goes out from bit 0 of the port of RAM chip 0, through one transistor. Data comes in to TEST, to catch the start of a character, and to a ROM port, to read the bits (page 59 and figure 18). The node's port as ruled is the same, less the ROM port. Intel's is drawn for a Teletype at 110 baud, not for a telex line.
+- The source is dated February 1973, which is later than the phase 0 seal. When the SIM4-01 was first sold was not found.
+
+#### Thirty nodes at once
+
+`outside/thirty` boots one node, then thirty together, the size of the phase 1 pilot. It types all 32 characters at each. Run three times on a machine with sixteen processors.
+
+- Verified. Thirty nodes are up and on the line in 0.7 seconds. One alone takes 0.12.
+- Verified. Each of the thirty echoes 32 characters in under 0.4 seconds. That is 9.6 seconds of line time, so each still runs about 25 times faster than life. One alone runs about 160 times faster.
+- Verified. Each node holds 44 MB. Thirty hold 1.3 GB by the plain count. Most of that is one copy of the emulator shared between them. Counted once, the thirty take about 340 MB, or 11 MB each.
+- Verified. All thirty echoed correctly, three runs out of three.
+- Verified. Every process runs flat out and keeps its own time, as the two speeds above show. Nothing ties thirty clocks together. That is for spike 3.
+
+#### How a telex line is worked
+
+All of this is finding. Nothing was run. The CCITT text read is the 1988 edition of Recommendation F.60. The edition in force in 1971 was not read. How Chile's lines were worked in 1971 was not found.
+
+- One loop can be shared by both ends. In the simplest arrangement the keyboards and printers of both machines are in series on two wires, with one current source. (Crypto Museum, telex page.)
+- On such a loop the operator's own machine prints what she types, and so does the far one. Nothing has to be sent back to her.
+- On such a loop only one end sends at a time. Each waits until the other has finished.
+- Other arrangements keep sending and receiving apart on four wires. Then two ends can send at once, and a machine prints its own typing only if it is wired to.
+- Turns are taken by convention, not by the machine. In a conversation each party ends its turn with +? and the other then sends. (F.60, annex A, A.1.4.)
+- The end of a message is a + on a new line. (A.2.2.)
+- "Who are you?" is one character, figure-shift D. A machine that receives it sends its answerback by itself, with nobody at the keyboard: twenty characters fixed in the machine. (F.60, 3.4.2 and 3.4.3, and A.3.7.)
+- The caller takes the answerback before the message, to know who answered, and again after it, to know the line held. (A.1.1 and A.2.2.)
+- A mistake is struck out by typing X five times after the wrong word. (A.3.5.)
+
+What this bears on:
+
+- The node is deaf while it prints. On a shared loop that is how every exchange goes: one end sends and the other waits. On one loop the node would also hear its own printing. Being deaf while it prints spares it that.
+- `eco` sends every character back. On a machine that prints its own typing, each character would print twice. Intel's manual tells its own users to set the Teletype to full duplex, which is the opposite of the telex habit.
+- The message format is still **[open]**. +, +? and figure-shift D are marks a telex operator already knows. Whether the operator at a plant knows them is not known.
+- The node has one input. Where the node sits between the teleprinter and the line upward is not settled, and one loop cannot be cut in one place and still work in another.
+
+Wording offered for section 9. **[proposed]** Section 9 is unchanged.
+
+```gherkin
+Scenario: She enters the day's figure
+  Given a factory node built from the phase 0 catalogue
+  And it has four PROMs and four RAM chips
+  And a teleprinter is on its line at 50 baud
+  And her teleprinter prints what she types as she types it
+  When the computadora types the day's production figure and ends her turn
+  Then the node prints nothing until her turn has ended
+  And the node prints the figure back to her in Spanish, once
+  And the figure is still in the node after the line is cut and restored
+  And the whole program fits in 1,024 bytes
+```
+
+The mark that ends her turn is a choice for Flores: +? as in a telex conversation, + as at the end of a telex message, or the end of the line as section 9 has it now.
+
+#### What an erased 1702 reads
+
+- Finding. Every bit of an erased 1702 is a 1, and its output is high. Programming writes 0s. Intel's data sheet for the 1601, 1701, 1602 and 1702, September 1971: "Initially, all 2048 bits of the ROM are in the "1" state (output high)."
+- Finding. The MCS-4 calls a low level 1. On Intel's SIM4-01 a high level from the PROM reaches the 4004 as 0. Intel's programmer lists an erased 1702 as all P, and P is 0 to the processor. (MCS-4 Users Manual, February 1973, pages 56 and 88.)
+- So an erased cell reads to the 4004 as 00, which is no operation. The harness fills unfilled cells with 00. The fill is right for a 1702 behind Intel's logic. It was chosen before this was looked up.
+- Finding. The 1702A is the other way round. Erased, every bit is 0 and its output is low. (Intel data catalogue, 1976.) What the 4004 reads from an erased 1702A through a 4009 was not looked up. It matters in phase 2.
 
 ## 11. Spikes still needed
 
 A spike is a short experiment that proves one thing before anything is built on it. These are in order. Each ends in findings written into this document.
 
 0. **The loop on a factory node.** Pin a third-party 4004 core. Wire a program store, RAM and one teleprinter port round it. Run headless. Have the harness type at the teleprinter and read what is printed. Run the Busicom ROM as conformance. Done on 20 December 2026. The findings are in section 10.
-1. **The phase 0 toolchain.** The mainframe is off-stage and no sector machine exists yet, so something must turn mnemonics into PROM contents in November 1971. Candidates: assembly by hand on paper; Intel's own assembler held in four PROMs, if an image survives; a stand-in for Intel's FORTRAN IV cross-assembler, treated as off-stage. This is **[open]** and needs a ruling before the first build.
+1. **The phase 0 toolchain.** The mainframe is off-stage and no sector machine exists yet, so something must turn mnemonics into PROM contents in November 1971. Candidates: assembly by hand on paper; Intel's own assembler held in four PROMs, if an image survives; a stand-in for Intel's FORTRAN IV cross-assembler, treated as off-stage. Closed by ruling on 20 December 2026: assembly by hand. The ruling is in section 5 and the findings are in section 10.
 2. **The loop on a sector machine.** Pin SIMH. Boot its PDP-8 headless with FOCAL 1969. Measure the words left free. Check whether FOCAL has a random function. Check how a 110-baud teletype machine meets a 50-baud telex line.
 3. **The line.** A harness that carries five-bit characters at 50 baud between emulators, and can cut a line.
 4. **The second emulator.** An independent 4004 implementation that runs the same PROM contents.
@@ -292,8 +395,14 @@ A spike is a short experiment that proves one thing before anything is built on 
 - Whether integrated circuits needed a US export licence for Chile in 1972.
 - A better source for 4004 shipments. One weak source says roughly 10,000 by the end of 1972, which would make 400 processors about 4 per cent of world output.
 - Whether Eastern bloc credit could have bought Hungarian PDP-8 clones.
-- What an erased 1702 reads, all zeros or all ones.
-- What it takes to put a logic level onto a Chilean telex line and take one off: the parts, their price, and the line current in Chile.
+- What it takes to put a logic level onto a Chilean telex line and take one off: the parts, their price, and the line current in Chile. Intel's SIM4-01 does it for a Teletype with one transistor each way.
+- 1972 prices for the 3404, 3205, 8234 and 9316, and for the clock and reset parts of a 4004 machine.
+- An Intel document on the SIM4-01 dated before the phase 0 seal, and the date the board was first sold.
+- What the parts marked 3003 and 3060 on the SIM4-01 drawing are.
+- The CCITT telex rules in force in 1971, in place of the 1988 edition.
+- How Chile's telex lines were worked in 1971: two wires or four, and whether a machine printed its own typing.
+- What the 4004 reads from an erased 1702A through a 4009.
+- What an empty PROM socket reads.
 
 ## 12. Register of known departures
 
@@ -316,6 +425,9 @@ Every rule names the departure from the period that it answers. Compromises are 
 | Prices | Many are estimates. | Period price lists have not all been found. |
 | The line is two logic levels | A teleprinter line is a current loop. | No model of the line's electrics is pinned. The interface is a lookup owed. |
 | The far teleprinter is a perfect receiver | A teleprinter is a mechanism with its own speed and its own margin. | The pinned emulator offers a serial receiver, not a mechanism. |
+| The PROMs sit on the processor's bus with nothing between | A 4004 puts its address out four bits at a time, at MOS levels. Before the 4008 and 4009, Intel's SIM4-01 spent eleven packages of logic and six transistors to hold the address, pick a PROM and gate its byte back. | The pinned emulator offers an address map, not a bus. The parts are counted in section 10 and priced in section 7, and the part draw covers them. They are not modelled. |
+
+The entries for the line and for the far teleprinter were accepted by Christopher on 20 December 2026.
 
 ## 13. Open decisions
 
@@ -323,11 +435,12 @@ Every rule names the departure from the period that it answers. Compromises are 
 - The opening date, the release tags and the technical seal table (section 3).
 - Flores's rule and the delegate's rule (section 2).
 - The first thing to build (section 9).
-- The phase 0 toolchain (section 11).
 - Which PDP-8 model is copied.
 - The pilot sector, and the family of goods for phase 2.
 - How much Soviet work the team knows, and who carries it.
-- The wiring of the node's teleprinter port (section 10).
+- The two voices, apart from the one settled line (section 4).
+- Whether Intel's bipolar parts count as ordinary TTL in the catalogue (section 10).
+- Where the node sits between the teleprinter and the line upward, and the mark that ends the operator's turn (section 10).
 
 ## 14. What was checked
 
@@ -366,6 +479,10 @@ Checked by search on 20 December 2026. Where sources disagree, both are given.
 | 4004 cores | Seven were read on 20 December 2026, each from its own source and licence file. The table is in section 10. |
 | The Busicom program | Recovered in November 2005. The listing at 4004.com says the binary is not a copyrighted work. The commentary is CC BY-NC-SA 2.5. MAME's driver carries the same five SHA-1s. |
 | The telex line | A current loop. One source gives 40 mA for a German network. Another gives 60 mA for older machines. The figure for Chile is not known. |
+| PROMs on the 4004's bus | Intel's SIM4-01 holds 37 packages, 28 of them neither processor, RAM nor PROM. Read from the schematic in the MCS-4 Users Manual, February 1973, figure 19. The same manual says the 4008 and 4009 replace more than twelve packages. |
+| An erased PROM | 1702: every bit 1, output high (Intel data sheet, September 1971). 1702A: every bit 0, output low (Intel data catalogue, 1976). The two disagree because the parts differ. |
+| How telex is worked | CCITT Recommendation F.60, 1988 edition: answerback on figure-shift D, + for the end of a message, +? for the end of a turn. The Crypto Museum for the shared two-wire loop. The 1971 rules and Chilean practice were not found. |
+| TTL prices | One recollection puts a 7400 at about 25 cents in 1972. Another, undated, puts larger parts at three or four dollars. No price was found for Intel's 3205 or 3404. |
 
 ### Main sources
 
@@ -380,4 +497,8 @@ Checked by search on 20 December 2026. Where sources disagree, both are given.
 - Wikipedia and EcuRed for the CID-201, telex and OGAS. These want a second source before anything rests on them.
 - The Busicom 141-PF listing, release 1.0.1, at 4004.com, for the calculator's program, keyboard and printer.
 - The MAME source at tag `mame0289`, for the pinned core and its Busicom machine.
-- The Crypto Museum telex page, the piTelex project notes and a classiccmp list thread, for telex line currents. These want a better source before anything rests on them.
+- The Crypto Museum telex page, the piTelex project notes and a classiccmp list thread, for telex line currents and the shared loop. These want a better source before anything rests on them.
+- Intel's data sheet for the 1601, 1701, 1602 and 1702, September 1971, and the 1702A sheet in Intel's 1976 data catalogue.
+- Intel's MCS-4 data sheet, November 1971.
+- CCITT Recommendation F.60, Operational provisions for the international telex service, 1988 edition.
+- A classiccmp list thread on TTL prices in the 1970s. A recollection, not a price list.
