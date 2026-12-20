@@ -58,6 +58,8 @@ A computadora is the worker at the teleprinter. A computador is the machine. The
 
 Salvador Allende, Fernando Flores, Stafford Beer and Oscar Varsavsky appear as characters. Every other named person is invented. Nothing here is a claim about what any real person said or did.
 
+The songs and the poster under `inside/cultural-artefacts/` are invented for the game. Inti-Illimani and Víctor Jara did not write or perform them. The one real song about a computer from those years is Ángel Parra's "Litany for a Computer and a Baby About to Be Born", from 1972.
+
 It is not a reconstruction of the historical Project Cybersyn, and it should not be read as one. For the history, read Eden Medina's *Cybernetic Revolutionaries* (MIT Press, 2011).
 
 ## What is here
