@@ -1,0 +1,143 @@
+NODE, SHEET 1 OF 4. THE CLOCK.
+P. Hillier, Santiago. Week 1, November 1971.
+Drawn on paper. Not built. Nothing on this sheet has been tried.
+
+Read with the MCS-4 data sheet of November 1971, pages 5, 7, 9 and 10.
+
+Rails, on every sheet:
+   +5     VSS of the MOS parts and VCC of the TTL.
+   GND    the TTL ground.
+   -10    VDD of the MOS parts. The sheet gives VDD as -15 V with VSS at
+          ground. I move both up by five volts so that TTL shares a rail.
+
+WHAT THE SHEET ASKS FOR
+
+   Two phases, each a pulse going down to VDD.
+   Low level   no higher than VDD + 1.6 V     here -8.4 V
+   High level  VSS - 1.5 V to VSS + 0.3 V     here +3.5 V to +5.3 V
+   Width of each pulse                        380 to 480 ns
+   End of phase 1 to start of phase 2         400 to 550 ns
+   End of phase 2 to start of phase 1         150 to 300 ns
+   Rise and fall                              10 to 50 ns
+
+WHAT I DRAW
+
+   A 5 MHz crystal, divided by eight: one period every 1.6 us.
+   Three one-shots in a chain: phase 1, the gap, phase 2.
+
+      phase 1    440 ns
+      gap        480 ns
+      phase 2    440 ns
+      what is left before phase 1 again: 1600 - 1360 = 240 ns
+
+   One machine cycle is eight periods: 12.8 us.
+   One bit at 50 baud is 20 ms: 1,562.5 machine cycles.
+
+PACKAGES
+
+U1  7404, oscillator
+     1  in a     R1 680 from pin 2. Crystal X1 from pin 4.
+     2  out a    C1 0.01 uF to pin 3.
+     3  in b     R2 680 from pin 4.
+     4  out b    to pin 5, and to X1.
+     5  in c
+     6  out c    F5, 5 MHz, to U2 pin 14.
+     9, 11, 13   unused inputs, to HI.
+     14 +5.  7 GND.
+    X1  5.000 MHz, series resonant.
+    HI  is +5 through R3, 1 k. Every unused or held-high TTL input on this
+        sheet goes to HI.
+
+U2  7493, divide by eight
+    14  input A  from F5.
+    12  QA       to pin 1, input B.
+     2, 3        resets, to GND.
+     8  QC       T, 625 kHz.
+     5 +5.  10 GND.
+
+U3  74123, two one-shots
+    First half: phase 1. It fires when T falls.
+     1  A        from T.
+     2  B        HI.
+     3  clear    HI.
+    14, 15       C2 100 pF mica between them.
+    15           R5 6.8 k and VR1 5 k in series to +5.
+    13  Q        P1. High for the length of phase 1.
+     4  Q bar    NP1. R8 1 k to +5.
+    Second half: the gap. It fires when P1 falls.
+     9  A        from P1.
+    10  B        HI.
+    11  clear    HI.
+     6, 7        C3 100 pF mica between them.
+     7           R6 6.8 k and VR2 5 k in series to +5.
+     5  Q        DLY.
+    16 +5.  8 GND.
+
+U4  74123, two one-shots
+    First half: phase 2. It fires when DLY falls.
+     1  A        from DLY.
+     2  B        HI.
+     3  clear    HI.
+    14, 15       C4 100 pF mica between them.
+    15           R7 6.8 k and VR3 5 k in series to +5.
+    13  Q        P2. High for the length of phase 2.
+     4  Q bar    NP2. R9 1 k to +5.
+    Second half: spare. Pin 9 to HI, pin 10 to GND, pin 11 to HI.
+    16 +5.  8 GND.
+
+STAGES
+
+Q1  2N2907. Takes NP1 down to the -10 rail.
+    emitter    +5.
+    base       from NP1 through R10 1 k, with C5 100 pF across R10.
+               R11 2.2 k from base to +5.
+    collector  through R12 1 k, with C6 100 pF across it, to the base of Q2.
+
+Q2  2N3014. Pulls phase 1 down.
+    emitter    -10.
+    base       R13 470 to -10.
+    collector  node N1.
+               R14 150 ohm, 1 watt, from N1 to +5.
+               R15 22 ohm from N1 to the phase 1 line:
+               pin 6 of the 4004 and of each 4002.
+
+Q3  2N2907. As Q1, from NP2.  R16, R17, R18, C7, C8.
+Q4  2N3014. As Q2, to the phase 2 line: pin 7 of the 4004 and of each 4002.
+    R19, R20 150 ohm 1 watt, R21.
+
+HOW IT GOES
+
+   NP1 is low while phase 1 lasts. Q1 turns on and so does Q2. The line
+   goes to about -9.7 V. When NP1 goes high both turn off and R14 pulls the
+   line up to +5.
+
+   The pull-up decides the rise. I allow 130 pF for five clock inputs and
+   the wiring. 2.2 x 150 ohm x 130 pF is 43 ns. The capacitance table on
+   page 11 of the sheet is to be read against that before R14 is fixed.
+
+   Q2 carries 100 mA while the line is low. R14 runs at about 0.4 W.
+
+   The 2N3014 is rated 20 V from collector to emitter, and it sees 15.
+   The 2N2369 is faster and cheaper and is rated 15. I do not use it.
+   The 2N2907 is rated 40.
+
+NOT SETTLED BY DRAWING
+
+   The three widths are set with VR1, VR2 and VR3, at the pins of the
+   4004, with an oscilloscope. The values of R5 to R7 and C2 to C4 are a
+   starting point from the maker's formula, which is not meant for
+   capacitors this small.
+
+   Q1 and Q3 are slow to turn off, by something like 80 ns. That lengthens
+   each pulse at the pin. It is trimmed out with the same three trimmers.
+   It will drift with heat. The window is 100 ns wide.
+
+   The clock cannot be set up without the oscilloscope.
+
+PARTS, THIS SHEET
+
+   7404 1, 7493 1, 74123 2.
+   2N2907 2, 2N3014 2.
+   Crystal 5.000 MHz 1. Trimmers 5 k 3. Mica 100 pF 5.
+   Resistors 20, two of them 1 watt. Disc capacitors 0.01 uF, 1 and
+   four for the supply pins.

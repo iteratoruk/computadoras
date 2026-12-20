@@ -1,0 +1,119 @@
+NODE, SHEET 4 OF 4. THE SUPPLIES.
+P. Hillier, Santiago. Week 1, November 1971.
+Drawn on paper. Not built. Nothing on this sheet has been tried.
+
+Read with the MCS-4 data sheet of November 1971, page 7, and the 1702 data
+sheet of September 1971.
+
+WHAT THE SHEETS ASK FOR
+
+   MOS parts: 15 V between VSS and VDD, within 5 per cent.
+   TTL: 5 V within 5 per cent.
+   1702: VCC +5 V. VDD and VGG -9 V within 5 per cent.
+
+   One pair of rails nearly serves all three. With +5.0 and -10.0 the MOS
+   parts have their 15 V. The 1702 wants -8.55 to -9.45 V, so the PROMs
+   are fed from the -10 rail through one diode.
+
+THE LOAD, COUNTED
+
+   4004 40 mA. Four 4002s 132 mA. Four 1702s about 200 mA. All of that
+   runs from +5 to -10.
+   Fifteen TTL packages, about 350 mA from +5.
+   Clock and bus stages, about 70 mA from +5 to -10.
+   +5 rail: about 0.8 A.   -10 rail: about 0.45 A.
+
+   Santiago mains are 220 V at 50 Hz. The transformer is found here.
+   Wanted: 9 V at 1.5 A, 15 V at 1 A, and about 110 V at 60 mA, as three
+   windings or three transformers.
+
+No regulator in one package is used. The ruled list for this phase names
+the MOS parts, the PROM and ordinary TTL. It names no other integrated
+circuit. Each rail is three transistors.
+
+STAGES
+
+A   Raw supply for +5
+    9 V winding. Bridge of four 1N4004, CR10 to CR13.
+    C20 4700 uF 16 V. About 11 V. Negative end is GND.
+
+B   Q16 2N3055, on a heat sink. Carries the +5 rail.
+    collector  raw.     emitter  +5.     base  from Q17.
+
+C   Q17 2N2222. Drives Q16.
+    collector  raw, through R80 47 ohm.
+    emitter    base of Q16.
+    base       node NA.  R81 470 from raw to NA.
+
+D   Q18 2N2222. Compares the rail with a zener.
+    collector  NA.
+    emitter    Z1 1N746A, 3.3 V, to GND.  R82 470 from +5 to the emitter.
+    base       wiper of VR4 1 k.
+               R83 220 from +5 to the top of VR4.
+               R84 1 k from the foot of VR4 to GND.
+    C21 100 uF and C22 0.01 uF from +5 to GND.
+    Set to 5.00 V with the meter.
+
+E   Raw supply for -10
+    15 V winding, with no connection to the first. Bridge of four 1N4004,
+    CR14 to CR17. C23 2200 uF 25 V. About 20 V.
+    Its negative end is the -10 rail.
+    Its positive end goes to GND through Q19.
+
+F   Q19 2N3055, on a heat sink.
+    collector  raw positive.     emitter  GND.     base  from Q20.
+
+G   Q20 2N2222. Drives Q19.  As Q17.  R85 47, R86 1 k, node NB.
+
+H   Q21 2N2222. Compares the rail with a zener.
+    collector  NB.
+    emitter    Z2 1N752A, 5.6 V, to the -10 rail.  R87 1 k from GND.
+    base       wiper of VR5 1 k.
+               R88 1.5 k from GND to the top of VR5.
+               R89 2.2 k from the foot of VR5 to the -10 rail.
+    C24 100 uF and C25 0.01 uF from GND to -10.
+    Set to 10.00 V with the meter.
+
+    CR18 1N4004 in the feed to the PROMs: anode to pins 16 and 24 of each
+    socket, cathode to the -10 rail. About -9.3 V at the pins.
+    To be measured with the PROMs in. If it is out of the window, a second
+    diode or a resistor.
+
+    In each socket pins 12, 13, 15, 22 and 23 go to +5, as the sheet asks
+    for a 1702 read statically.
+
+I   Loop supply
+    110 V winding. Bridge of four 1N4004, CR19 to CR22.
+    C26 47 uF 250 V. About 150 V. Negative end is GND.
+    RL, two 1.5 k 5 watt in series with a 1 k 5 watt slider, to LOOP+.
+    R90 220 k 1 watt across C26, to empty it at switch-off.
+
+HOW IT GOES
+
+   Each rail is a pass transistor, a driver and a comparing transistor.
+   If the rail rises, the comparing transistor takes more of the driver's
+   base current and the rail comes back.
+
+   Q16 loses about 5 W and Q19 about 4.5 W. Both need the heat sink.
+
+   Nothing limits the current. A fuse in each winding.
+
+NOT SETTLED BY DRAWING
+
+   Which rail comes up first. The MOS parts are rated for 20 V between
+   any pin and VSS, and the rails together are 15, so either order is
+   inside the rating. The 1702 sheet is to be read again for it.
+
+   A 3.3 V zener has a soft knee. The +5 rail will move with heat by more
+   than the -10 rail does. To be measured over an afternoon.
+
+   The 150 V of stage I is enough to hurt. It is the only such voltage in
+   the box.
+
+PARTS, THIS SHEET
+
+   2N3055 2, 2N2222 4.
+   1N4004 13. Zeners 1N746A 1, 1N752A 1.
+   Trimmers 1 k 2. Heat sinks 2.
+   Resistors 11, and three of 5 watts. Electrolytics 5. Disc 0.01 uF 2.
+   Transformer or transformers, fuses, mains switch: from Santiago.

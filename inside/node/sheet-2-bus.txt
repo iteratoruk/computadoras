@@ -1,0 +1,214 @@
+NODE, SHEET 2 OF 4. THE PROMS ON THE BUS.
+P. Hillier, Santiago. Week 1, November 1971.
+Drawn on paper. Not built. Nothing on this sheet has been tried.
+
+Read with the MCS-4 data sheet of November 1971, pages 5, 7, 9 and 10, and
+the 1702 data sheet of September 1971.
+
+WHAT THE SHEETS ASK FOR
+
+   The 4004 sends twelve bits of address on four lines in three steps, A1,
+   A2 and A3, low four bits first. The last four are the chip number.
+   It wants the byte back in two steps: the high four bits at M1, the low
+   four at M2. SYNC is low through the step before A1.
+
+   On the bus a 1 is the low level and a 0 is the high level.
+   A 0 is VSS - 1.5 V or higher: here +3.5 V.
+   A 1 is VSS - 5.5 V or lower: here -0.5 V. TTL cannot reach it.
+   The 4004 holds a 0 through 250 ohms at most.
+   It gives a 1 no higher than -1.5 V into half a milliamp.
+
+   What the 4004 sends is good from the fall of phase 2 until 50 ns after
+   its rise. What it takes in must be good for 350 ns before the rise of
+   phase 2, and 40 ns after.
+
+   A 1702 gives its byte within 1 us of the address and within 900 ns of
+   chip select. Its inputs want VCC - 2 V for a high level, so every TTL
+   output that drives one has a pull-up. An erased 1702 has every output
+   high.
+
+SIGNALS FROM SHEET 1
+
+   NP1   low while phase 1 lasts.
+   NP2   low while phase 2 lasts.
+   HI    +5 through 1 k.
+
+PACKAGES
+
+U5  7404, the bus brought to TTL
+     1  from D0 through R22 470.   R26 5.6 k from pin 1 to -10.
+     2  B0
+     3  from D1 through R23 470.   R27 5.6 k from pin 3 to -10.
+     4  B1
+     5  from D2 through R24 470.   R28 5.6 k from pin 5 to -10.
+     6  B2
+     9  from D3 through R25 470.   R29 5.6 k from pin 9 to -10.
+     8  B3
+    11, 13  HI.
+    14 +5.  7 GND.
+    D0 to D3 are pins 1 to 4 of the 4004 and of each 4002.
+    B is high when the line carries a 1.
+    The 5.6 k holds the TTL input low by itself. The bus has only to go
+    below ground, and a line that nobody drives reads as a 1.
+
+U6  7493, counts the steps
+    14  input A   from NP1. It counts as phase 1 begins.
+    12  QA        to pin 1, and to U7 pin 15.
+     9  QB        to U7 pin 14.
+     8  QC        to U7 pin 13.
+     2, 3         resets, from S. See Q5.
+     5 +5.  10 GND.
+    SYNC holds the count at 0. A1 is 1, A2 is 2, A3 is 3, M1 is 4, M2 is 5.
+
+U7  7442, tells the steps apart
+    15  A   from U6 QA.    14  B   from QB.    13  C   from QC.
+    12  D   GND.
+     2  NA1, low in A1.     3  NA2.     4  NA3.
+     5  NM1, low in M1.     6  NM2.
+    16 +5.  8 GND.
+
+U8  7402, the latch strobes
+     2, 3   NA1, NP2.    1   G1. High in A1 while phase 2 lasts.
+     5, 6   NA2, NP2.    4   G2.
+     8, 9   NA3, NP2.   10   G3.
+    11, 12  GND. Spare.
+    14 +5.  7 GND.
+
+U9  7475, address bits 0 to 3
+     2  from B0.    16  AD0
+     3  from B1.    15  AD1
+     6  from B2.    10  AD2
+     7  from B3.     9  AD3
+    13, 4   enables, from G1.
+     5 +5.  12 GND.
+
+U10 7475, address bits 4 to 7.  As U9, enabled by G2.  AD4 to AD7.
+U11 7475, the chip number.      As U9, enabled by G3.  CN0 to CN3.
+
+    AD0 to AD7 go to every PROM socket:
+       AD0 pin 3,  AD1 pin 2,  AD2 pin 1,  AD3 pin 21,
+       AD4 pin 20, AD5 pin 19, AD6 pin 18, AD7 pin 17.
+    R40 to R47, 2.2 k, from each to +5.
+
+U12 7442, picks the PROM
+    15  A  from CN0.   14  B  CN1.   13  C  CN2.   12  D  CN3.
+     1  to pin 14, chip select, of PROM 0.
+     2  PROM 1.     3  PROM 2.     4  PROM 3.
+    R48 to R51, 2.2 k, from each to +5.
+    16 +5.  8 GND.
+
+    The eight data outputs of the four sockets are joined, pin 4 to pin 4
+    and so on to pin 11: PD0 to PD7. PD0 is pin 4, the low bit.
+    R52 to R59, 4.7 k, from each to +5.
+
+U13 7400, M1 and M2
+     1, 2    NM1.         3   M1
+     4, 5    NM2.         6   M2
+     9, 10   NM1, NM2.    8   M12, high in M1 and in M2.
+    12, 13   M12.        11   NM12.  R60 1 k to +5.
+    14 +5.  7 GND.
+
+U14 7403, the high four bits, sent at M1
+     1, 2    PD4, M1.     3   X0
+     4, 5    PD5, M1.     6   X1
+     9, 10   PD6, M1.     8   X2
+    12, 13   PD7, M1.    11   X3
+    14 +5.  7 GND.
+
+U15 7403, the low four bits, sent at M2
+     1, 2    PD0, M2.     3   X0
+     4, 5    PD1, M2.     6   X1
+     9, 10   PD2, M2.     8   X2
+    12, 13   PD3, M2.    11   X3
+    14 +5.  7 GND.
+
+    The outputs are open collectors, joined in pairs. R61 to R64, 1 k,
+    from X0 to X3 to +5. X is low when the PROM pin chosen is high.
+
+STAGES
+
+Q5  2N2222. Brings SYNC to TTL.
+    base       from SYNC, pin 8 of the 4004, through R65 22 k.
+               CR5 1N914, cathode to base, anode to GND.
+    emitter    GND.
+    collector  S.  R66 2.2 k to +5.  To U6 pins 2 and 3.
+    S is high while SYNC is low. The stage takes 0.4 mA from SYNC.
+
+Q6  2N2907. Holds D0 at a 0.
+    emitter    +5.
+    base       from X0 through R67 2.2 k.
+    collector  D0.
+Q7, Q8, Q9  2N2907. As Q6, from X1, X2, X3 to D1, D2, D3.  R68 to R70.
+
+Q10 2N2907. Takes NM12 down to the -10 rail.
+    emitter    +5.
+    base       from NM12 through R71 2.2 k.
+    collector  through R72 1 k to the base of Q11.
+
+Q11 2N3014. Pulls the bus down in M1 and M2, and at no other time.
+    emitter    -10.
+    base       R73 470 to -10.
+    collector  node PDN.
+    From each bus line a diode and a resistor to PDN:
+       line D0   CR1 1N914, anode to the line, then R74 2.2 k.
+       line D1   CR2, R75.
+       line D2   CR3, R76.
+       line D3   CR4, R77.
+
+HOW IT GOES
+
+   A1. G1 opens U9 while phase 2 lasts. The low four bits are caught when
+   it closes. A2 and A3 the same, into U10 and U11.
+
+   From A3 the address is whole and one socket is picked.
+
+   M1. Q11 pulls all four lines toward -10 V. Where the PROM pin is high,
+   X is low, and the 2N2907 holds that line at +5 against the 2.2 k.
+   So a high pin is a 0 on the bus and a low pin is a 1.
+
+   M2. The same, with the low four bits.
+
+   After M2 the stages let go and the bus belongs to the 4004 and the RAM.
+
+   An erased cell is all high pins: it reads as 00, which does nothing.
+   An empty socket leaves PD0 to PD7 pulled up: it reads as 00 as well.
+   A chip number above 3 picks no socket and reads the same.
+
+THE MARGIN
+
+   Counted from the fall of phase 2 in A3:
+      chip number through U5, U11 and U12            about 100 ns
+      the 1702, from chip select                     900 ns
+      U14 and Q6, on to the bus                      about 150 ns
+      byte on the bus                                about 1,150 ns
+   Needed: 350 ns before the rise of phase 2 in M1. That is one period and
+   a pulse less 350 ns: 1600 + 440 - 350 = 1,690 ns.
+   Margin about 540 ns.
+
+   At the fastest clock the sheet allows, 1.35 us, the margin is under
+   300 ns. The 1.6 us of sheet 1 is kept for that reason.
+
+NOT SETTLED BY DRAWING
+
+   The counter ripples. For some tens of ns after each count U7 may name
+   the wrong step. The strobes are safe, since they wait for phase 2.
+   M1 and M2 may flicker at the start of a step. The bus is read 900 ns
+   later.
+
+   The 2N2907s are slow to let go, by about 100 ns into X1. The 4004 does
+   not use the bus for a 1 that early, as I read page 5. To be looked at
+   on the oscilloscope.
+
+   The strobes close about 100 ns before the true end of phase 2, because
+   sheet 1's drivers are slow to turn off. That is on the safe side.
+
+   The 4004's strength at a 1 is given at two points only. The receivers
+   are drawn so as not to lean on it.
+
+PARTS, THIS SHEET
+
+   7404 1, 7493 1, 7442 2, 7402 1, 7475 3, 7400 1, 7403 2: eleven.
+   2N2222 1, 2N2907 5, 2N3014 1: seven. This is one more transistor than
+   I told Flores. SYNC wanted a stage of its own.
+   1N914 5.
+   Resistors 46. Disc capacitors 0.01 uF, eleven for the supply pins.

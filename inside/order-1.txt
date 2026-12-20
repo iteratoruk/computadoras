@@ -1,0 +1,119 @@
+ORDER 1. FOR THE COURIER.
+P. Hillier, Santiago. Closed at the end of week 1, Sunday 21 November 1971.
+Approved by the minister to 2,700 dollars, the trip included.
+Due on the bench on Monday 6 December 1971, the start of week 4.
+
+Prices are for one piece, in United States dollars.
+   EDN    EDN, 15 January 1972.
+   EL     Electronics, 25 October 1971.
+   AL     Allied Electronics, industrial catalogue for 1972, 1 to 24 pieces.
+   RE     dealers' advertisements, Radio-Electronics, November 1971.
+   est    no price found. My estimate.
+A line marked "lot" is bought and carried as one thing.
+
+  QTY  PART                         EACH    DOLLARS   PRICE   USED  SPARE
+
+MOS
+    2  4004                       100.00     200.00   EDN        1      1
+    5  4002                        50.00     250.00   EDN        4      1
+    3  1702                       200.00     600.00   EL         2      1
+       EL gives 160 to 200. Booked at 200.
+                                           --------
+                                           1,050.00
+
+TTL
+    2  7400                          .77       1.54   AL         1      1
+    2  7402                          .77       1.54   AL         1      1
+    3  7403                          .77       2.31   AL         2      1
+    3  7404                          .96       2.88   AL         2      1
+    3  7442                         3.39      10.17   AL         2      1
+    4  7475                         2.75      11.00   AL         3      1
+    3  7493                         3.07       9.21   AL         2      1
+    3  74123                        4.78      14.34   AL         2      1
+                                           --------
+                                              52.99
+
+TRANSISTORS AND DIODES
+   10  2N2907                        .43       4.30   AL         8      2
+    4  2N3014                       1.29       5.16   AL         3      1
+    8  2N2222                        .95       7.60   AL         7      1
+    2  2N3440                       1.35       2.70   AL         1      1
+    3  2N3055                       1.82       5.46   AL         2      1
+   12  1N914                         .21       2.52   AL         7      5
+   20  1N4004                        .20       4.00   RE        14      6
+    2  1N746A zener, 3.3 V           .60       1.20   est        1      1
+    2  1N752A zener, 5.6 V           .60       1.20   est        1      1
+                                           --------
+                                              34.14
+
+FOR THE CLOCK AND THE SUPPLIES
+    2  crystal, 5.000 MHz, series   6.00      12.00   est        1      1
+    4  trimmer, 5 k                 1.00       4.00   est        3      1
+    3  trimmer, 1 k                 1.00       3.00   est        2      1
+    6  mica capacitor, 100 pF        .25       1.50   est        5      1
+    2  heat sink for a TO-3 can     1.00       2.00   est        2      0
+                                           --------
+                                              22.50
+
+SOCKETS
+   12  16 pins                      1.08      12.96   AL        12      0
+    4  24 pins                      2.60      10.40   AL         4      0
+    8  14 pins                       .95       7.60   est        8      0
+                                           --------
+                                              30.96
+
+OTHER
+    1  toggle switch, two poles     2.44       2.44   AL         1      0
+    1  lot: resistors               6.00       6.00   est
+       About ninety of 1/4 watt, and nine of 1, 2 and 5 watts.
+       Values on sheets 1 to 4.
+    1  lot: capacitors              8.00       8.00   est
+       Twenty discs of 0.01 uF, one of 0.1 uF, six electrolytics.
+       Values on sheets 1 to 4.
+    1  lot: board and wire         11.00      11.00   est
+       Two square feet of perforated board. Hook-up wire.
+                                           --------
+                                              27.44
+
+FOR THE PROM PROGRAMMER
+    1  lot: its parts             140.00     140.00   est
+       By the parts list in the 1702 data sheet, September 1971:
+       seventeen toggle switches, a push button, nine lamps, twenty-two
+       transistors, forty-three 1N914, three zeners, five trimmers, a
+       test socket of 24 pins, resistors and capacitors.
+       Its supply of 60 to 80 V is made here.
+    1  ultraviolet lamp, 2537 A    50.00      50.00   est
+       The data sheet names the R51 of Ultraviolet Products.
+                                           --------
+                                             190.00
+
+                                           ========
+PARTS                                      1,408.03
+   of which priced                         1,160.53
+   of which estimated                        247.50
+THE TRIP                                   1,250.00   est
+                                           ========
+ORDER                                      2,658.03
+
+Pieces: 139, and four lots.
+
+NOT ON THIS LIST, AND FOUND IN SANTIAGO
+   Transformers for 220 V at 50 Hz. Fuses, a mains switch, a box, solder.
+   A teleprinter from the store.
+
+CHANGED IN WEEK 1
+   The clock, the reset, the supplies and the loop are now drawn. The one
+   line of 90 dollars for them is gone, and its parts are named above.
+   The clock is four packages and four transistors, not three and six.
+   The bus logic has one transistor more.
+   The supplies use no regulator in one package. Six transistors do it.
+   One loop interface, not two. The hand switch moves it.
+   No edge connector. The first node is wired by hand on perforated board.
+   Every TTL package goes in a socket, so that a dead one can be changed.
+
+LINES UNDER 25 DOLLARS, DECIDED BY ME
+   Sockets for the TTL, 15.16.
+   Spare transistors and diodes, 8.52.
+   A second crystal, 6.00.
+   Two spare zeners and two spare trimmers, 3.20.
+   The connector struck, 4.60 saved.

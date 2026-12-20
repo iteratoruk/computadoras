@@ -1,0 +1,66 @@
+LEDGER.
+P. Hillier, Santiago. Kept by the week, for the minister.
+Dollars are United States dollars. Escudos are not kept here.
+
+THE CEILING      500,000 on the whole work.
+PHASE 0          allowance 4,000. It ends with week 19, Sunday 26 March 1972.
+THE BENCH        forty hours a week.
+
+------------------------------------------------------------------------
+WEEK 1.  Monday 15 to Sunday 21 November 1971.
+
+DOLLARS
+   Paid                                   0.00
+   Committed, order 1                 2,658.03
+      parts                           1,408.03
+      the trip                        1,250.00
+   Approved for order 1               2,700.00
+   Left of the allowance              1,341.97
+   Left under the ceiling           497,341.97
+   What does not come in the suitcase is not paid for. The trip is paid
+   whatever comes.
+
+NODES BUILT
+   None.
+
+PARTS IN STOCK
+   None.
+
+ON LOAN
+   A meter and a bench supply, from Armando, this week.
+   An oscilloscope from a university laboratory, promised for week 4.
+
+HOURS
+   Charged this week                        40
+      design, sheet 1, the clock             8    4 packages, 4 stages
+      design, sheet 2, the bus logic        18   11 packages, 7 stages
+      design, sheet 3, reset and the loop    5    5 stages
+      design, sheet 4, the supplies          9    9 stages
+   Writing                                   0
+   Burning                                   0
+   Building                                  0
+   Charged at an hour for each package or stage drawn.
+
+WHAT ARRIVED
+   Nothing.
+
+ORDERS
+   Order 1. Approved by the minister this week, to 2,700 dollars.
+   Tightened through the week and closed on Sunday at 2,658.03.
+   With the courier. Due on the bench on Monday 6 December, week 4.
+   The list is order-1.txt.
+
+ON PAPER
+   node/eco.lst                    57 bytes. Not burned.
+   node/sheet-1-clock.txt          not built
+   node/sheet-2-bus.txt            not built
+   node/sheet-3-reset-and-line.txt not built
+   node/sheet-4-supplies.txt       not built
+   Not yet drawn: the 4004, the four RAM chips and the four PROM sockets
+   as packages. Nine hours.
+
+NOTHING HAS RUN.
+
+OWED TO THE MINISTER
+   Whether a regulator in one package may be used. I drew without one.
+   A teleprinter from the store, for the bench, before week 4.

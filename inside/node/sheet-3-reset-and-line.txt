@@ -1,0 +1,102 @@
+NODE, SHEET 3 OF 4. RESET, AND THE TELEPRINTER LOOP.
+P. Hillier, Santiago. Week 1, November 1971.
+Drawn on paper. Not built. Nothing on this sheet has been tried.
+
+Read with the MCS-4 data sheet of November 1971, page 7, and Siemens'
+description of the Fernschreiber 100 of December 1964, page 7.
+
+WHAT THE SHEETS ASK FOR
+
+   RESET and TEST are MOS inputs. A 0 is +3.5 V or higher. A 1 is -0.5 V
+   or lower. A 1 on RESET clears the 4004 and the RAM.
+
+   A RAM output holds a 0 through 1.8 k at most. At a 1 it goes below
+   ground and can take very little current there.
+
+   The teleprinter works on 40 mA at 120 V, at 50 baud. Current is mark.
+   No current is space. Her keyboard and her printer are in the one loop.
+
+AS RULED
+
+   The line comes in on TEST. It goes out on bit 0 of the first RAM chip.
+   A 1 means space on both. Reset leaves the line at mark.
+   The node has one input, moved by a hand switch on the box.
+
+STAGES
+
+RESET
+    RESET is pin 9 of the 4004 and of each 4002.
+    R30 10 k      from RESET to +5.
+    C10 100 uF    from RESET, positive end, to -10.
+    CR6 1N914     anode to RESET, cathode to +5.
+    S1 button     from RESET through R31 100 ohm to -10.
+    At switch-on RESET is at -10 V, a 1. It passes -0.5 V after about one
+    second. The button does the same by hand.
+
+Q12 2N2222. Follows the RAM output.
+    base       from O0, pin 16 of the first 4002, through R32 10 k.
+               CR7 1N914, cathode to base, anode to GND.
+    collector  R33 1 k to +5.
+    emitter    to the base of Q13.
+
+Q13 2N3440. Keys the loop.
+    base       from Q12.  R34 4.7 k from base to emitter.
+    emitter    node E.  R35 47 ohm, 1/2 watt, from E to GND.
+    collector  LOOP-.
+               CR8 1N4004, anode to collector, cathode to the +150 V of
+               sheet 4.
+
+Q14 2N2222. Feels the loop current.
+    base       from node E through R36 4.7 k.  C11 0.1 uF from base to GND.
+    emitter    GND.
+    collector  through R37 4.7 k to the base of Q15.
+
+Q15 2N2907. Brings it to TEST.
+    emitter    +5.
+    base       R38 10 k to +5.
+    collector  TEST, pin 10 of the 4004.  R39 10 k from TEST to -10.
+
+THE LOOP
+
+    +150 V, sheet 4, through RL to LOOP+.
+    LOOP+ and LOOP- go to the two poles of S2, the hand switch.
+    S2 one way:    her teleprinter.
+    S2 the other:  two terminals for the line. Nothing is on them in this
+                   phase, and nothing is drawn beyond them.
+    RL is set with the meter for 40 mA with her machine in the loop.
+
+HOW IT GOES
+
+   O0 at 0, after reset. Q12 and Q13 are on. Current flows. Mark.
+   O0 at 1. Both are off. The loop is open. Space. Her printer prints
+   what the node sends.
+
+   Current in the loop puts 1.9 V on node E. Q14 and Q15 are on and TEST
+   is at +4.8 V, a 0. No current: R39 takes TEST to -10 V, a 1.
+
+   When she types, her keyboard opens the loop and the node sees it on
+   TEST. Her own printer is in the loop and prints it as she types.
+
+   The node hears its own sending on TEST as well. The program is already
+   written to be deaf while it prints.
+
+   If her machine is switched off or unplugged, the loop is open and the
+   node sees one long space.
+
+NOT SETTLED BY DRAWING
+
+   I have not seen the teleprinter. I do not know whether it brings its
+   own loop supply, or which of its terminals are the loop. One machine
+   from the store is wanted on the bench.
+
+   The telephone company's line is not this loop. It has its own current
+   and its own earth. What stands between it and the node is not drawn.
+
+   C11 and R36 smooth the contacts over half a millisecond. A bit is
+   twenty.
+
+PARTS, THIS SHEET
+
+   2N2222 2, 2N3440 1, 2N2907 1.
+   1N914 2, 1N4004 1.
+   Resistors 10. One 100 uF, one 0.1 uF. A push button. The hand switch.
