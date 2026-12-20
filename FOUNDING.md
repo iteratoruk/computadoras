@@ -71,22 +71,27 @@ A seal is a line that nothing inside the system may cross: no part, no document 
 - **[settled]** The seal is kept as milestone releases of this repository, one per phase gate. Each release pins three things: the emulator versions, a parts catalogue, and the library of period documents in force.
 - **[settled]** The catalogue is enforced. A machine is assembled from catalogue entries. Asking for a part that is not in the current release fails at build time.
 - **[proposed]** Release tags are `phase-0`, `phase-1` and `phase-2`.
-- **[proposed]** The opening is the week of 12 to 15 November 1971.
+- **[settled]** The story opens in the week of 12 to 15 November 1971.
+- **[settled]** A release is dated at its gate. Phase 0's gate is March 1972. The catalogue is fixed when a phase opens, with the gate as its horizon. The tag is cut on acceptance. Ruled by Christopher on 20 December 2026.
 - **[settled]** The exercise ends when phase 2 is accepted, nominally March 1973. What happens to the country afterwards is outside the build.
 - **[settled]** Two shelves. The library is what Peter may read: documents dated on or before the release. Witnesses are later documents that the room may use as evidence of what was true earlier. Peter never cites a witness. Ruled by Christopher on 20 December 2026.
-- In the library so far: Intel's data sheet for the 1601, 1701, 1602 and 1702 of September 1971, and Intel's MCS-4 data sheet of November 1971.
-- Witnesses so far: Intel's MCS-4 Users Manual of February 1973, the 1702A sheet in Intel's data catalogue of 1976, and the CCITT telex rules of 1988.
+- **[settled]** A document dated only by year counts from the first day of that year. The doubt: such a document may have come out late in its year, after a gate that falls in the same year. Ruled by Christopher on 20 December 2026.
+- In the phase 0 library so far: Intel's data sheet for the 1601, 1701, 1602 and 1702 of September 1971. Intel's MCS-4 data sheet of November 1971. The trade press to March 1972: Electronics, EDN, Electronic Design and Radio-Electronics. Texas Instruments' catalogue of 1971. Allied's catalogue for 1972, by the rule for a year. Teletype's handbook of 1965 and its Bulletin 215B of May 1971.
+- Witnesses so far: Intel's MCS-4 Users Manual of February 1973, Intel's price list of May 1973, the 1702A sheet in Intel's data catalogue of 1976, the CCITT telex rules of 1988, and the CCITT's telegraph alphabet in its texts of 1988 and 1993. For phase 0 the trade press after March 1972 is a witness too.
 - So in phase 0 Peter designs the node's bus logic himself, from the library. He does not copy Intel's board.
 
-### Technical seal [proposed]
+### Technical seal
+
+The phase 0 row was settled by Christopher on 20 December 2026. The other two rows are still proposed.
 
 | Release | Factory node may use | Sector machine may use |
 |---|---|---|
-| Phases 0 and 1 | The 4004 processor. The 4002 memory chip and the 4003 shift register. The original 1702 erasable PROM. Ordinary TTL. | A 12-bit machine on the PDP-8 pattern, 4,096 words, a teleprinter and paper tape. FOCAL in its 1969 release. |
-| Phase 2 | As above, plus the 4008 and 4009 interface pair and the 1702A. All three date from the last quarter of 1972. | As above. |
+| Phase 0 **[settled]** | The 4004 processor. The 4002 memory chip and the 4003 shift register. The original 1702 erasable PROM. Ordinary TTL. | A 12-bit machine on the PDP-8 pattern, 4,096 words, a teleprinter and paper tape. FOCAL in its 1969 release. |
+| Phase 1 **[proposed]** | As phase 0. | As phase 0. |
+| Phase 2 **[proposed]** | As above, plus the 4008 and 4009 interface pair and the 1702A. All three date from the last quarter of 1972. | As above. |
 
 - The 4001 is in no catalogue. It is a mask-programmed ROM, and using it means placing an order with Intel.
-- Intel's bipolar parts are not ordinary TTL. The 3205 and the 3404 are listed apart from it, and they are in no column of the table above. Ruled by Flores on 20 December 2026.
+- **[settled]** Ordinary TTL means parts any vendor sells. Intel's bipolar parts are not in it. The 3205 and the 3404 are in no column of the table above. Ruled by Flores and by Christopher on 20 December 2026.
 - **[settled]** The 8008 is in no catalogue. In November 1971 it is only theory, and nothing that is only theory gets bought.
 
 ### The PROMs in the catalogue
@@ -154,7 +159,8 @@ Nothing inside the system may know more economics than the team could.
 - **[settled]** The node's teleprinter port, for phases 0 and 1. The line comes in on TEST. It goes out on bit 0 of the output port of the first RAM chip. A 1 means space on both. Reset leaves the line at mark. Ruled by Flores on 20 December 2026.
 - What the port forecloses. TEST is the node's only input that costs no chips. Fifteen output lines are still spare on the four RAM chips. A second input needs a ROM port, and with PROMs a ROM port is built from TTL (section 10).
 - **[settled]** The node has one input. It is switched between her teleprinter and the line. One loop through all three is refused, and so is a second input. Ruled by Flores on 20 December 2026.
-- What does the switching is not settled: a relay worked by the node, or a hand switch on the box. Both are priced in section 10.
+- **[settled]** A hand switch on the box does the switching, for phases 0 and 1. The relay is put to Flores again at the phase 2 gate. Ruled by Flores on 20 December 2026. Both are priced in section 10.
+- **[settled]** The node answers whoever is on its input in the same way. There is one protocol, for her and for the sector. Ruled by Flores on 20 December 2026.
 - **[settled]** Her turn ends with +?. A line end separates figures and commits nothing. Ruled by Flores on 20 December 2026.
 - **[open]** The message format, and how a node handles the five-bit telegraph code.
 
@@ -184,11 +190,20 @@ The ledger is what the project counts. Every scarce thing has a unit and a rule,
 |---|---|---|
 | Dollars | One ledger, ceiling $500,000 | Every purchase is priced before it is made. Peter keeps the ledger. |
 | Processors | Courier consignments | Nothing is built from parts not yet in stock. |
-| Program store | PROMs of 256 bytes, about $35 each | Every feature is priced in PROMs before it is written. Phase 1 node budget: four, so **1,024 bytes**. |
+| Program store | PROMs of 256 bytes, $160 each | Every feature is priced in PROMs before it is written. A node has four sockets, so **1,024 bytes** at most. They are filled as the job needs. |
 | Node data | RAM chips of 40 bytes | Phase 1 node budget: four, so **160 bytes**, about twenty sixteen-digit numbers. |
 | Line time | Seconds at 50 baud | Each plant gets a daily slot. Three minutes is about 1,200 characters. |
 | Sector memory | 4,096 words | Whatever FOCAL leaves free is the whole budget. |
 | Beer and Quintana | Visits | Phase gates only. |
+| Programmer hours **[proposed]** | Hours at the hand programmer, about one for each PROM | Every PROM is priced in hours before it is programmed. |
+
+Ruled by Flores on 20 December 2026:
+
+- **[settled]** The ceiling stands.
+- **[settled]** Four sockets, filled as the job needs. Flores pays for two PROMs a node without argument, for a third for a stated reason, and for a fourth on his word.
+- **[settled]** Money is committed a phase at a time. Phase 0 and the pilot are priced. 400 nodes are not.
+- **[settled]** The ledger carries prices from the library in force. A PROM is $160.
+- **[proposed]** Programmer hours are in the ledger. An hour a PROM at the hand programmer is a scarce thing.
 
 **[proposed]** Every session opens with dollars left, nodes built, and parts in stock.
 
@@ -196,7 +211,7 @@ Hard currency is the only column that matters. Staff, lines and buildings are pa
 
 ### The estimate behind the ceiling
 
-Order of magnitude only. Most lines rest on one or two period prices and an estimate.
+Order of magnitude only. Most lines rest on one or two period prices and an estimate. Since Flores's ruling of 20 December 2026 this table commits nothing. It prices 400 nodes with four PROMs each, and neither is how money is now committed. Phase 3 is outside the build.
 
 | Line | Basis | Dollars |
 |---|---|---|
@@ -212,7 +227,7 @@ With the node priced from documents and not from memory, the total is over the c
 
 ### One node: the bill of materials
 
-Priced on 20 December 2026 for Flores. Each line is marked priced or estimated. Priced means a figure read in a document dated no later than March 1972, at the level of 100 to 999 pieces, since the buy is in hundreds. Estimated means no such figure was found.
+Priced on 20 December 2026 for Flores. The table is the node with all four sockets filled. Each line is marked priced or estimated. Priced means a figure read in a document dated no later than March 1972, at the level of 100 to 999 pieces, since the buy is in hundreds. Estimated means no such figure was found.
 
 | Line | Parts | Dollars | Priced or estimated |
 |---|---|---|---|
@@ -232,13 +247,32 @@ Priced on 20 December 2026 for Flores. Each line is marked priced or estimated. 
 | Box and mains parts | | 5.00 | Estimated. |
 | **One node** | | **about 830** | 762 priced, 68 estimated |
 
-- The PROMs are $640 of the $830. One PROM fewer on every node saves $64,000 over 400 nodes.
-- The ledger above carries a PROM at about $35. That was a recollection from a year or two later. In this period it is $160.
-- The first node is bought in ones, not hundreds: $100 for the 4004, $50 for each 4002, and $160 to $200 for each 1702. That node is about $1,100.
+- The PROMs are $640 of the $830. One PROM fewer on a node saves $160. With two PROMs the node is about $510, and with three about $670.
+- The ledger carried a PROM at about $35 until 20 December 2026. That was a recollection from later years. It now carries $160.
+- The first node is bought in ones, not hundreds: $100 for the 4004, $50 for each 4002, and $160 to $200 for each 1702. With four PROMs that node is about $1,100. With two it is $740 to $820.
 - The bus logic in ordinary TTL is $16.46 with its drivers. The earlier guess of $40 was too high.
-- The Allied catalogue is for 1972. Its month of issue is not printed.
-- The room's note, from witnesses. Peter may not use these. Electronic Design of 13 April 1972 reports the 1702 cut from $160 to $58 in hundreds, which would make the node about $420. Intel's price list of May 1973 has the 4008 and the 4009 at $15 each in hundreds. The pair would cost more than the eleven TTL packages it replaces.
+- The Allied catalogue is for 1972. Its month of issue is not printed. It is in the phase 0 library by the rule for a document dated by year (section 3).
+- The room's note, from witnesses. Peter may not use these. Electronic Design of 13 April 1972 reports the 1702 cut from $160 to $58 in hundreds, which would make the node about $420. That notice joins the library when phase 1 opens. Intel's price list of May 1973 has the 4008 and the 4009 at $15 each in hundreds. The pair would cost more than the eleven TTL packages it replaces.
 - The room's note on Intel's own bus logic. Its eleven packages come to $12.31 without its three bipolar parts: 7400s and 7404s from Allied, a 9316 at $6.90 in ceramic, an 8234 "from $2.20". No price was found for the 3205 or the 3404. So Peter's eleven are dearer by $1.40 less the price of those three, which means they are cheaper.
+
+### Phase 0 and the pilot
+
+Priced on 20 December 2026 for Flores, from the phase 0 library. A range runs from the price in hundreds to the price in ones. Nothing has been bought.
+
+| Line | Phase 0 | The pilot, thirty nodes | Priced or estimated |
+|---|---|---|---|
+| Nodes, two PROMs in four sockets | One, bought in ones: 740 to 820 | 15,300 to 20,300 | Priced, but for $67 a node of estimates. Thirty 4004s and sixty 1702s fall between the two quantities the notices give. |
+| A third PROM on every node | 160 to 200 | 4,800 to 6,000 | Priced. |
+| The hand programmer and an erasing lamp | About 200 | The same tools | Estimated. The data sheet lists the programmer's parts. They are not priced line by line. No price was found for the lamp. |
+| Spares | One of each MOS part: 310 to 350 | One in five: 3,100 to 4,100 | Priced, but how many to carry is not ruled. One in five is the figure in the estimate above. |
+| The sector machine | None | One: about 2,000 | Estimated. The figure in the estimate above. |
+| A courier trip | About 1,250 | About 1,250 each | Estimated, from the same table. The number of trips is not known. |
+| Test gear | Not priced | Not priced | A lookup owed. |
+| **In all, without test gear** | **about 2,500** | **about 20,000 to 26,000, and the trips** | |
+| Programmer hours | 2 | 60, or 90 with a third PROM | |
+
+- Phase 0 and the pilot together are under $35,000 with two PROMs a node. That is about 7 per cent of the ceiling.
+- Phase 2 is not priced here.
 
 For scale: net reserves fell from about $378 million at the 1970 election to about $40 million by the end of 1971.
 
@@ -248,12 +282,14 @@ The project is played under fragile political and economic conditions. Part of t
 
 **[settled]** Four draws, each tied to a design pressure.
 
-| Draw | When | Odds | What it forces |
+| Draw | When | Odds in phase 0 | What it forces |
 |---|---|---|---|
-| The suitcase | Each courier trip | Whole four times in six. Short by half once. Held until the next gate once. | Building with fewer parts than planned. |
-| The line | Each plant, each day | Down one day in ten. One in three in October 1972. | Nodes that hold their figures and catch up. |
-| The part | Each node, each week | One chip dies in one node-week in fifty. | Spares, and a node that can be repaired in Santiago. |
-| The purse | Each phase gate | Cut one gate in three, by a fifth. | Re-pricing the next phase. |
+| The suitcase | Each courier trip | Whole five times in six. Short by half once. | Building with fewer parts than planned. |
+| The line | Each plant, each day | Down one day in twenty. | Nodes that hold their figures and catch up. |
+| The part | Each node, each week | One chip dies in one node-week in a hundred. | Spares, and a node that can be repaired in Santiago. |
+| The purse | At the gate out of phase 0 | Cut one time in six, by a tenth. | Re-pricing the next phase. |
+
+- **[settled]** Odds start good and worsen by phase. Each phase's odds are opened at its gate. Christopher holds the rest. Peter does not know the odds at all. Ruled by Christopher on 20 December 2026. The flat odds that stood here before are struck.
 
 - Tests are seeded. History is not. A check uses a fixed seed so that it can be replayed. A campaign draw is made once, logged in the ledger beside the dollars, and never re-rolled.
 - No peeking. Peter learns what is in the suitcase when it is opened, not before he plans.
@@ -262,19 +298,21 @@ The project is played under fragile political and economic conditions. Part of t
 - **[settled]** The campaign has not started. It starts on Christopher's word, and its first event is the first suitcase. Until then no draw is made.
 - The part draw covers every package on the node. That includes the eleven that put the PROMs on the bus, though the emulator has none of them.
 
-## 9. The first thing to build [proposed]
+## 9. The first thing to build [settled]
 
-One factory node on the bench.
+One factory node on the bench. Settled by Flores on 20 December 2026.
 
 ```gherkin
 Scenario: She enters the day's figure
   Given a factory node built from the phase 0 catalogue
-  And it has four PROMs and four RAM chips
+  And it has no more than two PROMs, and four RAM chips
   And a teleprinter is on its line at 50 baud
-  When the computadora types the day's production figure and ends the line
-  Then the node prints the figure back to her in Spanish
+  And her teleprinter prints what she types as she types it
+  When the computadora types the day's production figure and ends her turn with +?
+  Then the node prints nothing until her turn has ended
+  And the node prints the figure back to her in Spanish, once
   And the figure is still in the node after the line is cut and restored
-  And the whole program fits in 1,024 bytes
+  And the whole program fits in 512 bytes
 ```
 
 It is the smallest thing that puts Emilia in the operator's seat, exercises the ledger, and tests all three of her rules that a single node can test.
@@ -330,7 +368,7 @@ Seven 4004 cores were read before one was pinned. All of this is finding: none o
 - Verified. The echo still works with the bit delay 7.4 per cent long or 7.4 per cent short. The edge was not looked for.
 - Verified. The node is deaf while it prints. Three characters typed with no pause came back as one right, one wrong, and then nothing. This bears on the message format and on the scenario in section 9.
 - Verified. The check can fail. With one byte of the program changed, 31 of 32 characters came back wrong.
-- Finding, for spike 5. A driver that takes in and sends out one raw character is 57 bytes, under 6 per cent of the node's store. Code conversion, decimal input and storage are not in that figure.
+- Finding. It was noted for spike 5, which has since been struck. A driver that takes in and sends out one raw character is 57 bytes, under 6 per cent of the node's store. Code conversion, decimal input and storage are not in that figure.
 
 #### Conformance
 
@@ -356,7 +394,7 @@ Closed by ruling on 20 December 2026. The ruling is in section 5. Nothing was bu
 - Finding, from the library. The 1702's own data sheet of September 1971 gives a programmer that can be built from it: a circuit, a parts list and a board layout. Eight switches set the address and eight set the byte. A button writes it, held for five seconds. Lamps read it back. "Programming takes approximately one hour" for one PROM.
 - Finding, from the library. The same sheet gives Intel's tape format: for each byte a B, eight letters P or N, and an F. P leaves a high level at the pin and N a low one. Intel's 7600 programmer takes the tape in eight-bit code or as "the narrower 5 bit Telex tape", and a pattern "may be sent in on a Telex".
 - Finding, from the library. The MCS-4 data sheet of November 1971 calls the more positive level 0. So behind logic that does not turn a level over, a 1 in the listing is an N and a 0 is a P.
-- So the hand toolchain can be rebuilt in Santiago from two data sheets. At an hour a PROM, a node of four PROMs is four hours at the switches, and a pilot of thirty nodes is 120 hours.
+- So the hand toolchain can be rebuilt in Santiago from two data sheets. At an hour a PROM, a node is two to four hours at the switches, and a pilot of thirty nodes is 60 to 120 hours.
 - Finding, from a witness. Intel's later programming system works the same way and adds addresses and a read-back with four tries. It is a SIM4-01 or SIM4-02 board with a programmer card, worked from a Teletype at 110 baud. (MCS-4 Users Manual, February 1973, pages 82 to 89.)
 
 ### After spike 0: corrections and lookups
@@ -409,7 +447,7 @@ The bus logic, in parts any vendor sells:
 
 #### The node's one input: a relay or a hand switch
 
-Not settled. Priced for Flores on 20 December 2026. Nothing was built.
+Priced for Flores on 20 December 2026. Nothing was built. Ruled since: a hand switch for phases 0 and 1, and the relay is put to Flores again at the phase 2 gate. See section 5.
 
 | | Hand switch on the box | Relay worked by the node |
 |---|---|---|
@@ -440,7 +478,7 @@ What Thomas would make of it:
 - He would take the relay. Rung 2 is rounds of questions overnight, and nobody stands at 400 switches overnight.
 - A switch left wrong looks exactly like a dead line. The plan would then rest on 400 people remembering.
 - With the relay he can state a rule and prove things about it: the node is on the line from her last +? until the sector lets it go.
-- Against him: a switch thrown at the end of the shift and back in the morning keeps the same rule. The line is already down one day in ten, so the protocol has to stand a missing plant in any case. He would answer that it is one more way to go missing, and that it grows with the number of plants.
+- Against him: a switch thrown at the end of the shift and back in the morning keeps the same rule. The line is not always there, so the protocol has to stand a missing plant in any case. He would answer that it is one more way to go missing, and that it grows with the number of plants.
 
 A relay with a hand switch in series, so that the plant can always cut the line, is both parts and about $4. It was not asked for and is noted only.
 
@@ -475,20 +513,7 @@ What this bears on:
 - The message format is still **[open]**, apart from the end of her turn. +, +? and figure-shift D are marks a telex operator already knows. Whether the operator at a plant knows them is not known.
 - The node has one input. One loop cannot be cut in one place and still work in another. Both points have since been ruled. See section 5.
 
-Wording offered for section 9, brought up to the ruling on her turn. **[proposed]** Section 9 is unchanged, and it still says that she ends the line.
-
-```gherkin
-Scenario: She enters the day's figure
-  Given a factory node built from the phase 0 catalogue
-  And it has four PROMs and four RAM chips
-  And a teleprinter is on its line at 50 baud
-  And her teleprinter prints what she types as she types it
-  When the computadora types the day's production figure and ends her turn with +?
-  Then the node prints nothing until her turn has ended
-  And the node prints the figure back to her in Spanish, once
-  And the figure is still in the node after the line is cut and restored
-  And the whole program fits in 1,024 bytes
-```
+Wording was offered here for section 9, brought up to the ruling on her turn. Flores took it into section 9 on 20 December 2026, with no more than two PROMs and a program that fits in 512 bytes. It now stands there and is not repeated here.
 
 The price of +? was put too high when it was first offered. In the telegraph code the digits, + and ? are all in the figures case: + is figure-shift Z and ? is figure-shift B. She is already in figures when she types a figure, so the mark is two more keys and the node follows no shift to see it. A key is one code in both cases, so the node cannot tell 1 from Q. She sees that on her own paper. The price in bytes is two characters to match and one bit to remember the first: under thirty bytes by a rough count. Nothing is written.
 
@@ -509,7 +534,7 @@ A spike is a short experiment that proves one thing before anything is built on 
 2. **The loop on a sector machine.** Pin SIMH. Boot its PDP-8 headless with FOCAL 1969. Measure the words left free. Check whether FOCAL has a random function. Check how a 110-baud teletype machine meets a 50-baud telex line.
 3. **The line.** A harness that carries five-bit characters at 50 baud between emulators, and can cut a line.
 4. **The second emulator.** An independent 4004 implementation that runs the same PROM contents.
-5. **1,024 bytes.** Whether a teleprinter driver, decimal input, storage and a printed echo fit. This decides whether the node budget in section 7 survives.
+5. **1,024 bytes.** Struck by Christopher on 20 December 2026. Whether the program fits is the first build's own risk. It is taken in the campaign and not rehearsed.
 6. **The synthetic economy.** There is no plant data. Something outside the seal has to play the plants. Its design is **[open]**.
 
 ### Lookups still owed
@@ -521,7 +546,9 @@ A spike is a short experiment that proves one thing before anything is built on 
 - Whether Eastern bloc credit could have bought Hungarian PDP-8 clones.
 - What it takes to put a logic level onto a Chilean telex line and take one off: the parts, their price, and the line current in Chile. Intel's SIM4-01 does it for a Teletype with one transistor each way.
 - Prices for Intel's 3205 and 3404. None was found in the trade press of 1971 and 1972.
-- The price of a crystal, of a supply for -10 volts, and of an etched board, and the month the Allied catalogue for 1972 was issued.
+- The price of a crystal, of a supply for -10 volts, and of an etched board.
+- The prices of the hand programmer's parts, of an ultraviolet lamp to erase a 1702, and of test gear for the bench.
+- A period table of the telegraph code in its international arrangement.
 - An Intel document on the SIM4-01 dated before the phase 0 seal, and the date the board was first sold.
 - What the parts marked 3003 and 3060 on the SIM4-01 drawing are.
 - The CCITT telex rules in force in 1971, in place of the 1988 edition.
@@ -557,16 +584,14 @@ The entries for the line and for the far teleprinter were accepted by Christophe
 ## 13. Open decisions
 
 - What the project is called inside the fiction.
-- The opening date, the release tags and the technical seal table (section 3).
+- The release tags, and the technical seal for phases 1 and 2 (section 3).
 - Flores's rule and the delegate's rule (section 2).
-- The first thing to build (section 9).
 - Which PDP-8 model is copied.
 - The pilot sector, and the family of goods for phase 2.
 - How much Soviet work the team knows, and who carries it.
 - The two voices, apart from the settled lines (section 4).
-- What switches the node's input: a relay or a hand switch (sections 5 and 10).
-- Whether section 9 takes the ruled end of her turn.
-- The date of a release for the library: the opening of its phase or its gate (section 3).
+- Programmer hours in the ledger (section 7).
+- How many spares are carried, and whether test gear is bought or borrowed (section 7).
 
 ## 14. What was checked
 
@@ -575,7 +600,7 @@ Checked by search on 20 December 2026. Where sources disagree, both are given.
 | Claim | Finding |
 |---|---|
 | 4004 launch | Announced 15 November 1971 in Electronic News. Shipping date disputed: July 1971 or December 1971. |
-| 4004 price | $60 in small quantities by September 1972. Some sources give $200 at introduction. |
+| 4004 price | $100 for one and $30 in hundreds in January 1972. See MCS-4 prices below. One later account gives $60 by September 1972 and names no source. Some sources give $200 at introduction. |
 | 4004 limits | 4 KB of program, 640 bytes of data, a 10.8 microsecond instruction cycle, no interrupts. |
 | 4002 | 40 bytes. |
 | 4008 and 4009 | Fourth quarter of 1972. They attach standard PROMs without TTL glue. |
@@ -610,7 +635,9 @@ Checked by search on 20 December 2026. Where sources disagree, both are given.
 | The sense of a level | Library: the MCS-4 data sheet of November 1971 calls the more positive level 0. Witness: the Users Manual of February 1973, page 110, says the 4009 takes a high level as 1. |
 | Programming a 1702 by hand | Library: the data sheet of September 1971 gives a switch-and-lamp programmer with its parts list, "approximately one hour" a PROM, and a tape format that Intel's 7600 programmer also takes in five-bit telex code. |
 | How telex is worked | Witness: CCITT Recommendation F.60, 1988 edition: answerback on figure-shift D, + for the end of a message, +? for the end of a turn. The Crypto Museum for the shared two-wire loop. The 1971 rules and Chilean practice were not found. |
-| The telegraph code | In International Telegraph Alphabet No. 2 the digits are the figures of Q to P, + is the figure of Z, ? of B, and "who are you?" of D. Checked against Wikipedia's table. It wants a second source. |
+| The telegraph code | In International Telegraph Alphabet No. 2 the digits are the figures of Q to P, + is the figure of Z, ? of B, and "who are you?" of D. Witness: the CCITT's own table in Recommendation S.1, text of 1993. Library: Teletype's handbook of 1965, Table 1, agrees on every letter, the digits, both shifts and ?. It is the American arrangement, and there the figure of Z is a quotation mark and the figure of D is $. No period table of the international arrangement was found. |
+| Five-track tape | Library: Teletype's Bulletin 215B of May 1971 gives the order across the tape as 1, 2, feed, 3, 4, 5. |
+| The poster's tape | `inside/cultural-artefacts/la-cinta.svg`, checked by the room and not changed. Twenty rows, every one a right code: ESCRIBE LO QUE ES, then a figure shift, then + and ?. The space before + is not on the tape. The figure shift stands where it would be, so a machine prints ES+?. The + holds on the international arrangement only. The feed holes are between tracks 2 and 3, as the bulletin has them. |
 | MCS-4 prices | EDN, 15 January 1972: the 4004 at $100 for one and $30 in hundreds, the 4002 at $50 and $15, the 4001 at $60 and $18 before mask charges. Electronic Design, 20 January 1972, agrees at the 100 level. The $60 for one 4004 is the price in Intel's list of May 1973. |
 | 1702 price | Electronics, 25 October 1971: "$160 to $200 depending on model and quantity". Electronic Design, 13 April 1972: cut from $160 to $58 in hundreds. The earlier $35 was a recollection from later years. |
 | 4008, 4009 and 1702A prices | Intel's list of May 1973: $15 each for the pair and $40 for the 1702A, in hundreds. The 1702A was announced at $45 in January 1973. No 1972 price was found. |
@@ -640,3 +667,5 @@ Checked by search on 20 December 2026. Where sources disagree, both are given.
 - Allied Electronics, 1972 Industrial Catalog No. 720, at bitsavers.
 - Intel, Micro Computer System Pricing, May 1973, at the Computer History Museum. A witness.
 - Texas Instruments, The Integrated Circuits Catalog for Design Engineers, first edition, 1971, at bitsavers.
+- Teletype Corporation, Teletypewriter Fundamentals Handbook (Rexroad), 1965, and Bulletin 215B, the technical manual for its high speed tape punch, May 1971, both at bitsavers.
+- CCITT Recommendation S.1, International Telegraph Alphabet No. 2, texts of 1988 and 1993, at itu.int. A witness.
