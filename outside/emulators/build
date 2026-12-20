@@ -1,0 +1,78 @@
+#!/bin/sh
+# Outside the seal.
+#
+# Fetches MAME at the pin, checks the commit, checks that no pinned file has been
+# edited, lays our wiring beside it, and builds one binary holding two machines:
+#   busicom  MAME's own Busicom 141-PF, the conformance rig
+#   nodo     the factory node, wired in outside/wiring
+#
+# MAME is never edited. Three untracked things are added to its tree:
+#   src/mame/computadoras/             a copy of outside/wiring
+#   src/mame/computadoras.lst          the list of machines
+#   scripts/target/mame/computadoras.lua   written by MAME's own makedep.py
+set -eu
+
+here=$(cd "$(dirname "$0")" && pwd)
+pin="$here/mame.pin"
+tree="$here/mame"
+wiring="$here/../wiring"
+
+value() { sed -n "s/^$1=//p" "$pin"; }
+url=$(value url)
+tag=$(value tag)
+commit=$(value commit)
+
+if [ ! -d "$tree/.git" ]; then
+    git clone --quiet --depth 1 --branch "$tag" "$url" "$tree"
+fi
+
+found=$(git -C "$tree" rev-parse HEAD)
+if [ "$found" != "$commit" ]; then
+    echo "build: MAME is at $found, the pin says $commit" >&2
+    exit 1
+fi
+edited=$(git -C "$tree" status --porcelain --untracked-files=no)
+if [ -n "$edited" ]; then
+    echo "build: pinned files have been edited:" >&2
+    echo "$edited" >&2
+    exit 1
+fi
+
+rm -rf "$tree/src/mame/computadoras"
+mkdir -p "$tree/src/mame/computadoras"
+sources="src/mame/skeleton/busicom.cpp"
+{
+    echo "@source:skeleton/busicom.cpp"
+    echo "busicom"
+    echo
+} > "$tree/src/mame/computadoras.lst"
+for file in "$wiring"/*.cpp; do
+    [ -e "$file" ] || continue
+    name=$(basename "$file" .cpp)
+    cp "$file" "$tree/src/mame/computadoras/$name.cpp"
+    sources="$sources src/mame/computadoras/$name.cpp"
+    {
+        echo "@source:computadoras/$name.cpp"
+        echo "$name"
+        echo
+    } >> "$tree/src/mame/computadoras.lst"
+done
+
+cd "$tree"
+# shellcheck disable=SC2086
+python3 scripts/build/makedep.py -r . sourcesproject -t computadoras \
+    -l src/mame/mame.lst $sources > scripts/target/mame/computadoras.lua.new
+if ! cmp -s scripts/target/mame/computadoras.lua.new scripts/target/mame/computadoras.lua 2>/dev/null; then
+    mv scripts/target/mame/computadoras.lua.new scripts/target/mame/computadoras.lua
+    regenie=1
+else
+    rm scripts/target/mame/computadoras.lua.new
+    regenie=0
+fi
+
+make SUBTARGET=computadoras REGENIE=$regenie \
+    USE_QTDEBUG=0 NO_USE_MIDI=1 NO_USE_PORTAUDIO=1 NO_USE_PULSEAUDIO=1 NO_USE_PIPEWIRE=1 \
+    NOWERROR=1 SYMBOLS=0 TOOLS=0 -j"$(nproc)"
+
+test -x "$tree/mamecomputadoras"
+echo "build: $tree/mamecomputadoras"

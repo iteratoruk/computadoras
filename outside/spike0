@@ -1,0 +1,18 @@
+#!/bin/sh
+# Spike 0, the loop on a factory node. Outside the seal.
+#
+# Proves, on the pinned core, with no screen:
+#   1. The Busicom 141-PF program of 1971 computes correctly (conformance).
+#   2. A node with one PROM takes a character from its teleprinter and prints it back.
+# Exits non-zero if either fails.
+set -eu
+here=$(cd "$(dirname "$0")" && pwd)
+
+if [ ! -x "$here/emulators/mame/mamecomputadoras" ]; then
+    echo "spike0: the pinned MAME is not built. Run outside/emulators/build first." >&2
+    exit 2
+fi
+(cd "$here/conformance/busicom" && sha1sum --check --quiet SHA1SUMS)
+
+cd "$here/.."
+PYTHONPATH="$here" exec python3 -m unittest discover -s "$here/checks" -v

@@ -1,0 +1,5 @@
+# The pinned 4004 core. Outside the seal.
+# MAME is fetched at this tag and the commit is checked. Nothing in it is edited.
+url=https://github.com/mamedev/mame
+tag=mame0289
+commit=f34f02505e32c1993c6a782b6814232cbfc74e36
