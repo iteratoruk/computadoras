@@ -11,16 +11,33 @@ The odds in force are those of phase 0.
 | Week | Dates | What the room did |
 |---|---|---|
 | 1 | 15 to 21 November 1971 | The campaign began. Order 1 was approved and closed. No draw applied. |
+| 2 | 22 to 28 November 1971 | No draw applied. |
 
-## Draws due
+## How a draw is made
+
+Proposed by Christopher on 20 December 2026, and built as proposed. No draw is made on the room's own number.
+
+1. The room writes a request under `outside/draws/`. It names each die, the odds, and how a roll maps to each face. The room commits and pushes it on its own.
+2. Christopher gives a whole number.
+3. The room runs `outside/draw <the request> <the number>`. A roll is 1 + (SHA-256 of "commit:number:die", read as a whole number, modulo the die's sides). The tool writes the faces below.
+4. The room commits and pushes this log on its own. Only then is Peter told what he sees.
+
+The tool refuses a request that is not pushed, and a second draw on the same request.
+
+## Requests waiting for a number
+
+| Request | Applies | Note |
+|---|---|---|
+| `outside/draws/0001-the-suitcase-order-1.toml` | The start of week 4, Monday 6 December 1971 | 139 pieces and four lots, as `inside/order-1.txt` stood at the end of week 1. |
+
+## Draws due later, with no request yet
 
 | Draw | When it applies | Note |
 |---|---|---|
-| The suitcase, order 1 | The start of week 4, Monday 6 December 1971 | 139 pieces and four lots, as `inside/order-1.txt` stood at the end of week 1. |
 | The line | Each plant, each day | No plant is on a line in phase 0 yet. |
 | The part | Each node, each week | No node is built. |
 | The purse | The gate out of phase 0, the end of week 19 | |
 
 ## Draws made
 
-None.
+The tool writes each draw below this line. A request named here has been drawn and is never drawn again.

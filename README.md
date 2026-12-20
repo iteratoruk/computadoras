@@ -82,6 +82,7 @@ outside/emulators/build   # fetches MAME at a pinned release and builds it with 
 outside/spike0            # boots the machines with no screen, runs the checks, exits non-zero on failure
 outside/thirty            # boots one node and then thirty together, and prints what they cost in time and memory
 outside/order inside/order-1.txt 1   # checks an order against the parts catalogue for a week of the campaign
+outside/draw <request> <number>      # makes one campaign draw from a pushed request and a number given afterwards
 ```
 
 The first build fetches the whole of MAME and took about five minutes on a sixteen-core machine. MAME is never edited, and the build stops if it has been.
