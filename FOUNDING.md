@@ -76,6 +76,7 @@ A seal is a line that nothing inside the system may cross: no part, no document 
 - **[settled]** The exercise ends when phase 2 is accepted, nominally March 1973. What happens to the country afterwards is outside the build.
 - **[settled]** Two shelves. The library is what Peter may read: documents dated on or before the release. Witnesses are later documents that the room may use as evidence of what was true earlier. Peter never cites a witness. Ruled by Christopher on 20 December 2026.
 - **[settled]** A document dated only by year counts from the first day of that year. The doubt: such a document may have come out late in its year, after a gate that falls in the same year. Ruled by Christopher on 20 December 2026.
+- **[settled]** A document dated only by quarter counts from the first day of that quarter. Ruled by Christopher on 20 December 2026. So the 1702A and the 4008 and 4009, dated to the last quarter of 1972, count from 1 October 1972. That is the Sunday that ends week 46. The record keeps week 47, the first whole week.
 - In the phase 0 library so far: Intel's data sheet for the 1601, 1701, 1602 and 1702 of September 1971. Intel's MCS-4 data sheet of November 1971. The trade press to March 1972: Electronics, EDN, Electronic Design and Radio-Electronics. Texas Instruments' catalogue of 1971. Allied's catalogue for 1972, by the rule for a year. Teletype's handbook of 1965 and its Bulletin 215B of May 1971. Siemens' description of its Fernschreiber 100 of December 1964 and its operating instructions of March 1965. La Nación of Santiago, 1964 to 1970. The CCITT's White Book of 1968, volume II-B, which holds the telex rules.
 - Witnesses so far: Intel's MCS-4 Users Manual of February 1973, Intel's price list of May 1973, the 1702A sheet in Intel's data catalogue of 1976, the CCITT telex rules of 1988, and the CCITT's telegraph alphabet in its texts of 1988 and 1993. For phase 0 the trade press after March 1972 is a witness too, and so is the CCITT's Green Book of December 1972.
 - **[settled]** Each catalogue entry has a first week on sale, and the catalogue refuses the part before it. A document dated inside the phase may speak for a part that was on sale in the current week. It may not bring a part forward. Ruled by Christopher on 20 December 2026. The departure is in section 12.
@@ -149,9 +150,11 @@ Nothing inside the system may know more economics than the team could.
 - **[settled]** Spikes are rehearsals. Nothing run in one exists in the fiction. The node of spike 0 was only in the room.
 - **[settled]** What is under `inside/` is paper on Peter's desk. He says "it ran" only when it ran on parts from stock.
 - **[settled]** The campaign starts on Christopher's word. Its first event is the first suitcase. Ruled by Christopher on 20 December 2026.
-- **[proposed]** What the bench shows. Nothing in this section said it before 20 December 2026. With a meter Peter sees a steady level on a pin. With an oscilloscope he sees a waveform on a pin. He sees no register, no memory cell and no program counter. He asks the room for a pin and a stretch of time, and the room answers for that and for nothing else. Beyond that he has what the teleprinter prints.
-- **[proposed]** The room has a model of few pins: the line in, the line out, and the processor's own pins as the pinned core gives them. For a pin with no model, such as a clock driver or a strobe in the bus logic, the room says that it looks as the drawing says. The board is taken as given.
-- **[proposed]** Before the oscilloscope is on the bench Peter has the meter only, and the room gives him no waveform.
+- **[settled]** What the bench shows. Ruled by Christopher on 20 December 2026, with the two lines after this one. With a meter Peter sees a steady level on a pin. With an oscilloscope he sees a waveform on a pin. He sees no register, no memory cell and no program counter. He asks the room for a pin and a stretch of time, and the room answers for that and for nothing else. Beyond that he has what the teleprinter prints.
+- **[settled]** The room has a model of few pins: the line in, the line out, and the processor's own pins as the pinned core gives them. For a pin with no model, such as a clock driver or a strobe in the bus logic, the room says that it looks as the drawing says. The board is taken as given.
+- **[settled]** Before the oscilloscope is on the bench Peter has the meter only, and the room gives him no waveform.
+- **[settled]** The room's node is built from Peter's sheets. Its clock, its sockets, what an empty socket reads, and its loop come from his drawings. Where a drawing and the rehearsal differ, the drawing wins. The node of 740 kHz stays as the rehearsal's. Ruled by Christopher on 20 December 2026.
+- Not yet done. The room has built no node from the sheets. It is owed before Peter's node is first switched on. His sheets give 625 kHz, four sockets, 00 from an empty socket, and one loop in which the node hears its own sending.
 
 ## 5. The stack
 
@@ -168,6 +171,7 @@ Nothing inside the system may know more economics than the team could.
 - **[settled]** A hand switch on the box does the switching, for phases 0 and 1. The relay is put to Flores again at the phase 2 gate. Ruled by Flores on 20 December 2026. Both are priced in section 10.
 - **[settled]** The node answers whoever is on its input in the same way. There is one protocol, for her and for the sector. Ruled by Flores on 20 December 2026.
 - **[settled]** Her turn ends with +?. A line end separates figures and commits nothing. Ruled by Flores on 20 December 2026.
+- **[settled]** Her turn ends at +?. A letter shift after it does no harm and is ignored. When the node gives the turn it follows the telex rule: it sends +? and then the letter shift. Ruled by Flores on 20 December 2026.
 - **[open]** The message format, and how a node handles the five-bit telegraph code.
 
 ## 6. Scope and phases
@@ -298,23 +302,30 @@ Settled by Flores on the same day:
 - **[settled]** Peter decides any line under $25 himself, and reports it.
 - **[settled]** A meter and a bench supply are on the bench from week 1, from Armando. The oscilloscope is a university laboratory's, and comes on loan from week 4.
 
-The rates. Offered by Christopher on 20 December 2026 in place of Peter's own estimate. All four are proposed. They were used for week 1. The notes say what is wrong with each. None is broken.
+- **[settled]** One teleprinter from the ENTEL store is on Peter's bench from the start of week 2, with whatever came in its crate. It costs no dollars. Ruled by Flores on 20 December 2026.
+- **[settled]** Armando will have the mains transformers by week 4. Ruled by Flores on the same day.
+- **[settled]** What is found in Santiago is paid for in escudos and is outside the dollar ledger. Peter's ledger lists it as found here. Whether a thing is found is Flores's to say. Until the lookup on Santiago's shops returns, this covers mains transformers and nothing else. Ruled by Christopher on 20 December 2026.
 
-- **[proposed]** Writing: 8 bytes an hour, hand-assembled and desk-checked. A change is charged on the bytes that differ between the old listing and the new, with an hour as the least.
-  - Taken here: bytes differ by address. A byte put in moves every byte after it, and all of them are charged. That is true to the hand's work and to the burn.
+The rates. Offered by Christopher on 20 December 2026 in place of Peter's own estimate, used for week 1, and settled by him on the same day after the room had said what was wrong with each.
+
+- **[settled]** Writing: 8 bytes an hour, hand-assembled and desk-checked. A change is charged on the bytes that differ between the old listing and the new, with an hour as the least.
+  - Bytes differ by address. A byte put in moves every byte after it, and all of them are charged.
   - Text and tables are charged as program.
-- **[proposed]** Burning: by the byte written. Erasing: the lamp time a document gives, and then the whole PROM is burned again. A patch into unprogrammed cells is charged for its bytes only.
-  - The rate offered by the room: 240 bytes an hour, and five minutes to set up each PROM. The 1702 data sheet has the write button held for at least five seconds a byte, and "approximately one hour" for all 256. The other ten seconds are sixteen switches and eight lamps.
-  - Erasing is ten minutes under the lamp, by the same sheet, for a lamp of 10 mW to the square centimetre at an inch. The lamp on the order has no rating yet.
-  - The rate is read from a document. Nobody has timed it.
-  - Nothing says what happens when a byte does not take.
-- **[proposed]** Design: an hour for each package or discrete stage drawn. Building: half an hour a package, wired and checked.
-  - Taken here: a stage is one transistor with its resistors, or one network with no transistor in it, such as the reset or a rectifier with its capacitor. A package drawn again is charged again. In building, a stage counts as a package.
-  - Thinking that draws nothing is free. The timing margin of the bus logic cost Peter no hours.
-  - A copy costs as much as the first. Three more PROM sockets are three more hours.
-  - The hand programmer is twenty-two transistors, eighteen switches and nine lamps. Nothing says which of those is a package.
-- **[proposed]** What is on paper under `inside/` at the start of week 1 is free.
-  - That was one listing of 57 bytes. The count of the bus logic was in section 10 of this document and not under `inside/`, and it was a table, not a drawing. So Peter drew it in week 1 and was charged eighteen hours for it.
+- **[settled]** Burning: 240 bytes an hour, by the byte written, and five minutes to set up each PROM. Reading back is inside the rate. Erasing is ten minutes under the lamp, and then the whole PROM is burned again. A patch into unprogrammed cells is charged for its bytes only.
+  - The rate is read from the 1702 data sheet. It has the write button held for at least five seconds a byte, and "approximately one hour" for all 256. Nobody has timed it.
+  - Every byte takes. The departure is in section 12.
+- **[settled]** Design: an hour for each package or discrete stage drawn. Building: half an hour a package, wired and checked.
+  - A stage is one transistor with its passives, or one network with no transistor in it, such as the reset or a rectifier with its capacitor. A package drawn again is charged again. A copy costs as much as the first. In building, a stage counts as a package.
+  - For the programmer, a bank of like switches or lamps is one stage. In building, every four switches or lamps count as a package.
+  - Thinking that draws nothing is free. The departure is in section 12.
+- **[settled]** What is on paper under `inside/` at the start of week 1 is free.
+  - That was one listing of 57 bytes. The eighteen hours for the bus logic were rightly charged.
+
+Offered by Christopher on 20 December 2026. All three are proposed. What is wrong with each is in section 10.
+
+- **[proposed]** Asking costs nothing. When Peter wants a part the catalogue lacks, he names it. The room looks for a dated source and its first week on sale, and Christopher admits it or not.
+- **[proposed]** Every order is checked by the harness against the catalogue before it goes to the courier: each line a catalogue part, each first week on or before the order's week.
+- **[proposed]** No draw is made on the room's own number. For each draw the room commits and pushes a request that names the die, the odds and how a number maps to each face. Christopher then gives a number. The outcome is computed from the hash of the request's commit and his number, and logged. The tool refuses a request that is not pushed, and refuses a second draw on the same request.
 
 ### The two books
 
@@ -647,9 +658,11 @@ Every rule names the departure from the period that it answers. Compromises are 
 | The board is taken as given | A 4004 needs a clock in two phases, a reset, two supplies, and logic to put PROMs on its bus. Each is parts, a price, and something that can fail. | The pinned emulator offers a processor, a clock rate and an address map, not a board. Under this entry: the clock, the reset, the supplies and the bus logic. They are counted on paper in section 10 and priced in section 7, and the part draw covers them. They are not modelled. |
 
 | A later notice speaks for an earlier week | In week 1 nobody could read a notice printed in week 9. | The library is fixed when a phase opens, with the gate as its horizon. So a document dated inside the phase may speak for a part that was on sale in the current week. It may not bring a part forward: each catalogue entry has a first week on sale, and the catalogue refuses the part before it. |
+| Every byte takes | A cell of a 1702 may fail to program, and a PROM may have to be erased and burned again. | The pinned emulator has a program store that is simply loaded. Burning is charged in hours by the byte, with reading back inside the rate. No byte is drawn as failing. |
+| Thinking that draws nothing is free | A man at a bench spends hours on what he never draws. | Design is charged by the package or stage drawn, because a drawing can be counted. Working a margin out, reading a data sheet and looking at a machine cost no hours. |
 | The poster carries a record of its making | A silkscreen poster of 1972 carried no such record, and none existed. | `inside/cultural-artefacts/la-cinta.svg` is kept as the tool delivered it, with its embedded content-credentials manifest. The manifest is not stripped. It is the one thing under `inside/` that names anything outside the seal. |
 
-The entries for the poster and for the later notice were ruled by Christopher on 20 December 2026. The entries for the line and for the far teleprinter were accepted by him on the same day. The entry for the board was ruled by him on the same day, as one umbrella over the clock, the reset, the supplies and the bus logic.
+The entries for the poster, for the later notice, for the byte that takes and for thinking were ruled by Christopher on 20 December 2026. The entries for the line and for the far teleprinter were accepted by him on the same day. The entry for the board was ruled by him on the same day, as one umbrella over the clock, the reset, the supplies and the bus logic.
 
 ## 13. Open decisions
 
@@ -662,9 +675,9 @@ The entries for the poster and for the later notice were ruled by Christopher on
 - The two voices, apart from the settled lines (section 4).
 - Programmer hours in the ledger (section 7).
 - How many spares the pilot carries (section 7).
-- The four rates: writing, burning, design and building, and what is free (section 7).
-- What the bench shows Peter of a running node (section 4).
-- Whether a regulator in one package is in the phase 0 catalogue. Peter drew the supplies without one (section 3).
+- Whether asking for a part costs nothing, and whether the 723 and the LM309 are admitted (sections 7 and 10).
+- Whether every order is checked against the catalogue, and what the catalogue holds besides integrated circuits (sections 7 and 10).
+- How a draw is made: the request, Christopher's number and the hash (sections 7 and 10).
 
 ## 14. What was checked
 
