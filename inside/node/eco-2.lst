@@ -1,0 +1,121 @@
+; ECO, second writing. Prints back what is typed at the teleprinter.
+; P. Hillier, Santiago. Week 2, November 1971.
+;
+; The first writing, eco.lst, was timed for a clock of 740 kHz and for a
+; line in and a line out that did not meet. This one is for the node as
+; drawn: the clock of sheet 1 and the one loop of sheet 3. Seventeen bytes
+; differ from the first writing. They are marked *. Nothing was moved:
+; the new pieces sit in cells that were empty.
+;
+; Not burned. Not run.
+;
+; Assembled by hand. The bytes on the left of the bar are the program,
+; and they are what goes to the PROM programmer. The mnemonics on the
+; right are how it was worked out.
+;
+; It waits for a character on the teleprinter line, keeps its five bits
+; in RAM, and prints them back. The bits are taken as they come. No
+; telegraph code is assumed.
+;
+; Price: 68 bytes of the first PROM. Five RAM characters. Two levels of
+; the address stack.
+;
+; The line, as the node is wired:
+;   in    TEST is 1 while the line is at space.
+;   out   bit 0 of the port of RAM chip 0. A 1 puts the line to space.
+;         Reset leaves the port at 0, so the line rests at mark.
+;
+; Time: 625 kHz clock, 12.8 microseconds a cycle. One bit at 50 baud is
+; 1,562.5 cycles. One-cycle instructions are marked 1, two-cycle 2.
+;
+; The loop: her keyboard, her printer and the node are in one loop. So
+; she sees each key twice, once as she strikes it and once from the node.
+; The node waits for her stop to end before it sends, or her printer
+; would lose its place. After its own stop it waits one bit before it
+; listens, because TEST is half a millisecond behind the loop.
+; One key at a time: wait for the copy before the next.
+;
+; Registers:
+;   R0 R1   RAM address. R0 = 0 is chip 0, register 0. R1 is the bit cell.
+;   R2      bit count. Loaded with 11, it reaches 0 after five steps.
+;   R3 R4 R5  delay counts.
+
+; Wait for the start of a character.
+
+000: 11 00 | IDLE  JCN TZ,IDLE   ; 2  stay here while the line is at mark
+002: 50 28 |       JMS HALF      ;    to the middle of the start bit
+004: 20 00 |       FIM P0,$00    ; 2  chip 0, register 0, cell 0
+006: DB    |       LDM 11        ; 1  five bits to come
+007: B2    |       XCH R2        ; 1
+
+; Take in five bits, one RAM character each. A 1 is space.
+; From one look at the line to the next: 1,555 + 8, or + 9 after a mark.
+
+008: 50 2E | RXB   JMS BIT       ;    1,555 cycles, to the middle of the bit
+00A: 21    |       SRC P0        ; 1
+00B: D1    |       LDM 1         ; 1  suppose space
+00C: 19 0F |       JCN TN,RXS    ; 2  TEST is 1: it is space
+00E: D0    |       LDM 0         ; 1  no, mark
+00F: E0    | RXS   WRM           ; 1  keep the bit
+010: 61    |       INC R1        ; 1  next cell
+011: 72 08 |       ISZ R2,RXB    ; 2
+
+; Print it back. Start bit first.
+
+013: 50 39 |       JMS WAIT      ; *  two bits, to the end of her stop. Back to cell 0.
+015: DB    |       LDM 11        ; 1
+016: B2    |       XCH R2        ; 1
+017: 21    |       SRC P0        ; 1
+018: D1    |       LDM 1         ; 1
+019: E1    |       WMP           ; 1  line to space: the start bit
+
+; Five bits out of RAM. From one change of the line to the next: 1,561.
+; The start bit lasts 1,558.
+
+01A: 50 2E | TXB   JMS BIT       ;    1,555 cycles
+01C: 21    |       SRC P0        ; 1
+01D: E9    |       RDM           ; 1  the bit that was kept
+01E: E1    |       WMP           ; 1  onto the line
+01F: 61    |       INC R1        ; 1
+020: 72 1A |       ISZ R2,TXB    ; 2
+022: 50 2E |       JMS BIT       ;    let the fifth bit last
+024: D0    |       LDM 0         ; 1
+025: E1    |       WMP           ; 1  line to mark: the stop. Chip 0 is still selected.
+026: 40 40 |       JUN DONE      ; *  the line rests at mark
+
+; Delays. HALF takes 779 cycles from call to return. BIT takes 1,555.
+; The three counts run up to zero, the inner ones sixteen times
+; on every pass after the first.
+
+028: 24 98 | HALF  FIM P2,$98    ; *  R4 = 9, R5 = 8
+02A: DE    |       LDM 14        ; 1
+02B: B3    |       XCH R3        ; 1
+02C: 40 32 |       JUN DLY       ; 2
+02E: 24 2B | BIT   FIM P2,$2B    ; *  R4 = 2, R5 = 11
+030: DD    |       LDM 13        ; *
+031: B3    |       XCH R3        ; 1
+032: 75 32 | DLY   ISZ R5,DLY    ; 2
+034: 74 32 |       ISZ R4,DLY    ; 2
+036: 73 32 |       ISZ R3,DLY    ; 2
+038: C0    |       BBL 0         ; 1
+
+; Added in the second writing, in cells that were empty.
+; WAIT is called from the main line and calls BIT: two levels.
+
+039: 50 2E | WAIT  JMS BIT       ; *  the rest of her fifth bit, and half her stop
+03B: 50 2E |       JMS BIT       ; *  the rest of her stop
+03D: 20 00 |       FIM P0,$00    ; *  back to cell 0
+03F: C0    |       BBL 0         ; *
+040: 50 2E | DONE  JMS BIT       ; *  one bit of stop before the node listens
+042: 40 00 |       JUN IDLE      ; *
+
+; How the counts were worked. Each pass of the three lines at DLY is two
+; cycles. With R3 = a, R4 = b, R5 = c at the start:
+;   passes of the third line   n3 = 16 - a
+;   passes of the second       n4 = (16 - b) + 16 (n3 - 1)
+;   passes of the first        n5 = (16 - c) + 16 (n4 - 1)
+;   cycles = 2 (n3 + n4 + n5) + 7 for BIT, + 9 for HALF, call and return in.
+; BIT:  a = 13, b = 2, c = 11.  n3 = 3, n4 = 46, n5 = 725.  2 x 774 + 7 = 1,555.
+; HALF: a = 14, b = 9, c = 8.   n3 = 2, n4 = 23, n5 = 360.  2 x 385 + 9 = 779.
+; First look at the line: 779 + 4 + 1,555 + 4, and one for the wait at IDLE:
+; 2,343 cycles after her start begins. One and a half bits is 2,344.

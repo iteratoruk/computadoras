@@ -1,0 +1,100 @@
+THE FIRST PROGRAM. PRICED, NOT WRITTEN.
+P. Hillier, Santiago. End of week 2, November 1971.
+For the minister. Every figure on this page is an estimate.
+
+WHAT IT MUST DO, AS RULED
+
+   She types the day's production figure and ends her turn with +?.
+   The node prints nothing until her turn has ended.
+   It prints the figure back to her in Spanish, once.
+   The figure is still in the node after the line is cut and restored.
+   No more than two PROMs. 512 bytes.
+   A line end separates figures and commits nothing.
+   One protocol for her and for the sector.
+   The node gives the turn with +? and a letter shift.
+
+WHAT IS FIXED WHATEVER IS DECIDED BELOW            BYTES, ABOUT
+
+   The three delays, from the echo                        17
+   Take in one character, and wait out its stop           30
+   Send one character                                     30
+   Print words from a table                               16
+   Follow her letter shift and figure shift               14
+   Know + and then ? as the end of her turn               14
+   Pass over a cut line: one long space, then wait        10
+   Start-up, and joining the pieces                       14
+                                                         ---
+                                                         145
+
+THE LETTER SHIFT AFTER +?, AS THE MINISTER ASKED
+
+   To send it: one byte. It is one more character in the table.
+   To let hers pass: six bytes. The node stays off the loop for a third
+   of a second after her ? before it answers. Without that, a letter
+   shift from her would meet the node's first character in the loop
+   and both would be spoiled.
+   Seven bytes in all. The answer comes a third of a second later.
+
+   It buys one more thing. Every turn then ends in letters, on her
+   machine and in the node, so every turn starts from the same case.
+
+WHAT I CANNOT WRITE UNTIL IT IS DECIDED
+
+   The format of a message is marked open. Four things in it change what
+   I write, and where I put it in the PROM. A byte put in later moves
+   every byte after it, so I ask before I write the first one.
+
+1. What a figure is.
+
+   A. Whatever she types before +?, kept as typed and printed back as
+      typed. The node does not know a digit from a letter.
+      About 40 bytes: keep up to sixteen characters, print them back.
+   B. Digits only. Anything else in the turn and the node keeps what it
+      had and answers with one word of refusal.
+      About 90 bytes: the same 40, a test for the ten digits, which are
+      scattered in the telegraph code, and the word.
+
+   A is smaller and easier to prove. It will hold a figure with a slip
+   in it and send it up as it stands. B stops the slip at the node, and
+   the sector can rely on what it gets. B is where the node first
+   refuses a worker, and it wants a word for that.
+
+2. The words.
+
+   One byte a character, shifts and the line end included.
+   "PRODUCCION 1234" with the line end, +? and the letter shift is 11
+   characters of text and about 9 of shifts and ends: 20 bytes and the
+   figure. "PRODUCCION DE HOY" is 7 more. A refusal such as "REPITA" is
+   6 and its ends.
+
+3. How she corrects a slip before +?.
+
+   A. The last figure in the turn is the day's figure. She ends the
+      line and types it again. This falls out of the line-end rule and
+      costs about 6 bytes.
+   B. A mark that strikes the figure out, as telex operators send a
+      row of X or E. About 20 bytes, and one more thing to teach.
+
+4. How anyone asks the node what it holds.
+
+   The ruling says the figure is still there after the line has been
+   cut and restored. From her seat that can only be seen if the node
+   can be asked.
+
+   A. A turn with nothing in it, +? alone, and the node prints what it
+      holds. About 8 bytes. It is the same for her and for the sector.
+   B. A word of asking. About 25 bytes, and it wants the word.
+
+THE WHOLE, ABOUT
+
+   With A, A, A and "PRODUCCION":    145 + 7 + 40 + 20 + 6 + 8 = 226
+   With B at 1 and a refusal word:   about 290
+
+   226 is one PROM. 290 is two. Both are inside 512.
+   Writing: 226 bytes is 29 hours. 290 is 37.
+   Burning: an hour, or an hour and a half.
+
+NOT PRICED
+
+   Anything the sector sends that she does not. There is no sector yet.
+   Power off. The figure lives in the RAM and is lost when the mains go.

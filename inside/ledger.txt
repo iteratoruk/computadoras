@@ -64,3 +64,83 @@ NOTHING HAS RUN.
 OWED TO THE MINISTER
    Whether a regulator in one package may be used. I drew without one.
    A teleprinter from the store, for the bench, before week 4.
+
+------------------------------------------------------------------------
+WEEK 2.  Monday 22 to Sunday 28 November 1971.
+
+DOLLARS
+   Paid                                   0.00
+   Committed, order 1                 2,658.03
+   Left of the allowance              1,341.97
+   Left under the ceiling           497,341.97
+   Nothing spent this week.
+
+NODES BUILT
+   None.
+
+PARTS IN STOCK
+   None.
+
+ON LOAN
+   A meter and a bench supply, from Armando.
+   An oscilloscope from a university laboratory, promised for week 4.
+
+FOUND HERE, PAID IN ESCUDOS, NOT IN THIS LEDGER'S DOLLARS
+   One teleprinter from the ENTEL store, with what came in its crate.
+   On the bench since Monday 22 November.
+   Mains transformers, promised by Armando for week 4. Wanted:
+      9 V at 1.5 A, 15 V at 1 A and 110 V at 60 mA for the node,
+      48 V at 1 A for the programmer.
+
+HOURS
+   Charged this week                        39 1/4
+      design, node sheet 5                   9      9 packages:
+                                                    the 4004, four RAM
+                                                    chips, four PROM sockets
+      design, the programmer                28     28 stages
+      writing, the echo for the node
+      as drawn                               2 1/4  17 bytes differ
+   Burning                                   0
+   Building                                  0
+   I wait for the rest of the week: three quarters of an hour.
+   Charged to date                          79 1/4
+
+WHAT ARRIVED
+   The teleprinter. Nothing from the courier, who is due in week 4.
+
+ORDERS
+   Order 1 is with the courier. Due Monday 6 December, week 4.
+   No new order.
+
+ON PAPER
+   node/eco.lst                    57 bytes. The first writing. Kept.
+   node/eco-2.lst                  68 bytes. For the node as drawn.
+                                   Not burned.
+   node/sheet-1 to sheet-5         the node. Not built.
+   programmer/sheet-1-programmer   the maker's circuit and my supply.
+                                   Not built.
+   node/program-1-price.txt        the first program, priced.
+                                   Not written.
+   The node is now drawn whole: 15 TTL packages, 9 MOS packages and
+   sockets, 25 stages.
+
+FOUND IN THE DRAWING
+   The order says "4002" and not which of the two kinds. Sheet 5 seats
+   whatever comes, two on each of two lines.
+   The echo as first written would have spoiled its own copy on the one
+   loop. The second writing waits for her stop, and for TEST to settle.
+   Ten more small capacitors are wanted for the MOS packages.
+   The programmer wants a fourth transformer winding, 48 V.
+
+AHEAD, AT HALF AN HOUR A PACKAGE
+   To build the node: 49 packages and stages, about 25 hours.
+   To build the programmer: 22 stages, 18 switches and 9 lamps as 7,
+   the socket and the supply: about 16 hours.
+   To burn the echo: 68 bytes, 22 minutes.
+   To write the first program: 29 to 37 hours.
+
+NOTHING HAS RUN.
+
+OWED TO THE MINISTER
+   The four decisions in node/program-1-price.txt. I write no byte of
+   the first program until I have them.

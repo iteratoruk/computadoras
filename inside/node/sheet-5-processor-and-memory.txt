@@ -1,0 +1,116 @@
+NODE, SHEET 5 OF 5. THE PROCESSOR, THE RAM AND THE PROM SOCKETS.
+P. Hillier, Santiago. Week 2, November 1971.
+Drawn on paper. Not built. Nothing on this sheet has been tried.
+
+Read with the MCS-4 data sheet of November 1971, pages 4, 7, 9 and 10, and
+the 1702 data sheet of September 1971. Sheets 1 to 4 give every signal
+named here.
+
+Rails, as on every sheet: +5 is VSS, -10 is VDD.
+
+WHAT THE SHEETS ASK FOR
+
+   The 4004 picks its RAM by four lines, CM-RAM0 to CM-RAM3. A line holds
+   up to four chips. The chip's number on its line comes from two things:
+   which kind of 4002 it is, and where its pin P0 is tied.
+
+      4002-1, P0 to VSS    chip 0        4002-2, P0 to VSS    chip 2
+      4002-1, P0 to VDD    chip 1        4002-2, P0 to VDD    chip 3
+
+   That is figure 1 on page 4. After reset the 4004 starts at address 0
+   with CM-RAM0 chosen.
+
+   So four chips on one line want two of each kind. My order says "4002"
+   five times and does not say which kind. It is with the courier.
+
+WHAT I DRAW
+
+   Two chips on CM-RAM0 and two on CM-RAM1, one of each pair with P0 to
+   +5 and the other with P0 to -10. Whatever mix of the two kinds comes,
+   four chips can be seated so that no two on a line have the same number.
+
+   If all are the first kind, the node has chips 0 and 1 on each of two
+   lines. If all are the second kind, it has chips 2 and 3 on each.
+
+   The program names a chip by its number, and names the second line by
+   an order that costs two bytes each time it changes line. The numbers
+   go into the listing when the parts are on the bench.
+
+PACKAGES
+
+U16 4004
+     1  D0     2  D1     3  D2     4  D3      the bus, sheet 2.
+     5  VSS    +5.
+     6  phase 1, from R15 of sheet 1.
+     7  phase 2, from R21 of sheet 1.
+     8  SYNC   to pin 8 of U17 to U20, and to R65 of sheet 2.
+     9  RESET  from sheet 3.
+    10  TEST   from Q15 of sheet 3.
+    11  CM-ROM    not connected.
+    12  VDD    -10.
+    13  CM-RAM3   not connected.
+    14  CM-RAM2   not connected.
+    15  CM-RAM1   to pin 11 of U19 and U20.
+    16  CM-RAM0   to pin 11 of U17 and U18.
+
+    CM-ROM is left alone because sheet 2 picks the PROM from the address.
+    Nothing in the node answers an order meant for a port on a ROM.
+
+U17 4002. On CM-RAM0, P0 to +5. This is the chip with the line on it.
+     1 to 4   D0 to D3.
+     5  VSS   +5.
+     6, 7     phase 1, phase 2.
+     8  SYNC.
+     9  RESET.
+    10  P0    +5.
+    11  CM    from pin 16 of U16.
+    12  VDD   -10.
+    16  O0    to R32 of sheet 3: the line out.
+    15  O1    14  O2    13  O3     to a row of posts. Not used.
+
+U18 4002. On CM-RAM0, P0 to -10.
+    As U17, but pin 10 to -10. Pins 13 to 16 to posts. Not used.
+
+U19 4002. On CM-RAM1, P0 to +5.
+    As U17, but pin 11 from pin 15 of U16. Pins 13 to 16 to posts.
+
+U20 4002. On CM-RAM1, P0 to -10.
+    As U19, but pin 10 to -10. Pins 13 to 16 to posts.
+
+    Fifteen outputs are spare, as the minister was told.
+
+U21 Socket of 24 pins, PROM 0
+     3  A0    2  A1    1  A2   21  A3
+    20  A4   19  A5   18  A6   17  A7      AD0 to AD7 of sheet 2.
+     4 to 11  PD0 to PD7 of sheet 2. Pin 4 is the low bit.
+    12  VCC   +5.
+    13, 15, 22, 23   +5, as the sheet asks for a 1702 read statically.
+    14  chip select, from pin 1 of U12.
+    16  VGG  and  24  VDD   to the anode of CR18 of sheet 4. About -9.3 V.
+
+U22 Socket, PROM 1.  As U21. Pin 14 from pin 2 of U12.
+U23 Socket, PROM 2.  As U21. Pin 14 from pin 3 of U12.
+U24 Socket, PROM 3.  As U21. Pin 14 from pin 4 of U12.
+
+    The first program goes in U21 and U22. U23 and U24 are wired and left
+    empty. An empty socket reads as 00, by sheet 2.
+
+    Every MOS package sits in a socket. Nothing is soldered to a MOS pin.
+
+NOT SETTLED BY DRAWING
+
+   Which kind of 4002 comes. The spare is of use only if it is the kind
+   that died.
+
+   Small capacitors at the MOS packages. Sheets 1 to 4 use eighteen of
+   the twenty discs on the order. The two left go at U16 and at CR18.
+   The RAM chips lean on C24 of sheet 4. Ten more discs are wanted.
+
+   The 4004 drives SYNC into four RAM chips and R65. Sheet 2 took that
+   into account. It is to be looked at on the oscilloscope.
+
+PARTS, THIS SHEET
+
+   4004 1, 4002 4.
+   Sockets of 16 pins 5, of 24 pins 4.
+   Disc capacitors 0.01 uF, 2.
