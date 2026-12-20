@@ -2,15 +2,31 @@
 import os
 import tomllib
 
-_PROMS = os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", "catalogue", "proms.toml")
+_HERE = os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", "catalogue")
+_RECORDS = {"prom": "proms.toml", "behind": "proms.toml", "part": "parts.toml"}
+
+
+def _record(kind):
+    with open(os.path.join(_HERE, _RECORDS[kind]), "rb") as record:
+        return tomllib.load(record)[kind]
 
 
 def _entry(kind, name):
-    with open(_PROMS, "rb") as record:
-        catalogue = tomllib.load(record)
-    if name not in catalogue[kind]:
+    entries = _record(kind)
+    if name not in entries:
         raise LookupError(f"{name} is not in the parts catalogue")
-    return catalogue[kind][name]
+    return entries[name]
+
+
+def names():
+    """Every part that can be ordered: the PROMs and the other parts."""
+    return list(_record("prom")) + list(_record("part"))
+
+
+def first_week(name):
+    """The first week of the campaign in which the part is on sale."""
+    kind = "prom" if name in _record("prom") else "part"
+    return _entry(kind, name)["first_week"]
 
 
 def _on_sale(kind, name, week):

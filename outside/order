@@ -1,0 +1,23 @@
+#!/usr/bin/env python3
+"""Check an order against the parts catalogue before it goes to the courier. Outside the seal.
+
+    outside/order inside/order-1.txt 1
+
+The second argument is the week of the campaign in which the order goes.
+Prints each line the catalogue refuses, and exits non-zero if there is one.
+"""
+import os
+import sys
+
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+
+from harness.order import refusals, units  # noqa: E402
+
+if len(sys.argv) != 3 or not sys.argv[2].isdigit():
+    sys.exit("usage: outside/order <the order> <the week>")
+paper, week = sys.argv[1], int(sys.argv[2])
+refused = refusals(paper, week)
+for refusal in refused:
+    print(f"{paper}:{refusal.line_number}: refused: {refusal.part}: {refusal.reason}")
+print(f"{len(units(paper))} units. {len(refused)} lines refused in week {week}.")
+sys.exit(1 if refused else 0)

@@ -1,0 +1,88 @@
+# The parts in the catalogue that are not PROMs. The PROMs are in proms.toml.
+# Outside the seal: this is the room's record. FOUNDING.md section 3 says the same in words.
+#
+# A part is entered here only when a dated document shows it on sale.
+#
+# first_week     the first week of the campaign in which the part is on sale. Week 1 is
+#                15 to 21 November 1971. The catalogue refuses the part before that week.
+#                A later document may speak for a part already on sale. It may not bring one forward.
+# on_sale        what the first week rests on, and which shelf the document is on.
+#
+# A document dated only by year counts from the first day of that year. One dated only by
+# month is taken here from the first day of that month. That reading is the room's and is not ruled.
+
+[part.4004]
+first_week = 1
+on_sale = "Library. Announced for sale in Electronic News, 15 November 1971. The date it first shipped is disputed: July or December 1971."
+
+[part.4002]
+first_week = 1
+on_sale = "Library. Announced with the 4004 in Electronic News, 15 November 1971."
+
+[part.7400]
+first_week = 1
+on_sale = "Library. Texas Instruments, The Integrated Circuits Catalog for Design Engineers, 1971: SN7400."
+
+[part.7402]
+first_week = 1
+on_sale = "Library. Texas Instruments' catalogue of 1971: SN7402."
+
+[part.7403]
+first_week = 1
+on_sale = "Library. Texas Instruments' catalogue of 1971: SN7403."
+
+[part.7404]
+first_week = 1
+on_sale = "Library. Texas Instruments' catalogue of 1971: SN7404."
+
+[part.7442]
+first_week = 1
+on_sale = "Library. Texas Instruments' catalogue of 1971: SN7442."
+
+[part.7475]
+first_week = 1
+on_sale = "Library. Texas Instruments' catalogue of 1971: SN7475."
+
+[part.7493]
+first_week = 1
+on_sale = "Library. Texas Instruments' catalogue of 1971: SN7493."
+
+[part.74123]
+first_week = 1
+on_sale = "Library. Texas Instruments' catalogue of 1971: SN74123."
+
+[part.2N2907]
+first_week = 1
+on_sale = "Library. Texas Instruments' catalogue of 1971, list of standard discrete semiconductors: 2N2904 to 2N2907."
+
+[part.2N3014]
+first_week = 1
+on_sale = "Library. Texas Instruments' catalogue of 1971, list of standard discrete semiconductors: 2N3010 to 2N3015."
+
+[part.2N2222]
+first_week = 1
+on_sale = "Library. Texas Instruments' catalogue of 1971, list of standard discrete semiconductors: 2N2221 to 2N2223."
+
+[part.2N3055]
+first_week = 1
+on_sale = "Library. Electronics, 25 October 1971, and Radio-Electronics, November 1971, both name it as a common part."
+
+[part.2N3440]
+first_week = 7
+on_sale = "Library. Allied's catalogue for 1972, which counts from 1 January 1972. The part is older than that. A source dated before the campaign is owed."
+
+[part.1N914]
+first_week = 1
+on_sale = "Library. Texas Instruments' catalogue of 1971, list of standard discrete semiconductors: 1N914 to 1N916."
+
+[part.1N4004]
+first_week = 1
+on_sale = "Library. Texas Instruments' catalogue of 1971, list of standard discrete semiconductors. Radio-Electronics, November 1971, has a dealer's price."
+
+[part.1N746A]
+first_week = 1
+on_sale = "Library. Texas Instruments' catalogue of 1971, list of standard discrete semiconductors: 1N746A to 1N759A."
+
+[part.1N752A]
+first_week = 1
+on_sale = "Library. Texas Instruments' catalogue of 1971, list of standard discrete semiconductors: 1N746A to 1N759A."

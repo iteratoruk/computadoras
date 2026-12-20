@@ -81,6 +81,7 @@ It has been run on Linux only. It needs git, make, a C++ compiler, Python 3 and 
 outside/emulators/build   # fetches MAME at a pinned release and builds it with the node's wiring beside it
 outside/spike0            # boots the machines with no screen, runs the checks, exits non-zero on failure
 outside/thirty            # boots one node and then thirty together, and prints what they cost in time and memory
+outside/order inside/order-1.txt 1   # checks an order against the parts catalogue for a week of the campaign
 ```
 
 The first build fetches the whole of MAME and took about five minutes on a sixteen-core machine. MAME is never edited, and the build stops if it has been.
