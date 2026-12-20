@@ -76,7 +76,7 @@ A seal is a line that nothing inside the system may cross: no part, no document 
 - **[settled]** The exercise ends when phase 2 is accepted, nominally March 1973. What happens to the country afterwards is outside the build.
 - **[settled]** Two shelves. The library is what Peter may read: documents dated on or before the release. Witnesses are later documents that the room may use as evidence of what was true earlier. Peter never cites a witness. Ruled by Christopher on 20 December 2026.
 - **[settled]** A document dated only by year counts from the first day of that year. The doubt: such a document may have come out late in its year, after a gate that falls in the same year. Ruled by Christopher on 20 December 2026.
-- In the phase 0 library so far: Intel's data sheet for the 1601, 1701, 1602 and 1702 of September 1971. Intel's MCS-4 data sheet of November 1971. The trade press to March 1972: Electronics, EDN, Electronic Design and Radio-Electronics. Texas Instruments' catalogue of 1971. Allied's catalogue for 1972, by the rule for a year. Teletype's handbook of 1965 and its Bulletin 215B of May 1971.
+- In the phase 0 library so far: Intel's data sheet for the 1601, 1701, 1602 and 1702 of September 1971. Intel's MCS-4 data sheet of November 1971. The trade press to March 1972: Electronics, EDN, Electronic Design and Radio-Electronics. Texas Instruments' catalogue of 1971. Allied's catalogue for 1972, by the rule for a year. Teletype's handbook of 1965 and its Bulletin 215B of May 1971. Siemens' description of its Fernschreiber 100 of December 1964 and its operating instructions of March 1965. La Nación of Santiago, 1964 to 1970.
 - Witnesses so far: Intel's MCS-4 Users Manual of February 1973, Intel's price list of May 1973, the 1702A sheet in Intel's data catalogue of 1976, the CCITT telex rules of 1988, and the CCITT's telegraph alphabet in its texts of 1988 and 1993. For phase 0 the trade press after March 1972 is a witness too.
 - So in phase 0 Peter designs the node's bus logic himself, from the library. He does not copy Intel's board.
 
@@ -204,6 +204,9 @@ Ruled by Flores on 20 December 2026:
 - **[settled]** Money is committed a phase at a time. Phase 0 and the pilot are priced. 400 nodes are not.
 - **[settled]** The ledger carries prices from the library in force. A PROM is $160.
 - **[proposed]** Programmer hours are in the ledger. An hour a PROM at the hand programmer is a scarce thing.
+- **[settled]** Each phase has an allowance. Phase 0 has $4,000. The pilot's allowance is set at the gate. A purse cut falls on the next phase's allowance. The $500,000 stays as the ceiling on the whole. Ruled by Flores on 20 December 2026.
+- **[settled]** Phase 0 carries one spare of each MOS part. Ruled by Flores on the same day.
+- **[settled]** Test gear is borrowed, not bought. Armando finds it in Santiago. If no oscilloscope can be had, Peter goes back to Flores. Ruled by Flores on the same day.
 
 **[proposed]** Every session opens with dollars left, nodes built, and parts in stock.
 
@@ -264,15 +267,63 @@ Priced on 20 December 2026 for Flores, from the phase 0 library. A range runs fr
 | Nodes, two PROMs in four sockets | One, bought in ones: 740 to 820 | 15,300 to 20,300 | Priced, but for $67 a node of estimates. Thirty 4004s and sixty 1702s fall between the two quantities the notices give. |
 | A third PROM on every node | 160 to 200 | 4,800 to 6,000 | Priced. |
 | The hand programmer and an erasing lamp | About 200 | The same tools | Estimated. The data sheet lists the programmer's parts. They are not priced line by line. No price was found for the lamp. |
-| Spares | One of each MOS part: 310 to 350 | One in five: 3,100 to 4,100 | Priced, but how many to carry is not ruled. One in five is the figure in the estimate above. |
+| Spares | One of each MOS part: 310 to 350 | One in five: 3,100 to 4,100 | Priced. Ruled for phase 0. Not ruled for the pilot, where one in five is the figure in the estimate above. |
 | The sector machine | None | One: about 2,000 | Estimated. The figure in the estimate above. |
 | A courier trip | About 1,250 | About 1,250 each | Estimated, from the same table. The number of trips is not known. |
-| Test gear | Not priced | Not priced | A lookup owed. |
+| Test gear | Borrowed | Not ruled | Ruled for phase 0: Armando finds it in Santiago. |
 | **In all, without test gear** | **about 2,500** | **about 20,000 to 26,000, and the trips** | |
 | Programmer hours | 2 | 60, or 90 with a third PROM | |
 
 - Phase 0 and the pilot together are under $35,000 with two PROMs a node. That is about 7 per cent of the ceiling.
 - Phase 2 is not priced here.
+- Phase 0's allowance is $4,000.
+
+### Time [proposed]
+
+Four rules offered by Christopher on 20 December 2026. All four stay proposed. The notes under each say what is wrong with it or missing from it. None is broken.
+
+- **[proposed]** Campaign time is counted in weeks from Monday 15 November 1971. Phase 0's gate is the end of week 19. The room keeps the calendar in the ledger.
+  - The week of 15 November has to be week 1. Then week 19 ends on Sunday 26 March 1972. Counted from week 0 it would end on 2 April, past the gate.
+  - Peter's day now has a week, but his library reaches to the gate. In week 1 he prices a 4004 from a notice printed in week 9. That wants an entry in section 12, or the library read by the week. Read by the week, he has no price for a 4004 until January.
+  - The settled text says Peter keeps the ledger, and that a draw is logged in it. A file under `inside/` may name no draw. So the running ledger is kept below, in this section, until Christopher says where it lives.
+  - Nothing says what ends a week. Taken here: a week ends when its forty hours are charged, or when Peter says he waits.
+- **[proposed]** A courier trip takes three weeks from an approved order to the bench.
+  - Taken here: an order approved in week N is on the bench at the start of week N+3.
+  - Nothing says what a trip costs, or whether it falls on the allowance. The only figure is the $1,250 in the estimate above. At that price $4,000 buys the first order and one more trip with almost nothing in it.
+  - An order approved after week 16 does not reach the bench before the gate.
+- **[proposed]** Peter's bench has forty hours a week. Burning a PROM costs an hour every time its contents change. Design and writing are charged at Peter's own estimate, given before he starts.
+  - The estimate cannot be checked. Design and writing take the room no time, so the estimate is the whole cost and Peter sets it himself. The burn is the only charge he cannot shade. A fixed rate for hand assembly, in bytes an hour, would be countable.
+  - Building is not charged. Soldering the programmer and wiring the node are neither design, writing nor burning.
+  - The flat hour is simple and a little wrong both ways. The data sheet adds ten minutes under the lamp to erase. A patch into cells never programmed takes minutes.
+  - A trial on the bench is not charged. Only a changed PROM is.
+- **[proposed]** The short suitcase is in section 8, with the dice.
+
+### The campaign
+
+**[settled]** The campaign began on Christopher's word on 20 December 2026. Its first event will be the first suitcase.
+
+| Week | Dates | Dollars left | Phase 0 allowance left | Nodes built | Parts in stock | Bench hours charged |
+|---|---|---|---|---|---|---|
+| 1 | 15 to 21 November 1971 | 500,000 | 4,000 | None | None | None |
+
+The first order was put to Flores in week 1. It is not approved. Nothing is bought and nothing is drawn until it is.
+
+| Line | Dollars | Priced or estimated |
+|---|---|---|
+| Two 4004s: one for the node and one spare | 200.00 | Priced, in ones. |
+| Five 4002s: four and one spare | 250.00 | Priced, in ones. |
+| Three 1702s: two and one spare | 600.00 | Priced at $160 to $200 each. Booked at $200. |
+| The eleven TTL packages of the bus logic | 22.14 | Priced. Allied, in ones. |
+| One spare of each of the seven kinds of TTL | 12.48 | Priced. Not ruled: Peter's addition. |
+| Six transistors, four diodes and resistors for the bus | 3.92 | Priced, but for the resistors. |
+| Nine sockets, the connector and the switch | 22.84 | Priced. |
+| Parts for the clock, the reset, the supplies and the line interfaces, with a board and a box | 90.00 | Estimated. None of the four is designed, so they are ordered wide. |
+| Parts for the hand programmer, and an erasing lamp | 200.00 | Estimated. |
+| The trip | 1,250.00 | Estimated. |
+| **The order** | **about 2,650** | 1,111 priced, 1,540 estimated |
+
+- Approved in week 1, it is on the bench on Monday 6 December 1971, the start of week 4.
+- It leaves about $1,350 of the allowance.
 
 For scale: net reserves fell from about $378 million at the 1970 election to about $40 million by the end of 1971.
 
@@ -295,7 +346,11 @@ The project is played under fragile political and economic conditions. Part of t
 - No peeking. Peter learns what is in the suitcase when it is opened, not before he plans.
 - The draw is made in the room. These are events in the world, not in the machine, so the harness draws.
 - There is no draw for people.
-- **[settled]** The campaign has not started. It starts on Christopher's word, and its first event is the first suitcase. Until then no draw is made.
+- **[settled]** The campaign began on Christopher's word on 20 December 2026. Its first event will be the first suitcase. No draw has been made, and none is made until Flores approves an order.
+- **[settled]** A purse cut falls on the next phase's allowance. Ruled by Flores on 20 December 2026.
+- **[proposed]** In a short suitcase each unit is drawn separately, and arrives or does not at even odds. Offered by Christopher on 20 December 2026.
+  - Not broken. Nothing says whether a unit that does not arrive is paid for. The ledger needs that before the first draw.
+  - Taken here: a unit is one piece. Anything bought as a lot, such as the resistors or an estimated line, is one unit.
 - The part draw covers every package on the node. That includes the eleven that put the PROMs on the bus, though the emulator has none of them.
 
 ## 9. The first thing to build [settled]
@@ -506,6 +561,17 @@ All of this is finding. Nothing was run. The CCITT text read is the 1988 edition
 - The caller takes the answerback before the message, to know who answered, and again after it, to know the line held. (A.1.1 and A.2.2.)
 - A mistake is struck out by typing X five times after the wrong word. (A.3.5.)
 
+Chile's teleprinters, looked up on 20 December 2026 because the ruling on her turn rests on them:
+
+- Finding, from the library. The state's telex equipment was bought from Siemens of West Germany. La Nación, 1 February and 4 August 1964. Correos y Telégrafos held the telex monopoly, and the national network was opened on 29 January 1970. La Nación, 2 March 1965 and 30 January 1970.
+- Finding, from a witness. The model is named once, in 1980: a tender for spares for "teleimpresores Siemens T 100". El Cronista, 16 May 1980.
+- Not found: the make of the 400 machines in store. That they are the same Siemens machines is likely and is not sourced.
+- Verified by reading the chart. Siemens' own description of the Fernschreiber 100, December 1964, figure 8, gives the international alphabet: + is the figure of Z, ? is the figure of B, and "who is there?" is the figure of D. Only the figures of F, G and H are left to each country.
+- Finding, from the same description. The full keyboard of four rows has keys of their own for + and ?. The narrow keyboard has them on Z and B. Which one Chile had was not found. No Spanish keyboard or type chart was found either.
+- Finding, from the same description, page 7. The machine works at 50 baud on 40 mA and 120 volts, and prints 69 characters to the line.
+- Finding, from the library. Siemens' operating instructions of March 1965 advise ending a message with +++. No period text was found for +? as the end of a turn. That mark still rests on the witness of 1988.
+- So the keys are there on the machines the state bought. The ruling on her turn holds as far as the machine goes.
+
 What this bears on:
 
 - The node is deaf while it prints. On a shared loop that is how every exchange goes: one end sends and the other waits. On one loop the node would also hear its own printing. Being deaf while it prints spares it that.
@@ -547,8 +613,8 @@ A spike is a short experiment that proves one thing before anything is built on 
 - What it takes to put a logic level onto a Chilean telex line and take one off: the parts, their price, and the line current in Chile. Intel's SIM4-01 does it for a Teletype with one transistor each way.
 - Prices for Intel's 3205 and 3404. None was found in the trade press of 1971 and 1972.
 - The price of a crystal, of a supply for -10 volts, and of an etched board.
-- The prices of the hand programmer's parts, of an ultraviolet lamp to erase a 1702, and of test gear for the bench.
-- A period table of the telegraph code in its international arrangement.
+- The prices of the hand programmer's parts and of an ultraviolet lamp to erase a 1702.
+- The make of the 400 teleprinters in store, which keyboard they have, and a Spanish type chart for them.
 - An Intel document on the SIM4-01 dated before the phase 0 seal, and the date the board was first sold.
 - What the parts marked 3003 and 3060 on the SIM4-01 drawing are.
 - The CCITT telex rules in force in 1971, in place of the 1988 edition.
@@ -579,7 +645,9 @@ Every rule names the departure from the period that it answers. Compromises are 
 | The far teleprinter is a perfect receiver | A teleprinter is a mechanism with its own speed and its own margin. | The pinned emulator offers a serial receiver, not a mechanism. |
 | The board is taken as given | A 4004 needs a clock in two phases, a reset, two supplies, and logic to put PROMs on its bus. Each is parts, a price, and something that can fail. | The pinned emulator offers a processor, a clock rate and an address map, not a board. Under this entry: the clock, the reset, the supplies and the bus logic. They are counted on paper in section 10 and priced in section 7, and the part draw covers them. They are not modelled. |
 
-The entries for the line and for the far teleprinter were accepted by Christopher on 20 December 2026. The entry for the board was ruled by him on the same day, as one umbrella over the clock, the reset, the supplies and the bus logic.
+| The poster carries a record of its making | A silkscreen poster of 1972 carried no such record, and none existed. | `inside/cultural-artefacts/la-cinta.svg` is kept as the tool delivered it, with its embedded content-credentials manifest. The manifest is not stripped. It is the one thing under `inside/` that names anything outside the seal. |
+
+The entry for the poster was ruled by Christopher on 20 December 2026. The entries for the line and for the far teleprinter were accepted by him on the same day. The entry for the board was ruled by him on the same day, as one umbrella over the clock, the reset, the supplies and the bus logic.
 
 ## 13. Open decisions
 
@@ -591,7 +659,9 @@ The entries for the line and for the far teleprinter were accepted by Christophe
 - How much Soviet work the team knows, and who carries it.
 - The two voices, apart from the settled lines (section 4).
 - Programmer hours in the ledger (section 7).
-- How many spares are carried, and whether test gear is bought or borrowed (section 7).
+- How many spares the pilot carries (section 7).
+- The four rules of campaign time, and where the running ledger lives (sections 7 and 8).
+- Whether a courier trip falls on the phase allowance, and what one costs (section 7).
 
 ## 14. What was checked
 
@@ -608,7 +678,7 @@ Checked by search on 20 December 2026. Where sources disagree, both are given.
 | 8008 | April 1972, $120. |
 | Intel's own tools | A cross-assembler and simulator in FORTRAN IV, and an assembler held in four PROMs. Dated in 1973 documents; first availability not established. |
 | Telex | 50 baud, five-bit code, about 6.67 characters a second. |
-| Teleprinters in Chile | 400 or 500 unused machines, depending on the source. |
+| Teleprinters in Chile | 400 or 500 unused machines, depending on the source. Medina gives 400, in store at ENTEL, and names no make. Library: La Nación in 1964 has the state's telex equipment bought from Siemens. Witness: a tender of 1980 names the Siemens T 100. |
 | PDP-8/E | Announced July 1970 at $4,990. A stripped OEM version at $2,800 in lots of 100. Built almost entirely from standard TTL. |
 | FOCAL | Ran on any 4K PDP-8 with a teletype. Floating point, six-digit output. |
 | CID-201 | Havana, April 1970. PDP-8 pattern, 4,096 twelve-bit words, mostly Japanese components. |
@@ -629,15 +699,15 @@ Checked by search on 20 December 2026. Where sources disagree, both are given.
 | Emulators | Cycle-accurate 4004 models exist. MAME emulates Intel's 4004 development system. SIMH's PDP-8 is stable. |
 | 4004 cores | Seven were read on 20 December 2026, each from its own source and licence file. The table is in section 10. |
 | The Busicom program | Recovered in November 2005. The listing at 4004.com says the binary is not a copyrighted work. The commentary is CC BY-NC-SA 2.5. MAME's driver carries the same five SHA-1s. |
-| The telex line | A current loop. One source gives 40 mA for a German network. Another gives 60 mA for older machines. The figure for Chile is not known. |
+| The telex line | A current loop. One source gives 40 mA for a German network. Another gives 60 mA for older machines. The figure for Chile is not known. Library: Siemens gives 40 mA and 120 volts for its Fernschreiber 100, in the description of December 1964. |
 | PROMs on the 4004's bus | Witness. Intel's SIM4-01 holds 37 packages, 28 of them neither processor, RAM nor PROM. Read from the schematic in the MCS-4 Users Manual, February 1973, figure 19. The same manual says the 4008 and 4009 replace more than twelve packages. |
 | An erased PROM | 1702: every bit 1, output high (library: Intel data sheet, September 1971). 1702A: every bit 0, output low (witness: Intel data catalogue, 1976). The two disagree because the parts differ. |
 | The sense of a level | Library: the MCS-4 data sheet of November 1971 calls the more positive level 0. Witness: the Users Manual of February 1973, page 110, says the 4009 takes a high level as 1. |
 | Programming a 1702 by hand | Library: the data sheet of September 1971 gives a switch-and-lamp programmer with its parts list, "approximately one hour" a PROM, and a tape format that Intel's 7600 programmer also takes in five-bit telex code. |
 | How telex is worked | Witness: CCITT Recommendation F.60, 1988 edition: answerback on figure-shift D, + for the end of a message, +? for the end of a turn. The Crypto Museum for the shared two-wire loop. The 1971 rules and Chilean practice were not found. |
-| The telegraph code | In International Telegraph Alphabet No. 2 the digits are the figures of Q to P, + is the figure of Z, ? of B, and "who are you?" of D. Witness: the CCITT's own table in Recommendation S.1, text of 1993. Library: Teletype's handbook of 1965, Table 1, agrees on every letter, the digits, both shifts and ?. It is the American arrangement, and there the figure of Z is a quotation mark and the figure of D is $. No period table of the international arrangement was found. |
+| The telegraph code | In International Telegraph Alphabet No. 2 the digits are the figures of Q to P, + is the figure of Z, ? of B, and "who are you?" of D. Witness: the CCITT's own table in Recommendation S.1, text of 1993. Library: Teletype's handbook of 1965, Table 1, agrees on every letter, the digits, both shifts and ?. It is the American arrangement, and there the figure of Z is a quotation mark and the figure of D is $. Library, for the international arrangement: Siemens' description of the Fernschreiber 100, December 1964, figure 8, which agrees with the CCITT's table. |
 | Five-track tape | Library: Teletype's Bulletin 215B of May 1971 gives the order across the tape as 1, 2, feed, 3, 4, 5. |
-| The poster's tape | `inside/cultural-artefacts/la-cinta.svg`, checked by the room and not changed. Twenty rows, every one a right code: ESCRIBE LO QUE ES, then a figure shift, then + and ?. The space before + is not on the tape. The figure shift stands where it would be, so a machine prints ES+?. The + holds on the international arrangement only. The feed holes are between tracks 2 and 3, as the bulletin has them. |
+| The poster's tape | `inside/cultural-artefacts/la-cinta.svg`, checked by the room and not changed. As first checked it had twenty rows and no space before +. Christopher's later copy has twenty-one rows, every one a right code: ESCRIBE LO QUE ES, a space, a figure shift, then + and ?. The + holds on the international arrangement, which is the one on the Siemens chart of 1964. The feed holes are between tracks 2 and 3, as the bulletin has them. |
 | MCS-4 prices | EDN, 15 January 1972: the 4004 at $100 for one and $30 in hundreds, the 4002 at $50 and $15, the 4001 at $60 and $18 before mask charges. Electronic Design, 20 January 1972, agrees at the 100 level. The $60 for one 4004 is the price in Intel's list of May 1973. |
 | 1702 price | Electronics, 25 October 1971: "$160 to $200 depending on model and quantity". Electronic Design, 13 April 1972: cut from $160 to $58 in hundreds. The earlier $35 was a recollection from later years. |
 | 4008, 4009 and 1702A prices | Intel's list of May 1973: $15 each for the pair and $40 for the 1702A, in hundreds. The 1702A was announced at $45 in January 1973. No 1972 price was found. |
@@ -669,3 +739,5 @@ Checked by search on 20 December 2026. Where sources disagree, both are given.
 - Texas Instruments, The Integrated Circuits Catalog for Design Engineers, first edition, 1971, at bitsavers.
 - Teletype Corporation, Teletypewriter Fundamentals Handbook (Rexroad), 1965, and Bulletin 215B, the technical manual for its high speed tape punch, May 1971, both at bitsavers.
 - CCITT Recommendation S.1, International Telegraph Alphabet No. 2, texts of 1988 and 1993, at itu.int. A witness.
+- Siemens, Fernschreiber 100 Beschreibung, December 1964, and Teleprinter 100 Operating Instructions, March 1965, both at the Crypto Museum.
+- La Nación, Santiago, 1964 to 1970, and El Cronista, 16 May 1980, in the press archive of the Universidad Diego Portales. Found by a search, and only the Siemens chart was read here.
