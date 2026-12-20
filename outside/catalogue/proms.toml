@@ -1,0 +1,26 @@
+# The PROMs in the parts catalogue, and the ways of putting one on the 4004's bus.
+# Outside the seal: this is the room's record. FOUNDING.md section 3 says the same in words.
+#
+# erased_pins    the level at the data pins of a cell nobody has programmed.
+# high_reads_as  the bit the processor takes from a high level at a PROM pin.
+# source         where it was read, and which shelf the document is on.
+
+[prom.1702]
+releases = "phases 0, 1 and 2"
+erased_pins = "high"
+source = "Library. Intel data sheet for the 1601, 1701, 1602 and 1702, September 1971, page 13: 'Initially, all 2048 bits of the ROM are in the \"1\" state (output high).'"
+
+[prom.1702A]
+releases = "phase 2"
+erased_pins = "low"
+source = "Witness. The 1702A sheet in Intel's data catalogue of 1976: 'Initially all 2048 bits of the 1702A are in the \"0\" state (output low).' A sheet dated on or before the phase 2 release is owed."
+
+[behind.ttl]
+releases = "phases 0, 1 and 2"
+high_reads_as = 0
+source = "Library. MCS-4 data sheet, November 1971, page 7: 'Logic \"0\" is defined as the more positive voltage.' The node's own bus logic is to pass a level through without turning it over. That logic is on paper only. Witness for the same on Intel's board: MCS-4 Users Manual, February 1973, pages 56 and 88."
+
+[behind.4008-4009]
+releases = "phase 2"
+high_reads_as = 1
+source = "Witness. MCS-4 Users Manual, February 1973, page 110, note 2: with the 4009, 'programs should be coded with logic \"1\" = high level and logic \"0\" = low level (i.e., NOP = 0000 0000 = NNNN NNNN)'."

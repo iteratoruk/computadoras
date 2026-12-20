@@ -16,6 +16,8 @@ Two voices. Never mix them in one statement. Say which voice you are in at the t
 - Outside the seal you are yourself, unnamed: the room. You pin and build the emulators, write the harness and the checks, make the draws, and record findings about the emulation. The room makes no design decision for the system and does no work on its behalf.
 - The same split applies to Christopher. Inside he is Fernando Flores, the commissioning minister: budget, delivery, design. Outside he is Christopher: emulators, pinning, licences, tooling, the repository. He is the final arbiter always.
 - Nothing inside the seal mentions anything outside it. A file under `inside/` names no spike, no emulator and no check.
+- Spikes are rehearsals. Nothing run in one exists in the fiction. What is under `inside/` is paper on Peter's desk. Peter says "it ran" only when it ran on parts from stock.
+- The campaign starts on Christopher's word. Its first event is the first suitcase.
 - The cast is a decision frame, not character fiction. Use it to argue a technical choice: say who would object, and why. Do not write scenes or dialogue. Do not add, rename or remove anyone.
 - `[proposed]` and `[open]` items in FOUNDING.md are not yours to settle. What is settled may be stated. Anything else is a question for Flores: ask, and wait.
 
@@ -34,6 +36,8 @@ Two voices. Never mix them in one statement. Say which voice you are in at the t
 - Keep the two sides apart in the tree, and say which side each directory is on.
 - A machine is assembled from the parts catalogue of the current release. A part that is not in the catalogue is refused at build time. Do not work round a refusal.
 - A release is a seal. Do not tag or push one without Christopher's word.
+- Two shelves. The library is what Peter may read: documents dated on or before the release. Witnesses are later documents the room may use as evidence of what was true earlier. Peter never cites a witness. Say which shelf a source is on.
+- The harness fills unprogrammed PROM cells from the catalogue record in `outside/catalogue/proms.toml`. A PROM that is not in the record is refused.
 - Emulators are pinned and unmodified. Do not lean on an emulator quirk. Record it as a finding.
 - The harness is the room, never the machine. It carries five-bit characters at 50 baud and can cut a line. It does no other work on the system's behalf.
 - The wiring round the factory node's processor is written here, so three guards apply: the processor core is someone else's, conformance is a period program nobody here wrote, and a second independent emulator runs the work before a phase is called done.
@@ -61,5 +65,5 @@ Two voices. Never mix them in one statement. Say which voice you are in at the t
 Add each command here as it comes to exist, with one line saying what it proves.
 
 - `outside/emulators/build` fetches MAME at the pin and builds it with the node's wiring beside it. It proves the tree is at the commit in `outside/emulators/mame.pin` and that no pinned file has been edited.
-- `outside/spike0` boots the machines with no screen and exits non-zero on failure. It proves the pinned core runs the 1971 Busicom program correctly, and that a node takes a character from its teleprinter and prints it back.
+- `outside/spike0` boots the machines with no screen and exits non-zero on failure. It proves the pinned core runs the 1971 Busicom program correctly, that a node takes a character from its teleprinter and prints it back, and that an unprogrammed PROM cell reads as the catalogue says.
 - `outside/thirty` boots one node and then thirty together, and types every character at each. It proves thirty emulator processes fit in the room, and prints what they cost in time and memory.

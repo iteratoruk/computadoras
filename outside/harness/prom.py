@@ -8,9 +8,12 @@ A listing line that carries bytes looks like this:
     00C: 19 0F |       JCN TN,RXS    ; a comment
 
 Everything to the right of the bar is ignored. Cells that the listing does
-not fill are left at 00.
+not fill are left as the parts catalogue says an erased cell of that PROM
+reads to the processor.
 """
 import re
+
+from harness import catalogue
 
 PROM_BYTES = 256
 SOCKETS = 4
@@ -18,8 +21,13 @@ SOCKETS = 4
 _LINE = re.compile(r"^([0-9A-F]{3}):((?: [0-9A-F]{2})+) +\|")
 
 
-def burn(listing):
-    """Return the PROMs the listing fills, lowest address first."""
+def burn(listing, prom, behind):
+    """Return the PROMs the listing fills, lowest address first.
+
+    prom is the catalogue's name for the part. behind is the catalogue's name
+    for what stands between it and the processor's bus.
+    """
+    erased = catalogue.erased(prom, behind)
     cells = {}
     with open(listing, encoding="ascii") as lines:
         for number, line in enumerate(lines, 1):
@@ -40,6 +48,6 @@ def burn(listing):
     if needed > SOCKETS:
         raise ValueError(f"{listing}: needs {needed} PROMs and the node has {SOCKETS} sockets")
     return [
-        bytes(cells.get(prom * PROM_BYTES + offset, 0) for offset in range(PROM_BYTES))
-        for prom in range(needed)
+        bytes(cells.get(socket * PROM_BYTES + offset, erased) for offset in range(PROM_BYTES))
+        for socket in range(needed)
     ]

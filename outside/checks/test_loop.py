@@ -17,12 +17,12 @@ TYPED = [0b00001, 0b10000, 0b10101, 0b01010, 0b11111, 0b00000]
 
 class TheLoop(unittest.TestCase):
     def test_what_she_types_is_printed_back(self):
-        with Node(proms=burn(LISTING)) as node:
+        with Node(proms=burn(LISTING, prom="1702", behind="ttl")) as node:
             printed = [node.teleprinter.type_and_read(character) for character in TYPED]
         self.assertEqual(printed, TYPED)
 
     def test_the_test_program_fits_in_one_prom(self):
-        proms = burn(LISTING)
+        proms = burn(LISTING, prom="1702", behind="ttl")
         self.assertEqual(len(proms), 1)
         self.assertEqual(len(proms[0]), 256)
 

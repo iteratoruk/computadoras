@@ -69,7 +69,7 @@ def report(count, found):
 
 
 def main():
-    proms = burn(LISTING)
+    proms = burn(LISTING, prom="1702", behind="ttl")
     failed = False
     for count in (1, PILOT):
         found = measure(count, proms)
