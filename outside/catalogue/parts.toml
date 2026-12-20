@@ -68,8 +68,8 @@ first_week = 1
 on_sale = "Library. Electronics, 25 October 1971, and Radio-Electronics, November 1971, both name it as a common part."
 
 [part.2N3440]
-first_week = 7
-on_sale = "Library. Allied's catalogue for 1972, which counts from 1 January 1972. The part is older than that. A source dated before the campaign is owed."
+first_week = 1
+on_sale = "Library. RCA Transistor Manual, Technical Series SC-12, copyright 1966, page 243: 'TRANSISTOR 2N3440'. Allied's catalogue for 1972 gives its price."
 
 [part.1N914]
 first_week = 1
