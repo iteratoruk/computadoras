@@ -1,0 +1,184 @@
+# A request for a draw. Outside the seal. Peter never reads this.
+#
+# The room commits and pushes this file on its own, and makes no draw.
+# Christopher then gives a whole number. The room runs
+#
+#     outside/draw outside/draws/0001-the-suitcase-order-1.toml <the number>
+#
+# A roll of a die is
+#
+#     1 + (SHA-256 of "commit:number:die", read as a whole number, modulo the die's sides)
+#
+# commit   the full hash of the commit that last changed this file
+# number   Christopher's number, written in figures with no sign and no spaces
+# die      the name of the die. For the unit die it is "unit: " and then the unit, as listed below
+#
+# The three are joined by colons and hashed as UTF-8.
+
+draw = "The suitcase, order 1"
+applies = "The start of week 4, Monday 6 December 1971"
+order = "inside/order-1.txt, as it stood when week 1 ended, in commit 2c30108. 139 pieces and four lots: 143 units."
+odds = "Phase 0. The suitcase is whole five times in six and short by half once. In a short suitcase each unit is drawn separately, and arrives or does not at even odds. A unit is one piece and a lot is one unit. The trip is not a unit."
+
+# The suitcase. One roll of a die of six sides.
+[[die]]
+name = "suitcase"
+sides = 6
+[die.faces]
+short = [1]
+whole = [2, 3, 4, 5, 6]
+
+# The units. Rolled only if the suitcase is short: one roll of a die of two sides for each unit.
+# If the suitcase is whole, no unit is rolled and nobody looks.
+[[die]]
+name = "unit"
+sides = 2
+only_if = { die = "suitcase", face = "short" }
+each = [
+    "4004 #1",
+    "4004 #2",
+    "4002 #1",
+    "4002 #2",
+    "4002 #3",
+    "4002 #4",
+    "4002 #5",
+    "1702 #1",
+    "1702 #2",
+    "1702 #3",
+    "7400 #1",
+    "7400 #2",
+    "7402 #1",
+    "7402 #2",
+    "7403 #1",
+    "7403 #2",
+    "7403 #3",
+    "7404 #1",
+    "7404 #2",
+    "7404 #3",
+    "7442 #1",
+    "7442 #2",
+    "7442 #3",
+    "7475 #1",
+    "7475 #2",
+    "7475 #3",
+    "7475 #4",
+    "7493 #1",
+    "7493 #2",
+    "7493 #3",
+    "74123 #1",
+    "74123 #2",
+    "74123 #3",
+    "2N2907 #1",
+    "2N2907 #2",
+    "2N2907 #3",
+    "2N2907 #4",
+    "2N2907 #5",
+    "2N2907 #6",
+    "2N2907 #7",
+    "2N2907 #8",
+    "2N2907 #9",
+    "2N2907 #10",
+    "2N3014 #1",
+    "2N3014 #2",
+    "2N3014 #3",
+    "2N3014 #4",
+    "2N2222 #1",
+    "2N2222 #2",
+    "2N2222 #3",
+    "2N2222 #4",
+    "2N2222 #5",
+    "2N2222 #6",
+    "2N2222 #7",
+    "2N2222 #8",
+    "2N3440 #1",
+    "2N3440 #2",
+    "2N3055 #1",
+    "2N3055 #2",
+    "2N3055 #3",
+    "1N914 #1",
+    "1N914 #2",
+    "1N914 #3",
+    "1N914 #4",
+    "1N914 #5",
+    "1N914 #6",
+    "1N914 #7",
+    "1N914 #8",
+    "1N914 #9",
+    "1N914 #10",
+    "1N914 #11",
+    "1N914 #12",
+    "1N4004 #1",
+    "1N4004 #2",
+    "1N4004 #3",
+    "1N4004 #4",
+    "1N4004 #5",
+    "1N4004 #6",
+    "1N4004 #7",
+    "1N4004 #8",
+    "1N4004 #9",
+    "1N4004 #10",
+    "1N4004 #11",
+    "1N4004 #12",
+    "1N4004 #13",
+    "1N4004 #14",
+    "1N4004 #15",
+    "1N4004 #16",
+    "1N4004 #17",
+    "1N4004 #18",
+    "1N4004 #19",
+    "1N4004 #20",
+    "1N746A zener, 3.3 V #1",
+    "1N746A zener, 3.3 V #2",
+    "1N752A zener, 5.6 V #1",
+    "1N752A zener, 5.6 V #2",
+    "crystal, 5.000 MHz, series #1",
+    "crystal, 5.000 MHz, series #2",
+    "trimmer, 5 k #1",
+    "trimmer, 5 k #2",
+    "trimmer, 5 k #3",
+    "trimmer, 5 k #4",
+    "trimmer, 1 k #1",
+    "trimmer, 1 k #2",
+    "trimmer, 1 k #3",
+    "mica capacitor, 100 pF #1",
+    "mica capacitor, 100 pF #2",
+    "mica capacitor, 100 pF #3",
+    "mica capacitor, 100 pF #4",
+    "mica capacitor, 100 pF #5",
+    "mica capacitor, 100 pF #6",
+    "heat sink for a TO-3 can #1",
+    "heat sink for a TO-3 can #2",
+    "socket, 16 pins #1",
+    "socket, 16 pins #2",
+    "socket, 16 pins #3",
+    "socket, 16 pins #4",
+    "socket, 16 pins #5",
+    "socket, 16 pins #6",
+    "socket, 16 pins #7",
+    "socket, 16 pins #8",
+    "socket, 16 pins #9",
+    "socket, 16 pins #10",
+    "socket, 16 pins #11",
+    "socket, 16 pins #12",
+    "socket, 24 pins #1",
+    "socket, 24 pins #2",
+    "socket, 24 pins #3",
+    "socket, 24 pins #4",
+    "socket, 14 pins #1",
+    "socket, 14 pins #2",
+    "socket, 14 pins #3",
+    "socket, 14 pins #4",
+    "socket, 14 pins #5",
+    "socket, 14 pins #6",
+    "socket, 14 pins #7",
+    "socket, 14 pins #8",
+    "toggle switch, two poles #1",
+    "lot: resistors",
+    "lot: capacitors",
+    "lot: board and wire",
+    "lot: parts for the PROM programmer",
+    "ultraviolet lamp, 2537 A #1",
+]
+[die.faces]
+arrives = [1]
+"does not arrive" = [2]
