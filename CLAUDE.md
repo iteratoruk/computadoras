@@ -36,7 +36,8 @@ Two voices. Never mix them in one statement. Say which voice you are in at the t
 - Outside the seal: the emulators, the harness, the line, the dice, the synthetic economy and git. The tests are from the future. The code is not.
 - Keep the two sides apart in the tree, and say which side each directory is on.
 - A machine is assembled from the parts catalogue of the current release. A part that is not in the catalogue is refused at build time. Do not work round a refusal.
-- A release is a seal. Do not tag or push one without Christopher's word.
+- The work appears in public. Push to origin after each commit.
+- A release is a seal, and its tag is the seal. Do not cut or push a tag without Christopher's word.
 - Two shelves. The library is what Peter may read: documents dated on or before the release. Witnesses are later documents the room may use as evidence of what was true earlier. Peter never cites a witness. Say which shelf a source is on.
 - The harness fills unprogrammed PROM cells from the catalogue record in `outside/catalogue/proms.toml`. A PROM that is not in the record is refused.
 - Emulators are pinned and unmodified. Do not lean on an emulator quirk. Record it as a finding.
