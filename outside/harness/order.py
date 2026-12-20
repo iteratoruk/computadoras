@@ -28,12 +28,22 @@ def _lines(paper):
                 yield number, None, _STARTS_WITH_A_QUANTITY.match(text).group(2).rstrip()
 
 
+def _begins_with(part, name):
+    return part == name or part.startswith(name + " ") or part.startswith(name + ",")
+
+
 def _catalogue_name(part):
-    """The catalogue's name for what the line orders. The line may add a description after it."""
-    for name in catalogue.names():
-        if part == name or part.startswith(name + " ") or part.startswith(name + ","):
-            return name
-    return None
+    """The catalogue's name for what the line orders. The line may add a description after it.
+
+    The longest name wins, so that a mica capacitor is not taken for something
+    shorter. A lot is an order line of a class.
+    """
+    if part.startswith("lot: "):
+        part, names = part[len("lot: "):], catalogue.classes()
+    else:
+        names = catalogue.names()
+    fitting = [name for name in names if _begins_with(part, name)]
+    return max(fitting, key=len) if fitting else None
 
 
 def refusals(paper, week):

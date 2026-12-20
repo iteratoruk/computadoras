@@ -86,3 +86,65 @@ on_sale = "Library. Texas Instruments' catalogue of 1971, list of standard discr
 [part.1N752A]
 first_week = 1
 on_sale = "Library. Texas Instruments' catalogue of 1971, list of standard discrete semiconductors: 1N746A to 1N759A."
+
+# Admitted by Christopher on 20 December 2026, on Peter's asking.
+
+[part.LM309K]
+first_week = 1
+on_sale = "Library. National Semiconductor's advertisement in Electronics, 25 October 1971: 'available off-the-shelf', in a TO-3 can, more than 1 A, $6.50 for 100 to 999."
+
+[part.LM309H]
+first_week = 1
+on_sale = "Library. The same advertisement: in a TO-5 can, more than 200 mA, $5.50 for 100 to 999."
+
+[part.723]
+first_week = 1
+on_sale = "Library. Dealers' advertisements in Radio-Electronics, November 1971, list a '723 voltage regulator'. Texas Instruments' catalogue of 1971 names Fairchild's uA723 in its cross-reference."
+
+# Classes. A passive part or a piece of hardware has no type number. It enters as a
+# class, on one dated source. A lot is an order line of a class: "lot: resistors".
+# Ruled by Christopher on 20 December 2026.
+
+[class.crystal]
+first_week = 1
+on_sale = "Library. Electronics, 25 October 1971: quartz crystals 'in commercial quantities'. Radio-Electronics, November 1971, builds a circuit round a 6 MHz crystal."
+
+[class.trimmer]
+first_week = 1
+on_sale = "Library. Intel's data sheet for the 1702, September 1971, lists trim pots of 500 and 1,000 ohms among the parts of its programmer."
+
+[class."mica capacitor"]
+first_week = 1
+on_sale = "Library. An advertisement for mica capacitors in Electronics, 8 November 1971. Intel's 1702 data sheet of September 1971 lists two."
+
+[class."heat sink"]
+first_week = 1
+on_sale = "Library. Intel's data sheet for the 1702, September 1971, lists a heat sink among the parts of its programmer."
+
+[class."toggle switch"]
+first_week = 1
+on_sale = "Library. An advertisement for miniature toggle switches in Electronics, 25 October 1971. Intel's 1702 data sheet of September 1971 lists seventeen."
+
+[class."ultraviolet lamp"]
+first_week = 1
+on_sale = "Library. Intel's data sheet for the 1702, September 1971, names the Model R51 of Ultraviolet Products for erasing."
+
+[class.socket]
+first_week = 1
+on_sale = "Library. Electronics, 25 October 1971, has connectors that 'interface with standard DIP sockets'. Intel's 1702 data sheet of September 1971 lists a test socket of 24 pins."
+
+[class.resistors]
+first_week = 1
+on_sale = "Library. Radio-Electronics, November 1971: the parts lists of its projects name resistors by value and wattage."
+
+[class.capacitors]
+first_week = 1
+on_sale = "Library. Radio-Electronics, November 1971: the parts lists of its projects name electrolytic capacitors by value and voltage."
+
+[class."perforated board"]
+first_week = 1
+on_sale = "Library. An advertisement in Radio-Electronics, November 1971, names 'pattern G Vectorboard'."
+
+[class."hook-up wire"]
+first_week = 1
+on_sale = "Library. A dealer's advertisement in Radio-Electronics, November 1971, offers hanks of hookup wire."

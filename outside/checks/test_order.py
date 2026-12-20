@@ -57,6 +57,16 @@ class ALineOfAnOrder(unittest.TestCase):
             [("17024", "not in the parts catalogue")],
         )
 
+    def test_a_class_of_part_with_no_type_number_is_a_catalogue_part(self):
+        self.assertEqual(self.refused("    2  crystal, 5.000 MHz, series   6.00      12.00   est        1      1", THE_FIRST_WEEK), [])
+
+    def test_a_lot_is_an_order_line_of_a_class(self):
+        self.assertEqual(self.refused("    1  lot: resistors               6.00       6.00   est", THE_FIRST_WEEK), [])
+
+    def test_a_regulator_admitted_on_peters_asking_is_a_catalogue_part(self):
+        self.assertEqual(self.refused("    2  LM309K                       6.50      13.00   EL         1      1", THE_FIRST_WEEK), [])
+        self.assertEqual(self.refused("    2  723                          1.75       3.50   RE         1      1", THE_FIRST_WEEK), [])
+
     def test_a_lot_is_refused_when_the_catalogue_does_not_hold_it(self):
         self.assertEqual(
             self.refused("    1  lot: left-handed widgets     6.00       6.00   est", THE_FIRST_WEEK),

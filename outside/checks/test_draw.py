@@ -1,9 +1,11 @@
 """How a campaign draw is made. Outside the seal.
 
 The room commits and pushes a request that names each die and how a roll maps
-to each face. Christopher then gives a number. The faces are computed from the
-hash of the request's commit and his number, and written to the draw log.
+to each face. Christopher then gives a number: six throws of a die, in order.
+The faces are computed from the hash of the request's commit and his number,
+and written to the draw log.
 """
+import itertools
 import os
 import subprocess
 import tempfile
@@ -14,6 +16,8 @@ from harness.draw import Refused, draw, roll
 
 REQUEST = "outside/draws/0001-a-suitcase.toml"
 LOG = "outside/draws.md"
+SIX_THROWS = "352614"
+SIX_OTHER_THROWS = "111111"
 A_SUITCASE = '''
 draw = "A suitcase"
 
@@ -83,23 +87,24 @@ class ADraw(unittest.TestCase):
 
     def a_number_that_rolls(self, commit, wanted):
         """Search for a number as Christopher might: the test may look, the room may not."""
-        return next(n for n in range(1, 1000) if (roll(commit, n, "suitcase", 6) == 1) == (wanted == "short"))
+        every_six_throws = ("".join(throws) for throws in itertools.product("123456", repeat=6))
+        return next(n for n in every_six_throws if (roll(commit, n, "suitcase", 6) == 1) == (wanted == "short"))
 
     def test_a_request_that_is_not_committed_is_refused(self):
         self.request(commit=False)
         with self.assertRaisesRegex(Refused, "not committed"):
-            self.draw(7)
+            self.draw(SIX_THROWS)
 
     def test_a_request_that_is_not_pushed_is_refused(self):
         self.request(push=False)
         with self.assertRaisesRegex(Refused, "not pushed"):
-            self.draw(7)
+            self.draw(SIX_THROWS)
 
     def test_a_request_changed_since_its_commit_is_refused(self):
         self.request()
         self.write(REQUEST, A_SUITCASE.replace("whole = [2, 3, 4, 5, 6]", "whole = [2, 3, 4, 5]"))
         with self.assertRaisesRegex(Refused, "changed since"):
-            self.draw(7)
+            self.draw(SIX_THROWS)
 
     def test_a_pushed_request_is_drawn_and_the_log_says_how(self):
         commit = self.request()
@@ -115,15 +120,15 @@ class ADraw(unittest.TestCase):
         self.assertIn(f"suitcase: {rolled} of 6, whole", log)
 
     def test_the_same_commit_and_number_always_give_the_same_roll(self):
-        self.assertEqual(roll("abc", 7, "suitcase", 6), roll("abc", 7, "suitcase", 6))
+        self.assertEqual(roll("abc", SIX_THROWS, "suitcase", 6), roll("abc", SIX_THROWS, "suitcase", 6))
         self.assertEqual({roll("abc", n, "suitcase", 6) for n in range(200)}, {1, 2, 3, 4, 5, 6})
 
     def test_a_second_draw_on_the_same_request_is_refused_whatever_the_number(self):
         self.request()
-        self.draw(7)
+        self.draw(SIX_THROWS)
         logged = self.log()
         with self.assertRaisesRegex(Refused, "already been drawn"):
-            self.draw(8)
+            self.draw(SIX_OTHER_THROWS)
         self.assertEqual(self.log(), logged)
 
     def test_a_request_the_log_lists_as_waiting_can_still_be_drawn(self):
@@ -131,21 +136,21 @@ class ADraw(unittest.TestCase):
         self.git("commit", "-q", "-am", "A request is waiting")
         self.git("push", "-q")
         self.request()
-        self.assertEqual(len(self.draw(7)) >= 1, True)
+        self.assertEqual(len(self.draw(SIX_THROWS)) >= 1, True)
 
     def test_a_request_drawn_once_stays_drawn_however_its_path_is_spelled(self):
         self.request()
-        self.draw(7)
+        self.draw(SIX_THROWS)
         for spelling in ("./" + REQUEST, os.path.join(self.repo, REQUEST), "outside/../" + REQUEST):
             with self.assertRaisesRegex(Refused, "already been drawn"):
-                draw(spelling, 8, repo=self.repo, log=LOG)
+                draw(spelling, SIX_OTHER_THROWS, repo=self.repo, log=LOG)
 
     def test_a_request_drawn_once_stays_drawn_after_it_is_committed_again(self):
         self.request()
-        self.draw(7)
+        self.draw(SIX_THROWS)
         self.request(A_SUITCASE + "\n# a second thought\n")
         with self.assertRaisesRegex(Refused, "already been drawn"):
-            self.draw(8)
+            self.draw(SIX_OTHER_THROWS)
 
     def test_a_die_that_hangs_on_another_is_not_rolled_unless_that_face_came_up(self):
         commit = self.request()
@@ -166,17 +171,32 @@ class ADraw(unittest.TestCase):
     def test_a_die_with_a_side_that_maps_to_no_face_is_refused(self):
         self.request(A_SUITCASE.replace("whole = [2, 3, 4, 5, 6]", "whole = [2, 3, 4, 5]"))
         with self.assertRaisesRegex(Refused, "side 6 of suitcase"):
-            self.draw(7)
+            self.draw(SIX_THROWS)
 
     def test_a_die_with_a_side_that_maps_to_two_faces_is_refused(self):
         self.request(A_SUITCASE.replace("short = [1]", "short = [1, 2]"))
         with self.assertRaisesRegex(Refused, "side 2 of suitcase"):
-            self.draw(7)
+            self.draw(SIX_THROWS)
 
-    def test_a_number_that_is_not_a_whole_number_is_refused(self):
+    def test_a_number_that_is_not_six_throws_of_a_die_is_refused(self):
         self.request()
-        with self.assertRaisesRegex(Refused, "whole number"):
-            self.draw("seven")
+        for not_six_throws in ("seven", "7", "35261", "3526141", "352617", "352610", "-35261"):
+            with self.assertRaisesRegex(Refused, "six throws of a die"):
+                self.draw(not_six_throws)
+
+    def test_six_throws_may_be_written_with_spaces_between_them(self):
+        commit = self.request()
+        self.draw("3 5 2 6 1 4")
+        self.assertIn("Christopher's number: 352614", self.log())
+        self.assertIn(f"suitcase: {roll(commit, '352614', 'suitcase', 6)} of 6", self.log())
+
+    def test_a_request_withdrawn_before_its_number_is_given_is_never_drawn(self):
+        self.request()
+        self.git("rm", "-q", REQUEST)
+        self.git("commit", "-q", "-m", "Withdrawn: it named the wrong order")
+        self.git("push", "-q")
+        with self.assertRaisesRegex(Refused, "withdrawn"):
+            self.draw(SIX_THROWS)
 
 
 if __name__ == "__main__":

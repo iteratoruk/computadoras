@@ -9,10 +9,16 @@ where commit is the commit that last changed the request, number is
 Christopher's, and die is the die's name. A die rolled once for each of
 several things is named "die: thing".
 
-A request is drawn once. The log is what remembers.
+Christopher's number is six throws of a die, in order, written as six
+figures from 1 to 6.
+
+A request is known by its file. It is drawn once, and the log is what
+remembers. It may be withdrawn before its number is given, by a commit that
+removes the file and says why. A withdrawn request is never drawn.
 """
 import hashlib
 import os
+import re
 import subprocess
 import tomllib
 
@@ -37,6 +43,8 @@ def _commit_of(request, repo):
     commit = _git(repo, "log", "-1", "--format=%H", "--", request)
     if not commit:
         raise Refused(f"{request} is not committed")
+    if not os.path.exists(os.path.join(repo, request)):
+        raise Refused(f"{request} has been withdrawn")
     if _git(repo, "status", "--porcelain", "--", request):
         raise Refused(f"{request} has changed since its commit")
     _git(repo, "fetch", "--quiet", "origin")
@@ -57,10 +65,9 @@ def _check(die):
 
 def draw(request, number, repo=".", log="outside/draws.md"):
     """Make the draw a pushed request asks for, write it to the log, and return (die, rolled, face) for each roll."""
-    try:
-        number = int(str(number).strip())
-    except ValueError:
-        raise Refused("the number must be a whole number") from None
+    number = re.sub(r"[\s,]", "", str(number))
+    if not re.fullmatch(r"[1-6]{6}", number):
+        raise Refused("the number must be six throws of a die, in order")
     request = os.path.relpath(os.path.join(repo, request), repo).replace(os.sep, "/")
     log_path = os.path.join(repo, log)
     with open(log_path, encoding="utf-8") as paper:
