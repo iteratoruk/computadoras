@@ -81,7 +81,9 @@ A seal is a line that nothing inside the system may cross: no part, no document 
 - Witnesses so far: Intel's MCS-4 Users Manual of February 1973, Intel's price list of May 1973, the 1702A sheet in Intel's data catalogue of 1976, the CCITT telex rules of 1988, and the CCITT's telegraph alphabet in its texts of 1988 and 1993. For phase 0 the trade press after March 1972 is a witness too, and so is the CCITT's Green Book of December 1972.
 - **[settled]** Each catalogue entry has a first week on sale, and the catalogue refuses the part before it. A document dated inside the phase may speak for a part that was on sale in the current week. It may not bring a part forward. Ruled by Christopher on 20 December 2026. The departure is in section 12.
 - First weeks so far. Week 1: the 4004 and the 4002, announced for sale on 15 November 1971, the 1702, and every kind of TTL on Peter's first order, the 74123 among them, from Texas Instruments' catalogue of 1971. Week 47: the 1702A and the 4008 and 4009, taken from the first Monday of the last quarter of 1972. A dated source for week 47 is owed.
-- Verified on 20 December 2026. The harness takes the week, and it refuses a 1702A or the 4008 and 4009 in week 1. Only the PROM record is enforced by the harness so far. The rest of Peter's order was checked against the first weeks by hand.
+- Verified on 20 December 2026. The harness takes the week, and it refuses a 1702A or the 4008 and 4009 in week 1.
+- Verified on the same day. A second record, `outside/catalogue/parts.toml`, holds the parts that are not PROMs. It has nineteen entries: the 4004, the 4002, eight kinds of TTL, five transistors and four diodes. Each rests on a dated document. `outside/order` checks an order against both records. What it refuses of order 1 is in section 10.
+- A document dated only by month is taken from the first day of that month. That reading is the room's and is not ruled.
 - So in phase 0 Peter designs the node's bus logic himself, from the library. He does not copy Intel's board.
 
 ### Technical seal
@@ -335,6 +337,8 @@ Offered by Christopher on 20 December 2026. All three are proposed. What is wron
 - The room's draw log is `outside/draws.md`. Each draw is committed and pushed on its own before Peter is told the outcome.
 - The order Flores approved is `inside/order-1.txt`, as closed at the end of week 1. It was approved to $2,700, trip included.
 - Peter's drawings of week 1 are the four sheets under `inside/node/`. They change the count in the bill of materials above: fifteen TTL packages, twenty-one transistors, one line interface and no edge connector. The table above has not been priced again in hundreds.
+- Peter's paper of week 2 is sheet 5 of the node, the programmer under `inside/programmer/`, a second writing of the echo, and a price for the first program.
+- A request for a draw is a file under `outside/draws/`. The first is pushed and waits for Christopher's number.
 
 For scale: net reserves fell from about $378 million at the 1970 election to about $40 million by the end of 1971.
 
@@ -604,6 +608,81 @@ The price of +? was put too high when it was first offered. In the telegraph cod
 - Finding. The 1702A is the other way round. Erased, every bit is 0 and its output is low. (Intel data catalogue, 1976.)
 - Finding, since. The 4008 and 4009 turn the sense over as well: behind them a high pin reads as 1. So an erased 1702A behind the pair reads as 00, and each part reads as FF behind the other's logic. The record for both parts and both kinds of logic is in section 3, and the harness fill now follows it.
 
+### After week 1: the order check, the draw, and week 2
+
+Written on 20 December 2026. The room's findings, and what is wrong with the three proposals in section 7.
+
+#### The order check
+
+- Verified. `outside/order inside/order-1.txt 1` reads Peter's list and changes nothing in it. A line must begin with the catalogue's name for a part. A line that starts with a quantity and cannot be read is refused.
+- Verified. Order 1 in week 1: 19 lines pass and 15 are refused. It is 143 units.
+- Refused for its week: the 2N3440. The only source on hand is Allied's catalogue for 1972, which counts from week 7. The part is older. A source dated before the campaign is owed.
+- Refused for having no entry: the crystal, the two trimmers, the mica capacitor, the heat sink, the three sockets, the toggle switch, the ultraviolet lamp, and the four lots.
+- Order 1 is closed and was not changed.
+
+What is wrong with the rule:
+
+- The technical seal names integrated circuits. It names no transistor, no diode and no passive part. A node cannot be built without them. The rule needs the seal to say what a catalogue part is below the level of a package.
+- A resistor has no type number. An entry for one is a class, such as carbon resistors of a quarter watt. The rule does not say whether a class is an entry.
+- A lot is not a part. Either a lot is opened into lines, or the rule lets a lot pass on the classes in it. The programmer's lot holds ten kinds of transistor, and none is in the record.
+- The trip is not a part and the check passes over it.
+- Nothing says which week an order belongs to: the week it is approved, or the week it closes. For order 1 both are week 1.
+- The check reads Peter's hand. He wrote "16 pins" under a heading that says sockets. The check cannot know that. Either orders name every line in full, or the check learns his headings.
+- The check proves that a part existed. It proves nothing about a price marked as an estimate.
+- Every entry needs a dated document. Nineteen entries took most of the documents on hand. Order 1 would need about forty more.
+
+#### Two regulators, asked for by Peter
+
+- Finding, from the library. The LM309. National's advertisement in Electronics, 25 October 1971: "available off-the-shelf" in two cans, the LM309K at $6.50 for 100 to 999. Its first week on sale would be week 1.
+- Finding, from the library. The 723. Dealers' advertisements in Radio-Electronics, November 1971, list a "723 voltage regulator" at $1.75 and at $1.19. Texas Instruments' catalogue of 1971 names Fairchild's uA723 in its cross-reference. Its first week on sale would be week 1. Allied's catalogue for 1972 has it at $3.13.
+- Neither is in the record. Admitting them is Christopher's.
+- What is wrong with the rule. Nothing is broken. Two things are not said. Peter has already drawn the supplies without a regulator and was charged nine hours. If one is admitted and he draws again, he is charged again. And the rule does not say whether it covers only integrated circuits or every part the seal does not name.
+
+#### The draw
+
+- Verified. `outside/draw` is built as proposed. It refuses a request that is not committed, one that is not pushed, one changed since its commit, a second draw on the same request however its path is spelled, a die whose sides do not each map to one face, and a number that is not whole. A die that hangs on another is not rolled unless that face came up.
+- A roll is 1 + (SHA-256 of "commit:number:die", read as a whole number, modulo the die's sides).
+- The request for the first suitcase is `outside/draws/0001-the-suitcase-order-1.toml`. It was pushed on its own. No draw has been made.
+
+What is wrong with the rule:
+
+- Christopher sees the request's commit before he gives his number. He could work out every face first. The draw is chance only if he does not. A die thrown on his desk for the number would settle it.
+- The other way round, the room could shape a commit to suit a number it could guess. So the number must not be one the room can guess.
+- A request has to be known by its file, not by its commit. Otherwise committing it again would buy a second roll. The tool goes by the file.
+- One number has to serve many dice. The suitcase is one die and then 143. So a face cannot be read off the number by eye. It can be worked again by anyone.
+- "Pushed" is asked of the remote at the moment of the draw. The tool cannot stop history being rewritten afterwards. The log keeps the commit's hash.
+- The tool writes the log. It does not commit or push. "On its own, before Peter is told" is still the room's discipline.
+- Nothing says how a wrong request is withdrawn. It would have to be before the number is given, and on Christopher's word.
+- The line is drawn each plant each day, and the part each node each week. One request and one number for each is a great many numbers. One request a week, naming every die of that week, would do.
+- Nothing says whether the bench node in phase 0 is a plant for the line draw.
+
+#### The fare and the shops
+
+Both by a search. The room did not read the pages.
+
+- Finding. No fare between Santiago and San Francisco dated 1970 to 1972 was found. LAN-Chile's timetables of 1970 carry none.
+- Finding, from a witness, and from a search result only. A travel guide of 1973 has a table of economy return fares with Santiago to San Francisco at $834 and to Miami at $598. The book is on loan only and the page was not read.
+- So the trip stays booked at $1,250. The witness suggests that is high.
+- Finding, from the library. La Nación in 1970 and 1971 has an importer of radio spares in Huérfanos, a customs auction of capacitors and resistors, and a maker of capacitors, coils and potentiometers in Arica. A semiconductor works was still an agreement in August 1971.
+- Finding, from a witness for phase 0. The first transistors made in Chile are reported on 26 June 1972. So in November 1971 every transistor was imported.
+- Not found: any advertisement that offers resistors, capacitors or transistors over a counter, or any integrated circuit on sale in Santiago.
+- So nothing is added to what is found in Santiago. It stays at mains transformers.
+
+#### The teleprinter on the bench
+
+- Verified by reading the page, from the library. Siemens' description of December 1964, figure 49. In the two-wire single-current arrangement the receiving magnet and the send contact are in series between pins 1 and 4 of a four-pin plug. Pins 2 and 3 are bridged in the wall socket. The mains lead is separate.
+- Finding, from the same description. The machine holds no source of line current. The one built-in supply it names is for the two-colour magnet. Siemens' instructions of March 1965 have a remote control unit standing beside the machine in a telex installation.
+- Not found: what the ENTEL store's crates held, and still not the make of the machines in store.
+- The room has told Peter that a teleprinter is on his bench, and nothing of what he sees in it. That waits for Christopher.
+
+#### Week 2 on Peter's desk
+
+- Verified by reading the page, from the library. The MCS-4 data sheet of November 1971, page 4, figure 1. A CM-RAM line holds four chips: two 4002-1 and two 4002-2. Pin P0 picks between the two of a kind. Order 1 says "4002" and no kind.
+- How the rehearsal's node numbers its four RAM chips has not been checked against that figure.
+- Peter wrote the echo a second time, as `inside/node/eco-2.lst`, for 625 kHz and for one loop. It has run nowhere. It cannot run in the room until the room's node is built from his sheets. The rehearsal still runs the first writing at 740 kHz.
+- The room read the programmer's circuit from a scan of the data sheet, pages 14 and 15. Every transistor and every value on Peter's sheet was read there. Not every wire was traced.
+- How the rates were read in week 2. A byte of 00 written into an empty cell was charged as written: seventeen bytes, where the PROM itself needs fifteen burned. Hours were booked to the quarter, rounded up. Copying the maker's printed circuit was charged as drawing. The read and write switch and the write button were counted as one stage.
+
 ## 11. Spikes still needed
 
 A spike is a short experiment that proves one thing before anything is built on it. These are in order. Each ends in findings written into this document.
@@ -633,6 +712,10 @@ A spike is a short experiment that proves one thing before anything is built on 
 - How Chile's telex lines were worked in 1971: two wires or four, and whether a machine printed its own typing.
 - A 1702A sheet and a 4008 and 4009 sheet dated on or before the phase 2 release, for the library.
 - What an empty PROM socket reads.
+- A source dated before the campaign for the 2N3440.
+- Dated sources for the parts on order 1 that have no type number, if the order check is to pass them.
+- A fare between Santiago and San Francisco dated 1971. The page of the 1973 guide, read and not searched.
+- What the ENTEL store's crates held besides the machine.
 
 ## 12. Register of known departures
 
@@ -678,6 +761,8 @@ The entries for the poster, for the later notice, for the byte that takes and fo
 - Whether asking for a part costs nothing, and whether the 723 and the LM309 are admitted (sections 7 and 10).
 - Whether every order is checked against the catalogue, and what the catalogue holds besides integrated circuits (sections 7 and 10).
 - How a draw is made: the request, Christopher's number and the hash (sections 7 and 10).
+- What machine came from the ENTEL store, and what was in its crate (section 10).
+- The four decisions Peter has put to Flores on the first program. They sit under the open item on the message format (section 5, and `inside/node/program-1-price.txt`).
 
 ## 14. What was checked
 
@@ -695,6 +780,10 @@ Checked by search on 20 December 2026. Where sources disagree, both are given.
 | Intel's own tools | A cross-assembler and simulator in FORTRAN IV, and an assembler held in four PROMs. Dated in 1973 documents; first availability not established. |
 | Telex | 50 baud, five-bit code, about 6.67 characters a second. |
 | Teleprinters in Chile | 400 or 500 unused machines, depending on the source. Medina gives 400, in store at ENTEL, and names no make. Library: La Nación in 1964 has the state's telex equipment bought from Siemens. Witness: a tender of 1980 names the Siemens T 100. |
+| A courier's fare | No fare for 1971 was found. Witness, from a search result only: a guide of 1973 has Santiago to San Francisco and back at $834 in economy. The trip is booked at $1,250. |
+| Parts over a counter in Santiago | Library, by a search of La Nación for 1970 and 1971: an importer of radio spares, a customs auction of capacitors and resistors, and a maker of capacitors and potentiometers in Arica. No advertisement for resistors, capacitors or transistors over a counter was found, and no integrated circuit on sale. |
+| Regulators in one package | Library: the LM309 in National's advertisement in Electronics, 25 October 1971, and the 723 in dealers' advertisements in Radio-Electronics, November 1971. Neither is admitted to the catalogue. |
+| The two kinds of 4002 | Library, read on the page: MCS-4 data sheet, November 1971, page 4, figure 1. Four chips on a line are two 4002-1 and two 4002-2. |
 | PDP-8/E | Announced July 1970 at $4,990. A stripped OEM version at $2,800 in lots of 100. Built almost entirely from standard TTL. |
 | FOCAL | Ran on any 4K PDP-8 with a teletype. Floating point, six-digit output. |
 | CID-201 | Havana, April 1970. PDP-8 pattern, 4,096 twelve-bit words, mostly Japanese components. |
@@ -756,5 +845,7 @@ Checked by search on 20 December 2026. Where sources disagree, both are given.
 - Texas Instruments, The Integrated Circuits Catalog for Design Engineers, first edition, 1971, at bitsavers.
 - Teletype Corporation, Teletypewriter Fundamentals Handbook (Rexroad), 1965, and Bulletin 215B, the technical manual for its high speed tape punch, May 1971, both at bitsavers.
 - CCITT Recommendation S.1, International Telegraph Alphabet No. 2, texts of 1988 and 1993, at itu.int. A witness.
+- Arnold Greenberg, South America on $5 and $10 a Day, 1973, and Kane, South America A to Z, 1971, both at the Internet Archive on loan only. Search results, not pages read. The first is a witness.
+- La Nación, Santiago, January 1970 to June 1972, at the Internet Archive. Found by a search.
 - Siemens, Fernschreiber 100 Beschreibung, December 1964, and Teleprinter 100 Operating Instructions, March 1965, both at the Crypto Museum.
 - La Nación, Santiago, 1964 to 1970, and El Cronista, 16 May 1980, in the press archive of the Universidad Diego Portales. Found by a search, and only the Siemens chart was read here.
