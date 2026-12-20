@@ -42,6 +42,7 @@ Two voices. Never mix them in one statement. Say which voice you are in at the t
 - The harness fills unprogrammed PROM cells from the catalogue record in `outside/catalogue/proms.toml`. A PROM that is not in the record is refused.
 - Emulators are pinned and unmodified. Do not lean on an emulator quirk. Record it as a finding.
 - The harness is the room, never the machine. It carries five-bit characters at 50 baud and can cut a line. It does no other work on the system's behalf.
+- The room's node is built from Peter's sheets. Where a sheet and the rehearsal differ, the sheet wins. The room tests it with programs that are not his and do not do his job. No listing of Peter's runs anywhere until he has built his node and burned the PROM, in campaign time.
 - The wiring round the factory node's processor is written here, so three guards apply: the processor core is someone else's, conformance is a period program nobody here wrote, and a second independent emulator runs the work before a phase is called done.
 
 ## The dice
@@ -67,8 +68,8 @@ Two voices. Never mix them in one statement. Say which voice you are in at the t
 
 Add each command here as it comes to exist, with one line saying what it proves.
 
-- `outside/emulators/build` fetches MAME at the pin and builds it with the node's wiring beside it. It proves the tree is at the commit in `outside/emulators/mame.pin` and that no pinned file has been edited.
-- `outside/spike0` boots the machines with no screen and exits non-zero on failure. It proves the pinned core runs the 1971 Busicom program correctly, that a node takes a character from its teleprinter and prints it back, and that an unprogrammed PROM cell reads as the catalogue says.
-- `outside/thirty` boots one node and then thirty together, and types every character at each. It proves thirty emulator processes fit in the room, and prints what they cost in time and memory.
+- `outside/emulators/build` fetches MAME at the pin and builds it with the wiring beside it: the node as Peter drew it, and the rehearsal's node. It proves the tree is at the commit in `outside/emulators/mame.pin` and that no pinned file has been edited.
+- `outside/spike0` runs every check with no screen and exits non-zero on failure. It proves the pinned core runs the 1971 Busicom program correctly, and that an unprogrammed PROM cell reads as the catalogue says. It proves the room's node is wired as Peter's sheets say: the clock, the sockets, the one loop and the RAM seats. It also runs the checks of the order check and the draw tool.
+- `outside/thirty` boots one node and then thirty together, each wired as Peter drew it and running a program of the room's own, and types every character at each. It proves thirty emulator processes fit in the room, and prints what they cost in time and memory.
 - `outside/order <the order> <the week>` reads one of Peter's orders and checks each line against the parts catalogue. It proves each line names a catalogue part that is on sale by that week, and exits non-zero if a line is refused.
 - `outside/draw <the request> <Christopher's number>` makes one campaign draw and writes it to `outside/draws.md`. It proves the request was committed and pushed before the number was given, and that no request is drawn twice. The room never runs it on a number of its own.

@@ -9,6 +9,10 @@ from harness import mame
 PATIENCE = 30
 
 
+class Silence(Exception):
+    """Her printer printed nothing: the wait ran out, or the emulator ran out its ten minutes of line time."""
+
+
 class Teleprinter:
     """The far end of the line. It deals in five-bit characters only."""
 
@@ -20,11 +24,15 @@ class Teleprinter:
             raise ValueError("a teleprinter character has five bits")
         self._connection.sendall(bytes([character]))
 
-    def read(self):
-        """Return the next character the node prints."""
-        received = self._connection.recv(1)
+    def read(self, patience=PATIENCE):
+        """Return the next character her printer prints. Raises Silence if none comes in that many seconds."""
+        self._connection.settimeout(patience)
+        try:
+            received = self._connection.recv(1)
+        except TimeoutError:
+            raise Silence("nothing was printed") from None
         if not received:
-            raise ConnectionError("the line went dead")
+            raise Silence("nothing more was printed before the emulator stopped")
         return received[0]
 
     def type_and_read(self, character):
@@ -32,19 +40,34 @@ class Teleprinter:
         return self.read()
 
 
-class Node:
-    """Boots a node with the given PROMs in its sockets."""
+# How the bench node's settings name what sits in a RAM seat. Seats in order: U17, U18, U19, U20.
+_KINDS = {"4002-1": 0, "4002-2": 1, None: 2}
 
-    def __init__(self, proms):
+
+class Node:
+    """Boots a node with the given PROMs in its sockets.
+
+    machine is "banco", the node as Peter drew it, or "nodo", the rehearsal's.
+    A socket given as None is left empty. seats says which kind of 4002 sits
+    in each RAM seat of the bench node, or None for an empty seat.
+    """
+
+    def __init__(self, machine, proms, seats=("4002-1",) * 4):
+        self._machine = machine
         self._proms = proms
+        self._seats = seats
 
     def __enter__(self):
         self._workdir = tempfile.TemporaryDirectory(prefix="nodo-")
-        sockets = os.path.join(self._workdir.name, "roms", "nodo")
+        sockets = os.path.join(self._workdir.name, "roms", self._machine)
         os.makedirs(sockets)
         for number, prom in enumerate(self._proms):
+            if prom is None:
+                continue
             with open(os.path.join(sockets, f"prom{number}.bin"), "wb") as image:
                 image.write(prom)
+        if self._machine == "banco":
+            self._seat_the_ram()
 
         listener = socket.socket()
         listener.bind(("127.0.0.1", 0))
@@ -52,7 +75,7 @@ class Node:
         listener.settimeout(PATIENCE)
         port = listener.getsockname()[1]
         self._process = mame.start(
-            "nodo",
+            self._machine,
             rompath=os.path.join(self._workdir.name, "roms"),
             workdir=self._workdir.name,
             options=["-line", "teleprinter", "-bitbanger", f"socket.127.0.0.1:{port}"],
@@ -68,6 +91,16 @@ class Node:
         self._connection = connection
         self.teleprinter = Teleprinter(connection)
         return self
+
+    def _seat_the_ram(self):
+        """Write the machine's settings file, which MAME reads before the first reset."""
+        fields = "".join(
+            f'<port tag=":SEATS" type="CONFIG" mask="{3 << seat * 2}" defvalue="0" value="{_KINDS[kind] << seat * 2}" />'
+            for seat, kind in enumerate(self._seats)
+        )
+        os.makedirs(os.path.join(self._workdir.name, "cfg"))
+        with open(os.path.join(self._workdir.name, "cfg", "banco.cfg"), "w", encoding="ascii") as settings:
+            settings.write(f'<?xml version="1.0"?>\n<mameconfig version="10"><system name="banco"><input>{fields}</input></system></mameconfig>\n')
 
     @property
     def pid(self):

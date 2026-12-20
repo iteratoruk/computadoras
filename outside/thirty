@@ -1,11 +1,17 @@
 #!/usr/bin/env python3
 """Thirty nodes at once, the size of the phase 1 pilot. Outside the seal.
 
-Each node is a whole emulator process. This boots thirty of them together,
-types every five-bit character at each one, and prints what it cost the room
-in time and memory. One node alone is measured first, for comparison.
+Each node is a whole emulator process, wired as Peter drew it. This boots
+thirty of them together, types every five-bit character at each one, and
+prints what it cost the room in time and memory. One node alone is measured
+first, for comparison.
 
-Exits non-zero if any node prints back anything but what was typed.
+The program in each node is the room's own. It is not Peter's and does not do
+his job: it answers each key with the line held at space for five bits. Her
+printer prints her own key, because she is in the loop, and then reads the
+answer as one character.
+
+Exits non-zero if any printer shows anything else.
 """
 import os
 import sys
@@ -15,11 +21,16 @@ from contextlib import ExitStack
 
 HERE = os.path.dirname(os.path.abspath(__file__))
 sys.path.insert(0, HERE)
+sys.path.insert(0, os.path.join(HERE, "checks"))
 
 from harness.node import Node  # noqa: E402
-from harness.prom import burn  # noqa: E402
+from support.roomcode import BIT, proms, reads_as, space_for  # noqa: E402
 
-LISTING = os.path.join(HERE, "..", "inside", "node", "eco.lst")
+# Wait for her start, let her character pass, answer, let the answer's stop pass, and wait again.
+ANSWER = (
+    "        FIM P0,$00\n        SRC P0\n"
+    "IDLE:   JCN TZ,IDLE\n" + "        JMS BIT\n" * 12 + space_for(5) + "        JMS BIT\n" * 3 + "        JUN IDLE\n" + BIT
+)
 PILOT = 30
 TYPED = list(range(32))
 
@@ -33,21 +44,24 @@ def megabytes(pid, field):
     raise LookupError(field)
 
 
-def echo(node):
-    return [node.teleprinter.type_and_read(character) for character in TYPED]
+def answers(node):
+    return [(node.teleprinter.type_and_read(character), node.teleprinter.read()) for character in TYPED]
+
+
+EXPECTED = [(character, reads_as(5)) for character in TYPED]
 
 
 def measure(count, proms):
     with ExitStack() as bench, ThreadPoolExecutor(max_workers=count) as hands:
         began = time.monotonic()
-        nodes = list(hands.map(lambda _: bench.enter_context(Node(proms)), range(count)))
+        nodes = list(hands.map(lambda _: bench.enter_context(Node("banco", proms)), range(count)))
         booted = time.monotonic()
-        printed = list(hands.map(echo, nodes))
+        printed = list(hands.map(answers, nodes))
         echoed = time.monotonic()
         resident = sum(megabytes(node.pid, "Rss") for node in nodes)
         proportional = sum(megabytes(node.pid, "Pss") for node in nodes)
     return {
-        "right": sum(1 for page in printed if page == TYPED),
+        "right": sum(1 for page in printed if page == EXPECTED),
         "boot": booted - began,
         "echo": echoed - booted,
         "rss": resident,
@@ -56,23 +70,23 @@ def measure(count, proms):
 
 
 def report(count, found):
-    emulated = len(TYPED) * 2 * 0.15  # in and out, 7.5 units of 20 ms each
+    emulated = len(TYPED) * 0.56  # her key, twelve bits of waiting, the answer and its stop
     print(f"{count:>2} node(s) on {os.cpu_count()} processors")
     print(f"   all up and on the line after    {found['boot']:6.2f} s")
-    print(f"   32 characters echoed by each in {found['echo']:6.2f} s"
+    print(f"   32 keys answered by each in     {found['echo']:6.2f} s"
           f"  ({emulated:.1f} s of line time each, at least)")
     print(f"   memory, resident                {found['rss']:6.0f} MB"
           f"  ({found['rss'] / count:.0f} MB a node)")
     print(f"   memory, shared pages split      {found['pss']:6.0f} MB"
           f"  ({found['pss'] / count:.0f} MB a node)")
-    print(f"   nodes that echoed correctly     {found['right']} of {count}")
+    print(f"   nodes that answered correctly   {found['right']} of {count}")
 
 
 def main():
-    proms = burn(LISTING, prom="1702", behind="ttl", week=1)
+    sockets = proms(ANSWER)
     failed = False
     for count in (1, PILOT):
-        found = measure(count, proms)
+        found = measure(count, sockets)
         report(count, found)
         failed = failed or found["right"] != count
     return 1 if failed else 0

@@ -1,0 +1,4 @@
+; A listing of the room's own, to try the PROM programmer on. Outside the seal.
+; It is laid out as Peter lays his out, and it is not his.
+
+000: 40 00 | HALT  JUN HALT      ; go nowhere

@@ -8,8 +8,8 @@ import unittest
 
 from harness.prom import burn
 
-LISTING = "inside/node/eco.lst"
-FIRST_CELL_NOT_PROGRAMMED = 0x039
+LISTING = "outside/checks/support/short.lst"
+FIRST_CELL_NOT_PROGRAMMED = 0x002
 THE_FIRST_WEEK = 1
 A_WEEK_IN_PHASE_2 = 60
 
