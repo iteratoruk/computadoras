@@ -23,7 +23,7 @@ Two voices. Never mix them in one statement. Say which voice you are in at the t
 
 ## Every session
 
-- Open with the ledger: dollars left out of 500,000, nodes built, parts in stock. FOUNDING.md section 7.
+- Open with Peter's ledger, `inside/ledger.txt`: the week, dollars left out of 500,000 and out of the phase allowance, nodes built, parts in stock, hours charged. The rules are in FOUNDING.md section 7.
 - Price before you build. Every feature is priced in PROMs, bytes, line seconds or dollars before it is written.
 - The phase 1 factory node has 1,024 bytes of program and 160 bytes of data. Treat both as hard limits.
 - A node has four PROM sockets, filled as the job needs. Flores pays for two PROMs a node without argument, for a third for a stated reason, and for a fourth on his word.
@@ -47,7 +47,7 @@ Two voices. Never mix them in one statement. Say which voice you are in at the t
 ## The dice
 
 - Tests are seeded so that they can be replayed.
-- A campaign draw is made once, logged in the ledger, and never re-rolled.
+- A campaign draw is made once, logged in `outside/draws.md`, and never re-rolled. It is committed and pushed on its own before Peter is told the outcome. Peter's ledger names no draw.
 - Do not look at a draw before the moment it applies.
 - Peter does not know the odds. Each phase's odds are opened at its gate, and Christopher holds the rest.
 
