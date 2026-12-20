@@ -13,9 +13,16 @@ def _entry(kind, name):
     return catalogue[kind][name]
 
 
-def erased(prom, behind):
-    """The byte the processor reads from a cell of this PROM that nobody programmed."""
-    high_reads_as = _entry("behind", behind)["high_reads_as"]
-    pins_high = _entry("prom", prom)["erased_pins"] == "high"
+def _on_sale(kind, name, week):
+    entry = _entry(kind, name)
+    if week < entry["first_week"]:
+        raise LookupError(f"{name} is not on sale before week {entry['first_week']}, and this is week {week}")
+    return entry
+
+
+def erased(prom, behind, week):
+    """The byte the processor reads from a cell nobody programmed, in the given week of the campaign."""
+    high_reads_as = _on_sale("behind", behind, week)["high_reads_as"]
+    pins_high = _on_sale("prom", prom, week)["erased_pins"] == "high"
     bit = high_reads_as if pins_high else 1 - high_reads_as
     return 0xFF if bit else 0x00

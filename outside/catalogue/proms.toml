@@ -4,23 +4,35 @@
 # erased_pins    the level at the data pins of a cell nobody has programmed.
 # high_reads_as  the bit the processor takes from a high level at a PROM pin.
 # source         where it was read, and which shelf the document is on.
+# first_week     the first week of the campaign in which the part is on sale. Week 1 is
+#                15 to 21 November 1971. The catalogue refuses the part before that week.
+#                A later document may speak for a part already on sale. It may not bring one forward.
+# on_sale        what the first week rests on.
 
 [prom.1702]
 releases = "phases 0, 1 and 2"
+first_week = 1
+on_sale = "Before the campaign. Electronics, 25 October 1971, gives its price."
 erased_pins = "high"
 source = "Library. Intel data sheet for the 1601, 1701, 1602 and 1702, September 1971, page 13: 'Initially, all 2048 bits of the ROM are in the \"1\" state (output high).'"
 
 [prom.1702A]
 releases = "phase 2"
+first_week = 47
+on_sale = "The fourth quarter of 1972, taken from its first Monday, 2 October. One notice puts the announcement in January 1973. A dated source is owed."
 erased_pins = "low"
 source = "Witness. The 1702A sheet in Intel's data catalogue of 1976: 'Initially all 2048 bits of the 1702A are in the \"0\" state (output low).' A sheet dated on or before the phase 2 release is owed."
 
 [behind.ttl]
 releases = "phases 0, 1 and 2"
+first_week = 1
+on_sale = "Before the campaign. Texas Instruments' catalogue of 1971."
 high_reads_as = 0
 source = "Library. MCS-4 data sheet, November 1971, page 7: 'Logic \"0\" is defined as the more positive voltage.' The node's own bus logic is to pass a level through without turning it over. That logic is on paper only. Witness for the same on Intel's board: MCS-4 Users Manual, February 1973, pages 56 and 88."
 
 [behind.4008-4009]
 releases = "phase 2"
+first_week = 47
+on_sale = "The fourth quarter of 1972, taken from its first Monday, 2 October. A dated source is owed."
 high_reads_as = 1
 source = "Witness. MCS-4 Users Manual, February 1973, page 110, note 2: with the 4009, 'programs should be coded with logic \"1\" = high level and logic \"0\" = low level (i.e., NOP = 0000 0000 = NNNN NNNN)'."

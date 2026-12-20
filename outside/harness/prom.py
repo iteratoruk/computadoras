@@ -21,13 +21,14 @@ SOCKETS = 4
 _LINE = re.compile(r"^([0-9A-F]{3}):((?: [0-9A-F]{2})+) +\|")
 
 
-def burn(listing, prom, behind):
+def burn(listing, prom, behind, week):
     """Return the PROMs the listing fills, lowest address first.
 
     prom is the catalogue's name for the part. behind is the catalogue's name
-    for what stands between it and the processor's bus.
+    for what stands between it and the processor's bus. week is the week of
+    the campaign: the catalogue refuses a part before its first week on sale.
     """
-    erased = catalogue.erased(prom, behind)
+    erased = catalogue.erased(prom, behind, week)
     cells = {}
     with open(listing, encoding="ascii") as lines:
         for number, line in enumerate(lines, 1):
