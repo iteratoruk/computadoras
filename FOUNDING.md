@@ -83,7 +83,9 @@ A seal is a line that nothing inside the system may cross: no part, no document 
 - First weeks so far. Week 1: the 4004 and the 4002, announced for sale on 15 November 1971, the 1702, and every kind of TTL on Peter's first order, the 74123 among them, from Texas Instruments' catalogue of 1971. Week 47: the 1702A and the 4008 and 4009, taken from the first Monday of the last quarter of 1972. A dated source for week 47 is owed.
 - Verified on 20 December 2026. The harness takes the week, and it refuses a 1702A or the 4008 and 4009 in week 1.
 - Verified on the same day. A second record, `outside/catalogue/parts.toml`, holds the parts that are not PROMs. It has nineteen entries: the 4004, the 4002, eight kinds of TTL, five transistors and four diodes. Each rests on a dated document. `outside/order` checks an order against both records. What it refuses of order 1 is in section 10.
-- A document dated only by month is taken from the first day of that month. That reading is the room's and is not ruled.
+- **[settled]** A document dated only by month counts from its first day. Ruled by Christopher on 20 December 2026.
+- **[settled]** The catalogue holds parts with a type number. Passives and hardware enter as classes, one dated source a class. A lot is an order line of a class. An order's week is the week its list closes. Ruled by Christopher on 20 December 2026.
+- **[settled]** The LM309 and the 723 are admitted, on Peter's asking. Ruled by Christopher on the same day.
 - So in phase 0 Peter designs the node's bus logic himself, from the library. He does not copy Intel's board.
 
 ### Technical seal
@@ -156,7 +158,8 @@ Nothing inside the system may know more economics than the team could.
 - **[settled]** The room has a model of few pins: the line in, the line out, and the processor's own pins as the pinned core gives them. For a pin with no model, such as a clock driver or a strobe in the bus logic, the room says that it looks as the drawing says. The board is taken as given.
 - **[settled]** Before the oscilloscope is on the bench Peter has the meter only, and the room gives him no waveform.
 - **[settled]** The room's node is built from Peter's sheets. Its clock, its sockets, what an empty socket reads, and its loop come from his drawings. Where a drawing and the rehearsal differ, the drawing wins. The node of 740 kHz stays as the rehearsal's. Ruled by Christopher on 20 December 2026.
-- Not yet done. The room has built no node from the sheets. It is owed before Peter's node is first switched on. His sheets give 625 kHz, four sockets, 00 from an empty socket, and one loop in which the node hears its own sending.
+- Verified on 20 December 2026. The room's node is built: `outside/wiring/banco.cpp`. It runs at 625 kHz. An empty socket reads 00. Two RAM chips sit on each of two lines and take their numbers from their kind. Her printer prints her own typing, and the node hears its own sending. The findings are in section 10.
+- **[settled]** The room tests its node with programs that are not Peter's and do not do his job. No listing of Peter's runs anywhere until he has built his node and burned the PROM, in campaign time. Ruled by Christopher on 20 December 2026.
 
 ## 5. The stack
 
@@ -175,6 +178,13 @@ Nothing inside the system may know more economics than the team could.
 - **[settled]** Her turn ends with +?. A line end separates figures and commits nothing. Ruled by Flores on 20 December 2026.
 - **[settled]** Her turn ends at +?. A letter shift after it does no harm and is ignored. When the node gives the turn it follows the telex rule: it sends +? and then the letter shift. Ruled by Flores on 20 December 2026.
 - **[open]** The message format, and how a node handles the five-bit telegraph code.
+- **[settled]** For the first program only, and the format stays open. Ruled by Flores on 20 December 2026.
+  - The node keeps what she types and prints it back. It refuses nothing. Emilia's rule gives her the check: she reads her own figure before anything goes up the line. Whether the node ever refuses her comes back to Flores at the phase 1 gate, with the pilot's count of slips.
+  - The word is PRODUCCION. Not DE HOY: the node has no calendar, and after a cut line the figure may not be today's.
+  - The last figure in the turn is the day's figure.
+  - A turn with nothing in it asks the node what it holds.
+  - The letter shift after +? is taken at seven bytes.
+  - Power off is noted. It is not for the first program. Peter brings it to the gate with a price.
 
 ## 6. Scope and phases
 
@@ -306,7 +316,10 @@ Settled by Flores on the same day:
 
 - **[settled]** One teleprinter from the ENTEL store is on Peter's bench from the start of week 2, with whatever came in its crate. It costs no dollars. Ruled by Flores on 20 December 2026.
 - **[settled]** Armando will have the mains transformers by week 4. Ruled by Flores on the same day.
-- **[settled]** What is found in Santiago is paid for in escudos and is outside the dollar ledger. Peter's ledger lists it as found here. Whether a thing is found is Flores's to say. Until the lookup on Santiago's shops returns, this covers mains transformers and nothing else. Ruled by Christopher on 20 December 2026.
+- **[settled]** What is found in Santiago is paid for in escudos and is outside the dollar ledger. Peter's ledger lists it as found here. Whether a thing is found is Flores's to say. Ruled by Christopher on 20 December 2026.
+- **[settled]** It covers mains transformers, and resistors and capacitors of the kinds a radio uses. The second rests on the radio-spares trade. Ruled by Christopher on the same day. What the page will bear is in section 10.
+- **[settled]** Orders are written on the ministry's form from order 2 on: one line a part, the part's catalogue name first. Ruled by Flores on 20 December 2026.
+- **[settled]** The trip stays at $1,250 until a fare for 1971 has been read. Ruled by Christopher on the same day.
 
 The rates. Offered by Christopher on 20 December 2026 in place of Peter's own estimate, used for week 1, and settled by him on the same day after the room had said what was wrong with each.
 
@@ -323,11 +336,15 @@ The rates. Offered by Christopher on 20 December 2026 in place of Peter's own es
 - **[settled]** What is on paper under `inside/` at the start of week 1 is free.
   - That was one listing of 57 bytes. The eighteen hours for the bus logic were rightly charged.
 
-Offered by Christopher on 20 December 2026. All three are proposed. What is wrong with each is in section 10.
+Offered by Christopher on 20 December 2026, and settled by him on the same day after the room had said what was wrong with each.
 
-- **[proposed]** Asking costs nothing. When Peter wants a part the catalogue lacks, he names it. The room looks for a dated source and its first week on sale, and Christopher admits it or not.
-- **[proposed]** Every order is checked by the harness against the catalogue before it goes to the courier: each line a catalogue part, each first week on or before the order's week.
-- **[proposed]** No draw is made on the room's own number. For each draw the room commits and pushes a request that names the die, the odds and how a number maps to each face. Christopher then gives a number. The outcome is computed from the hash of the request's commit and his number, and logged. The tool refuses a request that is not pushed, and refuses a second draw on the same request.
+- **[settled]** Asking costs nothing. When Peter wants a part the catalogue lacks, he names it. The room looks for a dated source and its first week on sale, and Christopher admits it or not. It covers any part with a type number. A redrawing is charged like any drawing.
+- **[settled]** Every order is checked by the harness against the catalogue before it goes to the courier: each line a catalogue part, each first week on or before the order's week. Sources for order 1's refused lines are owed before week 4 opens. Any line still refused then goes to Christopher before the suitcase is opened.
+- **[settled]** No draw is made on the room's own number. For each draw the room commits and pushes a request that names the die, the odds and how a number maps to each face. Christopher then gives a number: six throws of a die, in order. The outcome is computed from the hash of the request's commit and his number, and logged. The tool refuses a request that is not pushed, and a second draw on the same request.
+  - A request is known by its file.
+  - A request may be withdrawn before its number is given, by a commit that says why, and never after.
+  - One request a week names every draw of that week, and one number answers it.
+- **[settled]** Which kind of 4002 the courier was sold is Christopher's to say when the suitcase opens.
 
 ### The two books
 
@@ -635,7 +652,7 @@ What is wrong with the rule:
 
 - Finding, from the library. The LM309. National's advertisement in Electronics, 25 October 1971: "available off-the-shelf" in two cans, the LM309K at $6.50 for 100 to 999. Its first week on sale would be week 1.
 - Finding, from the library. The 723. Dealers' advertisements in Radio-Electronics, November 1971, list a "723 voltage regulator" at $1.75 and at $1.19. Texas Instruments' catalogue of 1971 names Fairchild's uA723 in its cross-reference. Its first week on sale would be week 1. Allied's catalogue for 1972 has it at $3.13.
-- Neither is in the record. Admitting them is Christopher's.
+- Both were admitted by Christopher on 20 December 2026 and are in the record: the 723, and the LM309 in its two cans.
 - What is wrong with the rule. Nothing is broken. Two things are not said. Peter has already drawn the supplies without a regulator and was charged nine hours. If one is admitted and he draws again, he is charged again. And the rule does not say whether it covers only integrated circuits or every part the seal does not name.
 
 #### The draw
@@ -673,7 +690,9 @@ Both by a search. The room did not read the pages.
 - Verified by reading the page, from the library. Siemens' description of December 1964, figure 49. In the two-wire single-current arrangement the receiving magnet and the send contact are in series between pins 1 and 4 of a four-pin plug. Pins 2 and 3 are bridged in the wall socket. The mains lead is separate.
 - Finding, from the same description. The machine holds no source of line current. The one built-in supply it names is for the two-colour magnet. Siemens' instructions of March 1965 have a remote control unit standing beside the machine in a telex installation.
 - Not found: what the ENTEL store's crates held, and still not the make of the machines in store.
-- The room has told Peter that a teleprinter is on his bench, and nothing of what he sees in it. That waits for Christopher.
+- **[settled]** The teleprinter is a Siemens 100 with its cord and four-pin plug, a roll of paper, and the operating instructions the library holds. It has the narrow keyboard, with + on Z and ? on B. There is no remote control unit in the crate. Ruled by Christopher on 20 December 2026. The keyboard rests on no document, and section 12 says so.
+- What the room has told Peter he finds by looking. The plug has four pins. By the description, the send contact is between pins 1 and 2 and the magnet between pins 3 and 4. The wall socket that bridges 2 and 3 did not come, so he bridges them himself. Nothing in the crate makes line current. The keyboard has three rows, a key for letters and a key for figures.
+- The room has given him no reading of the meter on the plug. No document on hand gives the magnet's resistance.
 
 #### Week 2 on Peter's desk
 
@@ -682,6 +701,41 @@ Both by a search. The room did not read the pages.
 - Peter wrote the echo a second time, as `inside/node/eco-2.lst`, for 625 kHz and for one loop. It has run nowhere. It cannot run in the room until the room's node is built from his sheets. The rehearsal still runs the first writing at 740 kHz.
 - The room read the programmer's circuit from a scan of the data sheet, pages 14 and 15. Every transistor and every value on Peter's sheet was read there. Not every wire was traced.
 - How the rates were read in week 2. A byte of 00 written into an empty cell was charged as written: seventeen bytes, where the PROM itself needs fifteen burned. Hours were booked to the quarter, rounded up. Copying the maker's printed circuit was charged as drawing. The read and write switch and the write button were counted as one stage.
+
+### After week 2: the room's node, the catalogue, and the page from La Nación
+
+Written on 20 December 2026.
+
+#### The room's node, from Peter's sheets
+
+- Verified. `outside/wiring/banco.cpp` wires the pinned core as sheets 1 to 5 say. Nine checks pass. Every program in them is the room's own, made with a small assembler under `outside/checks/support/`. None prints a character or takes one in. Each holds the line at space for a counted time, and the room reads how long.
+- Verified. The clock. Five bits by a program's count are five bits on the line. The same program on the rehearsal's node reads as four, because that node runs at 740 kHz.
+- Verified. The sockets. With one PROM in the first socket, the processor is sent into the empty second socket. It walks through three empty sockets and past the last, comes round to 000, and has lost nothing.
+- Verified. The loop. With no PROM at all, her printer prints what she types. The node hears its own sending on TEST. The node hears her key.
+- Verified. The RAM. Four chips of the first kind answer as chips 0 and 1 on each of two lines. Four of the second kind answer as chips 2 and 3. A chip that is not there reads as 1111. A program written for the first kind finds no line on a node seated with the second.
+- How the kinds are set. The seats are settings of the machine, written by the harness to the file MAME reads for them. Each seat is a 4002-1, a 4002-2 or empty.
+- Finding. The pinned emulator runs ten minutes of line time in about three seconds here. A check that waits for silence meets the emulator's own end first. The harness takes either for silence.
+- Not modelled, and taken as given: the clock drivers, the bus logic, the reset, the supplies, the half millisecond by which TEST trails the loop, and what a RAM chip holds at switch-on. In the room it wakes as all 0.
+- Not as the rule asks. The checks were written before the wiring, but they were not run and seen to fail before the wiring was written. Two failed on the first run, and both faults were in the checks.
+- The check that ran Peter's echo on the rehearsal's node is withdrawn. `outside/thirty` now runs thirty of the room's node with a program of the room's own. Nothing of Peter's has run on the room's node.
+
+#### The catalogue and order 1
+
+- Verified. The catalogue now holds classes: crystal, trimmer, mica capacitor, heat sink, toggle switch, ultraviolet lamp, socket, resistors, capacitors, perforated board and hook-up wire. Each rests on one document dated before the campaign. Six of the eleven lean, wholly or in part, on Intel's 1702 data sheet and the parts it lists for its own programmer.
+- Verified by reading the page, from the library. The 2N3440 is in RCA's Transistor Manual, SC-12, copyright 1966, page 243. Its first week is now week 1.
+- Verified. Order 1 in week 1: 29 lines pass and 5 are refused.
+- Refused because the check cannot read Peter's hand: "16 pins", "24 pins" and "14 pins". They stand under a heading that says sockets, and the class is in the record.
+- Refused because a lot must be of one class: "lot: board and wire", which is two classes, both in the record.
+- Refused because it is no class at all: "lot: its parts", the programmer's lot. It holds ten kinds of transistor, a rectifier, three zeners, the 1N914 and nine lamps. Of the kinds not yet in the record, only the 2N3638 is in a document on hand dated before the campaign.
+- These five go to Christopher before the suitcase is opened.
+
+#### The page from La Nación
+
+- Verified by reading the pages. La Nación, 2 June 1970, page 7, carries an advertisement: "REPUESTOS PARA RADIOS. FRANCISCO DOMENICHINI M. IMPORTADOR. ALONSO OVALLE 1128." It names no part.
+- Verified by reading the page. La Nación, 6 July 1970, page 8, announces a customs auction at Los Cerrillos. Among the goods: "repuestos y piezas para radio y televisión: calibradores, condensadores, frecuencia intermedia, resistencia."
+- What the pages bear. An importer of radio spares traded in Santiago in 1970, and capacitors and resistors for radios were in the country and reached the public. That resistors and capacitors could be had over his counter is an inference from what such a trade sells. No page says it.
+- What they do not bear. Any one value, any stock on a given day, or any part a radio does not use. A disc of 0.01 uF is a radio part. A resistor of 5 watts and a capacitor of 4,700 uF are less sure.
+- The search had the same importer at another address. The page read here says Alonso Ovalle 1128.
 
 ## 11. Spikes still needed
 
@@ -712,10 +766,8 @@ A spike is a short experiment that proves one thing before anything is built on 
 - How Chile's telex lines were worked in 1971: two wires or four, and whether a machine printed its own typing.
 - A 1702A sheet and a 4008 and 4009 sheet dated on or before the phase 2 release, for the library.
 - What an empty PROM socket reads.
-- A source dated before the campaign for the 2N3440.
-- Dated sources for the parts on order 1 that have no type number, if the order check is to pass them.
+- Dated sources for the semiconductors in the programmer's lot: the MJE1092, MPS-U57, MPS-U07, 2N4920, 2N4923, 2N4917, 2N3073, 2N3722, 2N3642, the 1N3194, three zeners and the MV-10B.
 - A fare between Santiago and San Francisco dated 1971. The page of the 1973 guide, read and not searched.
-- What the ENTEL store's crates held besides the machine.
 
 ## 12. Register of known departures
 
@@ -743,9 +795,10 @@ Every rule names the departure from the period that it answers. Compromises are 
 | A later notice speaks for an earlier week | In week 1 nobody could read a notice printed in week 9. | The library is fixed when a phase opens, with the gate as its horizon. So a document dated inside the phase may speak for a part that was on sale in the current week. It may not bring a part forward: each catalogue entry has a first week on sale, and the catalogue refuses the part before it. |
 | Every byte takes | A cell of a 1702 may fail to program, and a PROM may have to be erased and burned again. | The pinned emulator has a program store that is simply loaded. Burning is charged in hours by the byte, with reading back inside the rate. No byte is drawn as failing. |
 | Thinking that draws nothing is free | A man at a bench spends hours on what he never draws. | Design is charged by the package or stage drawn, because a drawing can be counted. Working a margin out, reading a data sheet and looking at a machine cost no hours. |
+| The narrow keyboard | Which keyboard the stored machines had is not known. | The teleprinter on Peter's bench has the narrow keyboard, with + on Z and ? on B, by Christopher's ruling. It rests on no document. The make rests on La Nación of 1964, which has the state's telex equipment bought from Siemens. |
 | The poster carries a record of its making | A silkscreen poster of 1972 carried no such record, and none existed. | `inside/cultural-artefacts/la-cinta.svg` is kept as the tool delivered it, with its embedded content-credentials manifest. The manifest is not stripped. It is the one thing under `inside/` that names anything outside the seal. |
 
-The entries for the poster, for the later notice, for the byte that takes and for thinking were ruled by Christopher on 20 December 2026. The entries for the line and for the far teleprinter were accepted by him on the same day. The entry for the board was ruled by him on the same day, as one umbrella over the clock, the reset, the supplies and the bus logic.
+The entries for the poster, for the later notice, for the byte that takes, for thinking and for the keyboard were ruled by Christopher on 20 December 2026. The entries for the line and for the far teleprinter were accepted by him on the same day. The entry for the board was ruled by him on the same day, as one umbrella over the clock, the reset, the supplies and the bus logic.
 
 ## 13. Open decisions
 
@@ -758,11 +811,10 @@ The entries for the poster, for the later notice, for the byte that takes and fo
 - The two voices, apart from the settled lines (section 4).
 - Programmer hours in the ledger (section 7).
 - How many spares the pilot carries (section 7).
-- Whether asking for a part costs nothing, and whether the 723 and the LM309 are admitted (sections 7 and 10).
-- Whether every order is checked against the catalogue, and what the catalogue holds besides integrated circuits (sections 7 and 10).
-- How a draw is made: the request, Christopher's number and the hash (sections 7 and 10).
-- What machine came from the ENTEL store, and what was in its crate (section 10).
-- The four decisions Peter has put to Flores on the first program. They sit under the open item on the message format (section 5, and `inside/node/program-1-price.txt`).
+- The message format beyond the first program (section 5).
+- Whether the node ever refuses her. It comes back to Flores at the phase 1 gate (section 5).
+- Five lines of order 1 that the order check still refuses (section 10).
+- Whether the bench node in phase 0 is a plant for the line draw (section 10).
 
 ## 14. What was checked
 
@@ -847,5 +899,6 @@ Checked by search on 20 December 2026. Where sources disagree, both are given.
 - CCITT Recommendation S.1, International Telegraph Alphabet No. 2, texts of 1988 and 1993, at itu.int. A witness.
 - Arnold Greenberg, South America on $5 and $10 a Day, 1973, and Kane, South America A to Z, 1971, both at the Internet Archive on loan only. Search results, not pages read. The first is a witness.
 - La Nación, Santiago, January 1970 to June 1972, at the Internet Archive. Found by a search.
+- RCA Transistor Manual, Technical Series SC-12, 1966, at worldradiohistory.com.
 - Siemens, Fernschreiber 100 Beschreibung, December 1964, and Teleprinter 100 Operating Instructions, March 1965, both at the Crypto Museum.
 - La Nación, Santiago, 1964 to 1970, and El Cronista, 16 May 1980, in the press archive of the Universidad Diego Portales. Found by a search, and only the Siemens chart was read here.
