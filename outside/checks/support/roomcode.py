@@ -58,6 +58,8 @@ def assemble(text):
                 code = [0xC0 | _number(args[0])]
             elif mnemonic == "FIM":
                 code = [0x20 | int(args[0][1:]) << 1, _number(args[1])]
+            elif mnemonic == "FIN":
+                code = [0x30 | int(args[0][1:]) << 1]
             elif mnemonic == "SRC":
                 code = [0x21 | int(args[0][1:]) << 1]
             elif mnemonic in ("JUN", "JMS"):

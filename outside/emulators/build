@@ -2,9 +2,10 @@
 # Outside the seal.
 #
 # Fetches MAME at the pin, checks the commit, checks that no pinned file has been
-# edited, lays our wiring beside it, and builds one binary holding two machines:
+# edited, lays our wiring beside it, and builds one binary holding three machines:
 #   busicom  MAME's own Busicom 141-PF, the conformance rig
-#   nodo     the factory node, wired in outside/wiring
+#   banco    the factory node as Peter drew it, wired in outside/wiring
+#   nodo     the rehearsal's node, wired in outside/wiring
 #
 # MAME is never edited. Three untracked things are added to its tree:
 #   src/mame/computadoras/             a copy of outside/wiring
@@ -15,7 +16,8 @@ set -eu
 here=$(cd "$(dirname "$0")" && pwd)
 pin="$here/mame.pin"
 tree="$here/mame"
-wiring="$here/../wiring"
+# The wiring is outside/wiring. outside/faults builds from a spoiled copy, to try the checks.
+wiring="${WIRING:-$here/../wiring}"
 
 value() { sed -n "s/^$1=//p" "$pin"; }
 url=$(value url)

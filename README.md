@@ -80,6 +80,7 @@ It has been run on Linux only. It needs git, make, a C++ compiler, Python 3 and 
 ```sh
 outside/emulators/build   # fetches MAME at a pinned release and builds it with the node's wiring beside it
 outside/spike0            # runs every check with no screen, exits non-zero on failure
+outside/faults            # spoils the wiring nine ways in a copy, and shows that each bench check catches its fault
 outside/thirty            # boots one node and then thirty together, and prints what they cost in time and memory
 outside/order inside/order-1.txt 1   # checks an order against the parts catalogue for a week of the campaign
 outside/draw <request> <number>      # makes one campaign draw from a pushed request and a number given afterwards

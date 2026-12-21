@@ -1,0 +1,102 @@
+#!/usr/bin/env python3
+"""Do the bench checks catch a fault in the wiring? Outside the seal.
+
+For each of the nine bench checks this spoils one thing in a copy of the
+wiring, builds the emulator from the copy, runs the bench checks, and says
+which of them failed. The wiring under outside/wiring is never touched. The
+emulator is built again from it at the end.
+
+Exits non-zero if a fault is not caught by the check it was aimed at.
+"""
+import os
+import re
+import shutil
+import subprocess
+import sys
+import tempfile
+
+HERE = os.path.dirname(os.path.abspath(__file__))
+WIRING = os.path.join(HERE, "wiring")
+BUILD = os.path.join(HERE, "emulators", "build")
+
+# the check aimed at, the fault in words, the file, the wiring as drawn, the wiring spoiled
+FAULTS = [
+    ("test_five_bits_by_the_programs_count_are_five_bits_on_the_line",
+     "the clock is the rehearsal's 740 kHz, not 5 MHz divided by eight",
+     "banco.cpp", "I4004(config, m_cpu, 5_MHz_XTAL / 8);", "I4004(config, m_cpu, 740'000);"),
+    ("test_the_rehearsals_node_runs_the_same_count_faster",
+     "the rehearsal's node is given the bench clock, 625 kHz",
+     "nodo.cpp", "I4004(config, m_cpu, 740'000);", "I4004(config, m_cpu, 625'000);"),
+    ("test_an_empty_socket_reads_as_00_and_the_walk_comes_round_to_000",
+     "an empty socket reads FF, not 00: the pull-downs of sheet 2 left off",
+     "banco.cpp", 'ROM_REGION(0x400, "proms", ROMREGION_ERASE00)', 'ROM_REGION(0x400, "proms", ROMREGION_ERASEFF)'),
+    ("test_with_no_prom_at_all_her_printer_still_prints_what_she_types",
+     "her printer is on the node's key alone: her keyboard is out of its loop",
+     "banco.cpp", "m_line->write_txd(mark ? 1 : 0);", "m_line->write_txd(m_key_closed ? 1 : 0);"),
+    ("test_the_node_hears_its_own_sending",
+     "TEST follows her keyboard alone: the node's own key is out of it",
+     "banco.cpp", "m_cpu->set_input_line(I4004_TEST_LINE, mark ? CLEAR_LINE : ASSERT_LINE);",
+     "m_cpu->set_input_line(I4004_TEST_LINE, m_keyboard_closed ? CLEAR_LINE : ASSERT_LINE);"),
+    ("test_the_node_hears_her_and_she_sees_her_own_key",
+     "TEST follows the node's key alone: her keyboard is out of it",
+     "banco.cpp", "m_cpu->set_input_line(I4004_TEST_LINE, mark ? CLEAR_LINE : ASSERT_LINE);",
+     "m_cpu->set_input_line(I4004_TEST_LINE, m_key_closed ? CLEAR_LINE : ASSERT_LINE);"),
+    ("test_four_chips_of_the_first_kind_are_chips_0_and_1_on_each_line",
+     "P0 is not wired: both chips on a line take the same number",
+     "banco.cpp", "const unsigned chip = (kind ? 2 : 0) + (seat % 2);", "const unsigned chip = (kind ? 2 : 0);"),
+    ("test_four_chips_of_the_second_kind_are_chips_2_and_3_on_each_line",
+     "the kind of chip is ignored: every 4002 is numbered as a 4002-1",
+     "banco.cpp", "const unsigned chip = (kind ? 2 : 0) + (seat % 2);", "const unsigned chip = (seat % 2);"),
+    ("test_a_program_written_for_the_first_kind_finds_no_line_on_the_second",
+     "the key answers as the port of chip 0, whatever kind sits in U17",
+     "banco.cpp", "const offs_t port = (cm_line << 2) | chip;", "const offs_t port = (cm_line << 2) | (seat % 2);"),
+]
+
+
+def build(wiring):
+    built = subprocess.run([BUILD], env={**os.environ, "WIRING": wiring}, capture_output=True, text=True)
+    if built.returncode:
+        sys.exit(f"faults: the build failed\n{built.stdout[-2000:]}\n{built.stderr[-2000:]}")
+
+
+def failed_checks():
+    ran = subprocess.run(
+        [sys.executable, "-m", "unittest", "discover", "-s", os.path.join(HERE, "checks"), "-p", "test_bench.py", "-v"],
+        env={**os.environ, "PYTHONPATH": HERE}, cwd=os.path.join(HERE, ".."), capture_output=True, text=True)
+    return re.findall(r"^(test_\w+) .*\.\.\. (?:FAIL|ERROR)$", ran.stderr, re.MULTILINE)
+
+
+def main():
+    missed = 0
+    try:
+        for check, fault, name, drawn, spoiled in FAULTS:
+            with tempfile.TemporaryDirectory() as copy:
+                for file in os.listdir(WIRING):
+                    shutil.copy(os.path.join(WIRING, file), copy)
+                path = os.path.join(copy, name)
+                with open(path, encoding="utf-8") as source:
+                    text = source.read()
+                if text.count(drawn) != 1:
+                    sys.exit(f"faults: {name} does not hold exactly one {drawn!r}")
+                with open(path, "w", encoding="utf-8") as source:
+                    source.write(text.replace(drawn, spoiled))
+                build(copy)
+                failed = failed_checks()
+            caught = check in failed
+            missed += not caught
+            print(f"{'caught' if caught else 'MISSED'}  {fault}")
+            print(f"        aimed at   {check}")
+            for other in failed:
+                if other != check:
+                    print(f"        also fails {other}")
+    finally:
+        build(WIRING)
+    still = failed_checks()
+    if still:
+        sys.exit(f"faults: with the wiring as drawn, these fail: {still}")
+    print("The wiring as drawn: all nine bench checks pass.")
+    return 1 if missed else 0
+
+
+if __name__ == "__main__":
+    sys.exit(main())

@@ -86,6 +86,7 @@ A seal is a line that nothing inside the system may cross: no part, no document 
 - **[settled]** A document dated only by month counts from its first day. Ruled by Christopher on 20 December 2026.
 - **[settled]** The catalogue holds parts with a type number. Passives and hardware enter as classes, one dated source a class. A lot is an order line of a class. An order's week is the week its list closes. Ruled by Christopher on 20 December 2026.
 - **[settled]** The LM309 and the 723 are admitted, on Peter's asking. Ruled by Christopher on the same day.
+- **[proposed]** A part named in a circuit that a dated document prints was on sale by that document's date. Proposed by Christopher on 21 December 2026.
 - So in phase 0 Peter designs the node's bus logic himself, from the library. He does not copy Intel's board.
 
 ### Technical seal
@@ -185,6 +186,10 @@ Nothing inside the system may know more economics than the team could.
   - A turn with nothing in it asks the node what it holds.
   - The letter shift after +? is taken at seven bytes.
   - Power off is noted. It is not for the first program. Peter brings it to the gate with a price.
+  - No word for an empty node yet. The bare word stands. The cells left in the PROM are Peter's room to mend a program that has never run. Ruled by Flores on 21 December 2026.
+  - The node gives the turn when it starts. Her page then shows when the node has woken, and she knows that what it held is gone. Ruled by Flores on the same day.
+  - Nothing is rewritten on the forgotten figure shift before the program has run. Ruled by Flores on the same day.
+- Held under the open format, from Peter's page of week 3, as Emilia's objections to PRODUCCION. It is the planner's noun and carries no unit. A fresh figure and an old one print alike. The word does not say that the figure is still in the plant.
 
 ## 6. Scope and phases
 
@@ -747,6 +752,54 @@ Written on 21 December 2026.
 - Verified. The first run of `outside/thirty` on the room's node: thirty nodes up in 0.73 seconds, 32 keys answered by each in 0.42 seconds, 30 of 30 right. One run only.
 - `outside/draws/0001-the-suitcase-order-1.toml` waits for Christopher's number: six throws of a die, in order. No draw has been made. Week 4 opens with it.
 
+### Before week 4: admissions, the keyboard, and what the bench checks catch
+
+Written on 21 December 2026.
+
+#### Rulings
+
+- **[settled]** The three socket lines of order 1 and "lot: board and wire" are admitted. Their classes are in the record, and a person can read what the check cannot. The form rule binds from order 2. Ruled by Christopher on 21 December 2026.
+- **[settled]** "lot: its parts" is admitted on the maker's circuit, under the rule proposed in section 3. Verified by reading: Intel's data sheet for the 1702 is dated September 1971 on its cover, and prints the programmer's circuit and its parts list, every semiconductor in the lot by type. Peter's sheet copies it from pages 13 to 17. September 1971 is before week 1.
+- So no line of order 1 is refused any longer by ruling. `outside/order` still prints the five lines. The request for the suitcase stands as it was pushed.
+- **[settled]** All five 4002s are the first kind, the 4002-1. Christopher's word, on 21 December 2026. Peter is told when the suitcase opens.
+- **[settled]** One wall socket for the four-pin plug comes from the ENTEL store, and ten disc capacitors from the importer, both on the bench on the Monday of week 4. The capacitors are what the importer had, not a value Peter chose. Ruled by Flores on the same day.
+
+#### The keyboard
+
+- The room told Peter the narrow keyboard has three rows. That was wrong, and more than the count was wrong.
+- Verified by reading the page, from the library. Siemens' description of December 1964, page 7, figure 7, shows the narrow keyboard: four rows. The top row is the ten figures on keys of their own. Z carries + and B carries ?. The two shift keys stand at the ends of the bottom row of letters. The figure is of the German key assignment.
+- So + on Z and ? on B stands, and now rests on a figure. Which keyboard the stored machines in Chile had still rests on no document.
+- Verified, from the library. The same description, at figure 15, and the operating instructions of March 1965, section 2.1: after the letter shift, the keys that carry only figures or signs are locked. After the figure shift, the keys that carry only a letter are locked.
+- So the figures cannot be struck in letters. Peter's page of week 3 has her typing QWER for 1234. On this keyboard that cannot happen. He has corrected it in `inside/node/program-1-answers-2.txt`.
+- Verified, from the library. The machine prints small letters. Her paper reads produccion.
+- The room has told Peter his keyboard is as figure 7 shows, and locks as the instructions say. That is the room's reading of the ruling. Christopher may overrule it.
+
+#### What each bench check catches
+
+- `outside/faults` spoils one thing in a copy of the wiring for each of the nine bench checks, builds the emulator from the copy, and runs the checks. The wiring itself is never touched.
+- Finding. On the first run eight faults were caught and one was missed. With every empty socket reading FF, the check of the sockets still passed. The pinned core passes over FF as it passes over 00. The data sheet gives FF no meaning. The check had proved that the walk comes round, and nothing about what an empty socket reads.
+- The check now reads a cell of the empty second socket and says whether it is 00. It is caught by the same fault. All nine faults are caught.
+- Finding. The new check leans on a FIN in the last cell of a page taking its byte from the next page. The pinned core does this. Whether the data sheet of 1971 says so has not been read. It is owed.
+
+| Check | The fault it catches |
+|---|---|
+| Five bits by the program's count are five bits on the line | The clock is the rehearsal's 740 kHz |
+| The rehearsal's node runs the same count faster | The rehearsal's node is given 625 kHz |
+| An empty socket reads as 00 and the walk comes round | An empty socket reads FF: the pull-downs of sheet 2 left off |
+| With no PROM her printer prints what she types | Her printer is on the node's key alone |
+| The node hears its own sending | TEST follows her keyboard alone |
+| The node hears her and she sees her own key | TEST follows the node's key alone |
+| Four chips of the first kind are chips 0 and 1 | P0 is not wired: both chips on a line take one number |
+| Four chips of the second kind are chips 2 and 3 | The kind of chip is ignored |
+| A program for the first kind finds no line on the second | The key answers as chip 0 whatever sits in U17 |
+
+- Verified. Each check failed with its fault in and passed with it out. The tool says which checks failed. It does not say how.
+- Two of the faults break more than the check they were aimed at. The wrong clock fails six checks, because every check counts time. P0 left unwired fails six, because the second chip's unused port then stands over the key.
+
+#### The draw
+
+- Not done. No number was given for request 0001: the message held a placeholder where the six throws should be. The room has drawn nothing. Week 4 has not opened.
+
 ## 11. Spikes still needed
 
 A spike is a short experiment that proves one thing before anything is built on it. These are in order. Each ends in findings written into this document.
@@ -823,7 +876,6 @@ The entries for the poster, for the later notice, for the byte that takes, for t
 - How many spares the pilot carries (section 7).
 - The message format beyond the first program (section 5).
 - Whether the node ever refuses her. It comes back to Flores at the phase 1 gate (section 5).
-- Five lines of order 1 that the order check still refuses (section 10).
 - Whether the bench node in phase 0 is a plant for the line draw (section 10).
 
 ## 14. What was checked

@@ -36,21 +36,30 @@ class TheClock(unittest.TestCase):
 
 
 class TheSockets(unittest.TestCase):
-    def test_the_processor_walks_through_empty_sockets_and_loses_nothing(self):
-        # First pass: R7 is 0. Mark it, signal, and jump into the empty second socket.
-        # The walk goes on through the third and fourth, past the last socket, and round to 000.
+    def test_an_empty_socket_reads_as_00_and_the_walk_comes_round_to_000(self):
+        # First pass: R7 is 0. Mark it, and jump to the last cell of the first socket.
+        # The FIN there takes its byte from the next page: cell 140, in the empty second socket.
+        # The walk then goes on through the empty sockets, past the last, and round to 000.
+        # Second pass: say whether the byte was 00, and whether the walk lost anything.
         program = line_on(0) + """
         LD R7
         JCN AN,AGAIN
         INC R7
-""" + space_for(5) + """
-        JUN $100
-AGAIN:
-""" + space_for(3) + HALT + BIT
+        FIM P4,$55
+        FIM P0,$40
+        JUN $0FF
+AGAIN:  LD R8
+        JCN AN,WRONG
+        LD R9
+        JCN AN,WRONG
+""" + space_for(5) + HALT + "WRONG:\n" + space_for(2) + HALT + BIT + """
+        ORG $0FF
+        FIN P4
+"""
         sockets = proms(program)
         self.assertEqual([socket is not None for socket in sockets], [True, False, False, False])
         with Node("banco", sockets) as node:
-            self.assertEqual([node.teleprinter.read(), node.teleprinter.read()], [reads_as(5), reads_as(3)])
+            self.assertEqual(node.teleprinter.read(), reads_as(5))
 
 
 class TheLoop(unittest.TestCase):

@@ -1,10 +1,13 @@
 #!/bin/sh
-# Spike 0, the loop on a factory node. Outside the seal.
+# Every check, with no screen. Outside the seal.
 #
-# Proves, on the pinned core, with no screen:
+# Proves, on the pinned core:
 #   1. The Busicom 141-PF program of 1971 computes correctly (conformance).
-#   2. A node with one PROM takes a character from its teleprinter and prints it back.
-# Exits non-zero if either fails.
+#   2. The room's node is wired as Peter's sheets say: clock, sockets, loop and RAM seats.
+#   3. An unprogrammed PROM cell reads as the catalogue says.
+# It also runs the checks of the order check and the draw tool.
+# Every program run on a node here is the room's own. None is Peter's.
+# Exits non-zero if any check fails.
 set -eu
 here=$(cd "$(dirname "$0")" && pwd)
 
