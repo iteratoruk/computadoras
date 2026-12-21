@@ -1,0 +1,123 @@
+THE FIRST PROGRAM. A CORRECTION, AND THE MINISTER'S POINTS.
+P. Hillier, Santiago. Sunday 5 December 1971.
+For the minister. Nothing on this page has run.
+
+A CORRECTION TO MY PAGE OF MONDAY
+
+   I answered the forgotten figure shift without looking hard at the
+   keyboard on my own bench. The answer was wrong.
+
+   The keyboard has four rows. The top row is the ten figures, on keys
+   of their own. They are not on Q to P. Z carries + and B carries ?.
+   The two shift keys are at the ends of the bottom row of letters.
+
+   The operating instructions, section 2.1, say this. After the letter
+   shift, every key that carries only a figure or a sign is locked.
+   After the figure shift, every key that carries only a letter is
+   locked. A key that carries both is never locked.
+
+   The machine also prints small letters. Her paper reads produccion.
+
+   So:
+
+   She cannot type 1234 in letters. The keys are locked. The slip I
+   described, QWER for 1234, cannot be made on this keyboard. The
+   machine stops it before the node hears anything.
+
+   What is left is + and ?. Z and B carry both, so they are never
+   locked. In letters they print z and b, and the node does not take
+   them for the end of her turn.
+
+   After a figure she is already in figures, and +? is right unless she
+   has pressed the letter shift in between.
+
+   The empty turn is where it goes wrong. The node has just put her in
+   letters. To ask, she must press the figure shift and then +?. If she
+   forgets, her paper shows zb and the node is silent.
+
+   And it is worse than silence. The node has begun a figure with Z and
+   B, in the cells where the day's figure was. The day's figure is gone
+   from that moment. Ending the line does not bring it back. Whatever
+   she does next, she is shown zb, or what she typed after it, and she
+   must enter the day's figure again. The sector, asking then, would be
+   given zb.
+
+   That is a fault in the program as I wrote it. Asking can lose the
+   thing asked for. It comes from keeping whatever she types in the
+   same cells that hold the day's figure.
+
+   As ruled, I rewrite nothing before the program has run. Two mends,
+   priced by estimate and not written:
+
+   A. Drop a character typed in letters when no figure is going. About
+      10 bytes, an hour and a quarter, in the cells left. Then zb at the
+      start of a turn is passed over, and she can shift and ask. But it
+      is the node refusing her letters, and whether the node refuses is
+      the minister's at the gate.
+
+   B. Keep the figure being typed apart from the figure held, until her
+      turn ends. It refuses nothing and loses nothing. About 30 bytes,
+      and a flag kept in the RAM, because the registers are all in use.
+      It does not fit in the cells left. It would open the second PROM.
+
+WHAT ARMANDO WOULD MAKE OF IT
+
+   He stands for the ground: who keys it, and what happens on a bad day.
+   He refuses what works only if the data is clean and the staff are
+   trained abroad.
+
+   He would say first that the machine has answered half the question
+   already. The lock was put there for operators who forget. On this
+   keyboard a figure cannot be typed out of its case. He would leave
+   that alone and spend nothing on it.
+
+   He would object to the silence. A worker with no training types +?
+   in letters, sees zb, and gets nothing back: no line of Spanish that
+   tells her what to do. A node that answers only a correct ending is a
+   node for telex operators.
+
+   He would refuse the lost figure outright. She asks the node what it
+   holds on the days she is unsure: after the line was cut, after the
+   mains went. Those are the days one wrong key is likeliest, and on
+   those days it costs her the figure.
+
+   Of the two mends he would want B, which loses nothing, before A,
+   which drops what she typed. He would not pay for either before the
+   pilot has counted how often it happens. He would put a card on the
+   machine first: the figure key, then +?. A card costs no bytes.
+
+   Thomas would object to A from the other side. The sector's machine
+   never forgets a shift. A rule that is there only for her hand makes
+   two protocols out of one.
+
+THE TURN WHEN THE NODE STARTS
+
+   One hour of writing. Eight bytes: two changed at 006 and six new at
+   0E8 to 0ED. Nothing else moves. Eighteen cells are then left.
+   Burning goes from an hour and three minutes to an hour and five.
+
+   The node will print a new line, +?, and the letter shift, in place of
+   the lone letter shift it sends now. The reset button does the same.
+
+   Her page shows it only if her machine is running when the node
+   wakes. If her machine was off, or lost the mains with the node and
+   came up slower, the page shows nothing, and she is where she was.
+
+   I write it at the start of week 4.
+
+THE BARE WORD
+
+   It stands, as ruled. No word for an empty node. The cells stay free.
+
+THE TEN CAPACITORS
+
+   Any value from 0.005 to 0.1 uF will do. 25 volts or more. Ceramic
+   discs, with the leads kept short. They sit between +5 and -10 at each
+   MOS package, and the value matters much less than the place.
+   Not electrolytic. A paper or foil tube of the same value will do, and
+   less well.
+
+THE WALL SOCKET
+
+   Thank you. With it the plug stays on the cord. The loop goes to its
+   terminals for pins 1 and 4, and the socket joins 2 to 3.
