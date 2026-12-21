@@ -330,3 +330,84 @@ AHEAD
 
 OWED TO THE MINISTER
    Nothing that stops the work.
+
+------------------------------------------------------------------------
+WEEK 5.  Monday 13 to Sunday 19 December 1971.
+
+DOLLARS
+   Paid to date                       2,658.03
+   Committed                              0.00
+   Left of the allowance              1,341.97
+   Left under the ceiling           497,341.97
+
+NODES BUILT
+   One. It runs the first program, in two PROMs.
+
+HOURS
+   Charged this week                        14 h 03 min
+      building, the programmer               2 h 45     finished Monday
+      writing, mend B                        6 h 45     54 bytes differ
+      at the programmer                      3 h 03
+         the echo burned                        22 min  68 bytes
+         the second writing burned            1 h 07    246 bytes
+         the echo PROM erased                   10 min
+         the second PROM burned                 17 min  46 bytes
+         the third writing, first PROM        1 h 07    246 bytes
+      trials, six at a quarter of an hour    1 h 30
+   Not charged. I wait from Wednesday.      25 h 57 min
+   Charged to date                         162 h 18 min
+
+WHAT HAS RUN
+   The echo, on Monday. The first program to run on the node.
+   The first program, second writing, on Monday. At its first trial.
+   The first program, third writing, with mend B, on Wednesday. At its
+   first trial.
+   Every line of the scenario has run at the bench.
+   The six trials are in node/trials-week-5.txt, each with its page.
+
+WHAT HAS NOT RUN
+   A break shorter than a third of a second.
+   Mains off and on with a figure held.
+   Anything on a line.
+
+PARTS IN STOCK
+   Spares, as order 1 listed them: one 4004, one 4002-1, one of each
+   TTL type, and the small parts in its SPARE column.
+   The programmer, built.
+   Three 1702s, all burned:
+      in the node, first socket      the third writing, 246 bytes
+      in the node, second socket     mend B, 46 bytes. Was the echo.
+      on the shelf                   the second writing, 246 bytes
+   No blank 1702.
+
+ON LOAN
+   A meter and a bench supply, from Armando.
+   An oscilloscope from a university laboratory. Not used this week.
+
+FOUND HERE, PAID IN ESCUDOS, NOT IN THIS LEDGER'S DOLLARS
+   As week 4.
+
+ORDERS
+   No new order.
+
+ON PAPER
+   node/cifra-3.lst                292 bytes in two PROMs. The first
+                                   program, third writing: mend B.
+                                   Burned. Ran.
+   node/cifra-2.lst                246 bytes. Burned. Ran. Kept.
+   node/eco-2.lst                  68 bytes. Burned. Ran. Its PROM has
+                                   since been erased.
+   node/trials-week-5.txt          the bench book of the six trials.
+   node/program-1-mend-b.txt       the telex figure, the price of B,
+                                   what ran, and what I ask.
+   node/tarjeta-2.txt              the second card, with Emilia's five
+                                   changes.
+   node/tarjeta-2-check.txt        the card against the machine.
+
+OWED TO THE MINISTER
+   Nothing.
+
+ASKED OF THE MINISTER
+   Whether the first program is ready for Emilia to sit at.
+   Whether a line end drops the figure before it. Eight bytes, an hour
+   of writing, an hour and a half at the programmer.

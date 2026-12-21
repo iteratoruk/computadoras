@@ -1,0 +1,134 @@
+THE FIRST PROGRAM. MEND B: THE BREAK, THE PRICE, AND WHAT RAN.
+P. Hillier, Santiago. Week 5, December 1971.
+For the minister.
+
+WHAT THE TELEX SERVICE TAKES FOR A CLEARING SIGNAL
+
+   There is a figure. No current for 300 milliseconds is the least, and
+   the exchange must have taken it by 1,000.
+
+   The source is the C.C.I.T.T. White Book, Volume VII, of the fourth
+   plenary assembly at Mar del Plata in 1968, published at Geneva in
+   1969. Recommendation U.1, signalling in the international telex
+   service, page 4 of the Recommendation:
+
+      8. Clearing. a) Clearing signal. The clearing signal is
+      characterized by a reversion to the condition specified in
+      paragraph 1 on either signalling path maintained until the
+      complete release of the circuit. The supervisory equipment of the
+      international connection shall be arranged to interpret a signal
+      of "start" polarity as a clearing signal within 300 and 1000
+      milliseconds.
+
+   Paragraph 1 is the free line: a permanent signal of start polarity.
+   Start polarity is no current, which the node calls space.
+
+   So the node has a rule that is not mine. The longest stretch of no
+   current in a true character is the start and five impulses: 120
+   milliseconds. A spoiled character is under 300. A break is 300 and
+   over.
+
+WHAT MEND B DOES, AS WRITTEN
+
+   The figure she is typing goes into a second pair of RAM registers.
+   The figure held is not touched until her turn ends with a figure in
+   it. Then the two pairs change places.
+
+   When a stop is missing the node watches sixteen bits more. If current
+   comes back in that time it was a spoiled character and nothing is
+   changed. If not, it is a break: what she had typed of a figure is
+   dropped, and the figure held stays. The node calls it a break after
+   330 to 460 milliseconds of no current, by where in a character the
+   break began. That is inside the telex figure at both ends.
+
+THE PRICE
+
+   I said about thirty bytes and four hours. It is fifty-four bytes and
+   six and three quarter hours.
+
+      Eight changed in the first PROM. Four jumps out.
+      Forty-six new in the second PROM:
+         the two pairs changing places              8
+         her turn ended, asking or a figure         9
+         after the node has printed                 5
+         the count to a third of a second          16
+         the second pair made safe at starting      8
+
+   The count is the telex figure. The first price had three bytes for a
+   break of any length. The last eight are caution: I do not trust the
+   RAM to wake empty, and did not for the first pair either.
+
+   The program is now 292 bytes in two PROMs. The scenario allows 512
+   and two.
+
+   At the programmer: the old echo PROM erased, ten minutes. The second
+   PROM burned, 46 bytes, 17 minutes. The first burned again whole into
+   the last blank 1702, an hour and seven minutes. The PROM with the
+   second writing is kept as it is. It is the one that is known to run
+   without B, and it is the next blank when it is not wanted.
+
+   No blank 1702 is left. The next change to the first PROM is an
+   erasing.
+
+WHAT RAN
+
+   Six trials. They are in trials-week-5.txt, each with its page.
+   The first program ran at its first trial, and mend B at its first.
+
+   Against the scenario, line by line, at the bench:
+      nothing printed until her turn ends            ran, trials 2 to 6
+      the figure printed back in Spanish, once       ran
+      still there after the loop is cut and restored ran, trials 4 and 5
+      fits in 512 bytes                              292
+      an empty turn leaves the figure                ran, trials 3 and 5
+      +? without the figure shift leaves it          ran, trials 3 and 5
+      a turn not ended leaves it                     ran, trial 5, with a
+                                                     break. See below.
+
+THOMAS'S FOUR CONDITIONS
+
+   1. The same rule at both ends. The node's end is written. The
+      sector's end does not exist yet.
+   2. A break defined in time. Done: the telex figure.
+   3. Asking is safe to repeat. Ran, trials 3, 5 and 6.
+   4. The hand switch is always a break. True on this bench, where the
+      line terminals are empty: the loop is open for as long as the
+      switch stands there. It will not be true in the pilot. With a
+      live line on the terminals the switch passes from one to the
+      other in a few milliseconds, and the node will not see it. Before
+      a line is wired to S2 the switch wants a third pole that the node
+      can read, or the rule wants changing. Nothing is to be done now.
+
+THREE THINGS THE TRIALS SHOWED THAT NO RULING COVERS
+
+   1. A turn left open, with no break, is ended by the next +?. Trial 5:
+      7 7 left, then the figure key and +?, and the node held 77. This
+      is the rule as ruled: only a break abandons. I name it because the
+      next hand at the machine may be another worker's. If her machine
+      is switched off between hands, that is a break. If it is left
+      running, it is not.
+
+   2. A line end and then +? with no new figure takes the figure before
+      the line end. Trial 4: 5, new line, +?, and the node held 5. The
+      ruling is that the last figure in the turn is the day's figure,
+      and a line end begins the figure again and commits nothing. The
+      program does what that says to the letter. But her card tells her
+      to strike the line keys when she has made a mistake. If she then
+      asks instead of typing again, the mistake is taken.
+         To have a line end drop the figure: eight bytes, an hour of
+         writing, and about an hour and a half at the programmer, the
+         first PROM erased and burned again.
+      I have not written it. It is the minister's to say.
+
+   3. A spoiled character inside a figure is dropped without a word.
+      The figure is then one short. She learns it only by reading what
+      the node prints back. The card says to read it. I would leave it
+      until the pilot has counted spoiled characters.
+
+WHAT I ASK
+
+   Whether the first program is ready for Emilia to sit at. Every line
+   of the scenario has run at the bench. Acceptance is hers and not the
+   bench's.
+
+   Whether a line end drops the figure. Number 2 above.

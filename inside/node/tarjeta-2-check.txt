@@ -1,0 +1,72 @@
+THE SECOND CARD, CHECKED AGAINST THE MACHINE.
+P. Hillier, Santiago. Week 5, December 1971.
+For the minister and for Emilia. The card is node/tarjeta-2.txt.
+
+The minister asked one thing: that the card promise nothing the machine
+does not do. I have taken it line by line against what ran in week 5.
+The trials are in trials-week-5.txt.
+
+LINES THE MACHINE KEEPS
+
+   It shows her the figure before anyone.          Ran. Trials 2 to 6.
+   The three steps, and produccion and the figure. Ran. Trial 2.
+   Type it again and the last one counts.          Ran. Trial 3.
+   The line keys, and type the figure again.       Ran. Trial 3.
+   The figure key and +? alone, to ask.            Ran. Trials 3, 5, 6.
+   zb on the paper: the figure key, +? again.      Ran. Trials 3 and 5.
+                                                   Nothing is lost by it.
+   The small produccion with no accent.            It is what prints.
+
+LINES THAT ARE TRUE TODAY AND ARE NOT THE MACHINE'S TO KEEP
+
+   "Por ahora la cifra no sale de esta máquina."
+      True on this bench. Nothing is on the line terminals. Nothing in
+      the program sends the figure anywhere but to her page. But the
+      machine cannot keep this promise. It is kept by whoever wires the
+      line, and the node will not know when that is done.
+
+   "El día que eso cambie, esta tarjeta se cambia primero."
+      A promise by the ministry. No part of the machine answers for it.
+      If it is to stand on the card, someone must be named who keeps it.
+
+LINES THAT SAY MORE THAN THE MACHINE DOES
+
+   "Si usted escribe al mismo tiempo, se pierde lo suyo y lo de ella."
+      Half right. Trial 6. What she types is lost, and the line the
+      machine was printing is spoiled on the paper. The figure the
+      machine holds is not lost. Asking gives it back, clean. The card
+      would be truer if it said: wait, and if the paper comes out
+      spoiled, ask again.
+
+   "La máquina se apagó y volvió. Perdió la cifra."
+      True of mains off, and of the reset button. Trial 6 shows what a
+      node that holds nothing answers: the bare word. I have not put the
+      mains off with a figure held and looked. I take it from the RAM,
+      which keeps nothing without its supplies.
+
+A LINE THAT IS TRUE AND LEAVES SOMETHING OUT
+
+   "Apriete las dos teclas de línea nueva y escriba la cifra otra vez."
+      If she strikes the line keys and then does not type the figure
+      again, but ends her turn, the mistake is taken. Trial 4. The card
+      does not say that the line keys alone undo nothing. Either the
+      card says it or the program is changed. That is before the
+      minister, in program-1-mend-b.txt.
+
+A LINE THE MACHINE CANNOT HELP WITH
+
+   "Avise a ..., de esta planta."
+      The blank is for a name. Nobody in a plant has been taught the
+      machine yet. Until someone has, the name is mine, and I am not of
+      the plant.
+
+NOT ON THE CARD
+
+   A figure left unfinished stays open until the next +?, whoever types
+   it. Trial 5. Only her machine switched off, or the hand switch, drops
+   it. If two workers use one machine, the card should say: finish your
+   turn or strike the line keys before you leave it. Whether the line
+   keys then drop it is the same question as above.
+
+   Fourteen characters at most. Trial 3. More are dropped without a
+   word. No production figure I can think of is so long.

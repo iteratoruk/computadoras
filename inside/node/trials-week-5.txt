@@ -1,0 +1,123 @@
+BENCH BOOK. THE TRIALS OF WEEK 5.
+P. Hillier, Santiago. Monday 13 to Wednesday 15 December 1971.
+
+Each trial: the PROMs seated, the node switched on, keys struck one at
+a time at her machine, the page read. Her machine is the Siemens from
+the ENTEL store, in the wall socket, 40 mA in the loop. What is written
+here is what the page showed. I looked at no pin.
+
+A shift, a new line and a space print nothing. Where they matter they
+are named: (1...) the figure key, (A...) the letter key, (cr) and (lf)
+the two line keys.
+
+TRIAL 1. Monday. The echo, eco-2.lst, 68 bytes, in the first socket.
+
+   Struck: r y r y a z (1...) 1 2 + ? (A...) space (cr) (lf) b
+   Switched on, the page showed nothing.
+   Every key came twice: once as struck and once from the node.
+
+      rryyrryyaazz1122++??
+                               (the carriage went back, two lines down)
+      bb
+
+   The node hears her and she reads the node. The line works both ways,
+   the timing holds, and the RAM kept five bits and gave them back.
+   This is the first program to run on the node.
+
+TRIAL 2. Monday. The first program, cifra-2.lst, 246 bytes, in the
+first socket. The echo taken out.
+
+   Switched on: a new line, then +? and the letter shift.
+   Struck: (1...) 1 2 3 4 + ?
+   Nothing from the node until the ?. Then:
+
+      +?1234+?
+      produccion 1234
+      +?
+
+   It ran at the first trial.
+
+TRIAL 3. Tuesday. The same PROM. Her turns, one after another.
+
+   (1...) 1 2 3 4 + ?                            produccion 1234
+   Asking, with (1...) + ?                       produccion 1234
+   z b in letters, then (1...) + ?               produccion 1234
+      The z and b printed on her page and the node dropped them.
+   (1...) 5 6 + ?                                produccion 56
+   (1...) 9 9 (cr) (lf) 7 + ?                    produccion 7
+   Asking                                        produccion 7
+   (cr) (lf) and then asking                     produccion 7
+   (1...) 1 space 2 + ?                          produccion 1 2
+   Eighteen figures, 1 to 0, 1 to 8, then + ?    produccion 12345678901234
+      Fourteen are kept, as written. The rest are dropped without a word.
+   Asking                                        produccion 12345678901234
+
+   All as written.
+
+TRIAL 4. Tuesday. The same PROM. The hand switch.
+
+   (1...) 1 2 3 4 + ?                            produccion 1234
+   S2 to the line terminals, and back. Nothing printed.
+   Asking                                        produccion 1234
+      The figure is still in the node after the loop is opened and closed.
+   (1...) 9 9, and the turn left open.
+   S2 to the line terminals, and back.
+   (1...) + ?                                    produccion 99
+      This is what mend B is for. She did not end the turn. The next +?
+      ended it for her, and the 99 took the place of the 1234.
+   (1...) 5 (cr) (lf) + ?                        produccion 5
+      A line end and then +? with no new figure. The figure before the
+      line end is taken. See the question in program-1-mend-b.txt.
+
+TRIAL 5. Wednesday. The third writing, cifra-3.lst, with mend B. Two
+PROMs: 246 bytes in the first socket, 46 in the second.
+
+   Switched on: a new line, +?, the letter shift. As before.
+   (1...) 1 2 3 4 + ?                            produccion 1234
+   Asking                                        produccion 1234
+   (1...) 9 9, and the turn left open.
+   S2 to the line terminals, and back.
+   (1...) + ?                                    produccion 1234
+      The break dropped the 99. The figure held was not touched.
+   (1...) 5 6 + ?                                produccion 56
+   Asking                                        produccion 56
+   z b in letters, then (1...) + ?               produccion 56
+   (1...) 7 7, the turn left open, no break.
+   (1...) + ?                                    produccion 77
+      With no break the turn is still hers, and the next +? ends it.
+   Asking                                        produccion 77
+
+   Mend B ran at the first trial.
+
+TRIAL 6. Wednesday. The same two PROMs.
+
+   Switched on. Asking at once, with nothing held:
+
+      +?+?
+      produccion
+      +?
+
+      The bare word and no figure, as ruled.
+
+   (1...) 1 2 + ? and then 3 4 5 6 7 struck as fast as the keys go,
+   without waiting for the node.
+
+      +?12+?34 49 7  89  12
+      +?
+
+      The 3 and the 4 printed clean and the node did not take them. The
+      rest fell on top of the node's printing. Its new line and its
+      letter shift were spoiled, so the word came out on the same line,
+      in figures and signs. I have written the signs as gaps.
+   Asking                                        produccion 12
+   Asking again                                  produccion 12
+
+   The page was spoiled. The figure was not. What she typed ahead was
+   lost.
+
+NOT TRIED
+
+   A break shorter than a third of a second. It cannot be made by hand.
+   Mains off and on with a figure held. The RAM does not keep it, and
+   the +? at starting says so.
+   Any line. Nothing is on the line terminals.
