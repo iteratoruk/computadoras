@@ -191,7 +191,9 @@ Nothing inside the system may know more economics than the team could.
   - Asking must never lose the figure. Ruled by Flores on 21 December 2026, on Armando's refusal.
   - Mend A is written now, in the first PROM: a character typed in letters when no figure is going is dropped. It is not the node refusing her. On this keyboard a figure cannot begin in letters, so nothing she could mean is turned away. Ruled by Flores on the same day.
   - Mend B is owed before the gate, in the second PROM: the figure being typed is kept apart from the figure held until her turn ends. A held figure may be the only copy while the line is cut. Peter says whether it is written before the first run or after. Ruled by Flores on the same day.
-  - A card on the machine: yes. Ruled by Flores on the same day. Its words are proposed.
+  - A card on the machine: yes. Ruled by Flores on the same day. It stands as proposed in `inside/node/tarjeta.txt`, and is settled when Emilia has sat at the machine with it.
+  - Mend A and the turn at starting are approved at 18 bytes and two and a quarter hours. Mend B comes after the first run and before the gate. Agreed by Flores on 21 December 2026.
+- **[open]** What abandons a turn she has not ended. Flores leans to a break in the loop. He rules when he has heard what Thomas would want from the sector's side. Peter's page is `inside/node/program-1-answers-4.txt`.
 - Held under the open format, from Peter's page of week 3, as Emilia's objections to PRODUCCION. It is the planner's noun and carries no unit. A fresh figure and an old one print alike. The word does not say that the figure is still in the plant.
 
 ## 6. Scope and phases
@@ -807,6 +809,19 @@ Written on 21 December 2026.
 #### The draw
 
 - Not done. No number was given for request 0001. The first message held a placeholder where the six throws should be, and the second held six blanks. The room has drawn nothing. Week 4 has not opened.
+
+### Week 4: the first draw, and the node on the bench
+
+Written on 21 December 2026.
+
+- Verified. The first campaign draw was made on Christopher's six throws, 655244, on the request pushed in week 2. The suitcase die came up 5 of 6: whole. No unit was rolled. The log was committed and pushed on its own before Peter was told.
+- So all 139 pieces and four lots are on the bench, and order 1 is paid: $2,658.03.
+- Peter's week 4: two and a quarter hours of writing, the node built in twenty-four and a half, and thirteen and a quarter on the programmer. Forty hours.
+- Verified. With the node built and no PROM in it, the room typed all 32 keys at its own node, seated with four 4002-1 and no PROM. Each was printed as struck. That is what Peter was told his teleprinter prints.
+- The rails and the clock have no model. The room told Peter they look as his sheets say.
+- The room's reading of the rates. Building is "wired and checked". The room has taken the meter on the rails, the oscilloscope on the clock and the trial of the loop with no PROM as that checking, and charged nothing more for them. No rate is settled for a trial of a program, or for finding a fault. Week 5 needs one.
+- Nothing of Peter's has run. His node and his programmer must both be built, and a PROM burned, before the room runs a listing of his. The programmer wants two and three quarter hours more.
+- `outside/draws/0002-week-5.toml` is pushed and waits for a number. It names the part, for one node of twenty packages. What it leaves to Christopher: whether a PROM seated in the week is a package for that week, and whether the bench node is a plant for the line draw.
 
 ## 11. Spikes still needed
 

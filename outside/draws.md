@@ -13,6 +13,7 @@ The odds in force are those of phase 0.
 | 1 | 15 to 21 November 1971 | The campaign began. Order 1 was approved and closed. No draw applied. |
 | 2 | 22 to 28 November 1971 | No draw applied. |
 | 3 | 29 November to 5 December 1971 | No draw applied. |
+| 4 | 6 to 12 December 1971 | The suitcase of order 1 was drawn on Christopher's number: whole. Peter's node was finished on the Thursday. |
 
 ## How a draw is made
 
@@ -29,14 +30,14 @@ The tool refuses a request that is not pushed, and a second draw on the same req
 
 | Request | Applies | Note |
 |---|---|---|
-| `outside/draws/0001-the-suitcase-order-1.toml` | The start of week 4, Monday 6 December 1971 | 139 pieces and four lots, as `inside/order-1.txt` stood at the end of week 1. It is week 4's one request: no node is built and no plant is on a line when the week opens. |
+| `outside/draws/0002-week-5.toml` | The start of week 5, Monday 13 December 1971 | The part, for Peter's node: twenty packages. It is week 5's one request. The line is not drawn: no plant is on a line. |
 
 ## Draws due later, with no request yet
 
 | Draw | When it applies | Note |
 |---|---|---|
-| The line | Each plant, each day | No plant is on a line in phase 0 yet. |
-| The part | Each node, each week | No node is built. |
+| The line | Each plant, each day | No plant is on a line in phase 0 yet. Whether the bench node is a plant is open. |
+| The part | Each node, each week | One node is built. Week 5's request names it. |
 | The purse | The gate out of phase 0, the end of week 19 | |
 
 ## Draws made
