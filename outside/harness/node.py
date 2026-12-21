@@ -13,6 +13,10 @@ class Silence(Exception):
     """Her printer printed nothing: the wait ran out, or the emulator ran out its ten minutes of line time."""
 
 
+class Stopped(Silence):
+    """The emulator ran out its ten minutes of line time. Her printer did not merely fall quiet."""
+
+
 class Teleprinter:
     """The far end of the line. It deals in five-bit characters only."""
 
@@ -32,7 +36,7 @@ class Teleprinter:
         except TimeoutError:
             raise Silence("nothing was printed") from None
         if not received:
-            raise Silence("nothing more was printed before the emulator stopped")
+            raise Stopped("nothing more was printed before the emulator stopped")
         return received[0]
 
     def type_and_read(self, character):

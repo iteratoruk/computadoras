@@ -1,0 +1,109 @@
+"""A trial at the bench: seat the PROMs, switch on, strike keys, read the page. Outside the seal.
+
+The room tells Peter what the page shows and nothing else. So the room needs
+her machine as she meets it: a page, and a keyboard that locks the keys her
+case cannot print. The keyboard is figure 7 of the 1964 description.
+
+The program tried here is the room's own. It is not Peter's and does not do
+his job: it answers each key with the line held at space for five bits.
+"""
+import unittest
+
+from harness import teleprinter, trial as bench
+from harness.node import Stopped
+from harness.trial import trial
+from support.roomcode import BIT, proms, reads_as, space_for
+
+A, B, P, Q, Z = 0x03, 0x19, 0x16, 0x17, 0x11
+LETTER_SHIFT, FIGURE_SHIFT, CARRIAGE_RETURN, LINE_FEED = 0x1F, 0x1B, 0x08, 0x02
+
+ANSWER = (
+    "        FIM P0,$00\n        SRC P0\n"
+    "IDLE:   JCN TZ,IDLE\n" + "        JMS BIT\n" * 12 + space_for(5) + "        JMS BIT\n" * 3 + "        JUN IDLE\n" + BIT
+)
+
+
+class ThePage(unittest.TestCase):
+    def test_letters_are_printed_small(self):
+        self.assertEqual(teleprinter.page([A, B]), ["ab"])
+
+    def test_after_the_figure_shift_the_same_characters_print_as_figures(self):
+        self.assertEqual(teleprinter.page([FIGURE_SHIFT, Q, P, Z, B]), ["10+?"])
+
+    def test_a_letter_shift_brings_the_letters_back(self):
+        self.assertEqual(teleprinter.page([FIGURE_SHIFT, Q, LETTER_SHIFT, Q]), ["1q"])
+
+    def test_a_new_line_is_a_carriage_return_and_a_line_feed(self):
+        self.assertEqual(teleprinter.page([A, CARRIAGE_RETURN, LINE_FEED, B]), ["a", "b"])
+
+    def test_a_line_feed_alone_keeps_the_column(self):
+        self.assertEqual(teleprinter.page([A, LINE_FEED, B]), ["a", " b"])
+
+    def test_a_place_struck_twice_is_a_blot(self):
+        self.assertEqual(teleprinter.page([A, B, CARRIAGE_RETURN, B]), ["#b"])
+
+    def test_the_page_may_begin_in_figures(self):
+        self.assertEqual(teleprinter.page([Q], case="figures"), ["1"])
+
+    def test_a_figure_with_no_type_in_the_record_is_shown_as_unknown(self):
+        self.assertEqual(teleprinter.page([FIGURE_SHIFT, 0x0D]), ["<figure of f>"])
+
+
+class HerKeyboard(unittest.TestCase):
+    def test_a_letter_key_sends_its_character(self):
+        self.assertEqual(teleprinter.key("a", case="letters"), A)
+
+    def test_a_figure_key_sends_the_character_of_the_letter_it_shares(self):
+        self.assertEqual(teleprinter.key("1", case="figures"), Q)
+
+    def test_plus_is_the_z_key_and_the_question_mark_is_the_b_key(self):
+        self.assertEqual([teleprinter.key("+", case="figures"), teleprinter.key("?", case="figures")], [Z, B])
+
+    def test_the_z_key_is_never_locked(self):
+        self.assertEqual([teleprinter.key("z", case="figures"), teleprinter.key("+", case="letters")], [Z, Z])
+
+    def test_a_figure_key_is_locked_in_letters(self):
+        with self.assertRaises(teleprinter.Locked):
+            teleprinter.key("1", case="letters")
+
+    def test_a_key_that_carries_only_a_letter_is_locked_in_figures(self):
+        with self.assertRaises(teleprinter.Locked):
+            teleprinter.key("q", case="figures")
+
+    def test_the_two_shift_keys_and_the_line_keys_are_named(self):
+        self.assertEqual(
+            [teleprinter.key(name, case="letters") for name in ("<1...>", "<A...>", "<cr>", "<lf>", " ")],
+            [FIGURE_SHIFT, LETTER_SHIFT, CARRIAGE_RETURN, LINE_FEED, 0x04],
+        )
+
+
+class ATrial(unittest.TestCase):
+    def test_it_gives_what_was_printed_before_the_first_key_and_after_each(self):
+        seen = trial(proms(ANSWER), ["a", "<1...>", "1"])
+        self.assertEqual(seen.printed, [[], [A, reads_as(5)], [FIGURE_SHIFT, reads_as(5)], [Q, reads_as(5)]])
+
+    def test_her_keyboard_follows_the_case_her_printer_is_in(self):
+        with self.assertRaises(teleprinter.Locked):
+            trial(proms(ANSWER), ["1"])
+
+    def test_the_page_is_all_of_it_in_order(self):
+        seen = trial(proms(ANSWER), ["a"])
+        self.assertEqual(seen.page(), teleprinter.page([A, reads_as(5)]))
+
+
+class ATrialThatOutlastsTheEmulator(unittest.TestCase):
+    """The emulator gives up after ten minutes on the line. That is not a quiet printer, and must not read as one."""
+
+    class _ANodeThatHasStopped:
+        class teleprinter:
+            @staticmethod
+            def read(patience):
+                raise Stopped("nothing more was printed before the emulator stopped")
+
+    def test_it_is_not_taken_for_a_quiet_printer(self):
+        with self.assertRaises(Stopped):
+            bench._until_quiet(self._ANodeThatHasStopped, quiet=0.01)
+
+
+if __name__ == "__main__":
+    unittest.main()

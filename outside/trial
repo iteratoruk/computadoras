@@ -1,0 +1,69 @@
+#!/usr/bin/env python3
+"""One trial at the bench. Outside the seal.
+
+    outside/trial <the week> <a listing> [<a listing> ...] -- <a key> <a key> ...
+
+Burns each listing into a 1702, seats them in the room's node in the order
+given, switches on, and strikes the keys one at a time, waiting for her
+printer to fall quiet after each. It prints what her printer printed before
+the first key and after each key, and then the page.
+
+That is all it shows. It takes no trace and reads no register: when a program
+of Peter's runs, the room and Peter share a head, so the room sees what the
+bench sees.
+
+A listing of Peter's is given here only when he has built his node and burned
+that PROM, in campaign time. The tool cannot know that. The room must.
+
+Keys are named as her keyboard has them: a letter, a figure, + or ?, a space,
+<1...> and <A...> for the two shift keys, <cr> and <lf>. Her machine starts in
+letters. A key her case locks is refused, and no trial is made.
+"""
+import os
+import sys
+
+HERE = os.path.dirname(os.path.abspath(__file__))
+sys.path.insert(0, HERE)
+
+from harness import teleprinter  # noqa: E402
+from harness.prom import burn  # noqa: E402
+from harness.trial import trial  # noqa: E402
+
+
+def shown(characters, case):
+    """Characters as the room writes them down: what was printed, with the shifts and line keys named."""
+    words = []
+    for character in characters:
+        case = teleprinter.case_after(character, case)
+        named = {0x1F: "<A...>", 0x1B: "<1...>", 0x08: "<cr>", 0x02: "<lf>", 0x04: "<space>", 0x00: "<nothing>"}
+        words.append(named.get(character) or teleprinter.page([character], case=case)[0])
+    return " ".join(words) if words else "nothing", case
+
+
+def main(arguments):
+    if "--" not in arguments or len(arguments) < 3:
+        sys.exit(__doc__)
+    week, listings, keys = int(arguments[0]), arguments[1:arguments.index("--")], arguments[arguments.index("--") + 1:]
+    proms = []
+    for listing in listings:
+        burned = burn(listing, prom="1702", behind="ttl", week=week)
+        if len(burned) != 1:
+            sys.exit(f"trial: {listing} fills {len(burned)} PROMs. Give one listing a PROM.")
+        proms.append(burned[0])
+    try:
+        seen = trial(proms, keys)
+    except teleprinter.Locked as locked:
+        sys.exit(f"trial: {locked}. No trial was made.")
+    case = "letters"
+    words, case = shown(seen.printed[0], case)
+    print(f"switched on:   {words}")
+    for name, after in zip(keys, seen.printed[1:]):
+        words, case = shown(after, case)
+        print(f"she strikes {name:6} {words}")
+    print("the page:")
+    for line in seen.page():
+        print(f"   |{line}")
+
+
+if __name__ == "__main__":
+    main(sys.argv[1:])

@@ -84,6 +84,7 @@ outside/faults            # spoils the wiring nine ways in a copy, and shows tha
 outside/thirty            # boots one node and then thirty together, and prints what they cost in time and memory
 outside/order inside/order-1.txt 1   # checks an order against the parts catalogue for a week of the campaign
 outside/draw <request> <number>      # makes one campaign draw from a pushed request and a number given afterwards
+outside/trial <week> <listing> -- <keys>   # burns a listing, seats it in the node, strikes the keys and prints what her page shows
 ```
 
 The first build fetches the whole of MAME and took about five minutes on a sixteen-core machine. MAME is never edited, and the build stops if it has been.

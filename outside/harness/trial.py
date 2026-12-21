@@ -1,0 +1,55 @@
+"""A trial at the bench. Outside the seal.
+
+Seat the PROMs, switch on, strike one key at a time and wait for her printer
+to fall quiet. The room keeps what the printer printed, in order, and nothing
+else: no trace, no register, no memory cell.
+"""
+from harness import teleprinter
+from harness.node import Node, Silence, Stopped
+
+# Wall-clock seconds with nothing printed before the room calls her printer quiet.
+QUIET = 0.25
+
+
+class Seen:
+    """What her printer printed: before the first key, and after each key in turn."""
+
+    def __init__(self, printed, case):
+        self.printed = printed
+        self._case = case
+
+    def page(self):
+        return teleprinter.page([character for after in self.printed for character in after], case=self._case)
+
+
+def trial(proms, keys, case="letters", seats=("4002-1",) * 4, quiet=QUIET):
+    """Run one trial of the bench node and return what was seen.
+
+    keys are named as her keyboard has them. case is the case her machine was
+    left in. Her keyboard follows her printer's case, and a locked key is refused.
+    """
+    printed, now = [], case
+    with Node("banco", proms, seats=seats) as node:
+        printed.append(_until_quiet(node, quiet))
+        for name in keys:
+            now = _case_after(printed[-1], now)
+            node.teleprinter.type(teleprinter.key(name, now))
+            printed.append(_until_quiet(node, quiet))
+    return Seen(printed, case)
+
+
+def _case_after(characters, case):
+    for character in characters:
+        case = teleprinter.case_after(character, case)
+    return case
+
+
+def _until_quiet(node, quiet):
+    characters = []
+    while True:
+        try:
+            characters.append(node.teleprinter.read(patience=quiet))
+        except Stopped:
+            raise
+        except Silence:
+            return characters
