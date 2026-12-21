@@ -18,6 +18,10 @@ LINE_SECONDS = 3600
 _S2 = {"<S2 to the line>": "the line terminals", "<S2 to her machine>": "her machine"}
 
 
+# Between two keys: she strikes the second as fast as her machine will send it, without waiting for the printer.
+AT_ONCE = "<and at once>"
+
+
 class Seen:
     """What her printer printed: before the first key, and after each key in turn."""
 
@@ -33,19 +37,23 @@ def trial(proms, keys, case="letters", seats=("4002-1",) * 4, quiet=QUIET, line_
     """Run one trial of the bench node and return what was seen.
 
     keys are named as her keyboard has them, and the hand switch is moved by
-    <S2 to the line> and <S2 to her machine>. case is the case her machine was
-    left in. Her keyboard follows her printer's case, and a locked key is refused.
+    <S2 to the line> and <S2 to her machine>. <and at once> between two keys
+    strikes the second with no wait. case is the case her machine was left in. Her keyboard follows her printer's case, and a locked key is refused.
     """
     printed, now = [], case
     with Node("banco", proms, seats=seats, seconds=line_seconds) as node:
         printed.append(_until_quiet(node, quiet))
-        for name in keys:
+        for place, name in enumerate(keys):
             now = _case_after(printed[-1], now)
+            if name == AT_ONCE:
+                printed.append([])
+                continue
             if name in _S2:
                 node.move_s2(_S2[name])
             else:
                 node.teleprinter.type(teleprinter.key(name, now))
-            printed.append(_until_quiet(node, quiet))
+            hurried = keys[place + 1:place + 2] == [AT_ONCE]
+            printed.append([] if hurried else _until_quiet(node, quiet))
     return Seen(printed, case)
 
 

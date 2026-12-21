@@ -96,6 +96,11 @@ class ATrial(unittest.TestCase):
         self.assertNotIn(reads_as(5), seen.printed[1])
         self.assertEqual(seen.printed[2][-1:], [reads_as(5)])
 
+    def test_two_keys_may_be_struck_with_no_wait_between_them(self):
+        seen = trial(proms(ANSWER), ["a", "<and at once>", "b"])
+        self.assertEqual(seen.printed[1:3], [[], []])
+        self.assertEqual(seen.printed[3][0], A)
+
     def test_the_page_is_all_of_it_in_order(self):
         seen = trial(proms(ANSWER), ["a"])
         self.assertEqual(seen.page(), teleprinter.page([A, reads_as(5)]))

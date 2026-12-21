@@ -3,8 +3,8 @@
 
     outside/trial <the week> <a listing> [<a listing> ...] -- <a key> <a key> ...
 
-Burns each listing into a 1702, seats them in the room's node in the order
-given, switches on, and strikes the keys one at a time, waiting for her
+Burns each listing into as many 1702s as it fills, seats them in the room's
+node in the order given, switches on, and strikes the keys one at a time, waiting for her
 printer to fall quiet after each. It prints what her printer printed before
 the first key and after each key, and then the page.
 
@@ -21,7 +21,8 @@ letters. A key her case locks is refused, and no trial is made.
 
 The hand switch of sheet 3 is moved in the same list: <S2 to the line> puts
 the two line terminals in the loop, with nothing on them, and
-<S2 to her machine> puts her machine back.
+<S2 to her machine> puts her machine back. <and at once> between two keys
+strikes the second as fast as her machine sends, with no wait for the printer.
 """
 import os
 import sys
@@ -51,10 +52,7 @@ def main(arguments):
     week, listings, keys = int(arguments[0]), arguments[1:arguments.index("--")], arguments[arguments.index("--") + 1:]
     proms = []
     for listing in listings:
-        burned = burn(listing, prom="1702", behind="ttl", week=week)
-        if len(burned) != 1:
-            sys.exit(f"trial: {listing} fills {len(burned)} PROMs. Give one listing a PROM.")
-        proms.append(burned[0])
+        proms.extend(burn(listing, prom="1702", behind="ttl", week=week))
     try:
         seen = trial(proms, keys)
     except teleprinter.Locked as locked:
@@ -64,7 +62,11 @@ def main(arguments):
     case = "letters"
     words, case = shown(seen.printed[0], case)
     print(f"switched on:   {words}")
-    for name, after in zip(keys, seen.printed[1:]):
+    for place, (name, after) in enumerate(zip(keys, seen.printed[1:])):
+        if name == "<and at once>" or keys[place + 1:place + 2] == ["<and at once>"]:
+            if name != "<and at once>":
+                print(f"she strikes {name:6} and at once")
+            continue
         words, case = shown(after, case)
         print(f"{name}: {words}" if name.startswith("<S2") else f"she strikes {name:6} {words}")
     print("the page:")
