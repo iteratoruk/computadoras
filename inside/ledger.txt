@@ -242,3 +242,91 @@ OWED TO THE MINISTER
    one I take the plug off the cord and bring its wires to a strip.
    By when Armando has the ten capacitors.
    Power off comes to the gate with a price, as ruled.
+
+------------------------------------------------------------------------
+WEEK 4.  Monday 6 to Sunday 12 December 1971.
+
+DOLLARS
+   Paid, order 1                      2,658.03
+      parts                           1,408.03
+      the trip                        1,250.00
+   Committed                              0.00
+   Left of the allowance              1,341.97
+   Left under the ceiling           497,341.97
+
+WHAT ARRIVED
+   Monday. The suitcase, whole: 139 pieces and four lots, counted
+   against order-1.txt. Nothing short and nothing broken.
+   The five 4002s are all marked 4002-1.
+   From Armando: the mains transformers, with the winding of 48 V, and
+   ten disc capacitors inside the range I gave.
+   From the ENTEL store: one wall socket for the plug of four pins.
+   On loan: the oscilloscope.
+
+NODES BUILT
+   One. On the bench, built to sheets 1 to 5. Finished on Thursday.
+   No PROM is in it yet.
+
+HOURS
+   Charged this week                        40
+      writing, the first program again       2 1/4  18 bytes differ
+      building, the node                    24 1/2  49 packages and stages
+      building, the programmer              13 1/4  of about 16
+   Design                                    0
+   Burning                                   0
+   Charged to date                         148 1/4
+
+WHAT HAS RUN
+   The node, with no PROM in it.
+   The rails, by the meter, are as sheet 4 says.
+   The clock, on the oscilloscope, is as sheet 1 says: 625 kHz.
+   The loop: her machine in the wall socket, RL set by the meter for
+   40 mA. She types and her machine prints. All thirty-two keys, each
+   printed as struck.
+   That is all. No program has run. The node has not sent a character,
+   and has not been seen to hear one.
+
+PARTS IN STOCK
+   Spares, as order 1 listed them: one 4004, one 4002-1, one of each
+   TTL type, and the small parts in its SPARE column.
+   Three 1702s. None is burned.
+   The programmer's parts not yet wired.
+
+ON LOAN
+   A meter and a bench supply, from Armando.
+   An oscilloscope from a university laboratory.
+
+FOUND HERE, PAID IN ESCUDOS, NOT IN THIS LEDGER'S DOLLARS
+   The teleprinter and its wall socket, from the ENTEL store.
+   The mains transformers and ten disc capacitors, from Armando.
+
+ORDERS
+   Order 1 is closed and paid. No new order.
+
+ON PAPER
+   node/cifra-2.lst                246 bytes. The first program, second
+                                   writing: the turn at starting, and
+                                   no figure begun in letters.
+                                   Not burned.
+   node/cifra.lst                  232 bytes. The first writing. Kept.
+   node/eco-2.lst                  68 bytes. Not burned.
+   node/program-1-answers.txt      week 3. Wrong on the figure shift.
+   node/program-1-answers-2.txt    the correction.
+   node/program-1-answers-3.txt    the two mends.
+   node/program-1-answers-4.txt    Thomas on the open turn, Emilia on
+                                   the card.
+   node/tarjeta.txt                the card, as proposed.
+   node/sheet-1 to sheet-5         the node. Built.
+   programmer/sheet-1-programmer   Partly built.
+
+AHEAD
+   To finish the programmer: 2 3/4 hours.
+   To burn the echo: 68 bytes, 22 minutes.
+   The echo goes into the node first. It proves the line both ways and
+   the RAM before anything larger is tried.
+   To burn the first program: 246 bytes, an hour and seven minutes.
+   Mend B is written after the first program has run, and before the
+   gate. It waits on the minister's ruling on what abandons a turn.
+
+OWED TO THE MINISTER
+   Nothing that stops the work.

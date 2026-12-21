@@ -1,0 +1,85 @@
+THE FIRST PROGRAM. THOMAS ON THE OPEN TURN, AND EMILIA ON THE CARD.
+P. Hillier, Santiago. Week 4, December 1971.
+For the minister. He asked for both before he rules.
+
+WHAT THOMAS WOULD WANT FROM THE SECTOR'S SIDE
+
+   He stands for the protocol, and for proof that it settles. He
+   refuses what works by accident, or only at today's size.
+
+   The minister leans to ii: a break in the loop abandons a turn that
+   was not ended. This is how I judge Thomas would take the three.
+
+   i, nothing abandons it. He would refuse it. It is right only if
+   nobody ever leaves a turn open, and that is an accident.
+
+   iii, time abandons it. He would refuse it. The two ends have no
+   clock in common. One can count the turn dead while the other counts
+   it alive, and nothing on the line tells them they disagree.
+
+   ii, a break abandons it. He would take it, on four conditions.
+
+   1. The rule is the same at both ends. If a break drops her unended
+      turn at the node, it drops the sector's unended turn at the
+      sector. Then one thing can be proved: after any break, no turn is
+      open anywhere, and the node holds the last figure that was ended
+      with +?.
+
+   2. A break is defined, in time. For the node as written it is a
+      space where a stop should be: about a seventh of a second of no
+      current. He would ask whether that is too short for a telephone
+      line. A line that clicks once a minute would then drop every turn
+      a worker types slowly, and she would never finish one. He would
+      want the pilot's count of breaks before the length is fixed.
+
+   3. Asking is safe to repeat. If the line breaks while the node is
+      answering, the sector cannot know whether its turn was ended or
+      dropped. It must be able to ask again and change nothing by
+      asking. The three new lines of the scenario give that.
+
+   4. The hand switch is a break, always. Moving it from her machine to
+      the line must open the loop long enough to be seen. On the node
+      as drawn it does: the switch breaks before it makes, and nothing
+      is on the line terminals. He would want that written down as part
+      of the protocol and not left as a habit of this switch.
+
+   He would also ask what the sector does with a figure when it cannot
+   tell a fresh one from an old one. That is Emilia's second objection
+   to the word, seen from the other end. It belongs to the format.
+
+   So: ii, the same at both ends, with the length of a break left open
+   until lines have been measured. The first two conditions are the
+   minister's and Thomas's. The last two the node meets already.
+
+WHAT EMILIA WOULD CHANGE ON THE CARD
+
+   As I judge her seat. She should sit at the machine with it.
+
+   Usted or companera. Both. Companera once, at the head, and usted in
+   every instruction. The first says which side the card is on. The
+   second is how a student speaks to a woman who has worked the plant
+   for twenty years. Tu on a card from the ministry would be a liberty.
+
+   The first line. LA CIFRA ES DE LA PLANTA would not survive. The plant
+   is also its manager. She would write that the figure belongs to
+   those who work there.
+
+   Where the figure goes. The card says the machine shows it to her
+   before anyone. She would ask: and then to whom? In this phase the
+   answer is to nobody, and she would have the card say so, and have it
+   changed the day that stops being true.
+
+   That she may change it. The card says the last figure counts. She
+   would say it as a right and not as a rule for mistakes: the figure
+   can be changed at any time, by the plant.
+
+   The order in capitals. She would strike NO TOQUE LAS TECLAS and give
+   the reason in its place: if she types while the machine types, both
+   are lost.
+
+   Who to call. When the machine does not answer, the card should name
+   someone in the plant. Not the ministry. Armando would want the same.
+
+   She would keep the line where the machine owns up to losing the
+   figure. She would keep produccion as the machine prints it, small
+   and without its accent, so that the card and the paper agree.
