@@ -8,7 +8,8 @@ here is what the page showed. I looked at no pin.
 
 A shift, a new line and a space print nothing. Where they matter they
 are named: (1...) the figure key, (A...) the letter key, (cr) and (lf)
-the two line keys.
+the two line keys. I know a shift from the node by her keyboard: after
+a letter shift the figure keys are locked.
 
 TRIAL 1. Monday. The echo, eco-2.lst, 68 bytes, in the first socket.
 
