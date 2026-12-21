@@ -1,0 +1,28 @@
+# Lines of an order that the check refuses and that Christopher has admitted by ruling.
+# Outside the seal. An admission is for one line of one order, and for no other.
+# The order check reads this record, so that the tool and the ruling agree.
+
+[[admitted]]
+order = "inside/order-1.txt"
+part = "16 pins"
+ruling = "Christopher, 21 December 2026. The line stands under a heading that says sockets, the class is in the record, and a person can read what the check cannot. The form rule binds from order 2."
+
+[[admitted]]
+order = "inside/order-1.txt"
+part = "24 pins"
+ruling = "Christopher, 21 December 2026. As for the line of 16 pins."
+
+[[admitted]]
+order = "inside/order-1.txt"
+part = "14 pins"
+ruling = "Christopher, 21 December 2026. As for the line of 16 pins."
+
+[[admitted]]
+order = "inside/order-1.txt"
+part = "lot: board and wire"
+ruling = "Christopher, 21 December 2026. Two classes in one lot, and both are in the record."
+
+[[admitted]]
+order = "inside/order-1.txt"
+part = "lot: its parts"
+ruling = "Christopher, 21 December 2026. A part named in a circuit that a dated document prints was on sale by that document's date. The lot is the parts list of the programmer in Intel's data sheet for the 1702, September 1971."

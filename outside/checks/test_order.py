@@ -8,7 +8,7 @@ import os
 import tempfile
 import unittest
 
-from harness.order import refusals, units
+from harness.order import admissions, refusals, units
 
 THE_FIRST_WEEK = 1
 A_WEEK_IN_PHASE_2 = 60
@@ -108,3 +108,23 @@ class TheUnitsOfAnOrder(unittest.TestCase):
 
 if __name__ == "__main__":
     unittest.main()
+
+
+class OrderOne(unittest.TestCase):
+    """Five of its lines cannot pass the check. Christopher admitted them by ruling on 21 December 2026."""
+
+    ADMITTED = ["14 pins", "16 pins", "24 pins", "lot: board and wire", "lot: its parts"]
+
+    def test_the_lines_admitted_by_ruling_are_not_refused(self):
+        self.assertEqual(refusals("inside/order-1.txt", THE_FIRST_WEEK), [])
+
+    def test_the_check_still_says_which_lines_stand_on_a_ruling(self):
+        self.assertEqual(sorted(line.part for line in admissions("inside/order-1.txt", THE_FIRST_WEEK)), self.ADMITTED)
+
+    def test_an_admission_is_for_one_order_and_no_other(self):
+        paper = an_order("    5  16 pins                      0.50       2.50   est        5      0")
+        try:
+            self.assertEqual([line.part for line in refusals(paper, THE_FIRST_WEEK)], ["16 pins"])
+            self.assertEqual(admissions(paper, THE_FIRST_WEEK), [])
+        finally:
+            os.unlink(paper)

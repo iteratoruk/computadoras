@@ -3,13 +3,22 @@
 It reads Peter's list as he wrote it and changes nothing in it. A line of the
 list starts with a quantity. Each line must name a part in the catalogue, and
 the part must be on sale by the week of the order.
+
+A line the check refuses may be admitted by Christopher's ruling. The record
+of admissions is outside/catalogue/admitted.toml. An admission is for one
+line of one order.
 """
+import os
 import re
+import tomllib
 from collections import namedtuple
 
 from harness import catalogue
 
 Refusal = namedtuple("Refusal", "line_number part reason")
+
+_REPOSITORY = os.path.realpath(os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", ".."))
+_ADMITTED = os.path.join(_REPOSITORY, "outside", "catalogue", "admitted.toml")
 
 _STARTS_WITH_A_QUANTITY = re.compile(r"^\s+(\d+)\s+(\S.*)$")
 _LINE = re.compile(r"^\s+(\d+)\s+(\S.*?)\s+[\d,]*\.\d\d\s+[\d,]+\.\d\d\s+\S+(\s+\d+\s+\d+)?\s*$")
@@ -46,8 +55,7 @@ def _catalogue_name(part):
     return max(fitting, key=len) if fitting else None
 
 
-def refusals(paper, week):
-    """Every line of the order the catalogue refuses in the given week of the campaign."""
+def _refused_by_the_catalogue(paper, week):
     refused = []
     for number, quantity, part in _lines(paper):
         if quantity is None:
@@ -59,6 +67,27 @@ def refusals(paper, week):
         elif week < catalogue.first_week(name):
             refused.append(Refusal(number, part, f"not on sale before week {catalogue.first_week(name)}"))
     return refused
+
+
+def _rulings(paper):
+    """{part: ruling} for the lines of this order that Christopher has admitted."""
+    with open(_ADMITTED, "rb") as record:
+        admitted = tomllib.load(record)["admitted"]
+    order = os.path.relpath(os.path.realpath(paper), _REPOSITORY)
+    return {entry["part"]: entry["ruling"] for entry in admitted if entry["order"] == order}
+
+
+def refusals(paper, week):
+    """Every line of the order that is refused in the given week of the campaign, and not admitted by ruling."""
+    rulings = _rulings(paper)
+    return [line for line in _refused_by_the_catalogue(paper, week) if line.part not in rulings]
+
+
+def admissions(paper, week):
+    """Every line the check would refuse that stands on a ruling. The reason given is the ruling."""
+    rulings = _rulings(paper)
+    return [Refusal(line.line_number, line.part, rulings[line.part])
+            for line in _refused_by_the_catalogue(paper, week) if line.part in rulings]
 
 
 def units(paper):

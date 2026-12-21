@@ -86,7 +86,7 @@ A seal is a line that nothing inside the system may cross: no part, no document 
 - **[settled]** A document dated only by month counts from its first day. Ruled by Christopher on 20 December 2026.
 - **[settled]** The catalogue holds parts with a type number. Passives and hardware enter as classes, one dated source a class. A lot is an order line of a class. An order's week is the week its list closes. Ruled by Christopher on 20 December 2026.
 - **[settled]** The LM309 and the 723 are admitted, on Peter's asking. Ruled by Christopher on the same day.
-- **[proposed]** A part named in a circuit that a dated document prints was on sale by that document's date. Proposed by Christopher on 21 December 2026.
+- **[settled]** A part named in a circuit that a dated document prints was on sale by that document's date. Ruled by Christopher on 21 December 2026.
 - So in phase 0 Peter designs the node's bus logic himself, from the library. He does not copy Intel's board.
 
 ### Technical seal
@@ -188,7 +188,10 @@ Nothing inside the system may know more economics than the team could.
   - Power off is noted. It is not for the first program. Peter brings it to the gate with a price.
   - No word for an empty node yet. The bare word stands. The cells left in the PROM are Peter's room to mend a program that has never run. Ruled by Flores on 21 December 2026.
   - The node gives the turn when it starts. Her page then shows when the node has woken, and she knows that what it held is gone. Ruled by Flores on the same day.
-  - Nothing is rewritten on the forgotten figure shift before the program has run. Ruled by Flores on the same day.
+  - Asking must never lose the figure. Ruled by Flores on 21 December 2026, on Armando's refusal.
+  - Mend A is written now, in the first PROM: a character typed in letters when no figure is going is dropped. It is not the node refusing her. On this keyboard a figure cannot begin in letters, so nothing she could mean is turned away. Ruled by Flores on the same day.
+  - Mend B is owed before the gate, in the second PROM: the figure being typed is kept apart from the figure held until her turn ends. A held figure may be the only copy while the line is cut. Peter says whether it is written before the first run or after. Ruled by Flores on the same day.
+  - A card on the machine: yes. Ruled by Flores on the same day. Its words are proposed.
 - Held under the open format, from Peter's page of week 3, as Emilia's objections to PRODUCCION. It is the planner's noun and carries no unit. A fresh figure and an old one print alike. The word does not say that the figure is still in the plant.
 
 ## 6. Scope and phases
@@ -391,7 +394,7 @@ The project is played under fragile political and economic conditions. Part of t
 
 ## 9. The first thing to build [settled]
 
-One factory node on the bench. Settled by Flores on 20 December 2026.
+One factory node on the bench. Settled by Flores on 20 December 2026. The last three lines were added by Christopher on 21 December 2026.
 
 ```gherkin
 Scenario: She enters the day's figure
@@ -404,6 +407,9 @@ Scenario: She enters the day's figure
   And the node prints the figure back to her in Spanish, once
   And the figure is still in the node after the line is cut and restored
   And the whole program fits in 512 bytes
+  And a turn with nothing in it leaves the figure as it was
+  And +? typed without the figure shift leaves the figure as it was
+  And a turn she has not ended leaves the figure as it was
 ```
 
 It is the smallest thing that puts Emilia in the operator's seat, exercises the ledger, and tests all three of her rules that a single node can test.
@@ -695,7 +701,7 @@ Both by a search. The room did not read the pages.
 - Verified by reading the page, from the library. Siemens' description of December 1964, figure 49. In the two-wire single-current arrangement the receiving magnet and the send contact are in series between pins 1 and 4 of a four-pin plug. Pins 2 and 3 are bridged in the wall socket. The mains lead is separate.
 - Finding, from the same description. The machine holds no source of line current. The one built-in supply it names is for the two-colour magnet. Siemens' instructions of March 1965 have a remote control unit standing beside the machine in a telex installation.
 - Not found: what the ENTEL store's crates held, and still not the make of the machines in store.
-- **[settled]** The teleprinter is a Siemens 100 with its cord and four-pin plug, a roll of paper, and the operating instructions the library holds. It has the narrow keyboard, with + on Z and ? on B. There is no remote control unit in the crate. Ruled by Christopher on 20 December 2026. The keyboard rests on no document, and section 12 says so.
+- **[settled]** The teleprinter is a Siemens 100 with its cord and four-pin plug, a roll of paper, and the operating instructions the library holds. It has the narrow keyboard, with + on Z and ? on B. There is no remote control unit in the crate. Ruled by Christopher on 20 December 2026. The keyboard was first entered in section 12 as resting on no document. It now rests on the description of December 1964, and the entry is struck.
 - What the room has told Peter he finds by looking. The plug has four pins. By the description, the send contact is between pins 1 and 2 and the magnet between pins 3 and 4. The wall socket that bridges 2 and 3 did not come, so he bridges them himself. Nothing in the crate makes line current. The description of December 1964, page 7, gives the narrow keyboard four rows and the motor about half a second to come up.
 - The room has given him no reading of the meter on the plug. No document on hand gives the magnet's resistance.
 
@@ -760,7 +766,7 @@ Written on 21 December 2026.
 
 - **[settled]** The three socket lines of order 1 and "lot: board and wire" are admitted. Their classes are in the record, and a person can read what the check cannot. The form rule binds from order 2. Ruled by Christopher on 21 December 2026.
 - **[settled]** "lot: its parts" is admitted on the maker's circuit, under the rule proposed in section 3. Verified by reading: Intel's data sheet for the 1702 is dated September 1971 on its cover, and prints the programmer's circuit and its parts list, every semiconductor in the lot by type. Peter's sheet copies it from pages 13 to 17. September 1971 is before week 1.
-- So no line of order 1 is refused any longer by ruling. `outside/order` still prints the five lines. The request for the suitcase stands as it was pushed.
+- So no line of order 1 is refused any longer. The five admissions are in `outside/catalogue/admitted.toml`, which `outside/order` reads. It prints each of the five as admitted by ruling and refuses none. An admission is for one line of one order. The request for the suitcase stands as it was pushed.
 - **[settled]** All five 4002s are the first kind, the 4002-1. Christopher's word, on 21 December 2026. Peter is told when the suitcase opens.
 - **[settled]** One wall socket for the four-pin plug comes from the ENTEL store, and ten disc capacitors from the importer, both on the bench on the Monday of week 4. The capacitors are what the importer had, not a value Peter chose. Ruled by Flores on the same day.
 
@@ -772,14 +778,16 @@ Written on 21 December 2026.
 - Verified, from the library. The same description, at figure 15, and the operating instructions of March 1965, section 2.1: after the letter shift, the keys that carry only figures or signs are locked. After the figure shift, the keys that carry only a letter are locked.
 - So the figures cannot be struck in letters. Peter's page of week 3 has her typing QWER for 1234. On this keyboard that cannot happen. He has corrected it in `inside/node/program-1-answers-2.txt`.
 - Verified, from the library. The machine prints small letters. Her paper reads produccion.
-- The room has told Peter his keyboard is as figure 7 shows, and locks as the instructions say. That is the room's reading of the ruling. Christopher may overrule it.
+- **[settled]** The bench machine's keyboard is as figure 7 shows: its own row of figures, the case lock, + on Z and ? on B, and small letters. It rests on the description of 1964. Ruled by Christopher on 21 December 2026.
+- **[settled]** Peter's answer of week 3 was wrong through the room's error and costs him nothing. Ruled by Christopher on the same day.
 
 #### What each bench check catches
 
 - `outside/faults` spoils one thing in a copy of the wiring for each of the nine bench checks, builds the emulator from the copy, and runs the checks. The wiring itself is never touched.
 - Finding. On the first run eight faults were caught and one was missed. With every empty socket reading FF, the check of the sockets still passed. The pinned core passes over FF as it passes over 00. The data sheet gives FF no meaning. The check had proved that the walk comes round, and nothing about what an empty socket reads.
 - The check now reads a cell of the empty second socket and says whether it is 00. It is caught by the same fault. All nine faults are caught.
-- Finding. The new check leans on a FIN in the last cell of a page taking its byte from the next page. The pinned core does this. Whether the data sheet of 1971 says so has not been read. It is owed.
+- Finding. The new check leans on a FIN in the last cell of a page taking its byte from the next page. The pinned core does this.
+- Verified by reading the pages, from the library. The MCS-4 data sheet of November 1971, pages 5 and 6, says of FIN only that the contents of register pair 0 are sent out as an address at A1 and A2 time. It says nothing of the last cell of a page, and nothing of which ROM answers. It gives the codes FE and FF no meaning. So the check rests on the core and not on a period document. `outside/faults` kept, by Christopher's word.
 
 | Check | The fault it catches |
 |---|---|
@@ -798,7 +806,7 @@ Written on 21 December 2026.
 
 #### The draw
 
-- Not done. No number was given for request 0001: the message held a placeholder where the six throws should be. The room has drawn nothing. Week 4 has not opened.
+- Not done. No number was given for request 0001. The first message held a placeholder where the six throws should be, and the second held six blanks. The room has drawn nothing. Week 4 has not opened.
 
 ## 11. Spikes still needed
 
@@ -858,10 +866,9 @@ Every rule names the departure from the period that it answers. Compromises are 
 | A later notice speaks for an earlier week | In week 1 nobody could read a notice printed in week 9. | The library is fixed when a phase opens, with the gate as its horizon. So a document dated inside the phase may speak for a part that was on sale in the current week. It may not bring a part forward: each catalogue entry has a first week on sale, and the catalogue refuses the part before it. |
 | Every byte takes | A cell of a 1702 may fail to program, and a PROM may have to be erased and burned again. | The pinned emulator has a program store that is simply loaded. Burning is charged in hours by the byte, with reading back inside the rate. No byte is drawn as failing. |
 | Thinking that draws nothing is free | A man at a bench spends hours on what he never draws. | Design is charged by the package or stage drawn, because a drawing can be counted. Working a margin out, reading a data sheet and looking at a machine cost no hours. |
-| The narrow keyboard | Which keyboard the stored machines had is not known. | The teleprinter on Peter's bench has the narrow keyboard, with + on Z and ? on B, by Christopher's ruling. It rests on no document. The make rests on La Nación of 1964, which has the state's telex equipment bought from Siemens. |
 | The poster carries a record of its making | A silkscreen poster of 1972 carried no such record, and none existed. | `inside/cultural-artefacts/la-cinta.svg` is kept as the tool delivered it, with its embedded content-credentials manifest. The manifest is not stripped. It is the one thing under `inside/` that names anything outside the seal. |
 
-The entries for the poster, for the later notice, for the byte that takes, for thinking and for the keyboard were ruled by Christopher on 20 December 2026. The entries for the line and for the far teleprinter were accepted by him on the same day. The entry for the board was ruled by him on the same day, as one umbrella over the clock, the reset, the supplies and the bus logic.
+The entries for the poster, for the later notice, for the byte that takes and for thinking were ruled by Christopher on 20 December 2026. The entries for the line and for the far teleprinter were accepted by him on the same day. The entry for the board was ruled by him on the same day, as one umbrella over the clock, the reset, the supplies and the bus logic.
 
 ## 13. Open decisions
 
