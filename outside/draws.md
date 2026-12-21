@@ -64,3 +64,14 @@ The tool writes each draw below this line. A request named here has been drawn a
 - A roll is 1 + (SHA-256 of "commit:number:die", read as a whole number, modulo the die's sides).
 - part: 77 of 100, lives
 - which: not rolled. It is rolled only if part is dies.
+
+### Week 6: the part and the street
+
+- Request: `outside/draws/0003-week-6.toml`
+- Commit of the request: `15347f0c323293027ff5d8ca92827d757e9688b6`
+- Christopher's number: 546654
+- A roll is 1 + (SHA-256 of "commit:number:die", read as a whole number, modulo the die's sides).
+- part: 75 of 100, lives
+- which: not rolled. It is rolled only if part is dies.
+- street: 2 of 4, open
+- more: not rolled. It is rolled only if street is closed.
