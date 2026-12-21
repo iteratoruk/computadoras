@@ -1,0 +1,167 @@
+THE FIRST PROGRAM. ANSWERS, BEFORE THE FIRST BYTE.
+P. Hillier, Santiago. Week 3, Monday 29 November 1971.
+For the minister. Nothing on this page has run.
+
+AS RULED, FOR THE FIRST PROGRAM ONLY
+
+   The node keeps what she types and prints it back. It refuses nothing.
+   The word is PRODUCCION.
+   The last figure in her turn is the day's figure.
+   A turn with nothing in it asks the node what it holds.
+   Her turn ends at +?. A letter shift after it is ignored. The node
+   gives the turn with +? and a letter shift.
+   Power off is not in this program.
+
+THE WORD, AND WHAT EMILIA WOULD MAKE OF IT
+
+   PRODUCCION goes into the table as ruled. Ten characters. No accent:
+   the telegraph alphabet has none.
+
+   I am the wrong man to weigh a Spanish word. This is how I judge her
+   seat, and the paper itself should be put in front of her at the gate.
+
+   She would take it so far: it is Spanish, it names the plant's own
+   figure, and it comes before anything goes up the line. That is her
+   first rule, kept.
+
+   She would object on three counts.
+
+   1. It is the planner's noun. On the floor the figure is so many tons
+      or so many pieces. The word carries no unit, and says no more than
+      the heading of a column at the ministry. Sebastian objects with
+      her from the other side: a figure with no unit and no day is not
+      yet a figure for his table. Both wait on the format, which is open.
+
+   2. The same line is printed for a figure typed a moment ago and for
+      one held since last week. Her paper does not tell her which. The
+      node cannot tell either. DE HOY was struck for that reason, and
+      she would say the fault is still there with the words taken off.
+
+   3. The word says what the figure is and not where it is. It does not
+      say that the figure is still in the plant and has gone nowhere.
+      In this phase nothing goes anywhere, so the paper tells no lie.
+      When there is a sector it will want saying.
+
+   Armando would not object. Telex has been written without accents for
+   as long as there has been telex, and the operators read it so.
+
+   The table is the last thing in the PROM. A different word costs its
+   own bytes and moves nothing else.
+
+IF SHE FORGETS THE FIGURE SHIFT
+
+   She means 1234+? and strikes the same keys in letters.
+
+   Her own machine prints QWERZB as she types. The node prints nothing.
+   Z and B in letters are not + and ?, so her turn has not ended, and
+   the node is still listening. That silence is the first thing she
+   sees. Nothing has been kept as the day's figure yet.
+
+   If she ends the line, shifts and types it again, the node prints
+   PRODUCCION 1234. The first line is forgotten. That is the ruling on
+   the last figure, and it is the way out I would teach.
+
+   If she only shifts and types +?, her turn ends, and the node prints
+   PRODUCCION QWERZB. It has kept the letters as the day's figure, and
+   it holds them until she enters another.
+
+   The sector would get what she is shown: QWERZB. The node has one way
+   of saying what it holds, and it is the same for her and for the line.
+   In this phase there is no sector and nothing goes up.
+
+   The node could put a figure shift in front of whatever she typed,
+   and QWER would come back as 1234. I have not written that. It would
+   be the node deciding what she meant.
+
+ASKED, AND IT HOLDS NOTHING
+
+   It prints the word and nothing after it, and gives the turn:
+
+      PRODUCCION
+      +?
+
+   This costs no bytes. It is also poor. A worker who reads a bare word
+   cannot tell an empty node from a broken one.
+
+   A word in that place, such as SIN CIFRA, is about 18 bytes: two and a
+   quarter hours, and it fits in the cells left in the PROM. I have not
+   written it. It is a word in her language, and it is not mine to pick.
+
+ASKED AFTER THE MAINS HAVE FAILED AND COME BACK
+
+   The same as above: the word, and nothing after it.
+
+   The figure lives in the RAM, and the RAM is cleared when the node
+   starts. A turn that was half typed is lost with it. Her paper cannot
+   tell her whether the node never had a figure or had one and lost it.
+
+   When it starts, the node sends one letter shift, so that her machine
+   and the node agree on the case. It prints nothing.
+
+   For two bytes more the node could give the turn when it starts. Then
+   a +? she did not ask for would stand on her paper after every failure
+   of the mains, if her machine was running to print it. Her motor takes
+   half a second to come up, by the maker's figures, and the node's
+   reset takes a second, so it probably would be. I have not written it:
+   as ruled, the node prints nothing until her turn has ended.
+
+   A cut line loses nothing. Her machine switched off loses nothing.
+   Only the mains at the node do.
+
+WHAT I HAVE CHOSEN MYSELF
+
+   Small things the rulings do not reach. Each can be changed.
+
+   Her paper. The node answers on a new line, and puts its +? at the
+   start of the line after. What she types next stands beside it:
+
+      1234+?
+      PRODUCCION 1234
+      +?1250+?
+      PRODUCCION 1250
+      +?+?
+      PRODUCCION 1250
+      +?
+
+   The third turn is empty: she asks, and is told what the node holds.
+
+   A + is never kept. It is the first half of the end of her turn, and
+   the node waits to see whether ? follows. If something else follows,
+   the + is dropped. She sees that in what is printed back.
+
+   Her shifts inside a figure are kept, in their places. What is printed
+   back begins in the case she was in when the figure began.
+
+   A figure is fourteen characters at most, her shifts counted. The rest
+   is dropped. She sees that too.
+
+   A line end is a carriage return or a line feed. Either one.
+
+   A character with no stop after it is passed over, and the node waits
+   for current. That is a cut line, or her machine switched off.
+
+   If she types while the node is printing, both are spoiled. The node
+   does not listen while it prints. This is the one loop, and it is the
+   same on any telex.
+
+   The node waits a third of a second after her ? before it prints. Her
+   letter shift passes in that time, if she sends it at a typist's pace.
+   A slow one meets the node's first character.
+
+THE PRICE, AS WRITTEN
+
+   232 bytes. I priced 226.
+      212 of program.
+       20 of text: the word, the line ends, the shifts and +?.
+   One PROM. 24 cells are left in it.
+   Sixteen bytes of the RAM, on one chip. The node has 160.
+   All sixteen registers of the 4004, and all three levels of its
+   address stack. Whatever is added next must keep its working figures
+   in the RAM, and must not call deeper.
+
+   Writing: 29 hours. Burning: an hour and three minutes.
+
+   Two bytes depend on which kind of 4002 the courier was sold. They are
+   marked in the listing and are set when the parts are on the bench.
+
+   The listing is node/cifra.lst.

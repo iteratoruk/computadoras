@@ -144,3 +144,101 @@ NOTHING HAS RUN.
 OWED TO THE MINISTER
    The four decisions in node/program-1-price.txt. I write no byte of
    the first program until I have them.
+
+------------------------------------------------------------------------
+WEEK 3.  Monday 29 November to Sunday 5 December 1971.
+
+DOLLARS
+   Paid                                   0.00
+   Committed, order 1                 2,658.03
+   Left of the allowance              1,341.97
+   Left under the ceiling           497,341.97
+   Nothing spent this week.
+
+NODES BUILT
+   None.
+
+PARTS IN STOCK
+   None.
+
+ON LOAN
+   A meter and a bench supply, from Armando.
+   An oscilloscope from a university laboratory, promised for week 4.
+
+FOUND HERE, PAID IN ESCUDOS, NOT IN THIS LEDGER'S DOLLARS
+   One teleprinter from the ENTEL store. On the bench since week 2.
+   Mains transformers, promised by Armando for week 4, with the fourth
+   winding of 48 V for the programmer.
+   Ten disc capacitors of 0.01 uF, for the MOS packages. Armando is to
+   find them here. Not yet on the bench.
+
+HOURS
+   Charged this week                        29
+      writing, the first program            29      232 bytes
+   Design                                    0
+   Burning                                   0
+   Building                                  0
+   I wait for the rest of the week: eleven hours. There is nothing to
+   build with until the courier comes.
+   Charged to date                         108 1/4
+
+WHAT ARRIVED
+   Nothing. The courier is due on Monday.
+
+ORDERS
+   Order 1 is with the courier. Due Monday 6 December, week 4.
+   No new order. From order 2 on, orders go on the ministry's form: one
+   line a part, the part's catalogue name first.
+
+ON PAPER
+   node/eco.lst                    57 bytes. The first writing. Kept.
+   node/eco-2.lst                  68 bytes. For the node as drawn.
+                                   Not burned.
+   node/cifra.lst                  232 bytes. The first program.
+                                   Not burned.
+   node/program-1-answers.txt      what the minister asked, answered
+                                   before the first byte.
+   node/program-1-price.txt        the price as it stood in week 2.
+   node/sheet-1 to sheet-5         the node. Not built.
+   programmer/sheet-1-programmer   Not built.
+
+THE TELEPRINTER, BY LOOKING
+   A Siemens 100, with its cord and a plug of four pins, a roll of
+   paper and the operating instructions. The narrow keyboard: + is on Z
+   and ? is on B, in figures. There is no remote control unit.
+   By the maker's description the keyboard contact is between pins 1
+   and 2 of the plug and the printer's magnet between pins 3 and 4. The
+   wall socket joins 2 to 3, and the loop is then pins 1 and 4. No wall
+   socket came. Nothing in the machine makes line current: the 150 V of
+   sheet 4 does that.
+   This answers the two questions left open on sheet 3. The sheet stands
+   as drawn.
+   It has not been tried in a loop. There is no loop supply until the
+   transformers come.
+
+FOUND IN THE WRITING
+   The program is one PROM, 232 bytes against 226 priced.
+   It uses all sixteen registers of the 4004 and all three levels of
+   its address stack. The next thing added keeps its figures in the RAM.
+   Two bytes name the RAM chip and wait on the kind of 4002 that comes.
+   Only the mains at the node lose the figure. A cut line does not.
+
+AHEAD
+   To build the node: 49 packages and stages, about 25 hours.
+   To build the programmer: about 16 hours.
+   To burn the echo: 68 bytes, 22 minutes.
+   To burn the first program: 232 bytes, an hour and three minutes.
+   The echo goes into the node first. The first program is burned when
+   the echo has run.
+
+NOTHING HAS RUN.
+
+OWED TO THE MINISTER
+   Nothing that stops the work. Four things are asked.
+   Whether a word is to stand where the node holds nothing, and which
+   word. About 18 bytes.
+   Whether the node gives the turn when it starts. Two bytes.
+   A wall socket for the plug of four pins, from the same store. Without
+   one I take the plug off the cord and bring its wires to a strip.
+   By when Armando has the ten capacitors.
+   Power off comes to the gate with a price, as ruled.
