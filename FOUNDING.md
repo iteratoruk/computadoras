@@ -141,6 +141,7 @@ Nothing inside the system may know more economics than the team could.
 - **[settled]** The sector machine is SIMH's PDP-8, pinned and unmodified, standing in for Santiago's own copy.
 - **[settled]** The tree keeps the two sides apart as `inside/` and `outside/`. Ruled by Christopher on 20 December 2026.
 - **[proposed]** Do not lean on an emulator quirk. Record it as a finding.
+- **[proposed]** When a program of Peter's runs, the room tells him what the page shows and what he pays to see at a pin. The room takes no trace of its own and does not look inside the node, because the room and Peter share a head. Proposed by Christopher on 21 December 2026. What the room finds wrong with it is in section 10.
 
 ### Two voices
 
@@ -192,8 +193,10 @@ Nothing inside the system may know more economics than the team could.
   - Mend A is written now, in the first PROM: a character typed in letters when no figure is going is dropped. It is not the node refusing her. On this keyboard a figure cannot begin in letters, so nothing she could mean is turned away. Ruled by Flores on the same day.
   - Mend B is owed before the gate, in the second PROM: the figure being typed is kept apart from the figure held until her turn ends. A held figure may be the only copy while the line is cut. Peter says whether it is written before the first run or after. Ruled by Flores on the same day.
   - A card on the machine: yes. Ruled by Flores on the same day. It stands as proposed in `inside/node/tarjeta.txt`, and is settled when Emilia has sat at the machine with it.
+  - Emilia's five changes to the card are taken. She writes the second card. Peter checks that it promises nothing the machine does not do. Ruled by Flores on 21 December 2026. The card is `inside/node/tarjeta-2.txt` and the check is `inside/node/tarjeta-2-check.txt`.
   - Mend A and the turn at starting are approved at 18 bytes and two and a quarter hours. Mend B comes after the first run and before the gate. Agreed by Flores on 21 December 2026.
-- **[open]** What abandons a turn she has not ended. Flores leans to a break in the loop. He rules when he has heard what Thomas would want from the sector's side. Peter's page is `inside/node/program-1-answers-4.txt`.
+- **[settled]** A break in the loop abandons a turn she has not ended, on Thomas's four conditions. The hand switch always counts. Ruled by Flores on 21 December 2026. The length of a break is what the telex service takes for a clearing signal, if the library has a figure. It has: 300 to 1,000 milliseconds of no current. The source is in section 10. Mend B is written on it.
+- **[open]** Whether a line end drops the figure before it. Whether the first program is ready for Emilia to sit at. Both are asked of Flores in `inside/node/program-1-mend-b.txt`.
 - Held under the open format, from Peter's page of week 3, as Emilia's objections to PRODUCCION. It is the planner's noun and carries no unit. A fresh figure and an old one print alike. The word does not say that the figure is still in the plant.
 
 ## 6. Scope and phases
@@ -356,6 +359,10 @@ Offered by Christopher on 20 December 2026, and settled by him on the same day a
   - One request a week names every draw of that week, and one number answers it.
 - **[settled]** Which kind of 4002 the courier was sold is Christopher's to say when the suitcase opens.
 
+Offered by Christopher on 21 December 2026. Used for week 5. What the room finds wrong with it is in section 10.
+
+- **[proposed]** A trial costs a quarter of an hour: seat the PROM, switch on, type, read the page. Each pin looked at with the oscilloscope in a trial is a quarter of an hour more. Meter readings are inside the trial. Finding a fault at the desk is free, and its mend is charged as writing and burning.
+
 ### The two books
 
 **[settled]** Ruled by Christopher on 20 December 2026. This section keeps the rules and the bill of materials. It does not keep the running state.
@@ -393,6 +400,21 @@ The project is played under fragile political and economic conditions. Part of t
 - **[settled]** A purse cut falls on the next phase's allowance. Ruled by Flores on 20 December 2026.
 - **[settled]** In a short suitcase each unit is drawn separately, and arrives or does not at even odds. A unit that does not arrive is not paid for: the seller could not fill it. The trip is paid in full. A unit is one piece and a lot is one unit. Ruled by Christopher on 20 December 2026.
 - The part draw covers every package on the node. That includes the eleven that put the PROMs on the bus, though the emulator has none of them.
+- **[settled]** The part draw counts the packages seated when the week opens. A PROM seated during a week joins the next week's request. Ruled by Christopher on 21 December 2026.
+- **[settled]** The bench node is not a plant. There is no line in phase 0, and no line draw before the pilot. Ruled by Christopher on the same day.
+
+Feasts. Proposed by Christopher on 21 December 2026, until the room has said what is wrong with them. That is in section 10. They start with the request for week 6. Weeks already charged stand.
+
+- **[proposed]** The bench sometimes closes for a feast. A closed day takes eight hours from the week. Nothing is built, written, burned or tried, and nothing is charged. The courier is not affected.
+- **[proposed]** Three kinds.
+  - Feasts on the calendar: public holidays and the days around them, from the library. No draw.
+  - Milestone feasts: when the first program passes section 9, and when the gate is accepted. Three days, and one die for more. The feast is taken at the start of the following week, with its die in that week's request.
+  - The street: one more die in each week's request. A week in which the library shows a dated political event is a marked week, with higher odds. Three days, and one die for more.
+- **[proposed]** The die for more: 1 to 3 is three days, 4 or 5 is four, 6 closes the week.
+- **[proposed]** Phase 0 odds for the street: 1 in 20 in an ordinary week, 1 in 4 in a marked week. Peter does not know them.
+- **[proposed]** No draw decides what a person chooses or whether a person succeeds. The feast is a draw on the country.
+- **[proposed]** The calendar is built from La Nación for the weeks to the gate: the public holidays, and each dated political event with the date of the paper that announced it. The room marks the weeks. Peter knows a holiday in advance, and an event only from the day the paper announced it. It is `outside/calendar.md`.
+- **[proposed]** Peter may ask Marcela what is on the calendar, and plan round it.
 
 ## 9. The first thing to build [settled]
 
@@ -823,6 +845,85 @@ Written on 21 December 2026.
 - Nothing of Peter's has run. His node and his programmer must both be built, and a PROM burned, before the room runs a listing of his. The programmer wants two and three quarter hours more.
 - `outside/draws/0002-week-5.toml` is pushed and waits for a number. It names the part, for one node of twenty packages. What it leaves to Christopher: whether a PROM seated in the week is a package for that week, and whether the bench node is a plant for the line draw.
 
+### Week 5: the trials, the break, the hand switch and the calendar
+
+Written on 21 December 2026.
+
+The draw.
+
+- Verified. Request 0002 was drawn on Christopher's six throws, 141164. The part die came up 77 of 100: no part dies. The log was committed and pushed on its own before Peter was told anything of week 5.
+
+The telex clearing signal. Asked by Flores.
+
+- Verified, on the library shelf. C.C.I.T.T. White Book, Volume VII, fourth plenary assembly, Mar del Plata 1968, published at Geneva in 1969. Recommendation U.1, paragraph 8, page 4 of the Recommendation: the supervisory equipment "shall be arranged to interpret a signal of 'start' polarity as a clearing signal within 300 and 1000 milliseconds". Paragraph 1 makes the free line a permanent signal of start polarity. The room read the page as an image, from the scan in the ITU's history library.
+- The clear-confirmation signal must come back within 350 to 1,500 milliseconds. Same page.
+- Finding. The ITU's own link for Volume VII opens Volume VIII. Volume VII is the file numbered one before it.
+- Peter's mend B calls a break after 330 to 460 milliseconds of no current, by his own count. That is inside the figure.
+
+The room's tools.
+
+- `outside/trial` is new. It burns a listing, seats it in the room's node, strikes keys one at a time and prints what her printer printed. It takes no trace.
+- Her keyboard's lock is in the harness, from figure 7 of the 1964 description. A figure key is refused in letters. A key that carries only a letter is refused in figures.
+- Finding. The room takes her keyboard's case to be her printer's case. For her own shift keys it cannot be otherwise: on one loop her shift reaches her printer only through the loop. For a shift the node sends it rests on the same mechanism. The room has not read that in a document.
+- The record of figures in the harness holds the ten figures, + and ?. Any other figure is shown as unknown. No Spanish type chart has been found.
+- Finding. The room's node runs through ten minutes on the line in 2.85 seconds: about two hundred times the bench. A trial waits a tenth of a second of the room's clock for a quiet printer. That is many seconds on the line.
+- Finding. The checks' backstop of ten minutes on the line is too short for a trial typed key by key. A trial may run an hour. A stopped emulator is not read as a quiet printer.
+- The hand switch S2 of sheet 3 is now in the room's node. Moved to the line terminals, it opens the loop, because nothing is on them. A tenth bench check proves it, and `outside/faults` catches a tenth fault.
+- The switch is moved by the pinned MAME's own scripting, from a file the harness writes. MAME is not edited. Verified: the build's check of the pinned tree still passes.
+- Finding. When the loop opens, the room's printer reads one character of five spaces and then nothing. A real machine runs open. The harness has no model of that. The entry for the far teleprinter in section 12 covers it.
+- Finding. When she types while the node sends, the loop is at mark only where both are. Her printer prints the mixture. That is the one loop as drawn, not a quirk.
+
+The trials. Peter's are in `inside/node/trials-week-5.txt`.
+
+- Ruling 18 is met. Peter's node was built in week 4. His programmer was finished and the echo burned on the Monday of week 5. Only then did the room run a listing of his.
+- Verified. Six trials, all on the room's node as Peter drew it, with four 4002-1.
+  1. The echo, `eco-2.lst`. Every key came twice. The first of Peter's programs to run.
+  2. The first program, `cifra-2.lst`. At switch-on it gave the turn. 1234 and +? were answered with produccion 1234.
+  3. The same. Asking, zb in letters, a second figure, a line end inside a turn, a space inside a figure, and eighteen figures. All as written. Fourteen characters are kept.
+  4. The same, with the hand switch. The figure held outlived an open loop. A figure left open was taken by the next +?, break or no break: what mend B is for.
+  5. The third writing, `cifra-3.lst`, in two PROMs. A figure left open and then a break: the figure held stayed. With no break, the next +? ended the open turn.
+  6. The same. A node that holds nothing answers with the bare word. Keys struck while it printed spoiled the line on the page and did not change the figure held.
+- No trial failed. No pin was looked at. The oscilloscope rule has not been used.
+- The first attempt at trial 1 died in the room's own tool, when the emulator ran out its ten minutes. No character had been read. Nothing was seen, and nothing was charged.
+- Finding. Every line of the section 9 scenario has now run on the room's node. Whether that is the first program passing section 9 is Flores's to say, with Emilia.
+- Not run: a break shorter than 300 milliseconds, mains off and on with a figure held, and anything on a line. The second emulator has run nothing of Peter's.
+- The room counted by machine the bytes that differ between the second writing and the third: 54. It read the two byte columns and nothing else. It did this to charge the writing, before the third writing was burned. Christopher is asked whether that is inside ruling 18.
+- Charged to Peter in week 5: 14 hours and 3 minutes. He waits from the Wednesday.
+- The second card was written here from Emilia's five changes, because the cast has no other hand. Christopher may replace it.
+
+What is wrong with the trial rule.
+
+- A trial has no length. Trial 3 was some seventy keys and thirteen answers and cost what trial 2 did. A machine left running all day would cost a quarter of an hour. The room suggests a quarter of an hour for each quarter of an hour at the machine.
+- The room charged nothing more for moving the hand switch in a trial, or for changing the PROMs between trials. The rule does not say.
+- Finding a fault at the desk is free, and so is thinking. So the cheapest way to mend is always to think, and a pin is never worth its quarter of an hour unless the page cannot tell two faults apart. No trial has failed yet, so this has not been tested.
+- The room has no tool that shows a pin. It will need one the first time Peter pays for one.
+- A trial lost to the room's own tool is not a trial. The room has charged none.
+
+What is wrong with the rule that the room takes no trace.
+
+- Nothing in the rule itself. It was kept: the room saw the six pages and nothing else.
+- The room's trial names the shifts and the line keys her printer takes. Her page shows none of them. Peter knows a shift at the bench only by her keyboard's lock or by the next character. His bench book says so.
+- The second emulator must run Peter's work before the gate. The same rule should bind it.
+- The byte count above is the one place the room read Peter's listing without running it.
+
+What is wrong with the feasts.
+
+- The first kind takes nothing before the gate. The library shows Christmas Day and New Year's Day, and both are Saturdays. Holy Week is after the gate. On a bench of five days of eight hours, no calendar feast closes a day in phase 0, unless the days round them are named. The paper shows no half day on 24 or 31 December.
+- The rule has not said that the bench has five days of eight hours. It follows from the closed day of eight.
+- No notice of the legal holidays was found in the paper. A dated list is a lookup owed.
+- The marking has no threshold. Read as written, every week from 6 to 19 is marked: the paper has a dated political event in each. The room has marked by a narrower reading: people in the street or work stopped in Santiago on a working day. That marks weeks 6, 7, 8, 10, 18 and 19. Christopher is asked which he means. Week 6 is marked on either.
+- The rule does not say which days close. It matters to a burn or a trial in mid-week. The room suggests the days from the event's own day, and for an ordinary week the first days of the week.
+- Several events were only reported after the day. Peter cannot plan round those. That is as the rule intends.
+- Planning buys Peter little. Unused hours are not carried to the next week. He can only choose what to do first.
+- A closed day costs nothing in a week where Peter waits. In week 5 he left twenty-six hours unspent. The feasts press only when the hours are wanted, and the scenario has already run with fourteen weeks to the gate.
+- The milestone feast needs someone to say the milestone is passed. The trials ran in week 5. Acceptance is Emilia's and the word is Flores's. The feast should follow the word, not the trial.
+- Weeks 1 to 5 were worked through a feast and an emergency. 8 December was a Wednesday in week 4. Santiago province was an emergency zone from 2 to 9 December. The departure is entered in section 12.
+- The room read the paper as text taken from the scans by machine. It did not open the page images, and it did not read every line. "Announced" means the earliest notice found.
+
+The request for week 6.
+
+- `outside/draws/0003-week-6.toml` is pushed and waits for a number. It names the part, for twenty-two packages: two PROMs are seated now. It names the street, for a marked week, and the die for more. It names no milestone feast: Flores has not said the first program passes.
+
 ## 11. Spikes still needed
 
 A spike is a short experiment that proves one thing before anything is built on it. These are in order. Each ends in findings written into this document.
@@ -854,6 +955,9 @@ A spike is a short experiment that proves one thing before anything is built on 
 - What an empty PROM socket reads.
 - Dated sources for the semiconductors in the programmer's lot: the MJE1092, MPS-U57, MPS-U07, 2N4920, 2N4923, 2N4917, 2N3073, 2N3722, 2N3642, the 1N3194, three zeners and the MV-10B.
 - A fare between Santiago and San Francisco dated 1971. The page of the 1973 guide, read and not searched.
+- A dated list of Chile's legal holidays for 1971 and 1972, and whether offices closed early on 24 and 31 December.
+- A Spanish type chart for the Siemens T100, so that the harness can print the figures it now shows as unknown.
+- Whether a shift received from the line moves the T100's keyboard lock.
 
 ## 12. Register of known departures
 
@@ -882,6 +986,7 @@ Every rule names the departure from the period that it answers. Compromises are 
 | Every byte takes | A cell of a 1702 may fail to program, and a PROM may have to be erased and burned again. | The pinned emulator has a program store that is simply loaded. Burning is charged in hours by the byte, with reading back inside the rate. No byte is drawn as failing. |
 | Thinking that draws nothing is free | A man at a bench spends hours on what he never draws. | Design is charged by the package or stage drawn, because a drawing can be counted. Working a margin out, reading a data sheet and looking at a machine cost no hours. |
 | The poster carries a record of its making | A silkscreen poster of 1972 carried no such record, and none existed. | `inside/cultural-artefacts/la-cinta.svg` is kept as the tool delivered it, with its embedded content-credentials manifest. The manifest is not stripped. It is the one thing under `inside/` that names anything outside the seal. |
+| The team worked through weeks 1 to 5 | 8 December 1971 was a feast, and Santiago province was an emergency zone from 2 to 9 December. La Nación, 10 December 1971. | The feast rules begin with week 6, and weeks already charged stand. Ruled by Christopher on 21 December 2026. |
 
 The entries for the poster, for the later notice, for the byte that takes and for thinking were ruled by Christopher on 20 December 2026. The entries for the line and for the far teleprinter were accepted by him on the same day. The entry for the board was ruled by him on the same day, as one umbrella over the clock, the reset, the supplies and the bus logic.
 
@@ -898,7 +1003,9 @@ The entries for the poster, for the later notice, for the byte that takes and fo
 - How many spares the pilot carries (section 7).
 - The message format beyond the first program (section 5).
 - Whether the node ever refuses her. It comes back to Flores at the phase 1 gate (section 5).
-- Whether the bench node in phase 0 is a plant for the line draw (section 10).
+- Whether a line end drops the figure before it, and whether the first program is ready for Emilia (section 5).
+- What marks a week for the street draw, and which days a feast closes (section 10).
+- How long a trial is, and whether the room may count the bytes of a listing that is not yet burned (section 10).
 
 ## 14. What was checked
 
@@ -973,6 +1080,8 @@ Checked by search on 20 December 2026. Where sources disagree, both are given.
 - Intel's data sheet for the 1601, 1701, 1602 and 1702, September 1971, and the 1702A sheet in Intel's 1976 data catalogue.
 - Intel's MCS-4 data sheet, November 1971.
 - CCITT Recommendation F.60, Operational provisions for the international telex service, 1988 edition.
+- C.C.I.T.T. White Book, Volume VII, Mar del Plata 1968, published Geneva 1969: Recommendation U.1. From the ITU's history library.
+- La Nación, Santiago, 10 December 1971 to 27 March 1972, as text taken from the scans.
 - CCITT, White Book, volume II-B, Telegraph operation and tariffs, Mar del Plata 1968, published by the ITU in 1969, at the ITU's history library. The Red Book of 1960, the Blue Book of 1964 and the Green Book of 1972 are beside it.
 - A classiccmp list thread on TTL prices in the 1970s. A recollection, not a price list.
 - The trade press at bitsavers and worldradiohistory.com: EDN, Electronic Design, Electronics and Radio-Electronics, October 1971 to January 1973.

@@ -14,6 +14,7 @@ The odds in force are those of phase 0.
 | 2 | 22 to 28 November 1971 | No draw applied. |
 | 3 | 29 November to 5 December 1971 | No draw applied. |
 | 4 | 6 to 12 December 1971 | The suitcase of order 1 was drawn on Christopher's number: whole. Peter's node was finished on the Thursday. |
+| 5 | 13 to 19 December 1971 | The part was drawn on Christopher's number: no part died. Peter's echo, his first program and mend B ran. He waited from the Wednesday. |
 
 ## How a draw is made
 
@@ -30,14 +31,16 @@ The tool refuses a request that is not pushed, and a second draw on the same req
 
 | Request | Applies | Note |
 |---|---|---|
-| `outside/draws/0002-week-5.toml` | The start of week 5, Monday 13 December 1971 | The part, for Peter's node: twenty packages. It is week 5's one request. The line is not drawn: no plant is on a line. |
+| `outside/draws/0003-week-6.toml` | The start of week 6, Monday 20 December 1971 | The part, for twenty-two packages. The street, for a marked week, and the die for more. The feast rules are proposed. It is week 6's one request. |
 
 ## Draws due later, with no request yet
 
 | Draw | When it applies | Note |
 |---|---|---|
-| The line | Each plant, each day | No plant is on a line in phase 0 yet. Whether the bench node is a plant is open. |
-| The part | Each node, each week | One node is built. Week 5's request names it. |
+| The line | Each plant, each day | Not before the pilot. The bench node is not a plant. Ruled by Christopher on 21 December 2026. |
+| The part | Each node, each week | One node is built. Each week's request names the packages seated when the week opens. |
+| The street | Each week, from week 6 | Proposed. The marking of the weeks is in `outside/calendar.md`. |
+| A milestone feast | The week after Flores says the first program passes section 9, and after the gate is accepted | Proposed. |
 | The purse | The gate out of phase 0, the end of week 19 | |
 
 ## Draws made
