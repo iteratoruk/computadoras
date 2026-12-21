@@ -2,7 +2,8 @@
 # Outside the seal.
 #
 # Fetches MAME at the pin, checks the commit, checks that no pinned file has been
-# edited, lays our wiring beside it, and builds one binary holding three machines:
+# edited, fetches the second emulator at its own pin and checks it the same way,
+# lays our wiring beside MAME, and builds one binary holding three machines:
 #   busicom  MAME's own Busicom 141-PF, the conformance rig
 #   banco    the factory node as Peter drew it, wired in outside/wiring
 #   nodo     the rehearsal's node, wired in outside/wiring
@@ -36,6 +37,27 @@ fi
 edited=$(git -C "$tree" status --porcelain --untracked-files=no)
 if [ -n "$edited" ]; then
     echo "build: pinned files have been edited:" >&2
+    echo "$edited" >&2
+    exit 1
+fi
+
+# The second emulator. Fetched at its own pin, checked the same way, and not built: it is Python.
+second_pin="$here/inside4004.pin"
+second="$here/inside4004"
+second_url=$(sed -n "s/^url=//p" "$second_pin")
+second_commit=$(sed -n "s/^commit=//p" "$second_pin")
+if [ ! -d "$second/.git" ]; then
+    git clone --quiet "$second_url" "$second"
+    git -C "$second" checkout --quiet --detach "$second_commit"
+fi
+found=$(git -C "$second" rev-parse HEAD)
+if [ "$found" != "$second_commit" ]; then
+    echo "build: inside4004 is at $found, the pin says $second_commit" >&2
+    exit 1
+fi
+edited=$(git -C "$second" status --porcelain --untracked-files=no)
+if [ -n "$edited" ]; then
+    echo "build: files of inside4004 have been edited:" >&2
     echo "$edited" >&2
     exit 1
 fi

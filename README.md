@@ -78,13 +78,15 @@ FOUNDING.md records what has actually run, and marks each finding as verified or
 It has been run on Linux only. It needs git, make, a C++ compiler, Python 3 and the SDL2 development headers.
 
 ```sh
-outside/emulators/build   # fetches MAME at a pinned release and builds it with the node's wiring beside it
+outside/emulators/build   # fetches MAME at a pinned release and builds it with the node's wiring beside it, and fetches the second emulator at its pin
 outside/spike0            # runs every check with no screen, exits non-zero on failure
 outside/faults            # spoils the wiring ten ways in a copy, and shows that each bench check catches its fault
 outside/thirty            # boots one node and then thirty together, and prints what they cost in time and memory
 outside/order inside/order-1.txt 1   # checks an order against the parts catalogue for a week of the campaign
 outside/draw <request> <number>      # makes one campaign draw from a pushed request and a number given afterwards
 outside/trial <week> <listing> -- <keys>   # burns a listing, seats it in the node, strikes the keys and prints what her page shows
+outside/second <week> <listing> -- <keys>  # makes the same trial on both emulators and says where they differ
+outside/seat on | <keys> | page            # her seat: a sitting at the machine over many visits, showing only her page
 ```
 
 The first build fetches the whole of MAME and took about five minutes on a sixteen-core machine. MAME is never edited, and the build stops if it has been.

@@ -32,6 +32,40 @@ class Seen:
     def page(self):
         return teleprinter.page([character for after in self.printed for character in after], case=self._case)
 
+    def told(self, keys, since=0):
+        """The trial as the room tells it: after each step, the lines of her page that changed, and her keyboard's lock.
+
+        No shift is named. She cannot read one on her page. She can feel which keys are locked.
+        since leaves out the telling of the steps before it: 0 is switching on, 1 the first key.
+        """
+        told, so_far, case, was = [], [], self._case, None
+        steps = ["switched on"] + list(keys)
+        for place, (step, after) in enumerate(zip(steps, self.printed)):
+            if step == AT_ONCE:
+                continue
+            lines = [] if place < since else told
+            hurried = steps[place + 1:place + 2] == [AT_ONCE]
+            if step in _S2:
+                lines.append(f"she moves S2 to {_S2[step]}")
+            elif place:
+                lines.append(f"she strikes {step}" + (", and at once" if hurried else ""))
+            else:
+                lines.append(step)
+            if hurried:
+                continue
+            before = teleprinter.page(so_far, case=self._case)
+            so_far = [character for printed in self.printed[:place + 1] for character in printed]
+            now = teleprinter.page(so_far, case=self._case)
+            if now == before:
+                lines.append("   nothing on the page")
+            else:
+                lines.extend(f"   |{line}" for line in now[len(before) - 1:])
+            case = _case_after(so_far, self._case)
+            if case != was:
+                lines.append("   the figure keys are locked" if case == "letters" else "   the keys that carry only a letter are locked")
+                was = case
+        return told
+
 
 def trial(proms, keys, case="letters", seats=("4002-1",) * 4, quiet=QUIET, line_seconds=LINE_SECONDS):
     """Run one trial of the bench node and return what was seen.
@@ -51,7 +85,13 @@ def trial(proms, keys, case="letters", seats=("4002-1",) * 4, quiet=QUIET, line_
             if name in _S2:
                 node.move_s2(_S2[name])
             else:
-                node.teleprinter.type(teleprinter.key(name, now))
+                try:
+                    character = teleprinter.key(name, now)
+                except teleprinter.Locked as locked:
+                    # Say where the trial stopped and what had been seen, for whoever is at the keyboard.
+                    locked.place, locked.seen = place, Seen(printed, case)
+                    raise
+                node.teleprinter.type(character)
             hurried = keys[place + 1:place + 2] == [AT_ONCE]
             printed.append([] if hurried else _until_quiet(node, quiet))
     return Seen(printed, case)

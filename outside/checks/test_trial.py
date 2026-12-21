@@ -106,6 +106,44 @@ class ATrial(unittest.TestCase):
         self.assertEqual(seen.page(), teleprinter.page([A, reads_as(5)]))
 
 
+class WhatTheRoomTellsOfATrial(unittest.TestCase):
+    """Only what her page shows, and what her keyboard lets her feel. No shift is named."""
+
+    def test_a_shift_from_the_node_is_not_named_and_the_lock_is(self):
+        seen = bench.Seen([[CARRIAGE_RETURN, LINE_FEED, FIGURE_SHIFT, Z, B, LETTER_SHIFT], [FIGURE_SHIFT], [Q]], "letters")
+        self.assertEqual(seen.told(["<1...>", "1"]), [
+            "switched on",
+            "   |",
+            "   |+?",
+            "   the figure keys are locked",
+            "she strikes <1...>",
+            "   nothing on the page",
+            "   the keys that carry only a letter are locked",
+            "she strikes 1",
+            "   |+?1",
+        ])
+
+    def test_a_key_struck_with_no_wait_is_told_with_the_next(self):
+        seen = bench.Seen([[], [], [], [A, B]], "letters")
+        self.assertEqual(seen.told(["a", "<and at once>", "b"]), [
+            "switched on",
+            "   nothing on the page",
+            "   the figure keys are locked",
+            "she strikes a, and at once",
+            "she strikes b",
+            "   |ab",
+        ])
+
+    def test_the_hand_switch_is_told_as_a_move(self):
+        seen = bench.Seen([[], [0x00], []], "letters")
+        self.assertEqual(seen.told(["<S2 to the line>", "<S2 to her machine>"])[3:], [
+            "she moves S2 to the line terminals",
+            "   nothing on the page",
+            "she moves S2 to her machine",
+            "   nothing on the page",
+        ])
+
+
 class ATrialThatOutlastsTheEmulator(unittest.TestCase):
     """The emulator gives up after ten minutes on the line. That is not a quiet printer, and must not read as one."""
 

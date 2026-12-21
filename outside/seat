@@ -1,0 +1,78 @@
+#!/usr/bin/env python3
+"""Her seat at the machine. Outside the seal.
+
+    outside/seat on                      switch the machine on, with a clean page
+    outside/seat <a key> <a key> ...     strike keys, one after another
+    outside/seat page                    look at the page again
+
+Keys are named as the keyboard has them: a letter, a figure, + or ?,
+"<1...>" and "<A...>" for the two keys at the ends of the bottom row,
+"<cr>" and "<lf>" for the two line keys, and " " for the space bar.
+"<and at once>" between two keys strikes the second without waiting for the
+machine.
+
+After each key it shows the lines of the page that changed, and which keys
+are locked when that changes. A locked key will not go down, and the keys
+after it are not struck.
+
+The room has two commands of its own here. Whoever sits does not use them.
+
+    outside/seat --seat <the week> <a listing> ...    burn and seat the PROMs
+    outside/seat --count                              keys struck and time on the line
+"""
+import os
+import sys
+
+HERE = os.path.dirname(os.path.abspath(__file__))
+sys.path.insert(0, HERE)
+
+from harness.prom import burn  # noqa: E402
+from harness.node import Stopped  # noqa: E402
+from harness.seat import NotThePageSheSaw, Sitting  # noqa: E402
+
+FOLDER = os.environ.get("SEAT", os.path.join(HERE, ".seat"))
+
+
+def main(arguments):
+    if not arguments:
+        sys.exit(__doc__)
+    sitting = Sitting(FOLDER)
+    if arguments[0] == "--seat":
+        proms = []
+        for listing in arguments[2:]:
+            proms.extend(burn(listing, prom="1702", behind="ttl", week=int(arguments[1])))
+        sitting.seat(proms)
+        print(f"seated: {len(proms)} PROMs. The node is off.")
+        return
+    if arguments[0] == "--count":
+        visit = sitting.strike([])
+        print(f"{visit.keys_struck} keys struck, {visit.characters_printed} characters on the page and in the shifts, "
+              f"{visit.seconds_on_the_line:.0f} seconds on the line.")
+        return
+    try:
+        if arguments == ["on"]:
+            visit = sitting.switch_on()
+        elif arguments == ["page"]:
+            visit = sitting.strike([])
+            visit.told = []
+        else:
+            visit = sitting.strike(arguments)
+    except FileNotFoundError:
+        sys.exit("The machine is off. Switch it on first: outside/seat on")
+    except Stopped:
+        sys.exit("THE ROOM, NOT THE MACHINE: the sitting is longer than the room can play again. Tell the room.")
+    except NotThePageSheSaw as wrong:
+        sys.exit(f"THE ROOM, NOT THE MACHINE: {wrong} Tell the room.")
+    except LookupError as wrong:
+        sys.exit(f"{wrong}. Nothing was struck.")
+    for line in visit.told:
+        print(line)
+    if visit.will_not_go_down is not None:
+        print(f"the key {visit.will_not_go_down} will not go down. It is locked. The keys after it were not struck.")
+    print("the page:")
+    for line in visit.page:
+        print(f"   |{line}")
+
+
+if __name__ == "__main__":
+    main(sys.argv[1:])

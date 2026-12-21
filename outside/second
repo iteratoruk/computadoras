@@ -1,0 +1,55 @@
+#!/usr/bin/env python3
+"""One trial on both emulators. Outside the seal.
+
+    outside/second <the week> <a listing> [<a listing> ...] -- <a key> <a key> ...
+
+Burns each listing as outside/trial does, runs the same trial on the pinned
+MAME core and on inside4004, and says where what her printer printed differs.
+It prints her page once if the two agree, and both pages if they do not.
+Exits non-zero if they disagree.
+
+It reads no register and takes no trace on either emulator. A listing of
+Peter's is given here only once it has been burned, in campaign time.
+"""
+import os
+import sys
+
+HERE = os.path.dirname(os.path.abspath(__file__))
+sys.path.insert(0, HERE)
+
+from harness import second, trial as first  # noqa: E402
+from harness.prom import burn  # noqa: E402
+
+
+def main(arguments):
+    if "--" not in arguments or len(arguments) < 3:
+        sys.exit(__doc__)
+    week, listings, keys = int(arguments[0]), arguments[1:arguments.index("--")], arguments[arguments.index("--") + 1:]
+    proms = []
+    for listing in listings:
+        proms.extend(burn(listing, prom="1702", behind="ttl", week=week))
+    on_the_first = first.trial(proms, keys)
+    on_the_second = second.trial(proms, keys)
+    steps = ["switched on"] + keys
+    differ = [
+        (step, one, other)
+        for step, one, other in zip(steps, on_the_first.printed, on_the_second.printed) if one != other
+    ]
+    printed = sum(len(after) for after in on_the_first.printed)
+    if not differ:
+        print(f"The two agree: {len(keys)} keys and moves, {printed} characters printed.")
+        for line in on_the_first.page():
+            print(f"   |{line}")
+        return 0
+    print(f"The two disagree at {len(differ)} of {len(steps)} steps.")
+    for step, one, other in differ:
+        print(f"   after {step}: the first printed {one}, the second {other}")
+    for name, seen in (("first", on_the_first), ("second", on_the_second)):
+        print(f"the page on the {name}:")
+        for line in seen.page():
+            print(f"   |{line}")
+    return 1
+
+
+if __name__ == "__main__":
+    sys.exit(main(sys.argv[1:]))

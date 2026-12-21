@@ -141,7 +141,10 @@ Nothing inside the system may know more economics than the team could.
 - **[settled]** The sector machine is SIMH's PDP-8, pinned and unmodified, standing in for Santiago's own copy.
 - **[settled]** The tree keeps the two sides apart as `inside/` and `outside/`. Ruled by Christopher on 20 December 2026.
 - **[proposed]** Do not lean on an emulator quirk. Record it as a finding.
-- **[proposed]** When a program of Peter's runs, the room tells him what the page shows and what he pays to see at a pin. The room takes no trace of its own and does not look inside the node, because the room and Peter share a head. Proposed by Christopher on 21 December 2026. What the room finds wrong with it is in section 10.
+- **[settled]** When a program of Peter's runs, the room tells him what the page shows and what he pays to see at a pin. The room takes no trace of its own and does not look inside the node, because the room and Peter share a head. Settled by Christopher on 21 December 2026.
+- **[settled]** `outside/trial` prints only what her page shows. It names no shift. It may show the keyboard lock, since she can feel it. Ruled by Christopher on the same day.
+- **[settled]** The room may count the bytes of a listing, and the bytes that differ between two, to charge for them. It does not check a listing or run one before it is burned. Ruled by Christopher on the same day.
+- **[proposed]** Emilia at the machine is played by a fresh agent. It is given the card and her keyboard through `outside/trial`, and nothing else: no listing, no sheet, no report of Peter's, no section of this document. It is briefed as a literature student who has not used the machine, who follows the card, and who also does what a tired worker would do. Her page is reported whole and her words as she gives them. Her trials are charged at the trial rate. Proposed by Christopher on 21 December 2026. What the room finds wrong with it is in section 10.
 
 ### Two voices
 
@@ -196,7 +199,10 @@ Nothing inside the system may know more economics than the team could.
   - Emilia's five changes to the card are taken. She writes the second card. Peter checks that it promises nothing the machine does not do. Ruled by Flores on 21 December 2026. The card is `inside/node/tarjeta-2.txt` and the check is `inside/node/tarjeta-2-check.txt`.
   - Mend A and the turn at starting are approved at 18 bytes and two and a quarter hours. Mend B comes after the first run and before the gate. Agreed by Flores on 21 December 2026.
 - **[settled]** A break in the loop abandons a turn she has not ended, on Thomas's four conditions. The hand switch always counts. Ruled by Flores on 21 December 2026. The length of a break is what the telex service takes for a clearing signal, if the library has a figure. It has: 300 to 1,000 milliseconds of no current. The source is in section 10. Mend B is written on it.
-- **[open]** Whether a line end drops the figure before it. Whether the first program is ready for Emilia to sit at. Both are asked of Flores in `inside/node/program-1-mend-b.txt`.
+- **[settled]** A line end drops the figure before it, at eight bytes. It is for the first program only, and the message format stays open. Ruled by Flores on 21 December 2026. It is the fourth writing, `inside/node/cifra-4.lst`.
+- **[settled]** The card's two promises are the ministry's. They stand under the ministry's name, apart from what the machine does. The line that said too much is corrected. Ruled by Flores on the same day. The third card is `inside/node/tarjeta-3.txt`.
+- **[settled]** Emilia sits at the fourth writing with the corrected card. Acceptance is hers, and then Flores gives his word. Ruled by Flores on the same day.
+- Thomas's fourth condition, on a live line, is noted by Flores. It comes to the gate.
 - Held under the open format, from Peter's page of week 3, as Emilia's objections to PRODUCCION. It is the planner's noun and carries no unit. A fresh figure and an old one print alike. The word does not say that the figure is still in the plant.
 
 ## 6. Scope and phases
@@ -359,9 +365,9 @@ Offered by Christopher on 20 December 2026, and settled by him on the same day a
   - One request a week names every draw of that week, and one number answers it.
 - **[settled]** Which kind of 4002 the courier was sold is Christopher's to say when the suitcase opens.
 
-Offered by Christopher on 21 December 2026. Used for week 5. What the room finds wrong with it is in section 10.
+Offered by Christopher on 21 December 2026 and used for week 5 at a flat quarter of an hour. Settled by him as amended on the same day, from week 6. Weeks already charged stand.
 
-- **[proposed]** A trial costs a quarter of an hour: seat the PROM, switch on, type, read the page. Each pin looked at with the oscilloscope in a trial is a quarter of an hour more. Meter readings are inside the trial. Finding a fault at the desk is free, and its mend is charged as writing and burning.
+- **[settled]** A trial costs a quarter of an hour to seat and switch on, then the time at the machine, rounded up to the quarter. Moving the switch is inside the trial. Swapping PROMs starts a new one. Each pin looked at with the oscilloscope in a trial is a quarter of an hour more. Meter readings are inside the trial. Finding a fault at the desk is free, and its mend is charged as writing and burning.
 
 ### The two books
 
@@ -403,18 +409,20 @@ The project is played under fragile political and economic conditions. Part of t
 - **[settled]** The part draw counts the packages seated when the week opens. A PROM seated during a week joins the next week's request. Ruled by Christopher on 21 December 2026.
 - **[settled]** The bench node is not a plant. There is no line in phase 0, and no line draw before the pilot. Ruled by Christopher on the same day.
 
-Feasts. Proposed by Christopher on 21 December 2026, until the room has said what is wrong with them. That is in section 10. They start with the request for week 6. Weeks already charged stand.
+Feasts. Proposed by Christopher on 21 December 2026, and settled by him with amendments on the same day, after the room had said what was wrong with them. That is in section 10. They start with the request for week 6. Weeks already charged stand.
 
-- **[proposed]** The bench sometimes closes for a feast. A closed day takes eight hours from the week. Nothing is built, written, burned or tried, and nothing is charged. The courier is not affected.
-- **[proposed]** Three kinds.
-  - Feasts on the calendar: public holidays and the days around them, from the library. No draw.
-  - Milestone feasts: when the first program passes section 9, and when the gate is accepted. Three days, and one die for more. The feast is taken at the start of the following week, with its die in that week's request.
-  - The street: one more die in each week's request. A week in which the library shows a dated political event is a marked week, with higher odds. Three days, and one die for more.
-- **[proposed]** The die for more: 1 to 3 is three days, 4 or 5 is four, 6 closes the week.
-- **[proposed]** Phase 0 odds for the street: 1 in 20 in an ordinary week, 1 in 4 in a marked week. Peter does not know them.
-- **[proposed]** No draw decides what a person chooses or whether a person succeeds. The feast is a draw on the country.
-- **[proposed]** The calendar is built from La Nación for the weeks to the gate: the public holidays, and each dated political event with the date of the paper that announced it. The room marks the weeks. Peter knows a holiday in advance, and an event only from the day the paper announced it. It is `outside/calendar.md`.
-- **[proposed]** Peter may ask Marcela what is on the calendar, and plan round it.
+- **[settled]** The bench sometimes closes for a feast. A closed day takes eight hours from the week. Nothing is built, written, burned or tried, and nothing is charged. The courier is not affected.
+- **[settled]** Three kinds.
+  - Feasts on the calendar: public holidays and the days around them, from the library. No draw. There is no calendar feast in phase 0: the room found none on a working day.
+  - Milestone feasts: when the first program is accepted, and when the gate is accepted. The first follows Flores's word that the first program is accepted, not the trial. Three days, and one die for more. The feast is taken at the start of the following week, with its die in that week's request.
+  - The street: one more die in each week's request. A marked week has higher odds. Three days, and one die for more.
+- **[settled]** A week is marked by the narrow reading: the library shows people in the street or work stopped in Santiago on a working day of that week. To the gate that marks weeks 6, 7, 8, 10, 18 and 19.
+- **[settled]** A feast runs over working days in a row. In a marked week it starts on the event's own day, in an ordinary week on Monday. It may run into the next week.
+- **[settled]** The die for more: 1 to 3 is three days, 4 or 5 is four, 6 closes the week.
+- **[settled]** Phase 0 odds for the street: 1 in 20 in an ordinary week, 1 in 4 in a marked week. Peter does not know them.
+- **[settled]** No draw decides what a person chooses or whether a person succeeds. The feast is a draw on the country.
+- **[settled]** The calendar is built from La Nación for the weeks to the gate: the public holidays, and each dated political event with the date of the paper that announced it. The room marks the weeks. Peter knows a holiday in advance, and an event only from the day the paper announced it. It is `outside/calendar.md`.
+- **[settled]** Peter may ask Marcela what is on the calendar, and plan round it.
 
 ## 9. The first thing to build [settled]
 
@@ -924,6 +932,54 @@ The request for week 6.
 
 - `outside/draws/0003-week-6.toml` is pushed and waits for a number. It names the part, for twenty-two packages: two PROMs are seated now. It names the street, for a marked week, and the die for more. It names no milestone feast: Flores has not said the first program passes.
 
+### Week 6: the second emulator, the trial's telling, her seat and the fourth writing
+
+Written on 21 December 2026.
+
+The draw.
+
+- Verified. Request 0003 was drawn on Christopher's six throws, 546654. The part die came up 75 of 100: no part dies. The street die came up 2 of 4: the street stays open. The die for more was not rolled. The log was committed and pushed on its own before Peter was told anything of week 6.
+
+Spike 4: the second emulator.
+
+- Verified. inside4004 is pinned at commit `43c1a077c7fec2c7a3ff21e874f943ec41e00e61`, of 21 December 2021, in `outside/emulators/inside4004.pin`. `outside/emulators/build` fetches it, checks the commit and checks that no file of it has been edited. It is ignored by git and never committed. Its licence is CC BY-NC-SA 4.0.
+- The wiring round it is the room's, in `outside/harness/second.py`. It is sheet 3's loop and sheet 5's RAM: four 4002-1s on two command lines, the node's key on bit 0 of the first RAM chip's port, and TEST at 1 while the loop is at space.
+- The teleprinter round it is the room's own, counted in machine cycles. It is not MAME's null modem. So the two emulators share no processor, no RAM and no teleprinter. They share the room's reading of the sheets.
+- Measured. It runs about 48,000 machine cycles a second here: a second and a half for each second on the line. pypy3 is not installed.
+- Verified. Four checks with programs of the room's own. Five bits by the program's count are five bits on its line. It answers her keys as the first does. Its hand switch opens the loop and closes it. Its RAM keeps a character and gives it back.
+- Finding, a quirk of the second emulator. Its 4001 takes a byte E2 for the instruction WRR wherever it stands, the second byte of a two-byte instruction included. If that ROM chip was the one named by the last SRC, it then reads a bus that nothing drives, and stops with a Python error. Shown with a program of the room's own: `FIM P1,$E2` after `SRC P0` stops it, and `FIM P1,$E3` does not.
+- Finding. Peter's first program stopped the second emulator at switch-on for that reason, in the second writing and in the third. The echo did not.
+- So the room does not use its 4001. The node has none: its store is four PROMs behind TTL, on sheet 2. The room's store latches the address in three steps and gives the byte in two, on the emulator's own clock. The 4004 and the 4002s are the emulator's, unedited. The quirk is recorded and not leaned on.
+- Not checked: whether a real 4001 would do the same. The timing pages of the MCS-4 manual are the place to look. It is a lookup owed.
+- Verified. Every PROM Peter has burned has run on both emulators, with the same keys: the seven trials of his bench books.
+
+| Trial | PROMs | Keys and moves | Characters printed | The two |
+|---|---|---|---|---|
+| 1 | The echo | 16 | 32 | agree |
+| 2 | The second writing | 7 | 38 | agree |
+| 3 | The second writing | 66 | 330 | agree |
+| 4 | The second writing, with the hand switch | 26 | 126 | agree |
+| 5 | The third writing, with the hand switch | 40 | 237 | agree |
+| 6 | The third writing, five keys struck with no wait | 24 | not counted | disagree at one step |
+| 7 | The fourth writing, with the hand switch | 47 | 235 | agree |
+
+- Finding. Trial 6 disagrees at one step of twenty-five: the step where five keys are struck over the node's own line. The first emulator printed 25 characters there and the second 26. Three in the middle differ. Before that step and after it the two agree, and the figure held is 12 on both.
+- Finding. A program of the room's own does the same. It sends four characters after each key. With one key struck over them the two emulators agree. With three, the first prints five characters and the second four.
+- So the disagreement is where two senders are in the loop at once. It is not shown to be in the processors. The room takes it to be in the two teleprinters: when a hurried key begins, and how the printer finds its place again in a spoiled line. Which of the two, it has not shown.
+- Finding. Neither teleprinter is her Siemens. What her page shows when she types over the node is proven by neither emulator. Both show that the paper is spoiled and that the figure held is kept.
+- Verified. The first emulator gave the same page three times running for the hurried keys of trial 6.
+- Not run on the second emulator: the Busicom program, thirty nodes together, and anything on a line.
+
+What the trial tells. Ruled by Christopher.
+
+- Verified. `outside/trial` now prints, after each key, the lines of her page that changed, and which keys are locked when that changes. It names no shift. Three checks.
+- Finding. A shift, a line key and a character that prints nothing all read "nothing on the page". So does a node that did not answer. From her seat the lock is the only sign that a shift came.
+
+The fourth writing.
+
+- Counted by the room, to charge it: 298 bytes, eight of them different from the third writing, 52 in the second PROM.
+- Verified. It ran at its first trial, in week 6, after it was burned. A line end drops the figure before it: `5`, the line keys and `+?` leave `produccion 1234` standing, where the third writing took the 5. The rest of trial 7 is as the third writing did it.
+
 ## 11. Spikes still needed
 
 A spike is a short experiment that proves one thing before anything is built on it. These are in order. Each ends in findings written into this document.
@@ -932,13 +988,14 @@ A spike is a short experiment that proves one thing before anything is built on 
 1. **The phase 0 toolchain.** The mainframe is off-stage and no sector machine exists yet, so something must turn mnemonics into PROM contents in November 1971. Candidates: assembly by hand on paper; Intel's own assembler held in four PROMs, if an image survives; a stand-in for Intel's FORTRAN IV cross-assembler, treated as off-stage. Closed by ruling on 20 December 2026: assembly by hand. The ruling is in section 5 and the findings are in section 10.
 2. **The loop on a sector machine.** Pin SIMH. Boot its PDP-8 headless with FOCAL 1969. Measure the words left free. Check whether FOCAL has a random function. Check how a 110-baud teletype machine meets a 50-baud telex line.
 3. **The line.** A harness that carries five-bit characters at 50 baud between emulators, and can cut a line.
-4. **The second emulator.** An independent 4004 implementation that runs the same PROM contents.
+4. **The second emulator.** An independent 4004 implementation that runs the same PROM contents. Run on 21 December 2026 on every PROM burned to that day. The findings are in section 10. It is run again on each PROM Peter burns, with `outside/second`.
 5. **1,024 bytes.** Struck by Christopher on 20 December 2026. Whether the program fits is the first build's own risk. It is taken in the campaign and not rehearsed.
 6. **The synthetic economy.** There is no plant data. Something outside the seal has to play the plants. Its design is **[open]**.
 
 ### Lookups still owed
 
 - The sector count of ODEPLAN's 1962 table, and a copy of the table itself.
+- How a 4001 knows that an I/O instruction is in progress, from the timing pages of the MCS-4 manual. The second emulator's 4001 takes any byte E2 for WRR.
 - The chip count for a PDP-8-pattern processor in TTL.
 - Whether integrated circuits needed a US export licence for Chile in 1972.
 - A better source for 4004 shipments. One weak source says roughly 10,000 by the end of 1972, which would make 400 processors about 4 per cent of world output.
@@ -1003,9 +1060,10 @@ The entries for the poster, for the later notice, for the byte that takes and fo
 - How many spares the pilot carries (section 7).
 - The message format beyond the first program (section 5).
 - Whether the node ever refuses her. It comes back to Flores at the phase 1 gate (section 5).
-- Whether a line end drops the figure before it, and whether the first program is ready for Emilia (section 5).
-- What marks a week for the street draw, and which days a feast closes (section 10).
-- How long a trial is, and whether the room may count the bytes of a listing that is not yet burned (section 10).
+- Emilia played by a fresh agent, and what is wrong with it (sections 4 and 10).
+- Whether her seat, `outside/seat`, may stand for `outside/trial` when she sits (section 10).
+- How the time at the machine is counted when nobody held a watch (section 10).
+- Whether the first program is accepted. Acceptance is Emilia's, and then the word is Flores's (section 5).
 
 ## 14. What was checked
 

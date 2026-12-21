@@ -5,12 +5,13 @@
 
 Burns each listing into as many 1702s as it fills, seats them in the room's
 node in the order given, switches on, and strikes the keys one at a time, waiting for her
-printer to fall quiet after each. It prints what her printer printed before
-the first key and after each key, and then the page.
+printer to fall quiet after each. After each key it prints the lines of her
+page that changed, and which of her keys are locked when that changes. Then
+it prints the page whole.
 
-That is all it shows. It takes no trace and reads no register: when a program
-of Peter's runs, the room and Peter share a head, so the room sees what the
-bench sees.
+That is all it shows. It names no shift: her page shows none. It takes no
+trace and reads no register: when a program of Peter's runs, the room and
+Peter share a head, so the room sees what the bench sees.
 
 A listing of Peter's is given here only when he has built his node and burned
 that PROM, in campaign time. The tool cannot know that. The room must.
@@ -36,16 +37,6 @@ from harness.prom import burn  # noqa: E402
 from harness.trial import trial  # noqa: E402
 
 
-def shown(characters, case):
-    """Characters as the room writes them down: what was printed, with the shifts and line keys named."""
-    words = []
-    for character in characters:
-        case = teleprinter.case_after(character, case)
-        named = {0x1F: "<A...>", 0x1B: "<1...>", 0x08: "<cr>", 0x02: "<lf>", 0x04: "<space>", 0x00: "<nothing>"}
-        words.append(named.get(character) or teleprinter.page([character], case=case)[0])
-    return " ".join(words) if words else "nothing", case
-
-
 def main(arguments):
     if "--" not in arguments or len(arguments) < 3:
         sys.exit(__doc__)
@@ -59,16 +50,8 @@ def main(arguments):
         sys.exit(f"trial: {locked}. No trial was made.")
     except Stopped:
         sys.exit("trial: the emulator ran out its hour on the line. Nothing was read. No trial was made.")
-    case = "letters"
-    words, case = shown(seen.printed[0], case)
-    print(f"switched on:   {words}")
-    for place, (name, after) in enumerate(zip(keys, seen.printed[1:])):
-        if name == "<and at once>" or keys[place + 1:place + 2] == ["<and at once>"]:
-            if name != "<and at once>":
-                print(f"she strikes {name:6} and at once")
-            continue
-        words, case = shown(after, case)
-        print(f"{name}: {words}" if name.startswith("<S2") else f"she strikes {name:6} {words}")
+    for line in seen.told(keys):
+        print(line)
     print("the page:")
     for line in seen.page():
         print(f"   |{line}")

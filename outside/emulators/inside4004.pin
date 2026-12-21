@@ -1,0 +1,5 @@
+# The second emulator: an independent model of the MCS-4 chips. Outside the seal.
+# inside4004 by Patrick LeBoutillier, under CC BY-NC-SA 4.0.
+# It is fetched at this commit by outside/emulators/build and never committed here. Nothing in it is edited.
+url=https://github.com/patrickleboutillier/inside4004
+commit=43c1a077c7fec2c7a3ff21e874f943ec41e00e61
