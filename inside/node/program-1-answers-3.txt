@@ -1,0 +1,122 @@
+THE FIRST PROGRAM. THE TWO MENDS, AND THE CARD.
+P. Hillier, Santiago. Sunday 5 December 1971, evening.
+For the minister. Nothing on this page has run.
+
+MEND A: IS THE MINISTER'S REASONING WRONG?
+
+   It is right, with one hole.
+
+   The reasoning is: on this keyboard a figure cannot begin in letters,
+   so a character dropped in letters is nothing she could have meant.
+   That is true of her machine. But the node does not see her machine's
+   case. It keeps its own count of the case, from the shifts it hears.
+   Mend A acts on the node's count.
+
+   The two agree whenever the node has heard every shift since it last
+   put her in letters. They can part in two ways.
+
+   1. The node wakes while her machine is off, or stands in figures and
+      is not running. The letter shift the node sends at starting is
+      not taken by her machine.
+   2. A shift is spoiled on the line.
+
+   Then she can be in figures, with the figure keys free, while the
+   node counts letters. She types a true figure and mend A drops it.
+
+   Without mend A the node is just as lost in that state. It would keep
+   her figure under the wrong shift, and it would not know her +? for
+   the end of her turn. Either way she gets silence. Either way the
+   figure key puts it right. With mend A nothing wrong has been kept
+   when she does.
+
+   So A is no worse inside the hole and better everywhere else. The
+   card closes the hole in practice: the figure key first, every time.
+
+   Price, exact now. Ten bytes, an hour and a quarter: two changed at
+   02F, eight new at 0EE to 0F5. With the turn at starting, the two
+   changes are 18 bytes and two hours and a quarter. The program is
+   then 246 bytes, with ten cells left in the first PROM. Burning: an
+   hour and seven minutes.
+
+   I write both at the start of week 4.
+
+MEND B: BEFORE THE FIRST RUN, OR AFTER
+
+   After. Before the gate, as ruled.
+
+   1. Nothing has run. B stands on the pieces of the first PROM: taking
+      a character in, keeping it, the count. If the first run finds a
+      fault in those, B is rewritten with them and paid for twice.
+   2. B wants a flag kept in the RAM, because the registers are all in
+      use. The RAM has not been seen to work. Until it has, I would be
+      writing on a guess about which chip answers.
+   3. What B guards cannot happen on this bench in this phase. The node
+      has one input and nothing on its line terminals. The only one who
+      can ask is she, and she asks by ending her turn.
+   4. The hours are there. Building is week 4 and most of week 5. B is
+      about four hours of writing, between the first run and the gate.
+   5. B changes bytes in the first PROM as well as filling the second,
+      so the first PROM is burned twice whichever way it is done. An
+      erasing and a burning: an hour and twenty minutes.
+
+ONE THING B NEEDS FROM THE MINISTER FIRST
+
+   Not before week 4. Before B is written.
+
+   The new rule is that a turn she has not ended leaves the figure as
+   it was. From her seat a turn ends only at +?. If she begins a figure
+   and walks away, the turn is still open when the next hand types:
+   hers tomorrow, or the sector's when the switch is moved to the line.
+   The node cannot tell one hand from another. The next +? ends the
+   turn she left, and what she left in it becomes the day's figure.
+
+   B as I priced it keeps the held figure safe until that +?, and no
+   longer. So the question is what abandons a turn.
+
+   i.   Nothing does. The next +? ends it, whoever types it.
+        No bytes. Easy to prove. The rule is then kept in the letter
+        only: the sector's first asking commits her leavings.
+
+   ii.  A break in the loop does. Her machine switched off, or the hand
+        switch moved, is a long space on the loop. The node sees it
+        already and passes over it. For about three bytes it could drop
+        the unfinished figure there.
+        Small, and it can be tried from her seat by switching her
+        machine off and on. It makes the hand switch part of the
+        protocol, and a noisy line could throw away a figure half typed.
+
+   iii. Time does. The node has no clock but its own counting. A count
+        of minutes while it waits is about fifteen bytes and a guess
+        about how long she may think.
+        Nothing to teach her. The hardest of the three to prove, and
+        the dearest.
+
+   The bench would build ii. But this is the format of a message, which
+   is open, and Thomas will want the sector's side of it stated before
+   any of the three is chosen.
+
+THE CARD
+
+   It is node/tarjeta.txt, as proposed. The Spanish is mine and should
+   not be trusted. This is what I judge Emilia would put on it, and why.
+
+   She would begin with whose figure it is, before any instruction. A
+   card that only tells the worker what to do for the machine is the
+   centre's card.
+
+   She would use no word from the bench. No shift, no node, no loop.
+   The keys are called by what is printed on them.
+
+   She would have the machine own up. When a +? comes that nobody asked
+   for, the card says the machine went off and lost the figure. It does
+   not say check your entry.
+
+   She would say what the machine owes the worker: it shows her the
+   figure before anyone else. She would not let the card say that
+   nothing goes up without her reading it, until there is a line and
+   that is true. In this phase nothing goes up at all.
+
+   She would choose between usted and companera herself. I have not.
+
+   The card fits the program with mend A and the turn at starting. Two
+   of its lines are false without them.

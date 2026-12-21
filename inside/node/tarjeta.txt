@@ -1,0 +1,33 @@
+TARJETA PARA LA MÁQUINA. PROPUESTA.
+P. Hillier, Santiago. Domingo 5 de diciembre de 1971.
+Para que Emilia la corrija. No se ha probado con nadie.
+
+------------------------------------------------------------
+
+   LA CIFRA ES DE LA PLANTA.
+   La máquina se la muestra a usted antes que a nadie.
+
+   PARA ANOTAR LA PRODUCCIÓN
+      1. Apriete la tecla  1...
+      2. Escriba la cifra.
+      3. Escriba  +?
+      La máquina contesta: produccion y la cifra. Léala.
+
+   SI LA CIFRA NO ES LA SUYA
+      Anótela otra vez, igual que antes. Vale la última.
+
+   SI SE EQUIVOCA ANTES DE  +?
+      Apriete las dos teclas de línea nueva y empiece la cifra otra vez.
+
+   PARA PREGUNTAR QUÉ CIFRA GUARDA LA MÁQUINA
+      Apriete la tecla  1...  y escriba  +?  solamente.
+
+   SI EN EL PAPEL SALE  zb
+      Faltó la tecla  1...  Apriétela y escriba  +?  otra vez.
+
+   SI SALE  +?  SIN QUE USTED LO PIDA
+      La máquina se apagó y volvió. Perdió la cifra. Anótela de nuevo.
+
+   MIENTRAS LA MÁQUINA ESCRIBE, NO TOQUE LAS TECLAS.
+
+------------------------------------------------------------
