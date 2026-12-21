@@ -18,6 +18,10 @@ that PROM, in campaign time. The tool cannot know that. The room must.
 Keys are named as her keyboard has them: a letter, a figure, + or ?, a space,
 <1...> and <A...> for the two shift keys, <cr> and <lf>. Her machine starts in
 letters. A key her case locks is refused, and no trial is made.
+
+The hand switch of sheet 3 is moved in the same list: <S2 to the line> puts
+the two line terminals in the loop, with nothing on them, and
+<S2 to her machine> puts her machine back.
 """
 import os
 import sys
@@ -62,7 +66,7 @@ def main(arguments):
     print(f"switched on:   {words}")
     for name, after in zip(keys, seen.printed[1:]):
         words, case = shown(after, case)
-        print(f"she strikes {name:6} {words}")
+        print(f"{name}: {words}" if name.startswith("<S2") else f"she strikes {name:6} {words}")
     print("the page:")
     for line in seen.page():
         print(f"   |{line}")

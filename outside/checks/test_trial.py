@@ -86,6 +86,16 @@ class ATrial(unittest.TestCase):
         with self.assertRaises(teleprinter.Locked):
             trial(proms(ANSWER), ["1"])
 
+    def test_the_hand_switch_is_moved_like_a_key_is_struck(self):
+        # The room's program waits for the loop to open, then to close, and then holds the line at space for five bits.
+        program = (
+            "        FIM P0,$00\n        SRC P0\nOPEN:   JCN TZ,OPEN\nSHUT:   JCN TN,SHUT\n"
+            + "        JMS BIT\n" * 3 + space_for(5) + "HALT:   JUN HALT\n" + BIT
+        )
+        seen = trial(proms(program), ["<S2 to the line>", "<S2 to her machine>"])
+        self.assertNotIn(reads_as(5), seen.printed[1])
+        self.assertEqual(seen.printed[2][-1:], [reads_as(5)])
+
     def test_the_page_is_all_of_it_in_order(self):
         seen = trial(proms(ANSWER), ["a"])
         self.assertEqual(seen.page(), teleprinter.page([A, reads_as(5)]))

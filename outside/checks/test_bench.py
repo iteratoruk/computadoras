@@ -2,8 +2,9 @@
 
 The clock is 625 kHz. There are four PROM sockets, and an empty one reads as
 00. Her keyboard, her printer and the node are in one loop: she sees what she
-types, and the node hears its own sending. Two RAM chips sit on each of two
-lines, and a chip's number comes from its kind.
+types, and the node hears its own sending. A hand switch takes her machine
+out of the loop and leaves it open. Two RAM chips sit on each of two lines,
+and a chip's number comes from its kind.
 
 Every program run here is the room's own. None is Peter's and none does his
 job. No listing of his runs anywhere until he has built his node and burned
@@ -81,6 +82,29 @@ class TheLoop(unittest.TestCase):
         with Node("banco", proms(program)) as node:
             self.assertEqual(node.teleprinter.type_and_read(A_KEY), A_KEY)
             self.assertEqual(node.teleprinter.read(), reads_as(5))
+
+
+class TheHandSwitch(unittest.TestCase):
+    """Sheet 3: S2 puts her machine in the loop, or two terminals with nothing on them."""
+
+    # Wait for the loop to open, wait for it to close, and say so with a counted space.
+    PROGRAM = line_on(0) + "OPEN:   JCN TZ,OPEN\nSHUT:   JCN TN,SHUT\n" + "        JMS BIT\n" * 3 + space_for(5) + HALT + BIT
+
+    def printed(self, node):
+        characters = []
+        while True:
+            try:
+                characters.append(node.teleprinter.read(patience=0.2))
+            except Silence:
+                return characters
+
+    def test_moved_to_the_line_terminals_s2_opens_the_loop_and_moved_back_it_closes_it(self):
+        with Node("banco", proms(self.PROGRAM)) as node:
+            self.assertEqual(self.printed(node), [])
+            node.move_s2("the line terminals")
+            self.assertNotIn(reads_as(5), self.printed(node))
+            node.move_s2("her machine")
+            self.assertEqual(self.printed(node)[-1:], [reads_as(5)])
 
 
 class TheRamChips(unittest.TestCase):

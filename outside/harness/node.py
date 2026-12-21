@@ -44,6 +44,8 @@ class Teleprinter:
         return self.read()
 
 
+_S2_SCRIPT = os.path.join(os.path.dirname(os.path.abspath(__file__)), "s2.lua")
+
 # How the bench node's settings name what sits in a RAM seat. Seats in order: U17, U18, U19, U20.
 _KINDS = {"4002-1": 0, "4002-2": 1, None: 2}
 
@@ -84,7 +86,7 @@ class Node:
             self._machine,
             rompath=os.path.join(self._workdir.name, "roms"),
             workdir=self._workdir.name,
-            options=["-line", "teleprinter", "-bitbanger", f"socket.127.0.0.1:{port}"],
+            options=["-line", "teleprinter", "-bitbanger", f"socket.127.0.0.1:{port}", *self._the_rooms_hand()],
             seconds=self._seconds,
         )
         try:
@@ -98,6 +100,21 @@ class Node:
         self._connection = connection
         self.teleprinter = Teleprinter(connection)
         return self
+
+    def _the_rooms_hand(self):
+        """The bench node has a hand switch, and MAME's own scripting moves it for the room."""
+        if self._machine != "banco":
+            return []
+        return ["-autoboot_script", _S2_SCRIPT, "-autoboot_delay", "0"]
+
+    def move_s2(self, to):
+        """Move the hand switch of sheet 3: to "her machine", or to "the line terminals", which have nothing on them."""
+        if to not in ("her machine", "the line terminals"):
+            raise ValueError(f"S2 has no position {to!r}")
+        resting = os.path.join(self._workdir.name, "s2.new")
+        with open(resting, "w", encoding="ascii") as paper:
+            paper.write(to + "\n")
+        os.replace(resting, os.path.join(self._workdir.name, "s2"))
 
     def _seat_the_ram(self):
         """Write the machine's settings file, which MAME reads before the first reset."""

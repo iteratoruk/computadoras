@@ -51,6 +51,8 @@ public:
 
 	void banco(machine_config &config);
 
+	DECLARE_INPUT_CHANGED_MEMBER(hand_switch_moved);
+
 protected:
 	virtual void machine_start() override ATTR_COLD;
 	virtual void machine_reset() override ATTR_COLD;
@@ -75,6 +77,7 @@ private:
 	std::unique_ptr<u8[]> m_status[SEATS];
 	bool m_key_closed = true;
 	bool m_keyboard_closed = false;
+	bool m_to_the_line_terminals = false;
 };
 
 
@@ -111,9 +114,16 @@ void banco_state::keyboard_w(int state)
 	loop_changed();
 }
 
+INPUT_CHANGED_MEMBER(banco_state::hand_switch_moved)
+{
+	m_to_the_line_terminals = newval;
+	loop_changed();
+}
+
 void banco_state::loop_changed()
 {
-	const bool mark = m_key_closed && m_keyboard_closed;
+	// sheet 3: S2 the other way puts two terminals in the loop, and nothing is on them
+	const bool mark = m_key_closed && m_keyboard_closed && !m_to_the_line_terminals;
 	// the serial port's own sense is 1 for mark
 	m_line->write_txd(mark ? 1 : 0);
 	m_cpu->set_input_line(I4004_TEST_LINE, mark ? CLEAR_LINE : ASSERT_LINE);
@@ -207,6 +217,9 @@ INPUT_PORTS_START(banco)
 	PORT_CONFSETTING(0x00, "4002-1")
 	PORT_CONFSETTING(0x40, "4002-2")
 	PORT_CONFSETTING(0x80, "empty")
+
+	PORT_START("S2")
+	PORT_BIT(0x01, IP_ACTIVE_HIGH, IPT_OTHER) PORT_NAME("S2 to the line terminals") PORT_CHANGED_MEMBER(DEVICE_SELF, FUNC(banco_state::hand_switch_moved), 0)
 INPUT_PORTS_END
 
 

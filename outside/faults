@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """Do the bench checks catch a fault in the wiring? Outside the seal.
 
-For each of the nine bench checks this spoils one thing in a copy of the
+For each of the ten bench checks this spoils one thing in a copy of the
 wiring, builds the emulator from the copy, runs the bench checks, and says
 which of them failed. The wiring under outside/wiring is never touched. The
 emulator is built again from it at the end.
@@ -50,6 +50,9 @@ FAULTS = [
     ("test_a_program_written_for_the_first_kind_finds_no_line_on_the_second",
      "the key answers as the port of chip 0, whatever kind sits in U17",
      "banco.cpp", "const offs_t port = (cm_line << 2) | chip;", "const offs_t port = (cm_line << 2) | (seat % 2);"),
+    ("test_moved_to_the_line_terminals_s2_opens_the_loop_and_moved_back_it_closes_it",
+     "S2 is wired across: moved to the line terminals, it leaves her machine in the loop",
+     "banco.cpp", "m_key_closed && m_keyboard_closed && !m_to_the_line_terminals;", "m_key_closed && m_keyboard_closed;"),
 ]
 
 
@@ -94,7 +97,7 @@ def main():
     still = failed_checks()
     if still:
         sys.exit(f"faults: with the wiring as drawn, these fail: {still}")
-    print("The wiring as drawn: all nine bench checks pass.")
+    print("The wiring as drawn: all ten bench checks pass.")
     return 1 if missed else 0
 
 

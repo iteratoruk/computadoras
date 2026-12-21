@@ -14,6 +14,10 @@ QUIET = 0.1
 LINE_SECONDS = 3600
 
 
+# The hand switch of sheet 3 is moved in a trial as a key is struck.
+_S2 = {"<S2 to the line>": "the line terminals", "<S2 to her machine>": "her machine"}
+
+
 class Seen:
     """What her printer printed: before the first key, and after each key in turn."""
 
@@ -28,7 +32,8 @@ class Seen:
 def trial(proms, keys, case="letters", seats=("4002-1",) * 4, quiet=QUIET, line_seconds=LINE_SECONDS):
     """Run one trial of the bench node and return what was seen.
 
-    keys are named as her keyboard has them. case is the case her machine was
+    keys are named as her keyboard has them, and the hand switch is moved by
+    <S2 to the line> and <S2 to her machine>. case is the case her machine was
     left in. Her keyboard follows her printer's case, and a locked key is refused.
     """
     printed, now = [], case
@@ -36,7 +41,10 @@ def trial(proms, keys, case="letters", seats=("4002-1",) * 4, quiet=QUIET, line_
         printed.append(_until_quiet(node, quiet))
         for name in keys:
             now = _case_after(printed[-1], now)
-            node.teleprinter.type(teleprinter.key(name, now))
+            if name in _S2:
+                node.move_s2(_S2[name])
+            else:
+                node.teleprinter.type(teleprinter.key(name, now))
             printed.append(_until_quiet(node, quiet))
     return Seen(printed, case)
 
