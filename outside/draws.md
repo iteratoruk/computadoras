@@ -42,3 +42,12 @@ The tool refuses a request that is not pushed, and a second draw on the same req
 ## Draws made
 
 The tool writes each draw below this line. A request named here has been drawn and is never drawn again.
+
+### The suitcase, order 1
+
+- Request: `outside/draws/0001-the-suitcase-order-1.toml`
+- Commit of the request: `0fc41baba9250da2c73dadb4e2f3b3fd08a5dceb`
+- Christopher's number: 655244
+- A roll is 1 + (SHA-256 of "commit:number:die", read as a whole number, modulo the die's sides).
+- suitcase: 5 of 6, whole
+- unit: not rolled. It is rolled only if suitcase is short.
