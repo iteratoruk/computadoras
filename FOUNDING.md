@@ -691,14 +691,14 @@ Both by a search. The room did not read the pages.
 - Finding, from the same description. The machine holds no source of line current. The one built-in supply it names is for the two-colour magnet. Siemens' instructions of March 1965 have a remote control unit standing beside the machine in a telex installation.
 - Not found: what the ENTEL store's crates held, and still not the make of the machines in store.
 - **[settled]** The teleprinter is a Siemens 100 with its cord and four-pin plug, a roll of paper, and the operating instructions the library holds. It has the narrow keyboard, with + on Z and ? on B. There is no remote control unit in the crate. Ruled by Christopher on 20 December 2026. The keyboard rests on no document, and section 12 says so.
-- What the room has told Peter he finds by looking. The plug has four pins. By the description, the send contact is between pins 1 and 2 and the magnet between pins 3 and 4. The wall socket that bridges 2 and 3 did not come, so he bridges them himself. Nothing in the crate makes line current. The keyboard has three rows, a key for letters and a key for figures.
+- What the room has told Peter he finds by looking. The plug has four pins. By the description, the send contact is between pins 1 and 2 and the magnet between pins 3 and 4. The wall socket that bridges 2 and 3 did not come, so he bridges them himself. Nothing in the crate makes line current. The description of December 1964, page 7, gives the narrow keyboard four rows and the motor about half a second to come up.
 - The room has given him no reading of the meter on the plug. No document on hand gives the magnet's resistance.
 
 #### Week 2 on Peter's desk
 
 - Verified by reading the page, from the library. The MCS-4 data sheet of November 1971, page 4, figure 1. A CM-RAM line holds four chips: two 4002-1 and two 4002-2. Pin P0 picks between the two of a kind. Order 1 says "4002" and no kind.
 - How the rehearsal's node numbers its four RAM chips has not been checked against that figure.
-- Peter wrote the echo a second time, as `inside/node/eco-2.lst`, for 625 kHz and for one loop. It has run nowhere. It cannot run in the room until the room's node is built from his sheets. The rehearsal still runs the first writing at 740 kHz.
+- Peter wrote the echo a second time, as `inside/node/eco-2.lst`, for 625 kHz and for one loop. It has run nowhere. By the ruling of 20 December 2026 it runs nowhere until Peter has built his node and burned the PROM. The rehearsal no longer runs the first writing either.
 - The room read the programmer's circuit from a scan of the data sheet, pages 14 and 15. Every transistor and every value on Peter's sheet was read there. Not every wire was traced.
 - How the rates were read in week 2. A byte of 00 written into an empty cell was charged as written: seventeen bytes, where the PROM itself needs fifteen burned. Hours were booked to the quarter, rounded up. Copying the maker's printed circuit was charged as drawing. The read and write switch and the write button were counted as one stage.
 
@@ -736,6 +736,16 @@ Written on 20 December 2026.
 - What the pages bear. An importer of radio spares traded in Santiago in 1970, and capacitors and resistors for radios were in the country and reached the public. That resistors and capacitors could be had over his counter is an inference from what such a trade sells. No page says it.
 - What they do not bear. Any one value, any stock on a given day, or any part a radio does not use. A disc of 0.01 uF is a radio part. A resistor of 5 watts and a capacitor of 4,700 uF are less sure.
 - The search had the same importer at another address. The page read here says Alonso Ovalle 1128.
+
+### After week 3: the first program is on paper
+
+Written on 21 December 2026.
+
+- Peter's paper of week 3 is `inside/node/program-1-answers.txt` and `inside/node/cifra.lst`. The listing is 232 bytes in one PROM, assembled by hand.
+- Not done, by the ruling. The room has not assembled the listing, counted its bytes by machine, or run it. Whether it works is not known in the room or on the bench. It will be found on Peter's node, in campaign time.
+- Finding. The page from La Nación bears the widening of what is found in Santiago, for small parts of the kinds a radio uses. It does not bear a given value or a power part. The ten disc capacitors are within it.
+- Verified. The first run of `outside/thirty` on the room's node: thirty nodes up in 0.73 seconds, 32 keys answered by each in 0.42 seconds, 30 of 30 right. One run only.
+- `outside/draws/0001-the-suitcase-order-1.toml` waits for Christopher's number: six throws of a die, in order. No draw has been made. Week 4 opens with it.
 
 ## 11. Spikes still needed
 
