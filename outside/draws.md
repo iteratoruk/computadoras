@@ -52,3 +52,12 @@ The tool writes each draw below this line. A request named here has been drawn a
 - A roll is 1 + (SHA-256 of "commit:number:die", read as a whole number, modulo the die's sides).
 - suitcase: 5 of 6, whole
 - unit: not rolled. It is rolled only if suitcase is short.
+
+### Week 5: the part
+
+- Request: `outside/draws/0002-week-5.toml`
+- Commit of the request: `a743df585eb601b766e2a4c561e68d784be3c121`
+- Christopher's number: 141164
+- A roll is 1 + (SHA-256 of "commit:number:die", read as a whole number, modulo the die's sides).
+- part: 77 of 100, lives
+- which: not rolled. It is rolled only if part is dies.
