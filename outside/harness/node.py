@@ -53,10 +53,12 @@ class Node:
 
     machine is "banco", the node as Peter drew it, or "nodo", the rehearsal's.
     A socket given as None is left empty. seats says which kind of 4002 sits
-    in each RAM seat of the bench node, or None for an empty seat.
+    in each RAM seat of the bench node, or None for an empty seat. seconds
+    is how long the emulator may run on the line before it gives up.
     """
 
-    def __init__(self, machine, proms, seats=("4002-1",) * 4):
+    def __init__(self, machine, proms, seats=("4002-1",) * 4, seconds=mame.BACKSTOP_SECONDS):
+        self._seconds = seconds
         self._machine = machine
         self._proms = proms
         self._seats = seats
@@ -83,6 +85,7 @@ class Node:
             rompath=os.path.join(self._workdir.name, "roms"),
             workdir=self._workdir.name,
             options=["-line", "teleprinter", "-bitbanger", f"socket.127.0.0.1:{port}"],
+            seconds=self._seconds,
         )
         try:
             connection, _ = listener.accept()

@@ -26,6 +26,7 @@ HERE = os.path.dirname(os.path.abspath(__file__))
 sys.path.insert(0, HERE)
 
 from harness import teleprinter  # noqa: E402
+from harness.node import Stopped  # noqa: E402
 from harness.prom import burn  # noqa: E402
 from harness.trial import trial  # noqa: E402
 
@@ -54,6 +55,8 @@ def main(arguments):
         seen = trial(proms, keys)
     except teleprinter.Locked as locked:
         sys.exit(f"trial: {locked}. No trial was made.")
+    except Stopped:
+        sys.exit("trial: the emulator ran out its hour on the line. Nothing was read. No trial was made.")
     case = "letters"
     words, case = shown(seen.printed[0], case)
     print(f"switched on:   {words}")

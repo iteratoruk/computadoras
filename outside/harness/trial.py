@@ -8,7 +8,10 @@ from harness import teleprinter
 from harness.node import Node, Silence, Stopped
 
 # Wall-clock seconds with nothing printed before the room calls her printer quiet.
-QUIET = 0.25
+# The room's node runs some two hundred times as fast as the bench, so this is many seconds on the line.
+QUIET = 0.1
+# Emulated seconds a trial may last. The checks' ten minutes are too few for a trial typed key by key.
+LINE_SECONDS = 3600
 
 
 class Seen:
@@ -22,14 +25,14 @@ class Seen:
         return teleprinter.page([character for after in self.printed for character in after], case=self._case)
 
 
-def trial(proms, keys, case="letters", seats=("4002-1",) * 4, quiet=QUIET):
+def trial(proms, keys, case="letters", seats=("4002-1",) * 4, quiet=QUIET, line_seconds=LINE_SECONDS):
     """Run one trial of the bench node and return what was seen.
 
     keys are named as her keyboard has them. case is the case her machine was
     left in. Her keyboard follows her printer's case, and a locked key is refused.
     """
     printed, now = [], case
-    with Node("banco", proms, seats=seats) as node:
+    with Node("banco", proms, seats=seats, seconds=line_seconds) as node:
         printed.append(_until_quiet(node, quiet))
         for name in keys:
             now = _case_after(printed[-1], now)

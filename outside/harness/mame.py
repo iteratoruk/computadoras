@@ -9,8 +9,8 @@ BINARY = os.path.join(_HERE, "..", "emulators", "mame", "mamecomputadoras")
 BACKSTOP_SECONDS = 600
 
 
-def start(machine, rompath, workdir, options=(), env=None):
-    """Start one machine headless and return the process."""
+def start(machine, rompath, workdir, options=(), env=None, seconds=BACKSTOP_SECONDS):
+    """Start one machine headless and return the process. It gives up after that many emulated seconds."""
     if not os.path.exists(BINARY):
         raise FileNotFoundError("the pinned MAME is not built: run outside/emulators/build")
     command = [
@@ -21,7 +21,7 @@ def start(machine, rompath, workdir, options=(), env=None):
         "-sound", "none",
         "-nothrottle",
         "-skip_gameinfo",
-        "-seconds_to_run", str(BACKSTOP_SECONDS),
+        "-seconds_to_run", str(seconds),
         *options,
     ]
     environment = dict(os.environ, SDL_VIDEODRIVER="dummy", SDL_AUDIODRIVER="dummy")

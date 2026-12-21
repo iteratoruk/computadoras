@@ -104,6 +104,13 @@ class ATrialThatOutlastsTheEmulator(unittest.TestCase):
         with self.assertRaises(Stopped):
             bench._until_quiet(self._ANodeThatHasStopped, quiet=0.01)
 
+    def test_a_trial_says_how_long_the_emulator_may_run(self):
+        with self.assertRaises(Stopped):
+            trial(proms(ANSWER), [], line_seconds=1, quiet=5)
+
+    def test_left_alone_a_trial_may_run_an_hour_on_the_line(self):
+        self.assertEqual(bench.LINE_SECONDS, 3600)
+
 
 if __name__ == "__main__":
     unittest.main()
