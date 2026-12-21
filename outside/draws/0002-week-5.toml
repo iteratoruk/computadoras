@@ -1,0 +1,62 @@
+# A request for a draw. Outside the seal. Peter never reads this.
+#
+# The room commits and pushes this file on its own, and makes no draw.
+# Christopher then gives his number: six throws of a die, in order. The room runs
+#
+#     outside/draw outside/draws/0002-week-5.toml <the number>
+#
+# A roll of a die is
+#
+#     1 + (SHA-256 of "commit:number:die", read as a whole number, modulo the die's sides)
+#
+# commit   the full hash of the commit that last changed this file
+# number   Christopher's number: six figures from 1 to 6, with no spaces
+# die      the name of the die
+#
+# The three are joined by colons and hashed as UTF-8.
+#
+# This is week 5's one request. It names every draw of the week.
+#   The part    One node is built: Peter's, on his bench, finished in week 4.
+#   The line    Not drawn. No plant is on a line. Whether the bench node is a
+#               plant for this draw is open, and nothing is on its line terminals.
+#   The suitcase and the purse    Not due.
+
+draw = "Week 5: the part"
+applies = "The start of week 5, Monday 13 December 1971"
+node = "Peter's node, as built to sheets 1 to 5. Twenty packages are in it when the week opens: fifteen TTL, the 4004 and four 4002-1. No PROM is seated."
+odds = "Phase 0. One chip dies in one node-week in a hundred. The draw covers every package on the node. If one dies, each package is as likely as another."
+
+# The part. One roll of a die of a hundred sides for the node's week.
+[[die]]
+name = "part"
+sides = 100
+[die.faces]
+dies = [1]
+lives = [2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24, 25, 26, 27, 28, 29, 30, 31, 32, 33, 34, 35, 36, 37, 38, 39, 40, 41, 42, 43, 44, 45, 46, 47, 48, 49, 50, 51, 52, 53, 54, 55, 56, 57, 58, 59, 60, 61, 62, 63, 64, 65, 66, 67, 68, 69, 70, 71, 72, 73, 74, 75, 76, 77, 78, 79, 80, 81, 82, 83, 84, 85, 86, 87, 88, 89, 90, 91, 92, 93, 94, 95, 96, 97, 98, 99, 100]
+
+# Which package. Rolled only if a part dies: one roll of a die of twenty sides.
+[[die]]
+name = "which"
+sides = 20
+only_if = { die = "part", face = "dies" }
+[die.faces]
+"U1, 7404, the oscillator" = [1]
+"U2, 7493, divide by eight" = [2]
+"U3, 74123, two one-shots" = [3]
+"U4, 74123, two one-shots" = [4]
+"U5, 7404, the bus brought to TTL" = [5]
+"U6, 7493, counts the steps" = [6]
+"U7, 7442, tells the steps apart" = [7]
+"U8, 7402, the latch strobes" = [8]
+"U9, 7475, address bits 0 to 3" = [9]
+"U10, 7475, address bits 4 to 7" = [10]
+"U11, 7475, the chip number" = [11]
+"U12, 7442, picks the PROM" = [12]
+"U13, 7400, M1 and M2" = [13]
+"U14, 7403, the high four bits" = [14]
+"U15, 7403, the low four bits" = [15]
+"U16, 4004" = [16]
+"U17, 4002-1, with the line on it" = [17]
+"U18, 4002-1" = [18]
+"U19, 4002-1" = [19]
+"U20, 4002-1" = [20]
