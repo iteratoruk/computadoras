@@ -415,8 +415,9 @@ ASKED OF THE MINISTER
 ------------------------------------------------------------------------
 
 WEEK 6.  Monday 20 to Sunday 26 December 1971.  Open. I stopped on
-Tuesday for the minister's word, and stop again on Wednesday: the price
-of dropping letters changes the mend.
+Tuesday for the minister's word, and twice on Wednesday: first because
+the price of dropping letters changed the mend, and then because I
+found something wrong with giving the turn in figures.
 
 THE CALENDAR
    The bench is closed on Friday 24 December. The team keeps Christmas.
@@ -531,13 +532,16 @@ ON PAPER
    node/tarjeta-4.txt              the fourth card, Emilia's.
    node/tarjeta-4-check.txt        the card against the machine.
    pilot-message.txt               the message for the pilot. Options,
-                                   priced. Nothing chosen.
+                                   priced. Ruled on since.
+   node/program-1-turn-in-figures.txt
+                                   the turn given in figures: what is
+                                   wrong with it, and its price.
    sector-machine.txt              the sector machine for thirty
                                    plants. A proposal.
 
 OWED TO THE MINISTER
-   The mend, when he has ruled on it. Then Emilia sits again, with the
-   fourth card.
+   The mend, when he has ruled on the turn. Then the card, and Emilia
+   sits again.
    Held for the gate: Thomas's fourth condition, on a live line.
    Wishes 7 and 8.
 
@@ -546,20 +550,35 @@ EMILIA'S WORD
    each. She sits again at the mended machine.
 
 RULED BY THE MINISTER ON WEDNESDAY
-   A space with no figure going is dropped. To be written.
+   A space with no figure going is dropped, and letters wherever they
+   come: written together, 21 bytes and one erase. The node keeps the
+   figures she types.
    On the bench the name after "Avise a" is Armando's. No card goes to
    a plant without that plant's name.
-   The fourth card is written now. Wish 6 is held. Wishes 7 and 8 are
-   held for the gate.
+   Wish 6 stays off the card. Wishes 7 and 8 are held for the gate.
+   The card's heading for zb waits on how the turn is given.
+   Emilia sits again at the mended machine. That sitting is the one
+   that counts.
+   The pilot's message: numbered, six characters a figure, the plant
+   and the day keyed first, the count of turns, asking twice and the
+   receipt. No check figure. No third PROM for words. To be priced
+   again as ruled. Nothing of it is written until the first program is
+   accepted.
+   The rule for a tier is settled. The handbooks may be sought, and
+   Quintana asked by letter. Both are on my desk at the start of week 9.
 
 ASKED OF THE MINISTER
-   The mend. Dropping the space is 15 bytes. Dropping letters wherever
-   they come is 13. They are on the same road in the program and share
-   bytes: written together 21 bytes and 4 h 35 min, written one after
-   the other 28 bytes and 7 h 22 min, with the first PROM erased
-   twice. Dropping letters departs from "the node keeps what she
-   types". Which is written: the space alone, or both.
-   Wish 6. I cannot promise it. Whether it stays off the card.
-   The card's heading for zb: whether Emilia adds "letras".
-   The message for the pilot: four questions, in pilot-message.txt.
-   The sector machine: three questions, in sector-machine.txt.
+   The turn given in figures. I have found something wrong: it opens
+   the node to a figure key brushed between turns, and the next +?
+   takes that as the day's figure. Eight bytes, inside his ten. The
+   page is node/program-1-turn-in-figures.txt. Which of its three ways,
+   or his own as it stands with the hole accepted.
+   Nothing of the mend is written until he says.
+
+OWED, NOT BEGUN
+   The pilot's message priced again as ruled, and two days held, as a
+   price.
+   The assembler sized, and the two tapes.
+   One page on the gate.
+   The letter to Quintana, for this week's bag.
+   The handbooks priced.

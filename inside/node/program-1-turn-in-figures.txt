@@ -1,0 +1,119 @@
+THE TURN GIVEN IN FIGURES. WHAT IS WRONG WITH IT, AND ITS PRICE.
+P. Hillier, Santiago. Wednesday 22 December 1971.
+For the minister. I have found something wrong. Nothing is written and
+nothing is burned. The mend of the space and the letters waits with it,
+because the three share one erase.
+
+THE CHANGE, AS ASKED
+
+   Today the node gives the turn with a new line, the figure shift, +?
+   and the letter shift, and counts her in letters from there.
+   Asked: no letter shift after +?. Her page and the node's count stay
+   in figures. She presses 1... once and not every time.
+
+ITS PRICE
+
+   Eight bytes differ. Four are changed in the first PROM and four are
+   new, in the ten cells that PROM has free. One hour of writing.
+   Nothing more at the programmer: that PROM is erased and burned whole
+   for the mend in any case. It is inside your ten bytes.
+
+      0E6: 86         the piece of text ends at ?
+      084: 40         after the turn the node counts her in figures
+      0EC: 40 F6      at starting, by way of two new instructions
+      0F6: 2C 40      the same count, when the node wakes
+      0F8: 41 00      and on as before
+
+   With the mend: 29 bytes differ, 3 h 38 min of writing, and 5 h 35
+   min in all with the programmer and one trial.
+
+WHAT IS WRONG
+
+   1. The letter shift after +? is a door, and this takes it off.
+      Today, between turns, the node counts her in letters. A letter
+      with no figure going is dropped. So nothing she touches between
+      turns can begin a figure, until she strikes the 1... key. That
+      key is the one deliberate act that opens a figure.
+      With the turn given in figures the door stands open. Her keys are
+      in figures too, since her last 1... A figure key brushed between
+      turns begins a figure. It stays on the line after the +?. The
+      next +? takes it as the day's figure, and the figure held is
+      gone.
+         A 5 brushed, then asking with +? alone: produccion 5.
+         A 5 brushed, then 360 +?: produccion 5360.
+      You ruled that asking must never lose the figure. Emilia found
+      the same hole from the other side: 500 left on the line by
+      another worker, then asking, gave produccion 500. Today it takes
+      a worker who pressed 1..., typed and walked away. After the
+      change it takes one finger on one key.
+      Her card line covers it if she looks: something on the line, the
+      line keys first. A single figure after a +? is easy not to see.
+
+   2. A keyboard left in letters, with the page in figures.
+      The figure keys do not go down, and that she feels. But the
+      letter keys do go down, and the printer prints each in its figure
+      case: the top row of letters prints the ten figures, the others
+      print signs. The node counts figures and keeps them. Today the
+      same keys print letters and are dropped.
+
+   3. On a line, later. One sign spoiled into another, or one sign of
+      noise, arriving between turns, begins a figure. The sector's own
+      +? then puts it in place of the plant's figure. Today it takes a
+      false figure shift first and then a false sign.
+
+   4. It leaves the telex rule, which gives the turn with +? and the
+      letter shift. A trained operator begins her own turn with the
+      line keys and a shift, so it does her no harm. I note it because
+      you ruled the node follows that rule.
+
+   What is not wrong: the page and the node's count never part. Every
+   answer still carries both shifts and the +? its own figure shift, so
+   a shift spoiled by typing over the machine is put right at the next
+   answer. Her own letter shift after +? still passes in the third of
+   a second the node stays off the loop.
+
+WHO WOULD SAY WHAT
+
+   Armando refused a lost figure once, and you ruled on it. He would
+   refuse this. A plant's machine is leaned on, dusted and left. He
+   would say that what warns her today is enough: letters where she
+   typed figures, no answer, and nothing lost.
+   Thomas would let it stand at a bench and not on a line. One false
+   sign must not be able to change a plant's figure. He would ask that
+   whatever opens a figure be something noise does not make alone.
+   Emilia's sitting is hers. I only set her two findings side by side:
+   a worker who forgets 1... today gets eypzb and loses nothing; after
+   the change she cannot forget it, and a brushed key can cost the
+   plant its figure if nobody reads the line.
+
+WHAT COULD BE DONE INSTEAD. NOT ASKED. NOT COUNTED BEYOND WHAT IS SAID.
+
+                        Bytes    She presses    If she forgets, or a
+                        beyond   1...           key is brushed
+                        the mend
+   A. As today          0        every time     letters on the page,
+                                                no answer, nothing
+                                                kept. The card says
+                                                what to do.
+   B. Turn in figures   8        once           cannot forget. A
+                                                brushed key begins a
+                                                figure.
+   C. As today, and     about a  every time     letters on the page,
+      the node answers  dozen,                  and then the figure
+      zb typed in       not                     held, printed. She
+      letters as an     counted                 sees an answer that is
+      asking                                    not her figure.
+
+   A is the least to write and try, and the card carries the weight.
+   B is the least for her to learn, and puts the weight on reading the
+   line before +?.
+   C keeps the door and answers her silence. It is more program to try,
+   and it makes two letters mean something in letters, which nothing
+   does today.
+
+ASKED OF THE MINISTER
+
+   Which of A, B or C. Or B as it stands, with the hole known and
+   accepted as you accepted the one report.
+   Until then I write nothing. The mend is ready to write the day you
+   say.
