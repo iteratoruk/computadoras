@@ -82,9 +82,21 @@ class ATrial(unittest.TestCase):
         seen = trial(proms(ANSWER), ["a", "<1...>", "1"])
         self.assertEqual(seen.printed, [[], [A, reads_as(5)], [FIGURE_SHIFT, reads_as(5)], [Q, reads_as(5)]])
 
-    def test_her_keyboard_follows_the_case_her_printer_is_in(self):
+    def test_her_keyboard_is_as_she_left_it_and_a_locked_key_is_refused(self):
         with self.assertRaises(teleprinter.Locked):
             trial(proms(ANSWER), ["1"])
+
+    def test_a_shift_from_the_node_moves_her_printer_and_not_her_lock(self):
+        # Siemens, December 1964, 5.11: the locking rail is moved by striking A... or 1... and by nothing else it names.
+        # The room's program answers each key with one bit of space, which her printer reads as a letter shift.
+        answers_a_letter_shift = (
+            "        FIM P0,$00\n        SRC P0\n"
+            "IDLE:   JCN TZ,IDLE\n" + "        JMS BIT\n" * 12 + space_for(1) + "        JMS BIT\n" * 9 + "        JUN IDLE\n" + BIT
+        )
+        seen = trial(proms(answers_a_letter_shift), ["<1...>", "1"])
+        self.assertEqual(seen.printed[1], [FIGURE_SHIFT, LETTER_SHIFT])
+        self.assertEqual(seen.printed[2][0], Q)
+        self.assertEqual(seen.page(), ["q"])
 
     def test_her_own_shift_key_moves_her_lock_though_she_does_not_wait_for_the_printer(self):
         seen = trial(proms("HALT:   JUN HALT\n"), ["<1...>", "<and at once>", "1"])
@@ -125,6 +137,21 @@ class WhatTheRoomTellsOfATrial(unittest.TestCase):
             "   the keys that carry only a letter are locked",
             "she strikes 1",
             "   |+?1",
+        ])
+
+    def test_a_shift_from_the_node_is_not_told_as_a_lock(self):
+        seen = bench.Seen([[], [FIGURE_SHIFT], [Q, LETTER_SHIFT], [Q]], "letters")
+        self.assertEqual(seen.told(["<1...>", "1", "1"]), [
+            "switched on",
+            "   nothing on the page",
+            "   the figure keys are locked",
+            "she strikes <1...>",
+            "   nothing on the page",
+            "   the keys that carry only a letter are locked",
+            "she strikes 1",
+            "   |1",
+            "she strikes 1",
+            "   |1q",
         ])
 
     def test_a_key_struck_with_no_wait_is_told_with_the_next(self):

@@ -46,8 +46,9 @@ def main(arguments):
         return
     if arguments[0] == "--count":
         visit = sitting.strike([])
-        print(f"{visit.keys_struck} keys struck, {visit.characters_printed} characters on the page and in the shifts, "
-              f"{visit.seconds_on_the_line:.0f} seconds on the line.")
+        print(f"{visit.turns} turns, {visit.keys_struck} keys struck, {visit.characters_printed} characters on the page "
+              f"and in the shifts, {visit.seconds_on_the_line:.0f} seconds on the line. "
+              f"Since it was last switched on: {visit.quarters_charged} quarters of an hour, the seating included.")
         return
     try:
         if arguments == ["on"]:

@@ -81,6 +81,21 @@ class ASitting(unittest.TestCase):
         with self.assertRaises(Stopped):
             short.strike(["a", "b", "a", "b", "a", "b", "a", "b"])
 
+    def test_a_sitting_is_charged_by_its_turns_its_keys_and_its_printing(self):
+        # Christopher's rate: a quarter of an hour to seat, half a minute a turn, a second a key,
+        # and the printing at the machine's speed, rounded up to the quarter.
+        self.sitting.switch_on()
+        self.sitting.strike(["a"])
+        visit = self.sitting.strike(["b"])
+        self.assertEqual(visit.turns, 2)
+        # 900 + 2 * 30 + 2 * 1 + 4 * 0.15 seconds is 16 minutes and a little: two quarters.
+        self.assertEqual(visit.quarters_charged, 2)
+
+    def test_looking_at_the_page_is_not_a_turn(self):
+        self.sitting.switch_on()
+        self.sitting.strike(["a"])
+        self.assertEqual(self.sitting.strike([]).turns, 1)
+
     def test_she_cannot_move_the_hand_switch_from_her_seat(self):
         self.sitting.switch_on()
         with self.assertRaises(LookupError):

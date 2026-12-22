@@ -18,6 +18,9 @@ LINE_SECONDS = 3600
 _S2 = {"<S2 to the line>": "the line terminals", "<S2 to her machine>": "her machine"}
 
 
+# Her keyboard's lock is moved by these two keys of hers.
+_HER_SHIFT_KEYS = {"<1...>": "figures", "<A...>": "letters"}
+
 # Between two keys: she strikes the second as fast as her machine will send it, without waiting for the printer.
 AT_ONCE = "<and at once>"
 
@@ -53,6 +56,7 @@ class Seen:
         """The trial as the room tells it: after each step, the lines of her page that changed, and her keyboard's lock.
 
         No shift is named. She cannot read one on her page. She can feel which keys are locked.
+        Her lock is moved by her own two shift keys and by nothing else: a shift from the node moves her printer only.
         since leaves out the telling of the steps before it: 0 is switching on, 1 the first key.
         """
         told, so_far, case, was = [], [], self._case, None
@@ -68,6 +72,7 @@ class Seen:
                 lines.append(f"she strikes {step}" + (", and at once" if hurried else ""))
             else:
                 lines.append(step)
+            case = _HER_SHIFT_KEYS.get(step, case)
             if hurried:
                 continue
             before = teleprinter.page(so_far, case=self._case)
@@ -77,7 +82,6 @@ class Seen:
                 lines.append("   nothing on the page")
             else:
                 lines.extend(f"   |{line}" for line in now[len(before) - 1:])
-            case = _case_after(so_far, self._case)
             if case != was:
                 lines.append("   the figure keys are locked" if case == "letters" else "   the keys that carry only a letter are locked")
                 was = case
@@ -89,7 +93,8 @@ def trial(proms, keys, case="letters", seats=("4002-1",) * 4, quiet=QUIET, line_
 
     keys are named as her keyboard has them, and the hand switch is moved by
     <S2 to the line> and <S2 to her machine>. <and at once> between two keys
-    strikes the second with no wait. case is the case her machine was left in. Her keyboard follows her printer's case, and a locked key is refused.
+    strikes the second with no wait. case is the case her machine was left in, keyboard and printer both.
+    Her keyboard's lock follows her own shift keys only, and a locked key is refused.
     pin names one point to look at, of PINS. With none named, nothing but her printer is read.
     """
     if pin is not None and pin not in PINS:
@@ -98,7 +103,6 @@ def trial(proms, keys, case="letters", seats=("4002-1",) * 4, quiet=QUIET, line_
     with Node("banco", proms, seats=seats, seconds=line_seconds, probes=pin is not None) as node:
         printed.append(_until_quiet(node, quiet))
         for place, name in enumerate(keys):
-            now = _case_after(printed[-1], now)
             if name == AT_ONCE:
                 printed.append([])
                 continue
@@ -112,19 +116,14 @@ def trial(proms, keys, case="letters", seats=("4002-1",) * 4, quiet=QUIET, line_
                     locked.place, locked.seen = place, Seen(printed, case)
                     raise
                 node.teleprinter.type(character)
-                # Her own shift key moves her lock as it goes down, whether or not she waits for her printer.
+                # Siemens, December 1964, 5.11: striking A... or 1... moves the locking rail. Nothing else is named.
+                # So her lock follows her own shift keys, and not the shifts her printer takes from the node.
                 now = teleprinter.case_after(character, now)
             hurried = keys[place + 1:place + 2] == [AT_ONCE]
             printed.append([] if hurried else _until_quiet(node, quiet))
         if pin is not None:
             changes = node.probed(pin)
     return Seen(printed, case, pin=changes)
-
-
-def _case_after(characters, case):
-    for character in characters:
-        case = teleprinter.case_after(character, case)
-    return case
 
 
 def _until_quiet(node, quiet):

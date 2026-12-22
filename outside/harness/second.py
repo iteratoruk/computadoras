@@ -28,7 +28,7 @@ import os
 import sys
 
 from harness import teleprinter
-from harness.trial import AT_ONCE, Seen, _S2, _case_after
+from harness.trial import AT_ONCE, Seen, _S2
 
 TREE = os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", "emulators", "inside4004")
 CYCLES_A_BIT = 1562.5
@@ -186,14 +186,15 @@ def trial(proms, keys, case="letters", quiet_bits=QUIET_BITS):
     bench = Bench(proms)
     printed, now = [bench.run_until_quiet(quiet_bits)], case
     for place, name in enumerate(keys):
-        now = _case_after(printed[-1], now)
         if name == AT_ONCE:
             printed.append([])
             continue
         if name in _S2:
             bench.move_s2(_S2[name] == "the line terminals")
         else:
-            bench.strike(teleprinter.key(name, now))
+            character = teleprinter.key(name, now)
+            bench.strike(character)
+            now = teleprinter.case_after(character, now)
         hurried = keys[place + 1:place + 2] == [AT_ONCE]
         printed.append([] if hurried else bench.run_until_quiet(quiet_bits))
     return Seen(printed, case)

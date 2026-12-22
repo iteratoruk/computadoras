@@ -145,7 +145,8 @@ Nothing inside the system may know more economics than the team could.
 - **[settled]** `outside/trial` prints only what her page shows. It names no shift. It may show the keyboard lock, since she can feel it. Ruled by Christopher on the same day.
 - **[settled]** The room may count the bytes of a listing, and the bytes that differ between two, to charge for them. It does not check a listing or run one before it is burned. Ruled by Christopher on the same day.
 - **[settled]** A look at a pin is given by `outside/pin`, for the pins the room models and no others. Until the tool existed Peter could not be charged for a look. Ruled by Christopher on 22 December 2026, and built the same day. The pins are TEST at the 4004, the loop at the terminals, and the four pins of the port of U17. The rest is in section 10.
-- **[proposed]** Emilia at the machine is played by a fresh agent. It is given the card and her keyboard through `outside/trial`, and nothing else: no listing, no sheet, no report of Peter's, no section of this document. It is briefed as a literature student who has not used the machine, who follows the card, and who also does what a tired worker would do. Her page is reported whole and her words as she gives them. Her trials are charged at the trial rate. Proposed by Christopher on 21 December 2026. What the room finds wrong with it is in section 10.
+- **[settled]** Emilia at the machine is played by a fresh agent. It is given the card and her keyboard through `outside/trial`, and nothing else: no listing, no sheet, no report of Peter's, no section of this document. It is briefed as a literature student who has not used the machine, who follows the card, and who also does what a tired worker would do. Her page is reported whole and her words as she gives them. Her trials are charged at the trial rate. Proposed by Christopher on 21 December 2026. What the room finds wrong with it is in section 10. Settled by him on 22 December 2026: the rule stands, and its limits are entered in section 12.
+- **[settled]** `outside/seat` is accepted as her keyboard. Ruled by Christopher on 22 December 2026.
 
 ### Two voices
 
@@ -204,6 +205,11 @@ Nothing inside the system may know more economics than the team could.
 - **[settled]** The card's two promises are the ministry's. They stand under the ministry's name, apart from what the machine does. The line that said too much is corrected. Ruled by Flores on the same day. The third card is `inside/node/tarjeta-3.txt`.
 - **[settled]** Emilia sits at the fourth writing with the corrected card. Acceptance is hers, and then Flores gives his word. Ruled by Flores on the same day.
 - Thomas's fourth condition, on a live line, is noted by Flores. It comes to the gate.
+- **[settled]** A space with no figure going is dropped. The card also carries Emilia's line for a turn someone else left open, because the mend does not cover that. Ruled by Flores on 22 December 2026, on Emilia's condition 2. It is not yet written.
+- Dropping letters wherever they come is priced and not ruled. Flores rules when he has the price. Peter's price is in `inside/node/program-1-mend-c.txt`: 15 bytes for the space alone, 13 for the letters alone, 21 for both written together, because they share bytes.
+- **[settled]** On the bench the name after "Avise a" is Armando's. No card goes to a plant until that plant's own name is on it. Who that is belongs to the pilot. Ruled by Flores on the same day.
+- **[settled]** Emilia writes the fourth card on her conditions 1, 3 and 4, the line from condition 2, and wish 9. Wish 6 waits on what the teleprinter does. Wishes 7 and 8 are held for the gate. Then she sits again, at the mended machine with the fourth card, and on her yes Flores gives his word. Ruled by Flores on the same day. The card is `inside/node/tarjeta-4.txt` and the check is `inside/node/tarjeta-4-check.txt`.
+- Flores has asked for two proposals on paper: the message for the pilot, and the sector machine for thirty plants. They are `inside/pilot-message.txt` and `inside/sector-machine.txt`. Nothing is built, ordered or burned on them.
 - Held under the open format, from Peter's page of week 3, as Emilia's objections to PRODUCCION. It is the planner's noun and carries no unit. A fresh figure and an old one print alike. The word does not say that the figure is still in the plant.
 
 ## 6. Scope and phases
@@ -370,6 +376,7 @@ Offered by Christopher on 20 December 2026, and settled by him on the same day a
 Offered by Christopher on 21 December 2026 and used for week 5 at a flat quarter of an hour. Settled by him as amended on the same day. Week 5's trials stand as charged, and the new rate starts with week 6. Ruled again on 22 December 2026.
 
 - **[settled]** A trial costs a quarter of an hour to seat and switch on, then the time at the machine, rounded up to the quarter. Moving the switch is inside the trial. Swapping PROMs starts a new one. Each pin looked at with the oscilloscope in a trial is a quarter of an hour more. Meter readings are inside the trial. Finding a fault at the desk is free, and its mend is charged as writing and burning.
+- **[settled]** A sitting costs a quarter of an hour to seat, half a minute a turn, a second a key, and the printing at the machine's speed, rounded up to the quarter. Ruled by Christopher on 22 December 2026.
 
 ### The two books
 
@@ -876,7 +883,7 @@ The room's tools.
 
 - `outside/trial` is new. It burns a listing, seats it in the room's node, strikes keys one at a time and prints what her printer printed. It takes no trace.
 - Her keyboard's lock is in the harness, from figure 7 of the 1964 description. A figure key is refused in letters. A key that carries only a letter is refused in figures.
-- Finding. The room takes her keyboard's case to be her printer's case. For her own shift keys it cannot be otherwise: on one loop her shift reaches her printer only through the loop. For a shift the node sends it rests on the same mechanism. The room has not read that in a document.
+- Finding. The room takes her keyboard's case to be her printer's case. For her own shift keys it cannot be otherwise: on one loop her shift reaches her printer only through the loop. For a shift the node sends it rests on the same mechanism. The room has not read that in a document. Read on 22 December 2026, and wrong for a shift the node sends. See week 6.
 - The record of figures in the harness holds the ten figures, + and ?. Any other figure is shown as unknown. No Spanish type chart has been found.
 - Finding. The room's node runs through ten minutes on the line in 2.85 seconds: about two hundred times the bench. A trial waits a tenth of a second of the room's clock for a quiet printer. That is many seconds on the line.
 - Finding. The checks' backstop of ten minutes on the line is too short for a trial typed key by key. A trial may run an hour. A stopped emulator is not read as a quiet printer.
@@ -1027,13 +1034,88 @@ The fourth writing.
 - Counted by the room, to charge it: 298 bytes, eight of them different from the third writing, 52 in the second PROM.
 - Verified. It ran at its first trial, in week 6, after it was burned. A line end drops the figure before it: `5`, the line keys and `+?` leave `produccion 1234` standing, where the third writing took the 5. The rest of trial 7 is as the third writing did it.
 
+### Week 6, after Emilia sat: the teleprinter, her lock, the 4001, the survey for spike 2 and the rulings of 22 December
+
+The draw.
+
+- Request 0003, for week 6, gave: the part, 75 of 100, and no chip dies. The street, 2 of 4, and it stays open. Which and more were not rolled. Christopher asked on 22 December 2026 that each report say what that week's draw gave.
+
+The teleprinter. Christopher suspected the room's machine of being kinder than a Siemens, and asked what it does with a key struck while the node is sending.
+
+- Verified, by reading the pinned source. The first emulator's teleprinter is MAME's null modem, `src/devices/bus/rs232/null_modem.cpp`, unmodified. It is a serial port, not a mechanism. A key from the harness goes into a buffer and is sent as soon as its own sender is free. It does not wait for the node. Its sending and its receiving do not know of each other.
+- Verified. The wiring puts her keyboard's contact and the node's key in one loop, so two senders at once spoil each other. A program of the room's own held the loop at space for five bits, twelve bits after a key began. Three keys, a b c, were struck with no wait. Her printer got the a whole and three spoiled characters after it. `outside/pin` showed her keys and the node's space in the loop together.
+- Verified. Keys struck with no wait leave her machine one after another, 150 ms each. That is 400 a minute. The operating instructions of March 1965, section 4, give the same: 400 strokes a minute, and a faster stroke is stopped by a keyboard lock. The description of December 1964, section 5.11, says no other key can be struck while a character is being sent. The room's buffer and the Siemens's lock come to the same from her seat, for a typist who strikes as fast as the machine allows.
+- What the Siemens documents say of a machine on a loop, read by the room on the page images. Both are on the library shelf. What is sent is written by the machine's own receiver (description, section 3). To interrupt an incoming transmission the operator strikes a key repeatedly (operating instructions, section 5). She is told not to strike a key while an answer-back runs (section 3.4). No lock on the keyboard during reception is described in either. The lookup also read the two-wire circuit of figure 49 and section 8.733, where writing against a sender spoils a character. The room has not read those two pages itself.
+- So for a key struck while the node sends, the room's machine and the Siemens agree. Neither holds the key. Both put it on top of the node's character. Nothing was changed here.
+- Finding. The node is deaf while it prints because Peter's program does not listen then. That is the program and not the teleprinter.
+- Finding. The two places on her page were not figures taken from keys that spoiled the paper. At `####?` she struck the carriage return alone after 77. The carriage went back and `460+?` was printed over `+?77`. The node was not sending. At `########89# 300` she had struck `300+?` whole before the node began. Her next four keys, struck with no wait, fell on the node's answer and on its line feed, so the answer was printed over the line before. The replay below prints the same two lines.
+- Finding. Where the two emulators disagree, at keys struck over the node's line, the room still puts it down to the two receivers. The first's is MAME's serial receiver. The second's is the room's own sampler. Neither is a mechanism. The register of departures already has the far teleprinter as a perfect receiver. The description does not say what a T100 prints for a spoiled character.
+
+Her lock. This is where the room's machine was kinder.
+
+- Verified, from the description of December 1964, section 5.11, read on the page. Striking A... or 1... moves the locking rail. The rail locks the keys that carry only figures or the keys that carry letters. The description names nothing else that moves it. The printer's case is another mechanism (section 5.491, as the lookup read it). No coupling between the two is described. The operating instructions, section 4, warn that a distant machine may be set for figures when letters are sent to it.
+- Finding. So a shift from the node moves her printer and not her keys. It is an inference from what the description leaves out, not a sentence in it. The service manual, Ba T App 100, was not found. A Dutch army manual of 1972 names only the keys too. It is a witness.
+- The room had taken her keyboard's case to be her printer's case, and said in week 5 that it had not read that in a document. It was wrong for a shift the node sends. After the node's `+?` her printer is in letters. The room locked her figure keys there. A Siemens does not.
+- Mended, failing check first. Two checks: a shift from the node moves her printer and not her lock, and the room's telling does not report it as a lock. Both were seen to fail. Her lock now follows her own two shift keys, in the trials of both emulators and at her seat. `outside/spike0` runs 107 checks and passes. `outside/faults` was not run again: the wiring was not touched.
+- Verified. Emilia's keys played again on the mended tool: her 51 commands that strike keys and the switching off and on. At every asking that both pages have, the node answered the same. It held 395 at the end. Five places on her page differ:
+  - `400` struck without the 1... key printed `rpp` before her `zb`. The room had refused the 4.
+  - `hola`, twice: only the `h` went down, because her keyboard was still in figures from her own 1... key. The room had let all four down. The second time the rest of her command, an asking, was not struck.
+  - `05+?` struck after the node's answer without the 1... key printed `ptzb`. The room had refused the 0.
+  - `390+?` struck without the 1... key printed `eopzb` and got no answer. The room had refused the 3.
+- Finding. Her finding that a figure key struck without the 1... key does not go down is true only at a keyboard left in letters. After her first 1... the figure keys stay free. A turn typed without the 1... key then prints letters, ends in `zb` and gets no answer. The node keeps none of it.
+- Finding. The replay plays her keys and not her. She chose each key from the page she had. Her word was given on the kinder machine. She sits again in any case.
+- Peter's papers say the figure keys lock when the node has printed its `+?`: trial 8, and her sitting as he reported it. That came from the room's tool. He has put it right on his own paper, as a thing he had wrong, in trial 9 and in the check of the fourth card. The earlier papers are not edited. Whether it should stand so is Christopher's to say.
+
+Her seat and its rate.
+
+- The rate is in section 7. Verified: two checks, seen to fail first. `outside/seat --count` gives the turns and the quarters of an hour charged.
+- By the rate her sitting of Tuesday is a quarter of an hour, 54 turns at half a minute, 270 keys at a second and 170 seconds of printing. That is 49 minutes and a little: an hour. It stands as Peter charged it.
+- Finding. The seat's count starts again when she switches off and on, because the seat throws the sitting away there. A sitting with a switching off is added up by hand.
+
+The 4001 and the command line. A lookup owed since spike 4, on Christopher's lead.
+
+- Verified, on the page. The MCS-4 data sheet of November 1971, page 9, note 2: "The CM-ROM and the selected CM-RAMi lines are always activated during A3 time. They are also activated during M2 time if an I/O and RAM instruction was fetched by the CPU, and during X2 time if an SRC instruction was fetched by the CPU." It is on the library shelf.
+- The Users Manual of February 1973 says the rest in words, as the lookup read it on pages 15 and 18: a selected ROM takes the second half of an I/O instruction from the bus at M2, when the command line is true. The room has not read those pages itself. The manual is later than the phase 0 seal.
+- Finding. So a 4001 does not look for an instruction on the bus by its pattern. It waits for the command line at M2. The second byte of FIM, JUN, JMS, JCN or ISZ is not an instruction fetched, and the processor raises no command line for it. A byte E2 there writes no port. No document found says that last step in words. It is an inference.
+- Verified, in the pinned core. MAME's `mcs40.cpp` sets its I/O flag only from the first byte of an instruction, and raises the command line at M2 only when the flag is set.
+- Witnesses the lookup names and the room has not read: a redrawing of 2006 of Intel's own 4004 schematic, and a reading of 2009 of the 4001's transistors. Both agree.
+- Finding. The second emulator's 4001 is wrong where it takes E2 for WRR in a second byte. The room's own store stands in its place, as since spike 4.
+- Not found: an MCS-4 Users Manual dated 1972 or earlier.
+
+Spike 2, the survey. Christopher allowed it to begin on 22 December 2026 as the room's rehearsal. Nothing is pinned. Nothing from it reaches Peter. A lookup made the survey, and the room checked the commits, the licence words and the hashes below against the files it left.
+
+| Core | Licence | The machine it is | What it did here |
+|---|---|---|---|
+| Open SIMH, `github.com/open-simh/simh`, at 87eb7d5e96f9ce0ee6ac183e20160e5c486b0712 | `LICENSE.txt`: "to deal in the Software without restriction" | A PDP-8/E, 4K to 32K, with no timing of its own | Built in 14 seconds. Passed the seven MAINDEC-8E tests it carries. Ran FOCAL, 1969. |
+| `github.com/simh/simh`, at 45ccc78448bc4195609c96311d74da34876caa9d | The same words, and then terms of its own for later changes: unmodified use of the master branch is licensed | The same PDP-8 code, less than fifty lines apart | Not built. Its makefile stops to ask whether to install packages. |
+| Douglas Jones's PDP-8/E emulator, `homepage.divms.uiowa.edu/~jones/pdp8/pdp8e.txt`, sha256 3bfcfdb4cce10f8f83f80efd87515546b301f34cb2cd4eb35c1215aa1d9db006 | README: "There are no restrictions on reuse or further distribution of this code for any purpose whatsoever." | A PDP-8/E, with its cycles counted | Built unmodified, with flags. Ran FOCAL, 1969, and five of the MAINDECs. |
+| `sictransit/core8`, at 640cc4b052ce81490033d9941fc82d7fad88b844 | GPL 3 | A PDP-8/E | Not built. It needs a .NET toolchain. |
+| MAME's own `pdp8.cpp`, at the pin | BSD 3-clause | Nothing yet. Its header calls it a skeleton | Not usable. |
+
+- Verified by the lookup, not repeated by the room: both SIMH and Jones ran DEC's tape DEC-08-AJAE-PB, "FOCAL, 1969", with no screen and printed the same opening dialogue, 4.0000 for 2+2 and 0.8415 for FSIN(1). The tape is 7,790 bytes, sha256 38f837ba089a57cf24f3f71f5218b900d781a3126ee3f1923398b84670c859e6, from `pdp8online.com`. A second copy elsewhere decodes to the same words.
+- Finding. The tape carries no licence. One later project says DEC released its PDP-8 software to the public. The room has not read that statement.
+- Finding. Every usable core is a PDP-8/E. None models an 8/S, its serial adder or its times. SIMH can be slowed to a flat rate, which is not a model. Whichever model Santiago copies, the emulator will be an 8/E standing in for it. Section 12 already says stock SIMH stands for Santiago's copy.
+- Finding. The two SIMH trees are one core. The independent pair is a SIMH and Jones. Jones's is not in git: it is one file, replaced in place when he changes it, on a site its own page says will be frozen in April 2027. A pin by hash will break. His licence allows a copy to be kept. Whether the repository keeps one is Christopher's.
+- Finding. Replay is not established for either. SIMH's keyboard asks the host's clock, and Jones's polls its input. When a key arrives against the count of instructions depends on the host. SIMH can be told to send a key after a count of instructions, and that worked.
+- Finding. SIMH's teletype took no keys from a pipe. It took them from a socket.
+- Not looked at: how a 110-baud teletype port meets a 50-baud line, the words FOCAL leaves free, and whether it has a random function. Those are spike 2 itself.
+- Other cores were read and set aside: three in hardware description languages that need tools not on this machine, two of them without a licence; a patched SIMH for a lamp panel; several with no licence at all.
+
+Peter's paper of Wednesday 22 December.
+
+- Trial 9, on the burned fourth writing: the lines of the fourth card. Charged at half an hour. It is also where he met the lock.
+- Verified. The same keys, less the last turn, on both emulators with `outside/second`: the two agree, 33 keys and 131 characters.
+- A second look, `32`, the A... key and `0`, was refused at the keyboard before anything was sent. No trial was made of it and none is charged.
+- The price of the mend is in `inside/node/program-1-mend-c.txt`. It is a price and a sketch, not a listing. The room has counted nothing in it.
+- The message for the pilot and the sector machine are proposals to Flores. Peter cites no witness in them. What he says of the PDP-8 family he marks as from memory, to be checked against the maker's books.
+
 ## 11. Spikes still needed
 
 A spike is a short experiment that proves one thing before anything is built on it. These are in order. Each ends in findings written into this document.
 
 0. **The loop on a factory node.** Pin a third-party 4004 core. Wire a program store, RAM and one teleprinter port round it. Run headless. Have the harness type at the teleprinter and read what is printed. Run the Busicom ROM as conformance. Done on 20 December 2026. The findings are in section 10.
 1. **The phase 0 toolchain.** The mainframe is off-stage and no sector machine exists yet, so something must turn mnemonics into PROM contents in November 1971. Candidates: assembly by hand on paper; Intel's own assembler held in four PROMs, if an image survives; a stand-in for Intel's FORTRAN IV cross-assembler, treated as off-stage. Closed by ruling on 20 December 2026: assembly by hand. The ruling is in section 5 and the findings are in section 10.
-2. **The loop on a sector machine.** Pin SIMH. Boot its PDP-8 headless with FOCAL 1969. Measure the words left free. Check whether FOCAL has a random function. Check how a 110-baud teletype machine meets a 50-baud telex line.
+2. **The loop on a sector machine.** Pin SIMH. Boot its PDP-8 headless with FOCAL 1969. Measure the words left free. Check whether FOCAL has a random function. Check how a 110-baud teletype machine meets a 50-baud telex line. Begun on 22 December 2026 with a survey of cores, in section 10. Nothing is pinned.
 3. **The line.** A harness that carries five-bit characters at 50 baud between emulators, and can cut a line.
 4. **The second emulator.** An independent 4004 implementation that runs the same PROM contents. Run on 21 December 2026 on every PROM burned to that day. The findings are in section 10. It is run again on each PROM Peter burns, with `outside/second`.
 5. **1,024 bytes.** Struck by Christopher on 20 December 2026. Whether the program fits is the first build's own risk. It is taken in the campaign and not rehearsed.
@@ -1042,7 +1124,7 @@ A spike is a short experiment that proves one thing before anything is built on 
 ### Lookups still owed
 
 - The sector count of ODEPLAN's 1962 table, and a copy of the table itself.
-- How a 4001 knows that an I/O instruction is in progress, from the timing pages of the MCS-4 manual. The second emulator's 4001 takes any byte E2 for WRR.
+- An MCS-4 Users Manual dated 1972 or earlier, for a sentence that the second byte of an instruction raises no command line. The data sheet of November 1971 gives the rule and not that step.
 - The chip count for a PDP-8-pattern processor in TTL.
 - Whether integrated circuits needed a US export licence for Chile in 1972.
 - A better source for 4004 shipments. One weak source says roughly 10,000 by the end of 1972, which would make 400 processors about 4 per cent of world output.
@@ -1061,7 +1143,8 @@ A spike is a short experiment that proves one thing before anything is built on 
 - A fare between Santiago and San Francisco dated 1971. The page of the 1973 guide, read and not searched.
 - A dated list of Chile's legal holidays for 1971 and 1972, and whether offices closed early on 24 and 31 December.
 - A Spanish type chart for the Siemens T100, so that the harness can print the figures it now shows as unknown.
-- Whether a shift received from the line moves the T100's keyboard lock.
+- The Siemens service manual, Ba T App 100, for a sentence on whether a shift received from the line moves the keyboard's lock. The description of 1964 names only her own two keys.
+- What a T100 prints for a spoiled character.
 
 ## 12. Register of known departures
 
@@ -1090,6 +1173,7 @@ Every rule names the departure from the period that it answers. Compromises are 
 | Every byte takes | A cell of a 1702 may fail to program, and a PROM may have to be erased and burned again. | The pinned emulator has a program store that is simply loaded. Burning is charged in hours by the byte, with reading back inside the rate. No byte is drawn as failing. |
 | Thinking that draws nothing is free | A man at a bench spends hours on what he never draws. | Design is charged by the package or stage drawn, because a drawing can be counted. Working a margin out, reading a data sheet and looking at a machine cost no hours. |
 | The poster carries a record of its making | A silkscreen poster of 1972 carried no such record, and none existed. | `inside/cultural-artefacts/la-cinta.svg` is kept as the tool delivered it, with its embedded content-credentials manifest. The manifest is not stripped. It is the one thing under `inside/` that names anything outside the seal. |
+| Emilia at the machine is played | A worker at a teleprinter is a person. She does not know of any emulation, and she does not choose her slips. | She is played by a fresh agent. She knows the machine is emulated, and her slips are chosen. The rule stands with these limits. Ruled by Christopher on 22 December 2026. |
 | The team worked through weeks 1 to 5 | 8 December 1971 was a feast, and Santiago province was an emergency zone from 2 to 9 December. La Nación, 10 December 1971. | The feast rules begin with week 6, and weeks already charged stand. Ruled by Christopher on 21 December 2026. |
 
 The entries for the poster, for the later notice, for the byte that takes and for thinking were ruled by Christopher on 20 December 2026. The entries for the line and for the far teleprinter were accepted by him on the same day. The entry for the board was ruled by him on the same day, as one umbrella over the clock, the reset, the supplies and the bus logic.
@@ -1107,10 +1191,12 @@ The entries for the poster, for the later notice, for the byte that takes and fo
 - How many spares the pilot carries (section 7).
 - The message format beyond the first program (section 5).
 - Whether the node ever refuses her. It comes back to Flores at the phase 1 gate (section 5).
-- Emilia played by a fresh agent, and what is wrong with it (sections 4 and 10).
-- Whether her seat, `outside/seat`, may stand for `outside/trial` when she sits (section 10).
-- How the time at the machine is counted when nobody held a watch (section 10).
-- Emilia's five conditions, and above all whether asking may wipe the figure: the machine mended, or the card, or both. They are in `inside/node/emilia-sat.txt`.
+- The mend: the space alone, or the space and the letters written together. Flores has the price (section 5).
+- Wish 6 on the card. Peter cannot promise it (section 10 and `inside/node/tarjeta-4-check.txt`).
+- Whether Peter's earlier papers stand as written where they speak of her lock (section 10).
+- The message for the pilot: its form, its guards against a bad line, and the length of a figure. `inside/pilot-message.txt`.
+- The sector machine for thirty plants. `inside/sector-machine.txt`. The memory waits for Quintana.
+- Which SIMH tree is pinned for spike 2, and whether a second core stands beside it. If Jones's, whether a copy of it is kept (section 10).
 - Whether the first program is accepted. Emilia says yes with conditions. The word is Flores's (section 5).
 
 ## 14. What was checked

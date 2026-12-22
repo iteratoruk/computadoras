@@ -11,6 +11,7 @@ She has her keyboard and nothing else. The hand switch is on the node's box
 and is not hers to move from her seat.
 """
 import json
+import math
 import os
 
 from harness import teleprinter
@@ -30,13 +31,18 @@ class NotThePageSheSaw(Exception):
 class Visit:
     """What one visit showed her."""
 
-    def __init__(self, told, seen, keys, will_not_go_down=None):
+    def __init__(self, told, seen, keys, turns, will_not_go_down=None):
         self.told = told
         self.page = seen.page()
         self.will_not_go_down = will_not_go_down
         self.keys_struck = sum(1 for key in keys if key != AT_ONCE)
         self.characters_printed = sum(len(after) for after in seen.printed)
         self.seconds_on_the_line = self.characters_printed * SECONDS_A_CHARACTER
+        # Christopher's rate, 22 December 2026: a quarter of an hour to seat, half a minute a turn, a second a key,
+        # and the printing at the machine's speed, rounded up to the quarter.
+        self.turns = turns
+        seconds = 900 + 30 * turns + self.keys_struck + self.seconds_on_the_line
+        self.quarters_charged = math.ceil(seconds / 900)
 
 
 class Sitting:
@@ -55,7 +61,7 @@ class Sitting:
                     image.write(prom)
 
     def switch_on(self):
-        self._keep([], [])
+        self._keep([], [], 0)
         return self.strike([])
 
     def strike(self, keys):
@@ -63,7 +69,8 @@ class Sitting:
         for key in keys:
             if key in _S2:
                 raise LookupError("the hand switch is on the node's box, not at her seat")
-        before, shown = self._kept()
+        before, shown, turns = self._kept()
+        turns += 1 if keys else 0
         every = before + list(keys)
         try:
             seen, stopped_at = trial(self._proms(), every, line_seconds=self._line_seconds), None
@@ -72,10 +79,10 @@ class Sitting:
             every = every[:stopped_at]
         if seen.printed[:len(shown)] != shown:
             raise NotThePageSheSaw("played again, the sitting printed otherwise than she was shown. Nothing is kept of this visit.")
-        self._keep(every, seen.printed)
+        self._keep(every, seen.printed, turns)
         since = len(before) + 1 if before or keys else 0
         refused = None if stopped_at is None else (before + list(keys))[stopped_at]
-        return Visit(seen.told(every, since=since), seen, every, will_not_go_down=refused)
+        return Visit(seen.told(every, since=since), seen, every, turns, will_not_go_down=refused)
 
     def _proms(self):
         proms = []
@@ -91,8 +98,8 @@ class Sitting:
     def _kept(self):
         with open(os.path.join(self._folder, "keys.json"), encoding="utf-8") as paper:
             sitting = json.load(paper)
-        return sitting["keys"], sitting["printed"]
+        return sitting["keys"], sitting["printed"], sitting.get("turns", 0)  # a seat kept before turns were counted
 
-    def _keep(self, keys, printed):
+    def _keep(self, keys, printed, turns):
         with open(os.path.join(self._folder, "keys.json"), "w", encoding="utf-8") as paper:
-            json.dump({"keys": keys, "printed": printed}, paper)
+            json.dump({"keys": keys, "printed": printed, "turns": turns}, paper)
