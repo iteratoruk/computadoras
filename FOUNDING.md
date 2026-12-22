@@ -58,7 +58,7 @@ The cast is a decision frame. Each member stands for something in a technical ar
 - **[settled]** Claude Code works as Peter inside the seal and as the room outside it. Christopher speaks as Flores, and is the final arbiter always.
 - **[settled]** When Thomas and Peter disagree, Peter usually wins, because it is typically over a grand abstract idea that cannot be built.
 - **[settled]** Flores's constraint is known to everyone on the project, tacitly. Thomas is not interested in questions of money.
-- **[proposed]** Flores's rule. Each tier gets the cheapest machine that does its job. A bigger machine must name the job the smaller one cannot do.
+- **[settled]** Flores's rule. Each tier gets the cheapest machine that does its job. A bigger machine must name the job the smaller one cannot do. Settled by Flores on 22 December 2026.
 - **[proposed]** The delegate's rule. Marcela answers from this document. Whatever is marked settled, she may state. Anything proposed or open goes to Flores as a message, and waits for his reply.
 - **[settled]** Armando's rule. Nothing ships that Chilean staff cannot rebuild in Santiago from period documentation.
 - **[settled]** Emilia's rules. The node shows the plant its own figures, in Spanish, before anything goes up the line. The node still works with the line cut. Norms are changed locally, and the change is visible upward.
@@ -206,10 +206,22 @@ Nothing inside the system may know more economics than the team could.
 - **[settled]** Emilia sits at the fourth writing with the corrected card. Acceptance is hers, and then Flores gives his word. Ruled by Flores on the same day.
 - Thomas's fourth condition, on a live line, is noted by Flores. It comes to the gate.
 - **[settled]** A space with no figure going is dropped. The card also carries Emilia's line for a turn someone else left open, because the mend does not cover that. Ruled by Flores on 22 December 2026, on Emilia's condition 2. It is not yet written.
-- Dropping letters wherever they come is priced and not ruled. Flores rules when he has the price. Peter's price is in `inside/node/program-1-mend-c.txt`: 15 bytes for the space alone, 13 for the letters alone, 21 for both written together, because they share bytes.
+- **[settled]** The mend is the space and the letters together, 21 bytes and one erase. The ruling that the node keeps what she types is amended: the node keeps the figures she types. A letter is never part of a figure, and a space with no figure going is dropped. Ruled by Flores on 22 December 2026, on Peter's price in `inside/node/program-1-mend-c.txt`. Not yet written.
 - **[settled]** On the bench the name after "Avise a" is Armando's. No card goes to a plant until that plant's own name is on it. Who that is belongs to the pilot. Ruled by Flores on the same day.
 - **[settled]** Emilia writes the fourth card on her conditions 1, 3 and 4, the line from condition 2, and wish 9. Wish 6 waits on what the teleprinter does. Wishes 7 and 8 are held for the gate. Then she sits again, at the mended machine with the fourth card, and on her yes Flores gives his word. Ruled by Flores on the same day. The card is `inside/node/tarjeta-4.txt` and the check is `inside/node/tarjeta-4-check.txt`.
 - Flores has asked for two proposals on paper: the message for the pilot, and the sector machine for thirty plants. They are `inside/pilot-message.txt` and `inside/sector-machine.txt`. Nothing is built, ordered or burned on them.
+- Asked by Flores on 22 December 2026 and not ruled: that the node give the turn in figures, with no letter shift after its `+?`. He told Peter to stop if he found something wrong. Peter found something wrong and stopped. His page is `inside/node/program-1-turn-in-figures.txt`: eight bytes, and it opens the node to a figure key brushed between turns, which the next `+?` takes as the day's figure. The mend waits with it, since the three changes share one erase.
+- **[settled]** Wish 6 stays off the card. The card says to wait while the machine writes, and gives the reason. The heading for `zb` waits on how the turn is given. Then Emilia sits again at the mended machine with the card as it then stands. Her first yes was given on a kinder machine than the Siemens, so this sitting is the one that counts, and on her yes Flores gives his word. Ruled by Flores on the same day.
+- **[settled]** The pilot's message, ruled by Flores on 22 December 2026. Nothing of it is written until the first program is accepted.
+  - The form is numbered. The item's name is not in the PROM. It is on a card that the plant writes in its own words and keeps by the machine, and a copy goes to the sector. No card, no report: Emilia's condition, taken.
+  - The guards are the count of her turns printed with each figure, the sector asking twice and comparing, and the receipt. No check figure in the node.
+  - The first item of a report is the plant and the day, keyed by her. The node has no calendar and the PROM is the same in every plant.
+  - A figure is six characters. Sebastián fixes each unit so that the figure fits. The unit is printed on the plant's card and not keyed.
+  - Words on her paper are not a stated reason for a third PROM.
+  - Known and accepted for the pilot: the node holds one report. If the line is cut for a day and she keys the next day's figures, the earlier day is lost, and the sector sees the gap by the day and the count.
+  - Owed from Peter: the message priced again as ruled, in bytes and in RAM, with what is still open in it, and the price of holding two days.
+- **[settled]** The sector machine, ruled by Flores on the same day. The maker's handbooks and FOCAL's manual may be sought now, and are on the shelf at the start of week 9. Quintana may be asked Peter's four questions by letter. The letter goes by the embassy bag in week 6 and his answer is on Peter's desk at the start of week 9. Flores does not choose the model until both are in. Until then Peter sizes the assembler as far as he can and says what the two tapes need.
+- Asked by Flores and not ruled: the date of the phase 0 gate. Peter owes one page on what must be true for the gate to be taken, and the earliest week each thing could be true.
 - Held under the open format, from Peter's page of week 3, as Emilia's objections to PRODUCCION. It is the planner's noun and carries no unit. A fresh figure and an old one print alike. The word does not say that the figure is still in the plant.
 
 ## 6. Scope and phases
@@ -1101,6 +1113,16 @@ Spike 2, the survey. Christopher allowed it to begin on 22 December 2026 as the 
 - Not looked at: how a 110-baud teletype port meets a 50-baud line, the words FOCAL leaves free, and whether it has a random function. Those are spike 2 itself.
 - Other cores were read and set aside: three in hardware description languages that need tools not on this machine, two of them without a licence; a patched SIMH for a lamp panel; several with no licence at all.
 
+The second round of 22 December.
+
+- **[settled]** Peter's earlier papers stand as written, with his correction after them. Nothing already committed is amended. Trial 9's half hour is charged in full. Ruled by Christopher on 22 December 2026.
+- Christopher closed his question on the teleprinter. A held key was not the fault. The lock was.
+- Peter stopped at Flores's second item, on Flores's own instruction to stop at a fault. The room has run nothing and counted nothing for it.
+- **[settled]** Quintana's answer is drafted by the room, outside the seal, before week 9, from what the library and the witnesses say of Havana's machine. Each line is marked as found, with its source, or as invented. Christopher settles it line by line, and only then does it go under `inside/`. Nothing of the draft reaches Peter first. Ruled by Christopher on the same day. Not begun.
+- **[settled]** The dated scans of the handbooks go on the library shelf with their dates. Peter may read them from week 9 and not before. Until then his paper on the family stays marked as from memory. Ruled by Christopher on the same day. Not begun.
+- **[settled]** Spike 2 pins Open SIMH by commit, as MAME is pinned. Before the pin a run must replay exactly, with no host clock and no live input. The build refuses the features of an 8/E that an 8/S did not have, taken from the maker's books. That the room's sector machine is a parallel core standing for a serial one is to be registered as a departure, with how its speed is held to a serial machine's. Ruled by Christopher on the same day. Not begun: nothing is pinned.
+- Verified. The licence words on Douglas Jones's emulator, read in his own README: "This is freeware, of uncertain function and uncertain utility. There are no restrictions on reuse or further distribution of this code for any purpose whatsoever." They plainly allow a copy. On Christopher's word a copy is kept under `outside/emulators/jones/`: the archive as fetched, its README beside it, and a note of where it came from and its hash. It is not pinned and nothing runs it.
+
 Peter's paper of Wednesday 22 December.
 
 - Trial 9, on the burned fourth writing: the lines of the fourth card. Charged at half an hour. It is also where he met the lock.
@@ -1182,7 +1204,7 @@ The entries for the poster, for the later notice, for the byte that takes and fo
 
 - What the project is called inside the fiction.
 - The release tags, and the technical seal for phases 1 and 2 (section 3).
-- Flores's rule and the delegate's rule (section 2).
+- The delegate's rule (section 2).
 - Which PDP-8 model is copied.
 - The pilot sector, and the family of goods for phase 2.
 - How much Soviet work the team knows, and who carries it.
@@ -1191,12 +1213,11 @@ The entries for the poster, for the later notice, for the byte that takes and fo
 - How many spares the pilot carries (section 7).
 - The message format beyond the first program (section 5).
 - Whether the node ever refuses her. It comes back to Flores at the phase 1 gate (section 5).
-- The mend: the space alone, or the space and the letters written together. Flores has the price (section 5).
-- Wish 6 on the card. Peter cannot promise it (section 10 and `inside/node/tarjeta-4-check.txt`).
-- Whether Peter's earlier papers stand as written where they speak of her lock (section 10).
-- The message for the pilot: its form, its guards against a bad line, and the length of a figure. `inside/pilot-message.txt`.
+- Whether the node gives the turn in figures. Peter found something wrong and stopped. `inside/node/program-1-turn-in-figures.txt`.
+- The date of the phase 0 gate (section 5).
+- What is still open in the pilot's message as ruled. Peter owes the list (section 5).
 - The sector machine for thirty plants. `inside/sector-machine.txt`. The memory waits for Quintana.
-- Which SIMH tree is pinned for spike 2, and whether a second core stands beside it. If Jones's, whether a copy of it is kept (section 10).
+- Whether Jones's emulator stands beside Open SIMH as a second core. A copy is kept. Nothing runs it (section 10).
 - Whether the first program is accepted. Emilia says yes with conditions. The word is Flores's (section 5).
 
 ## 14. What was checked

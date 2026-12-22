@@ -1,0 +1,244 @@
+PDP-8/E emulator
+================
+
+Author:  Douglas W. Jones
+Version: 8
+Date:    May 20, 2026
+
+This is an emulator for the Digital Equipment Corporation PDP-8/E.
+It is written in C and tries to faithfully emulate the
+original computer, including instruction timings and input-output delays.
+It runs on Linux (and presumably, other Posix compliant systems).
+
+It has two options for the console interface, both of which use the
+shell window from which the emulator was launched as the console
+teletype.
+* One uses only the console shell for all operation.
+* One uses X11 windows to emulate the front panel lights and switches.
+
+Porting this code to non Posix (UNIX) systems will be difficult
+because of the use of low-level I/O and timers.  Porting to window
+managers other than X11 will be difficult because of the use of the Xt
+toolkit.
+
+To run under Ubuntu Linux, you must install the X11 developer tools
+before trying to make the emulator:
+   sudo apt-get -y install libx11-dev
+   sudo apt-get -y install libxt-dev
+Other low-level tools may also be needed.
+
+Revision history
+----------------
+*	Distribution 0, Nov. 29, 1993
+*	Distribution 1, Apr. 28, 1994 X-windows version, added PC8E support
+*	Distribution 2, Jun. 30, 1994 upgrade X interface, add RX8E support
+*	Distribution 3, Aug. 24, 1994 bug fixes
+*	Distribution 4, Nov.  8, 1994 bug fixes
+*	Distribution 5, Feb.  4, 1997 added CR8F and VC8E support
+*	Distribution 6, Aug.  3, 2025 bring up to modern Linux standards
+*	Distribution 7, Aug. 12, 2025 bug fixes, coremake supports BIN format
+*	Distribution 8, Aug. 26, 2025 bug fixes in coremake when over 4K mem
+*	Distribution 9, May. 20, 2026 single instr fixed, core file saves state
+
+Files
+-----
+
+Files corresponding to circuit boards or board clusters that would be
+plugged into the Omnibus backplane of a real computer are named using
+the option names for those components found in DEC documentation.
+Header files with the suffix .h follow C programming conventions for
+describing the public interfaces to system components.
+
+This distribution contains the following files:
+
+* README -- this file
+* Makefile -- instructions for configuring, compiling and linking
+* bus.h -- logically, the emulated omnibus (global variables)
+* kk8e.h
+* kk8e.c -- the CPU
+* kc8.h -- the public interface to any of the console options
+* kc8e.h -- specific additiona interfaces to the X-windows console
+* kc8e.c -- the X (graphic blinking lights) console
+* kc8m.c -- the teletype-based console
+* km8e.h
+* km8e.c -- the extended memory option (MMU, to use modern terminology)
+* dk8e.h
+* dk8e.c -- the real-time clock option
+* debug.h
+* debug.c -- a tool to trace memory and instruction usage
+* kl8e.h
+* kl8e.c -- the console terminal interface
+* pc8e.h
+* pc8e.c -- an emulated paper-tape reader-punch
+* cr8f.h
+* cr8f.c -- an emulated punched-card reader
+* rx8e.h
+* rx8e.c -- an emulated dual 8-inch floppy-disk drive
+* vc8e.c
+* vc8e.h -- an emulated oscilloscope display
+* utility.c
+* utility.h -- emulator support utilities
+* devices.c
+* devices.h -- register the mounting of files on devices
+* ttyaccess.c
+* ttyaccess.h -- access to the console terminal
+* realtime.c
+* realtime.h -- core simulation routines to advance time
+* hobble.h
+* hobble.c -- mechanism to keep simulated time in step with real time
+* coredump.c -- auxiliary tool to print a saved core image in readable octal
+* coremake.c -- auxiliary tool to build a core image file from assembler output
+
+Installation
+------------
+
+Once you unpack the shell archive on a UNIX system,
+run `make`.  This will follow the instructions in `Makefile`
+to build an executable called `pdp8e`.  You should install this
+executable somewhere on your search path.
+
+If, on a real machine, you would select an option by plugging in or
+unplugging a board on the OMNIBUS backplane, you'd do it on the emulator by
+editing the makefile.  The most important option this gives you is the
+option of using the KC8E X-windows front panel or the KC8M teletype based
+front panel emulator.  Read the comments in `Makefile` for more detail.
+
+Any options you would have to change by soldering jumpers on a device
+interface board on the real machine are selected in this emulator by editing
+the source code.  For example, the emulated baud rate of the console
+terminal can be changed this way.  By default, it is 110 baud (10 characters
+per second, the rate for a Teletype model 33).
+
+You can also `make coremake` and `make coredump` to make two utility programs.
+* `coremake` builds a core image file from RIM or BIN assembler output.
+* `coredump` dumps a core image file in somewhat readable octal.
+
+Use
+---
+
+To run the emulator, after making it, type `pdp8e`
+(the default name for the emulator), or `./pdp8e` if you have not installed
+the executable on your search path.  If you type `pdp8e -f` where `f` is the
+name of a file, the emulator will initialize its core memory from that file
+and (on exit) save the memory state in that file.
+
+If a core image file is marked as executable, executing that file will
+launch the emulator with its memory initialized from that file.  This emulates
+the fact that core memory is non-volitile, so you can power down a PDP-8 and
+then power it up later and whatever is in memory at shutdown will still be
+there on power up.
+
+If you have a copy of the PAL assembler, and an assembler source file to run
+a demo, the following sequence of commands will assemble the source, build
+a core image, and run the emulator with that core image pre-loaded:
+
+> `pal demo.pal`
+> `coremake demo < demo.bin`
+> `pdp8e demo`
+
+If you do not make your core image file read-only, normal exit from the
+emulator will overwrite it with the contents of core at shutdown.  As a result,
+core image files simulate the non-volatile behavior of the core memory on a
+real PDP-8.
+
+**The KK8M console**
+
+The KK8M console interface to this emulator is teletype based, with a
+command language based on ODT.  When the emulator starts, it comes up halted.
+At this point, or whenever the PDP-8 halts, it will print
+> `ppppp (aaaa`
+where `ppppp` is the program counter in octal and `aaaa` is the contents of
+the accumulator, also in octal.  There is a help command `?`.
+
+Briefly, `nnnnnG` sets the program counter to `nnnnn` and starts the computer
+and `C` continues from halt.  When running, you can return to the console
+debugger by typing 5 consecutive control C characters.  Single control C
+characters go to the running application on the PDP-8.
+
+Other commands let you edit memory and registers, mount and dismount files
+to emulate storage media, and access the optional debug history tool.
+
+**The KK8E console**
+
+The KK8E console interface opens a window on the screen holding an imitation
+with artwork imitating a PDP-8/E front panel.
+A second window will appear if the VC8E scope display option is installed.
+
+Along the bottom of the window are the switches of the PDP-8/E front panel
+(click the mouse on one to toggle or press it).  In the center are the
+address and data display lights, and on top is a bar that toggles between
+an approximation of DEC's original artwork and a menu of emulator control
+functions.  Clicking the mouse in this area allows you to see and change
+what files are mounted on what emulated devices, to change the rate at
+which the console light display is updated, and and to exit the emulator.
+
+In general, the left mouse button (button 1) is used for emulator actions,
+and clicking any other mouse button is interpreted as a help request.  The
+help features of the front panel should be sufficient to explain how to
+use the front panel controls.
+
+As a rule, while the emulator is running, the command window from which
+the pdp8e command was entered will be used to emulate the console teletype,
+but you can also shift the input focus to the front panel window, and
+anything you type there will also be interpreted as console teletype input.
+This is useful on systems which insist on mapping CR to LF no matter what.
+
+The function keys F1 through F12, if present on your keyboard, will toggle
+the switches in the switch register, possibly speeding some front panel
+operations.
+
+File Formats
+============
+
+Core files are in a simple variant of Charles Lasner's .IPL file format.
+See the comments in the file utility.c for details.
+
+Paper-tape files are 8 bit wide byte streams.  It is up to the software
+running on the emulator to interpret them as ASCII, BIN, RIM or any other
+format.
+
+RX01 diskette files must begin with the 4 letters "rx01" and they must
+contain at least 256 characters.  The next 251 bytes following the "rx01"
+header are used for the bit-vector indicating which sectors are marked as
+deleted (not that this is used anywhere).  The last of the 256 header
+bytes is reserved for the hardware interleave factor (and it is currently
+ignored).  The 128 byte sectors of the file follow this header, in
+ascending order, starting with track 0, sector 1, then track 0 sector 2
+and so on up to track 76 sector 26.  Format-time interleaving (which can't
+be done on the RX01 drive), if it is ever supported, will not change the
+layout of the sectors, only the access times.
+
+Card deck files begin with the ASCII prefix H80 (H for Hollerith coding, 80
+for 80 column cards) followed by a sequence of 123-byte records, one per
+punched card.  The first 3 bytes of the record are instructions for displaying
+the card on a card-deck display tool, while the remaining 120 bytes hold 80
+12-bit codes.  The details are documented here:
+https://www.cs.uiowa.edu/~dwjones/cards/format.html
+Links to tools for creating and manipulating card decks are here:
+https://www.cs.uiowa.edu/~dwjones/cards/
+
+Bugs
+----
+
+* The fonts used by the KC8E were selected long ago, and the fonts used
+  have mostly disappeared from the X11 default font collecton.  Someone needs
+  to browse the X11 font world to find better fonts.
+
+* Exiting the KC8E console via the window manager leaves the terminal window
+  in no-echo mode.  Use the power-off control on the lower left of the KC8E
+  console or the exit button next to the help button to avoid this.  Someone
+  needs to find out how the window manager tells the emulator to exit.
+
+License
+-------
+
+This is freeware, of uncertain function and uncertain utility.
+There are no restrictions on reuse or further distribution of this code
+for any purpose whatsoever.
+
+Warranty
+--------
+
+You get what you pay for, use this code at your own risk.  If this code
+works for you, that's great.  If it doesn't, you are out of luck.
+If you report bugs to the author, the author might fix them.
