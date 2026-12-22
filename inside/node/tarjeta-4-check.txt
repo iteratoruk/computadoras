@@ -1,0 +1,94 @@
+THE FOURTH CARD, CHECKED AGAINST THE MACHINE.
+P. Hillier, Santiago. Wednesday 22 December 1971.
+For the minister and for Emilia. The card is node/tarjeta-4.txt.
+The machine is the fourth writing, as burned on Monday. It is not yet
+mended. Each line was tried at the bench as trial 9, in
+node/trials-week-6.txt.
+
+WHAT IS NEW ON IT
+
+   Condition 1. The line that a +? she did not ask for means the
+   figure is lost is gone. In its place: +? after every answer is the
+   machine waiting, and produccion with no figure means it holds
+   nothing. True. Switched on and asked, the machine answered
+   produccion and nothing after it.
+
+   Condition 2, her line. "If there is something written on the line,
+   strike the two line keys first." True. 500 left on the line, the
+   line keys, then asking: the 360 held came back.
+      It does not cover the space bar brushed after the 1... key. That
+      is the mend, and it is not written. Until it is, the card is
+      true and that slip still loses the figure.
+
+   Condition 3. zb, or figure keys that will not go down: the line
+   keys, the 1... key, begin again. True. 32, the A... key, z b, the
+   line keys, 1... and +?: the 360 held came back and 32zb was not
+   taken.
+
+   Condition 4. The line under "Léala". It asks nothing of the machine.
+
+   Wish 9. She gave no words. I have written: do not touch the A...
+   key, with it the figure keys do not go down, and the remedy is the
+   same as for zb. True, on the same trial. The words are hers to
+   change.
+
+   The name. Armando's, on the bench. The minister's ruling stands at
+   the head of the card: none goes to a plant without that plant's
+   name.
+
+WHAT I HAD WRONG, AND IT TOUCHES THE CARD
+
+   I wrote in trial 8 that the figure keys lock when the machine has
+   printed its +?. They do not. The maker's description says the rail
+   that locks the keys is moved when she strikes A... or 1..., and it
+   names nothing else that moves it (Siemens, Fernschreiber 100,
+   Beschreibung, December 1964, 5.11). The machine's own shift moves
+   the printer. It does not move her keys.
+
+   So after her first 1... the figure keys stay free, through the
+   machine's answer and after it. The printer is in letters after the
+   machine's +?. If she then types a figure without the 1... key, the
+   keys go down and the page shows letters: 3 6 0 + ? came out as
+   eypzb, and the machine did not answer. The machine kept none of it.
+
+   The card's remedy is right for it: the line ends in zb, and the
+   line keys and 1... put it straight. But the heading speaks of zb
+   and of keys that will not go down. It does not speak of letters
+   where she typed figures. I would add two words:
+
+      SI SALEN LETRAS O  zb , O LAS TECLAS DE CIFRAS NO BAJAN
+
+   I have not put them on the card. It is Emilia's.
+
+   Her finding in the sitting, that a figure key struck without the
+   1... key does not go down, is true only at a keyboard left in
+   letters: at switching on if it was left so, and after the A... key.
+
+WHAT IS NOT ON IT
+
+   Wish 6. "What you typed meanwhile does not count." The minister
+   held it. I cannot promise it. While the machine prints it hears
+   nothing, and in every trial the keys struck over its line were not
+   taken. But a key that begins inside the machine's last sign and
+   ends after it is half heard, and I cannot say from the listing
+   what half a sign is taken for. Her two figures, 460 and 300, were
+   not taken from keys that spoiled the paper:
+      460. She struck the carriage return alone, without the line
+      feed. The carriage went back and 460 +? was printed over the
+      +?77 already on that line. The machine was not printing. It
+      took 460 from a clean turn on a spoiled line.
+      300. She had typed 300 +? whole before the machine began its
+      answer. The keys she struck after that fell on the answer and
+      on its line feed, so the answer was printed over the line
+      before. The machine took 300 before it began to print.
+   The line that is on the card is safe without wish 6: the line keys,
+   then ask.
+
+   Wishes 7 and 8. Held for the gate.
+
+WHAT STANDS AS IN THE EARLIER CHECKS
+
+   I have still not put the mains off with a figure held and looked.
+   Two workers at one machine: the asking rule now covers what the
+   other left on the line.
+   Fourteen characters at most, and no word when more are dropped.

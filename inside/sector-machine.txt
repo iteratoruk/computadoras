@@ -1,0 +1,127 @@
+THE SECTOR MACHINE FOR A PILOT OF THIRTY PLANTS. A PROPOSAL.
+P. Hillier, Santiago. Week 6, December 1971.
+For the minister. This is paper. Nothing is built, ordered or drawn.
+
+What is settled: a home-built 12-bit machine on the PDP-8 pattern, as
+Havana built in 1970. 4,096 words, a teleprinter and paper tape. FOCAL
+in its 1969 release. From phase 1 it hosts the assembler for the
+nodes. Which model Santiago copies is open.
+
+WHAT IT MUST DO FOR THE PILOT
+
+   1. Read thirty plants a day. It asks each node as a worker asks,
+      with +?, on a line at 50 baud, and takes down what the node
+      prints. Three minutes a plant is an hour and a half of line a
+      day, one plant after another, on one port.
+   2. Keep the day. Thirty plants, six or seven figures each, with the
+      day and the count of each: some hundreds of words. Keep them
+      over a line that is cut, and take a plant late.
+   3. Print the minister's sheet each morning on its own teleprinter:
+      yesterday's output, stocks and absences by plant, and which
+      plants did not report.
+   4. Mark what is abnormal. That is rung 1. It needs a norm for each
+      figure and a rule for "abnormal". Both are Sebastián's.
+   5. Send each plant its receipt.
+   6. Assemble the node's program. Read the mnemonics from tape or
+      keyboard and punch what the PROM programmer burns. Today that is
+      done by hand from a listing, at eight bytes an hour.
+   7. Run FOCAL for the planners when it is not on the line.
+
+   Not for the pilot: the rounds of phase 2. But the machine chosen
+   now is the machine that runs them.
+
+WHAT THAT ASKS OF THE MACHINE
+
+   Speed. Almost none. Everything it waits on moves at 50 baud, under
+   seven characters a second. The slowest machine of the family is
+   thousands of instructions ahead of each character. In phase 2 a
+   round is thirty plants of line time, and the line is still what is
+   slow. I can name no job in the pilot or in phase 2 that a serial
+   machine cannot do in time. That is the test of the minister's rule
+   for a tier.
+
+   Memory. 4,096 words is the ceiling and FOCAL takes most of it. What
+   FOCAL leaves is not measured. The day's figures are small. The
+   assembler is the largest job, and it has not been sized.
+
+   Ports. Its own teleprinter. A line port at 50 baud and five units,
+   where the family's own teleprinter is eight units at 110. The same
+   loop circuit as the node's, written for twelve bits. And a way to
+   put one port on thirty lines in turn: a person at a plugboard, a
+   stepping switch, or the telex exchange itself. That is not designed
+   and belongs with the line.
+
+   Tape. The teleprinter in the ENTEL store punches and reads
+   five-unit tape, if its crate has the attachment. The family's
+   programs are on eight-unit tape. FOCAL's tape cannot be read on a
+   five-unit reader as it stands. Either an eight-unit reader is
+   bought, or the tape is carried over once on a machine that has
+   both. This is not solved.
+
+WHICH MODEL
+
+   I know the family from its handbooks, and those are not on the
+   shelf here. What follows is from memory and must be checked against
+   the maker's own books before anything rests on it.
+
+                    Serial, as Havana     Parallel, in TTL
+                    is said to have
+                    followed
+   Packages         fewer. One adder      more. Twelve adders
+                    cell, and registers   and twelve-wide
+                    that shift            registers
+   Speed            slow, and enough      fast, and not needed
+   Runs FOCAL       to be checked         yes
+   Drawings to      Havana's, if they     the maker's maintenance
+   build from       can be had            books, if they can be had
+   Built in the     yes, in Havana,       not that I know
+   region already   in 1970
+
+   The bench would build the serial machine. It is the cheaper tier
+   that does the job, the count of packages is what my hours follow,
+   and somebody has already built one from a book, far from the maker.
+   Thomas would ask what happens at four hundred plants. The sector
+   machine does not grow with the plants: the four hundred are shared
+   among twenty-five of them. He would take the serial
+   machine if a round at 50 baud is shown to fit the night.
+   Armando's rule cuts both ways. A machine copied from Havana's
+   drawings is rebuilt in Santiago only if the drawings are in
+   Santiago, in a language the staff read, with the parts named. A
+   machine copied from the maker's maintenance books can be rebuilt
+   by anyone who has the books. Whichever is chosen, the books are
+   bought first and the machine second.
+
+WHAT CANNOT BE DECIDED BEFORE QUINTANA IS IN THE ROOM
+
+   1. The memory. 4,096 words of twelve bits is cores or it is
+      semiconductor memory. He worked on memory in Havana. Where the
+      cores came from, who strung them, what the planes cost and
+      whether Havana would supply a second set is his to say. A
+      semiconductor memory is a Californian supplier, and he refuses
+      one twice. I will not price the memory without him.
+   2. Whether Havana's drawings can be had, and in what state. If they
+      can, the model is nearly chosen. If not, it is the maker's books.
+   3. Which parts Havana bought, and where. One source says mostly
+      Japanese. If a parts route exists that does not pass through
+      California, the suitcase is not the only road.
+   4. How long Havana took, with how many people. It is the only
+      measure there is of my nineteen weeks for thirty nodes set
+      beside one machine of some hundreds of packages.
+
+   He comes at the gates. The first gate is the end of week 19.
+
+WHAT CAN BE DONE BEFORE HE COMES, ON PAPER
+
+   Get the maker's handbooks and FOCAL's manual onto the shelf.
+   Count the packages of each pattern from them.
+   Size the assembler.
+   Settle the five-unit and eight-unit tape.
+   None of it is ordered here.
+
+ASKED OF THE MINISTER
+
+   1. Whether the handbooks may be sought now, and by whom.
+   2. Whether Quintana can be asked the four questions by letter
+      before the gate, or only in the room.
+   3. Whether the minister's rule for a tier is settled. The choice of
+      a serial machine rests on it.

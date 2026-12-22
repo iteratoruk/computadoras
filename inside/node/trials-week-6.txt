@@ -93,3 +93,42 @@ the figure kept, the line keys and then asking.
    This is one machine and one pair of hands. Another teleprinter, or a
    faster typist, will spoil the line differently. What the card
    promises does not rest on how it is spoiled.
+
+TRIAL 9. Wednesday. The same PROMs, taken out and seated again. The
+lines of the fourth card.
+
+   Switched on, then (1...) + ?                  produccion, and nothing
+                                                 after it
+   (1...) 3 5 0 + ?                              produccion 350
+   3 6 0 + ? with no (1...)                      eypzb, and no answer
+      The figure keys went down. I had written in trial 8 that they
+      lock when the machine has printed its +?. They do not. Her keys
+      are locked and freed by her own two keys, A... and 1..., and by
+      nothing else. The printer was in letters, so the page had
+      letters.
+   (cr) (lf) (1...) 3 6 0 + ?                    produccion 360
+   (1...) 3 2 (A...) z b, then (cr) (lf)
+   (1...) + ?                                    produccion 360
+      After (A...) the figure keys would not go down. I tried 0.
+   (1...) 5 0 0 (cr) (lf) (1...) + ?             produccion 360
+
+   The page, whole:
+
+      +?+?
+      produccion
+      +?350+?
+      produccion 350
+      +?eypzb
+      360+?
+      produccion 360
+      +?32zb
+      +?
+      produccion 360
+      +?500
+      +?
+      produccion 360
+      +?
+
+   Every line of the fourth card that speaks of the machine was true.
+   One heading is short of what the page showed: letters where she
+   typed figures. It is in node/tarjeta-4-check.txt.

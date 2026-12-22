@@ -1,0 +1,123 @@
+THE FIRST PROGRAM. THE SPACE, THE LETTERS, AND A WORD AT FOURTEEN.
+P. Hillier, Santiago. Week 6, December 1971.
+For the minister. He asked for the price of dropping letters before
+the mend for the space is written, and for the price of wish 8.
+Nothing here is written into a listing. The bytes are counted from a
+sketch on paper against cifra-4.lst, address by address.
+
+WHAT THE FOURTH WRITING DOES NOW
+
+   A character that is not a shift, a line key, + or ? comes to one
+   place, OTHER at 02C.
+      If a figure is going, it is kept, whatever it is.
+      If none is going, BEGIN at 0EE looks at the case. In letters the
+      character is dropped. In figures it begins a figure, whatever it
+      is, a space included.
+   A shift is followed. If a figure is going the shift is also kept.
+
+   So the space bar after the 1... key begins a figure of one space,
+   and +? takes it. And 32, the A... key, z, b puts a letter shift and
+   two letters into the figure after the 32.
+
+S. A SPACE WITH NO FIGURE GOING IS DROPPED          ruled, not written
+
+   A jump out of BEGIN to the second PROM, and there: the case as now,
+   then is it a space, then back to begin the figure.
+
+      15 bytes.  2 changed in the first PROM, at 0EE.
+                 13 new in the second, at 134.
+      Writing                              1 h 53
+      First PROM erased and burned whole   1 h 17
+      Second PROM, 13 bytes patched            9 min
+      A trial                                 30 min
+                                           3 h 49
+
+L. LETTERS ARE DROPPED WHEREVER THEY COME            asked, not ruled
+
+   Two things. In letters, a character is dropped whether a figure is
+   going or not. And a shift is followed and never kept: the figure
+   began in figures, and cell 0 already says so.
+
+   Then 32, A..., z, b, 1..., +? notes 32. Her page shows 32zb and the
+   answer shows produccion 32. The slip is on the paper and not in the
+   machine.
+
+      13 bytes on its own.  3 changed in the first PROM: 2 at 02C,
+                            1 at 047.  10 new in the second.
+      Writing                              1 h 38
+      First PROM erased and burned whole   1 h 17
+      Second PROM patched                      8 min
+      A trial                                 30 min
+                                           3 h 33
+
+DO THEY TOUCH THE SAME BYTES
+
+   Yes. Both stand on the road from OTHER to BEGIN.
+   S on its own jumps out at BEGIN. L jumps out earlier, at OTHER, and
+   asks the case there. Once L is in, the jump S made at BEGIN is never
+   reached, and its test of the case is done twice.
+
+   Written together they share the jump out and the test of the case:
+
+      S and L together: 21 bytes.  3 changed in the first PROM, at
+                        02C and 047.  18 new in the second, 134 to 145.
+      Writing                              2 h 38
+      First PROM erased and burned whole   1 h 17
+      Second PROM, 18 bytes patched           10 min
+      A trial                                 30 min
+                                           4 h 35
+
+   S now and L later is 28 bytes, 7 h 22, and the first PROM erased
+   twice. Together is 21 bytes and 4 h 35. The program would be 316
+   bytes of 1,024, still in two PROMs: 246 and 70.
+
+   So the ruling on L changes how S is written. I have not written S.
+
+WHAT L CHANGES THAT WAS RULED
+
+   The ruling for the first program is that the node keeps what she
+   types and refuses nothing. L makes the node drop something she
+   typed inside a figure. It is the same argument as mend A: on this
+   keyboard a letter inside a figure can only be a slip. But it is a
+   second step past "keeps what she types", and it is the minister's.
+
+   L does not touch 480? or 4 50. Those are figure-case keys. They are
+   wish 7, held for the gate.
+
+WHICH PROM IS ERASED
+
+   There is no blank 1702. One of the three is erased for the first
+   PROM. I would erase the one on the shelf and leave the fourth
+   writing running in the node until the new one has run. The shelf
+   PROM holds the first half of the third writing and is the only copy
+   in silicon. The listing is on paper.
+
+   One thing might spare the erasing. A cell of a 1702 that is already
+   burned can still be given more ones. The jump at 0F4 reads 40 31,
+   and 31 can be made F7 by adding ones only. That would send BEGIN to
+   the empty cells at 0F7, and from there to the second PROM, and
+   nothing would be erased: three bytes at the programmer and the
+   patch. It serves S alone. L needs bytes changed that cannot be made
+   by adding ones. I have not done this before on these parts and
+   would want it tried on the shelf PROM first.
+
+WISH 8. A WORD WHEN A FIGURE IS CUT AT FOURTEEN       held for the gate
+
+   Not written, and a wider guess than the two above.
+
+   The node must remember that more came than it kept. All sixteen
+   registers are in use, so the mark goes in the RAM, in one of the
+   four spare characters each register has. Those have not been used
+   on this node yet.
+   When the figure is printed back, a word follows it if the mark is
+   set. The word must sit in the first PROM, where the text is read
+   from, and ten cells are empty there: a space and seven letters, or
+   a sign alone.
+
+      With a word, as  produccion 11111111112222 cortada :
+                                           30 to 40 bytes
+      With a sign alone after the figure:  about 25 bytes
+      Writing 4 to 5 hours. The first PROM erased and burned again.
+
+   It would take the ten cells that are my room to mend the first PROM
+   without a jump.

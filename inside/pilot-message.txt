@@ -1,0 +1,177 @@
+THE MESSAGE FOR THE PILOT. OPTIONS, PRICED.
+P. Hillier, Santiago. Week 6, December 1971.
+For the minister. He asked for proposals to rule on. This is paper.
+Nothing is built, ordered or written into a PROM.
+
+The prices are estimates from the first program as it stands: 298
+bytes, or 316 with the two mends now before the minister. None of what
+follows is written. I would hold each figure to within a third.
+
+WHAT THE THREE WOULD ASK
+
+   Sebastián, for the plan. Phase 1 promises the minister yesterday's
+   output, stocks and absences. He would ask for one figure for each
+   row of his table that the plant touches: output of each product,
+   stock of each main input and of the product at the close of the
+   day, and people absent. In physical units, the same units as his
+   norms. He would want the unit fixed for each row and printed on the
+   card, not keyed: a keyed unit is a second thing to get wrong. And
+   he would want to know which day a figure is of.
+   I count four to eight figures a plant. Which rows, he cannot say
+   until the pilot sector is named.
+
+   Thomas, for the protocol. On a line that is cut, late or noisy:
+      1. Asking twice changes nothing. Kept already.
+      2. A report is whole or absent. The sector never takes half of
+         one. The break rule gives this if it holds at both ends.
+      3. Noise is caught. A figure spoiled on the line is seen to be
+         spoiled, and not believed.
+      4. Late is told from fresh. The sector can say: plant 17 has
+         keyed nothing new since Tuesday.
+      5. Nothing rests on memory that one end may lose. A report is
+         known by its plant, its item and a count, so that it may
+         arrive twice or a day late and do no harm.
+      6. It is the same at thirty plants and at four hundred.
+
+   Emilia, for the plant. The plant reads on its own paper, in Spanish,
+   what goes up, before it goes up, and it is the same characters. It
+   reads what came back. Anything the centre puts into the node shows
+   on her page the next time she asks. A number that only the planner
+   can read is the centre's number.
+
+WHAT IS FIXED ALREADY, AND WHAT IT GIVES
+
+   One input, switched by hand between her machine and the line. One
+   protocol for her and for the sector. Her turn ends at +?.
+   So the sector reads a plant the way she does: it asks with +?, and
+   the node prints to the line what it printed to her. What goes up is
+   what she read, character for character. That is Emilia's rule kept
+   by the wiring, at no bytes.
+   It also means the node cannot tell her hand from the sector's.
+
+WHAT A FIGURE COSTS IN THE NODE
+
+   The RAM, not the PROM, is the first wall. The node keeps a
+   character in two RAM characters. A figure of fourteen has a pair of
+   registers to itself. There are eight pairs in the four chips. One
+   is the pair she types into. So the node holds seven figures of
+   fourteen characters, or fifteen figures of six. Six digits are
+   999,999 of whatever the unit is.
+
+THE FORM OF THE MESSAGE
+
+   n is the number of figures a plant keeps. I price n = 6.
+
+                      A. numbered      B. worded        C. one line
+   She types          2 340 +?         2 340 +?         340 1200 12 +?
+   Her page answers   2 340            existencia 340   340 1200 12
+   Up the line        2 340            existencia 340   340 1200 12
+   What 2 means       on the card      in the PROM      its place
+   Bytes added        60 to 80         140 to 160       20 to 30
+   Program then       about 390        about 470        about 340
+   PROMs a node       two              two, nearly      two
+                                       full
+   Characters, n=6    about 80         about 140        about 30
+   Line seconds       12               21               5
+   One PROM for
+   every plant        yes              only if the      yes
+                                       words are
+                                       general
+
+   A. Sebastián would take it: the item number is his row. Armando
+      would take it: the fewest keys. A wrong item number puts a good
+      figure in the wrong row, and only her reading catches it. Emilia
+      would refuse it unless the names are on a card the plant keeps.
+   B. Emilia would take it. The word is on the paper. The words cost
+      about ten bytes each and must sit where the text is read from,
+      and that page is full: the text routine moves or is written
+      twice. If each plant has its own words, each plant has its own
+      PROM, and Armando burns thirty different ones. General words,
+      producto 1, existencia 2, ausentes, keep one PROM for all.
+   C. The cheapest, and I would not build it. Nothing says which
+      figure is which. One left out moves the rest along, and the plan
+      closes on paper. Sebastián and Emilia would both refuse it, and
+      Thomas too: one figure cannot be corrected without the rest.
+
+WHAT IS ADDED FOR THE LINE
+   Each may be taken or left. Bytes are for the node.
+
+                              Bytes     Characters   Gives Thomas
+   0. Nothing more            0         0            1 and 2 only
+   1. A count of her turns,   15 to 20  3 a figure   4, and half of 5
+      printed with each
+      figure: existencia
+      340 n7
+   2. The sector asks twice   0         doubles      3, for noise that
+      and compares                                   comes and goes
+   3. A check figure after    35 to 45  2 a figure   3
+      each: the sum of its
+      digits, last digit
+   4. A receipt. The sector   15 to 25  about 30     the plant sees
+      types an item back,                            what arrived
+      recibido 21 n7, and
+      the node shows it
+      when she asks
+   5. The day, as an item     0         about 6      which day
+      she keys first
+
+   1. Cheap, and it answers Emilia's old objection that a fresh figure
+      and an old one print alike.
+   2. Costs the node nothing. The sector does the work.
+   3. The only one that needs sums in the node. It catches the line.
+      It does not catch her finger: the check is made from what she
+      typed.
+   4. The node cannot tell the sector's hand from hers. A receipt can
+      be typed at her own keyboard. It tells the plant what arrived
+      only so long as nobody wants it to say otherwise. What proves
+      arrival is the minister's sheet coming back by another road.
+   5. The node has no calendar. If she does not key the day, the
+      sector supplies it from its own clock and the receipt carries it
+      back.
+
+   Everything in the table together, on form B, asked twice: about 380
+   characters of the 1,200 a plant has, under a minute of the three.
+   Line time is not what decides this.
+
+WHAT DECIDES IT
+
+   Two PROMs hold 512 bytes. With both mends the program is 316. There
+   are 196 bytes before a third PROM, which is 160 dollars a node and
+   a stated reason.
+      A with 1, 3 and 4:  about 150 bytes. Two PROMs.
+      B with 1, 3 and 4:  about 230 bytes. Three PROMs, or something
+                          gives.
+   So the words on her paper and the check figure do not both fit in
+   two PROMs. That is the choice, and it is between Emilia and the
+   purse. Form A with the names on the plant's own card is the cheap
+   way to keep her rule. Form B without the check figure, and with the
+   sector asking twice, is the other.
+
+WHAT THE SECTOR SENDS BACK
+
+   In the pilot: the receipt, and nothing else. Rung 1 is seeing.
+   In phase 2 a target comes down for each item, and it is one more
+   figure a row in the same RAM. Seven figures of fourteen will not
+   hold six items and six targets. Fifteen of six will hold seven of
+   each and the receipt. So the length of a figure should be ruled now
+   with phase 2 in mind, though nothing of phase 2 is built.
+
+WHAT I CANNOT PRICE
+
+   How many figures. It follows the sector, which is not named.
+   Who moves the hand switch to the line, and when. The node answers
+   whoever is there, but someone must put the line there. That is
+   Armando's ground.
+   How the sector knows which plant it has. By which line it asked on
+   costs nothing and fails if two lines are crossed. A plant number in
+   the PROM makes thirty different PROMs. A plant number she keys is
+   lost with the mains.
+   A node that holds seven or fifteen figures and loses them all when
+   the mains go. That was one figure. It is now the day's report.
+
+ASKED OF THE MINISTER
+
+   1. The form: A, B or C.
+   2. Which of 1 to 5 for the line.
+   3. Fourteen characters a figure or six.
+   4. Whether words on her paper are a stated reason for a third PROM.

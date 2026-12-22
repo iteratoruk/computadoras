@@ -414,8 +414,9 @@ ASKED OF THE MINISTER
 
 ------------------------------------------------------------------------
 
-WEEK 6.  Monday 20 to Sunday 26 December 1971.  Open. I stop on Tuesday
-for the minister's word.
+WEEK 6.  Monday 20 to Sunday 26 December 1971.  Open. I stopped on
+Tuesday for the minister's word, and stop again on Wednesday: the price
+of dropping letters changes the mend.
 
 THE CALENDAR
    The bench is closed on Friday 24 December. The team keeps Christmas.
@@ -434,7 +435,7 @@ NODES BUILT
    One. It runs the first program, fourth writing, in two PROMs.
 
 HOURS
-   Charged so far this week                  4 h 24 min
+   Charged so far this week                  4 h 54 min
       writing, the fourth writing            1 h 00     8 bytes differ
       at the programmer                      1 h 24
          the shelf PROM erased                  10 min
@@ -450,8 +451,19 @@ HOURS
                                                         Nobody held a
                                                         watch. It may
                                                         be corrected.
-   Left in the week                         27 h 36 min
-   Charged to date                         166 h 42 min
+                                                        Counted since:
+                                                        54 turns, 270
+                                                        keys and 170
+                                                        seconds of
+                                                        printing come
+                                                        to fifty
+                                                        minutes. It
+                                                        stands.
+      trial 9                                   30 min  seated, and a
+                                                        quarter at the
+                                                        machine
+   Left in the week                         27 h 06 min
+   Charged to date                         167 h 12 min
 
 WHAT HAS RUN
    The first program, fourth writing, on Monday. At its first trial.
@@ -461,8 +473,18 @@ WHAT HAS RUN
    Emilia sat at the machine with the third card on Tuesday. 270 keys.
    The two trials are in node/trials-week-6.txt, each with its page.
    Her sitting is in node/emilia-sat.txt, with her page whole.
+   The lines of the fourth card, on Wednesday, trial 9. All true of the
+   machine as it stands.
+
+WHAT I HAD WRONG
+   The figure keys do not lock when the machine prints its +?. Her
+   keys are locked and freed by her own A... and 1... keys only. I
+   wrote otherwise in trial 8 and it is in her sitting as I reported
+   it. Trial 9 and the maker's description put it right. No byte of
+   the program rests on it. One heading of the card does.
 
 WHAT HAS NOT RUN
+   The mend. It is priced and not written.
    A break shorter than a third of a second.
    Mains off and on with a figure held, with the same paper in the
    machine.
@@ -503,18 +525,41 @@ ON PAPER
    node/emilia-sat.txt             her sitting, her word and her page.
    thirty-plants.txt               what stands between today and
                                    thirty plants. One page.
+   node/program-1-mend-c.txt       the price of dropping a space with
+                                   no figure going, of dropping
+                                   letters, and of both. And of wish 8.
+   node/tarjeta-4.txt              the fourth card, Emilia's.
+   node/tarjeta-4-check.txt        the card against the machine.
+   pilot-message.txt               the message for the pilot. Options,
+                                   priced. Nothing chosen.
+   sector-machine.txt              the sector machine for thirty
+                                   plants. A proposal.
 
 OWED TO THE MINISTER
-   Nothing. The page on thirty plants is delivered.
+   The mend, when he has ruled on it. Then Emilia sits again, with the
+   fourth card.
    Held for the gate: Thomas's fourth condition, on a live line.
+   Wishes 7 and 8.
 
 EMILIA'S WORD
-   Yes, with five conditions. Three are lines on the card. One is the
-   name after "Avise a". One asks that asking cannot wipe the figure,
-   and the space bar brushed after the 1... key does wipe it today.
+   Yes, with five conditions, on Tuesday. The minister has ruled on
+   each. She sits again at the mended machine.
+
+RULED BY THE MINISTER ON WEDNESDAY
+   A space with no figure going is dropped. To be written.
+   On the bench the name after "Avise a" is Armando's. No card goes to
+   a plant without that plant's name.
+   The fourth card is written now. Wish 6 is held. Wishes 7 and 8 are
+   held for the gate.
 
 ASKED OF THE MINISTER
-   Condition 2: the machine mended, at twelve to sixteen bytes not yet
-   counted, or the card line alone, or both.
-   Whose name stands after "Avise a" while there is no plant.
-   Whether Emilia writes the fourth card now or after that answer.
+   The mend. Dropping the space is 15 bytes. Dropping letters wherever
+   they come is 13. They are on the same road in the program and share
+   bytes: written together 21 bytes and 4 h 35 min, written one after
+   the other 28 bytes and 7 h 22 min, with the first PROM erased
+   twice. Dropping letters departs from "the node keeps what she
+   types". Which is written: the space alone, or both.
+   Wish 6. I cannot promise it. Whether it stays off the card.
+   The card's heading for zb: whether Emilia adds "letras".
+   The message for the pilot: four questions, in pilot-message.txt.
+   The sector machine: three questions, in sector-machine.txt.
