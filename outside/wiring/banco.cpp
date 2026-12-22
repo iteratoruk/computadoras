@@ -23,6 +23,12 @@
             open. The key is bit 0 of the port of U17. A 1 opens it. Reset
             closes it.
 
+    Probes  Not on any sheet: the room's oscilloscope. Six points are written
+            to MAME's log when they change, with the time, and only if the
+            room asked for a log: TEST at the 4004, the loop at the
+            terminals, and the four pins of the port of U17. There are no
+            volts here, only levels.
+
     Not here: the clock drivers, the bus logic, the supplies and the reset as
     parts. The board is taken as given.
 */
@@ -69,6 +75,9 @@ private:
 	void keyboard_w(int state);
 	void loop_changed();
 
+	enum : unsigned { TEST, THE_LOOP, U17_O0, U17_O1, U17_O2, U17_O3, PROBES };
+	void probe(unsigned point, int level);
+
 	required_device<i4004_cpu_device> m_cpu;
 	required_device<rs232_port_device> m_line;
 	required_ioport m_seats;
@@ -78,6 +87,7 @@ private:
 	bool m_key_closed = true;
 	bool m_keyboard_closed = false;
 	bool m_to_the_line_terminals = false;
+	int m_probed[PROBES] = { -1, -1, -1, -1, -1, -1 };
 };
 
 
@@ -105,6 +115,8 @@ void banco_state::ram_ports(address_map &map)
 void banco_state::key_w(u8 data)
 {
 	m_key_closed = !BIT(data, 0);
+	for (unsigned pin = 0; pin < 4; pin++)
+		probe(U17_O0 + pin, BIT(data, pin));
 	loop_changed();
 }
 
@@ -127,6 +139,17 @@ void banco_state::loop_changed()
 	// the serial port's own sense is 1 for mark
 	m_line->write_txd(mark ? 1 : 0);
 	m_cpu->set_input_line(I4004_TEST_LINE, mark ? CLEAR_LINE : ASSERT_LINE);
+	probe(THE_LOOP, mark ? 1 : 0);
+	probe(TEST, mark ? 0 : 1);
+}
+
+void banco_state::probe(unsigned point, int level)
+{
+	static const char *const points[PROBES] = { "TEST", "the loop", "U17 O0", "U17 O1", "U17 O2", "U17 O3" };
+	if (m_probed[point] == level)
+		return;
+	m_probed[point] = level;
+	logerror("probe: %s: %d at %s\n", points[point], level, machine().time().as_string(9));
 }
 
 void banco_state::machine_start()

@@ -4,7 +4,7 @@ Outside the seal. This is the room's book. The marking of a week is the room's a
 
 Built on 21 December 2026 from La Nación of Santiago, the issues of 10 December 1971 to 27 March 1972. They are on the library shelf: each is dated inside phase 0. The room read them as text taken from the scans by machine, not as page images. Each line below was read by the room at the place given: the date of the issue, and the line of that issue's text. The text is damaged in places and the columns are sometimes interleaved. Not every line of every issue was read, so "announced" means the earliest notice the room found.
 
-The feast rules were settled by Christopher on 21 December 2026, with amendments. They are in FOUNDING.md section 8. A week is marked by the narrow reading below. A feast runs over working days in a row: in a marked week from the event's own day, in an ordinary week from Monday. It may run into the next week. There is no calendar feast in phase 0.
+The feast rules were settled by Christopher on 21 December 2026, with amendments. They are in FOUNDING.md section 8. A week is marked by the narrow reading below. A feast runs over working days in a row: in a marked week from the event's own day, in an ordinary week from Monday. It may run into the next week. There is no calendar feast in phase 0. Feast days that overlap are counted once. Peter's bench is Monday to Friday, eight hours a day. The team keeps Christmas: the bench is closed on Friday 24 December 1971, on Christopher's word of 22 December 2026 and with no draw.
 
 ## Public holidays
 
@@ -54,7 +54,7 @@ The feast rules were settled by Christopher on 21 December 2026, with amendments
 
 The rule as proposed marks a week in which the library shows a dated political event. Read widely, every week from 6 to 19 is marked: the table has an entry for each.
 
-The room marked by a narrower reading, and Christopher settled it on 21 December 2026. A week is marked when the library shows, for a working day of that week, people in the street or work stopped in Santiago.
+The room marked by a narrower reading, and Christopher settled it on 21 December 2026 and gave it its words on the 22nd: a marked week is one with people in the street or work stopped in Santiago on a working day. A week is marked when the library shows, for a working day of that week, people in the street or work stopped in Santiago.
 
 | Week | Dates | Marked | On what |
 |---|---|---|---|

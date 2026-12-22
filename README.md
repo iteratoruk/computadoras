@@ -85,6 +85,7 @@ outside/thirty            # boots one node and then thirty together, and prints 
 outside/order inside/order-1.txt 1   # checks an order against the parts catalogue for a week of the campaign
 outside/draw <request> <number>      # makes one campaign draw from a pushed request and a number given afterwards
 outside/trial <week> <listing> -- <keys>   # burns a listing, seats it in the node, strikes the keys and prints what her page shows
+outside/pin <week> <listing> -- <pin> -- <keys>   # the same trial with the oscilloscope on one pin: its levels and how long each held
 outside/second <week> <listing> -- <keys>  # makes the same trial on both emulators and says where they differ
 outside/seat on | <keys> | page            # her seat: a sitting at the machine over many visits, showing only her page
 ```

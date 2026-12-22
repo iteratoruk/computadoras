@@ -1,0 +1,66 @@
+#!/usr/bin/env python3
+"""One trial at the bench with the oscilloscope on one pin. Outside the seal.
+
+    outside/pin <the week> <a listing> [<a listing> ...] -- <the pin> -- <a key> <a key> ...
+
+It makes the trial as outside/trial does, with the same keys and the same
+rule for a listing of Peter's, and prints the same. Then it prints what was
+at the one pin: each level in turn, and how long it held.
+
+The pins are the points the room's wiring holds, and no others:
+
+    TEST          pin 10 of the 4004. 1 while the loop is at space.
+    "the loop"    the loop at the terminals. 1 while current flows: mark.
+    "U17 O0"      the node's key. 1 opens it.
+    "U17 O1", "U17 O2", "U17 O3"    the other pins of that port, which go to posts.
+
+It shows levels and times. It shows no volts, no edges and no ringing: the
+room's node has none. A level that held a second or more is not timed: the
+room waits between her keys, and that wait is not hers.
+
+A second pin in the same trial is the same command again with the other pin.
+The room charges it as a pin and not as a trial.
+"""
+import os
+import sys
+
+HERE = os.path.dirname(os.path.abspath(__file__))
+sys.path.insert(0, HERE)
+
+from harness import teleprinter  # noqa: E402
+from harness.node import Stopped  # noqa: E402
+from harness.prom import burn  # noqa: E402
+from harness.trial import trial  # noqa: E402
+
+
+def main(arguments):
+    if arguments.count("--") != 2 or arguments.index("--") < 2:
+        sys.exit(__doc__)
+    first = arguments.index("--")
+    second = arguments.index("--", first + 1)
+    week, listings, pins, keys = int(arguments[0]), arguments[1:first], arguments[first + 1:second], arguments[second + 1:]
+    if len(pins) != 1:
+        sys.exit("pin: one pin in one look. Name it between the two --.")
+    proms = []
+    for listing in listings:
+        proms.extend(burn(listing, prom="1702", behind="ttl", week=week))
+    try:
+        seen = trial(proms, keys, pin=pins[0])
+    except LookupError as refused:
+        sys.exit(f"pin: {refused}. No trial was made.")
+    except teleprinter.Locked as locked:
+        sys.exit(f"pin: {locked}. No trial was made.")
+    except Stopped:
+        sys.exit("pin: the emulator ran out its hour on the line. Nothing was read. No trial was made.")
+    for line in seen.told(keys):
+        print(line)
+    print("the page:")
+    for line in seen.page():
+        print(f"   |{line}")
+    print(f"at {pins[0]}, from switch-on:")
+    for line in seen.looked():
+        print(line)
+
+
+if __name__ == "__main__":
+    main(sys.argv[1:])

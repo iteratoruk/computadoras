@@ -22,15 +22,32 @@ _S2 = {"<S2 to the line>": "the line terminals", "<S2 to her machine>": "her mac
 AT_ONCE = "<and at once>"
 
 
-class Seen:
-    """What her printer printed: before the first key, and after each key in turn."""
+# The points of the bench node an oscilloscope can be put on, as far as the room's wiring holds them.
+PINS = ("TEST", "the loop", "U17 O0", "U17 O1", "U17 O2", "U17 O3")
 
-    def __init__(self, printed, case):
+
+class Seen:
+    """What her printer printed: before the first key, and after each key in turn.
+
+    pin is each change at the one pin looked at, as (seconds since switch-on, level), or None if none was.
+    """
+
+    def __init__(self, printed, case, pin=None):
         self.printed = printed
+        self.pin = pin
         self._case = case
 
     def page(self):
         return teleprinter.page([character for after in self.printed for character in after], case=self._case)
+
+    def looked(self):
+        """The look at the pin as the room tells it: each level, and how long it held."""
+        lines = []
+        for (began, level), (ended, _) in zip(self.pin, self.pin[1:]):
+            held = ended - began
+            lines.append(f"   {level} for a second or more" if held >= 1 else f"   {level} for {held * 1000:8.1f} ms")
+        lines.append(f"   {self.pin[-1][1]} to the end")
+        return lines
 
     def told(self, keys, since=0):
         """The trial as the room tells it: after each step, the lines of her page that changed, and her keyboard's lock.
@@ -67,15 +84,18 @@ class Seen:
         return told
 
 
-def trial(proms, keys, case="letters", seats=("4002-1",) * 4, quiet=QUIET, line_seconds=LINE_SECONDS):
+def trial(proms, keys, case="letters", seats=("4002-1",) * 4, quiet=QUIET, line_seconds=LINE_SECONDS, pin=None):
     """Run one trial of the bench node and return what was seen.
 
     keys are named as her keyboard has them, and the hand switch is moved by
     <S2 to the line> and <S2 to her machine>. <and at once> between two keys
     strikes the second with no wait. case is the case her machine was left in. Her keyboard follows her printer's case, and a locked key is refused.
+    pin names one point to look at, of PINS. With none named, nothing but her printer is read.
     """
-    printed, now = [], case
-    with Node("banco", proms, seats=seats, seconds=line_seconds) as node:
+    if pin is not None and pin not in PINS:
+        raise LookupError(f"the room's node has no pin {pin!r} to look at. It has: {', '.join(PINS)}")
+    printed, now, changes = [], case, None
+    with Node("banco", proms, seats=seats, seconds=line_seconds, probes=pin is not None) as node:
         printed.append(_until_quiet(node, quiet))
         for place, name in enumerate(keys):
             now = _case_after(printed[-1], now)
@@ -94,7 +114,9 @@ def trial(proms, keys, case="letters", seats=("4002-1",) * 4, quiet=QUIET, line_
                 node.teleprinter.type(character)
             hurried = keys[place + 1:place + 2] == [AT_ONCE]
             printed.append([] if hurried else _until_quiet(node, quiet))
-    return Seen(printed, case)
+        if pin is not None:
+            changes = node.probed(pin)
+    return Seen(printed, case, pin=changes)
 
 
 def _case_after(characters, case):

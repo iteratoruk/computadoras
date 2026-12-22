@@ -144,6 +144,7 @@ Nothing inside the system may know more economics than the team could.
 - **[settled]** When a program of Peter's runs, the room tells him what the page shows and what he pays to see at a pin. The room takes no trace of its own and does not look inside the node, because the room and Peter share a head. Settled by Christopher on 21 December 2026.
 - **[settled]** `outside/trial` prints only what her page shows. It names no shift. It may show the keyboard lock, since she can feel it. Ruled by Christopher on the same day.
 - **[settled]** The room may count the bytes of a listing, and the bytes that differ between two, to charge for them. It does not check a listing or run one before it is burned. Ruled by Christopher on the same day.
+- **[settled]** A look at a pin is given by `outside/pin`, for the pins the room models and no others. Until the tool existed Peter could not be charged for a look. Ruled by Christopher on 22 December 2026, and built the same day. The pins are TEST at the 4004, the loop at the terminals, and the four pins of the port of U17. The rest is in section 10.
 - **[proposed]** Emilia at the machine is played by a fresh agent. It is given the card and her keyboard through `outside/trial`, and nothing else: no listing, no sheet, no report of Peter's, no section of this document. It is briefed as a literature student who has not used the machine, who follows the card, and who also does what a tired worker would do. Her page is reported whole and her words as she gives them. Her trials are charged at the trial rate. Proposed by Christopher on 21 December 2026. What the room finds wrong with it is in section 10.
 
 ### Two voices
@@ -325,6 +326,7 @@ Settled by Christopher on 20 December 2026:
 
 - **[settled]** Campaign time is counted in weeks. Week 1 is 15 to 21 November 1971. Week 19 ends on Sunday 26 March 1972, and that is phase 0's gate.
 - **[settled]** Peter's bench has forty hours a week. A week ends when forty hours are charged, or when Peter says he waits.
+- **[settled]** Peter's bench is Monday to Friday, eight hours a day. The plants' working week is left to the pilot. Ruled by Christopher on 22 December 2026.
 - **[settled]** An order approved in week N is on the bench at the start of week N+3. A trip is booked at $1,250 until a period fare is found.
 
 Settled by Flores on the same day:
@@ -365,7 +367,7 @@ Offered by Christopher on 20 December 2026, and settled by him on the same day a
   - One request a week names every draw of that week, and one number answers it.
 - **[settled]** Which kind of 4002 the courier was sold is Christopher's to say when the suitcase opens.
 
-Offered by Christopher on 21 December 2026 and used for week 5 at a flat quarter of an hour. Settled by him as amended on the same day, from week 6. Weeks already charged stand.
+Offered by Christopher on 21 December 2026 and used for week 5 at a flat quarter of an hour. Settled by him as amended on the same day. Week 5's trials stand as charged, and the new rate starts with week 6. Ruled again on 22 December 2026.
 
 - **[settled]** A trial costs a quarter of an hour to seat and switch on, then the time at the machine, rounded up to the quarter. Moving the switch is inside the trial. Swapping PROMs starts a new one. Each pin looked at with the oscilloscope in a trial is a quarter of an hour more. Meter readings are inside the trial. Finding a fault at the desk is free, and its mend is charged as writing and burning.
 
@@ -416,8 +418,10 @@ Feasts. Proposed by Christopher on 21 December 2026, and settled by him with ame
   - Feasts on the calendar: public holidays and the days around them, from the library. No draw. There is no calendar feast in phase 0: the room found none on a working day.
   - Milestone feasts: when the first program is accepted, and when the gate is accepted. The first follows Flores's word that the first program is accepted, not the trial. Three days, and one die for more. The feast is taken at the start of the following week, with its die in that week's request.
   - The street: one more die in each week's request. A marked week has higher odds. Three days, and one die for more.
-- **[settled]** A week is marked by the narrow reading: the library shows people in the street or work stopped in Santiago on a working day of that week. To the gate that marks weeks 6, 7, 8, 10, 18 and 19.
+- **[settled]** A marked week is one with people in the street or work stopped in Santiago on a working day. The words are Christopher's, of 22 December 2026. The room reads it from the library. To the gate that marks weeks 6, 7, 8, 10, 18 and 19.
 - **[settled]** A feast runs over working days in a row. In a marked week it starts on the event's own day, in an ordinary week on Monday. It may run into the next week.
+- **[settled]** Feast days that overlap are counted once. Ruled by Christopher on 22 December 2026.
+- **[settled]** The team keeps Christmas. The bench is closed on Friday 24 December 1971, on Christopher's word and with no draw. Ruled on 22 December 2026. Week 6 has thirty-two hours.
 - **[settled]** The die for more: 1 to 3 is three days, 4 or 5 is four, 6 closes the week.
 - **[settled]** Phase 0 odds for the street: 1 in 20 in an ordinary week, 1 in 4 in a marked week. Peter does not know them.
 - **[settled]** No draw decides what a person chooses or whether a person succeeds. The feast is a draw on the country.
@@ -970,10 +974,28 @@ Spike 4: the second emulator.
 - Verified. The first emulator gave the same page three times running for the hurried keys of trial 6.
 - Not run on the second emulator: the Busicom program, thirty nodes together, and anything on a line.
 
+A lapse. Recorded on Christopher's ruling of 22 December 2026.
+
+- The output of trials 1 to 6 named shifts her page does not show. Peter was told of a shift he could not have seen at the bench. Nothing is recharged or rerun. The tool was changed before trial 7.
+
 What the trial tells. Ruled by Christopher.
 
 - Verified. `outside/trial` now prints, after each key, the lines of her page that changed, and which keys are locked when that changes. It names no shift. Three checks.
 - Finding. A shift, a line key and a character that prints nothing all read "nothing on the page". So does a node that did not answer. From her seat the lock is the only sign that a shift came.
+
+A look at a pin. Ruled by Christopher on 22 December 2026.
+
+- Verified. `outside/pin` makes a trial with the oscilloscope on one pin. It prints the trial as `outside/trial` does, and then each level at the pin and how long it held. Nine checks, each seen to fail before the code was written.
+- The pins the room models are six points of the wiring in `outside/wiring/banco.cpp`. TEST, pin 10 of the 4004: 1 while the loop is at space. The loop at the terminals: 1 while current flows. U17 O0, the node's key: 1 opens it. U17 O1, O2 and O3, which sheet 5 takes to posts.
+- Verified. With a program of the room's own, five bits by the program's count hold TEST at 1 for 99.5 milliseconds, and the loop at 0 for the same time. A key of hers shows at TEST and does not show at the key.
+- A pin that is not one of the six is refused before anything runs.
+- Not modelled, so not to be looked at: the two clock phases, SYNC, the four data lines, CM-ROM, the four CM-RAM lines, reset, the supplies, every pin of the PROMs and of the bus logic, and the ports of U18 to U20. The pinned core has outputs for SYNC and the CM lines. The room's wiring does not connect them. Connecting them is more wiring, not an edit to the core.
+- Finding. A look shows levels and times. It shows no volts, no edge and no ringing. Peter at a real oscilloscope would see all three. The board is not modelled electrically, by rule.
+- Finding. A level that held a second or more is not timed. The room waits for a quiet printer between her keys, and the node's clock runs on meanwhile. The time between two keys is the room's and not hers.
+- One pin is looked at in one run. A second pin in the same trial is the same trial run again by the room, charged as a pin and not as a trial. That leans on the first emulator giving the same trial twice. It has, each time it was tried.
+- The probes are written to MAME's own log by the wiring, and there is a log only when a pin is asked for. A trial with no pin named reads nothing but her printer. The core is not edited.
+- `outside/faults` still catches its ten faults with the probes in the wiring. No fault is aimed at a probe.
+- Not built: a look at a pin of the second emulator. It has every pin as a wire.
 
 The fourth writing.
 

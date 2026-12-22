@@ -1,5 +1,6 @@
 """A factory node on the bench, with a teleprinter on its line. Outside the seal."""
 import os
+import re
 import socket
 import tempfile
 
@@ -56,11 +57,13 @@ class Node:
     machine is "banco", the node as Peter drew it, or "nodo", the rehearsal's.
     A socket given as None is left empty. seats says which kind of 4002 sits
     in each RAM seat of the bench node, or None for an empty seat. seconds
-    is how long the emulator may run on the line before it gives up.
+    is how long the emulator may run on the line before it gives up. probes
+    asks the bench node's wiring to write down each change at its pins.
     """
 
-    def __init__(self, machine, proms, seats=("4002-1",) * 4, seconds=mame.BACKSTOP_SECONDS):
+    def __init__(self, machine, proms, seats=("4002-1",) * 4, seconds=mame.BACKSTOP_SECONDS, probes=False):
         self._seconds = seconds
+        self._probes = probes
         self._machine = machine
         self._proms = proms
         self._seats = seats
@@ -105,7 +108,20 @@ class Node:
         """The bench node has a hand switch, and MAME's own scripting moves it for the room."""
         if self._machine != "banco":
             return []
-        return ["-autoboot_script", _S2_SCRIPT, "-autoboot_delay", "0"]
+        # The wiring writes its probes to MAME's log. There is a log only when the room asks for one.
+        return ["-autoboot_script", _S2_SCRIPT, "-autoboot_delay", "0", *(["-log"] if self._probes else [])]
+
+    def probed(self, pin):
+        """Each change at one pin so far, as (seconds since switch-on, level). Only if the node was started with probes."""
+        if not self._probes:
+            raise RuntimeError("this node was started with no probes")
+        changes = []
+        with open(os.path.join(self._workdir.name, "error.log"), encoding="utf-8", errors="replace") as log:
+            for line in log:
+                found = re.search(r"probe: (.+): ([01]) at ([0-9.]+)\s*$", line)
+                if found and found.group(1) == pin:
+                    changes.append((float(found.group(3)), int(found.group(2))))
+        return changes
 
     def move_s2(self, to):
         """Move the hand switch of sheet 3: to "her machine", or to "the line terminals", which have nothing on them."""
