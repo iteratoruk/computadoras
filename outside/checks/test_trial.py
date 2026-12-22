@@ -86,6 +86,10 @@ class ATrial(unittest.TestCase):
         with self.assertRaises(teleprinter.Locked):
             trial(proms(ANSWER), ["1"])
 
+    def test_her_own_shift_key_moves_her_lock_though_she_does_not_wait_for_the_printer(self):
+        seen = trial(proms("HALT:   JUN HALT\n"), ["<1...>", "<and at once>", "1"])
+        self.assertEqual(seen.printed[-1], [FIGURE_SHIFT, Q])
+
     def test_the_hand_switch_is_moved_like_a_key_is_struck(self):
         # The room's program waits for the loop to open, then to close, and then holds the line at space for five bits.
         program = (

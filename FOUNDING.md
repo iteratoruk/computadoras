@@ -955,7 +955,7 @@ Spike 4: the second emulator.
 - Finding. Peter's first program stopped the second emulator at switch-on for that reason, in the second writing and in the third. The echo did not.
 - So the room does not use its 4001. The node has none: its store is four PROMs behind TTL, on sheet 2. The room's store latches the address in three steps and gives the byte in two, on the emulator's own clock. The 4004 and the 4002s are the emulator's, unedited. The quirk is recorded and not leaned on.
 - Not checked: whether a real 4001 would do the same. The timing pages of the MCS-4 manual are the place to look. It is a lookup owed.
-- Verified. Every PROM Peter has burned has run on both emulators, with the same keys: the seven trials of his bench books.
+- Verified. Every PROM Peter has burned has run on both emulators, with the same keys: the eight trials of his bench books.
 
 | Trial | PROMs | Keys and moves | Characters printed | The two |
 |---|---|---|---|---|
@@ -966,8 +966,10 @@ Spike 4: the second emulator.
 | 5 | The third writing, with the hand switch | 40 | 237 | agree |
 | 6 | The third writing, five keys struck with no wait | 24 | not counted | disagree at one step |
 | 7 | The fourth writing, with the hand switch | 47 | 235 | agree |
+| 8 | The fourth writing, seven keys struck with no wait | 38 | not counted | disagree at two steps |
 
 - Finding. Trial 6 disagrees at one step of twenty-five: the step where five keys are struck over the node's own line. The first emulator printed 25 characters there and the second 26. Three in the middle differ. Before that step and after it the two agree, and the figure held is 12 on both.
+- Finding. Trial 8 disagrees at two steps of thirty-nine, and they are the two where figures are struck over the node's line. After the line keys and asking, both emulators answer `produccion 12`.
 - Finding. A program of the room's own does the same. It sends four characters after each key. With one key struck over them the two emulators agree. With three, the first prints five characters and the second four.
 - So the disagreement is where two senders are in the loop at once. It is not shown to be in the processors. The room takes it to be in the two teleprinters: when a hurried key begins, and how the printer finds its place again in a spoiled line. Which of the two, it has not shown.
 - Finding. Neither teleprinter is her Siemens. What her page shows when she types over the node is proven by neither emulator. Both show that the paper is spoiled and that the figure held is kept.
@@ -996,6 +998,29 @@ A look at a pin. Ruled by Christopher on 22 December 2026.
 - The probes are written to MAME's own log by the wiring, and there is a log only when a pin is asked for. A trial with no pin named reads nothing but her printer. The core is not edited.
 - `outside/faults` still catches its ten faults with the probes in the wiring. No fault is aimed at a probe.
 - Not built: a look at a pin of the second emulator. It has every pin as a wire.
+
+Her seat, and Emilia at the machine.
+
+- `outside/seat` is the room's reading of "her keyboard through `outside/trial`". `outside/trial` takes the listing's path and all the keys at once. A sitter who chooses her next key from the page needs many visits, and must not be handed the path. The seat keeps the burned PROMs and the keys struck, and plays the whole sitting again from switch-on at each visit, through the same code as a trial. It is Christopher's to accept or refuse.
+- Verified. Eight checks. A visit tells only its own keys and shows the whole page. A locked key will not go down. The hand switch is refused: it is on the node's box. If the sitting played again prints otherwise than she was shown, the room stops and says so.
+- A lapse of the room's. The first sitting was lost. The room kept her seat in a temporary folder, and the session ended while she sat. Nothing of it is reported or charged. The seat is now kept under `outside/.seat/`, which is ignored by git.
+- Verified. The second sitting: 54 visits, 270 keys, 1,134 characters on the line, 170 seconds of line time, one switching off and on. The room played the first half again from her own list of keys and got her page, line for line. The second half is the page the seat holds.
+- Her word: yes, with five conditions. It is in `inside/node/emilia-sat.txt` with her page whole.
+- Finding. `outside/seat on` throws the page away. Paper is not thrown away by a switch. Her page before it was kept only in her own report, and checked by playing it again.
+- Finding, and mended. A shift key struck with no wait did not move her lock in the room's tool: the next figure key was refused. Her own shift key moves her lock as it goes down. One check, seen to fail first. She met it at her visits 49 to 51 and asked about it. It was the room and not the machine.
+- Finding. The room has no clock for her. The agent took ten minutes. A worker reading a card would not. The room charged a quarter of an hour to seat and three quarters at the machine, from 54 visits at half a minute, 270 keys at a second and 170 seconds of printing. It is an estimate and Christopher's to correct.
+
+What is wrong with Emilia played by a fresh agent.
+
+- She was not given "nothing else". The harness that starts an agent attaches this repository's CLAUDE.md, Christopher's own working rules, a list of changed files with their names, and the latest note from Christopher. The room cannot withhold them. She said so herself when asked, and said she opened no file.
+- So she knew before she sat that the machine is emulated, that the node has 1,024 bytes, and what Emilia's acceptance rules are. She says she would discount her yes by that much.
+- She did not know the listing, the sheets, Peter's reports or this document. Her conditions are about the card and the page, and each can be checked against her page.
+- A fresh agent is the same model as the room and as Peter. It is a fresh memory, not another head. It reads a letters case and a figures case faster than a worker would, and said so.
+- Tiredness is played, not suffered. She slips on purpose. She hears no printer, so "while the machine writes" is a word in a command.
+- The keyboard reaches her as the room's description of it. The room named "two keys for a new line". A worker has only the key tops, and the room has no record of what is engraved on them.
+- The room's record of her keyboard has ten figures, + and ?. Any other sign shows as a smudge.
+- Her choices cannot be replayed. Her keys can, and were.
+- Flores ruled that acceptance is Emilia's. By this rule an agent's word stands as hers. Flores gives his own word after it, and he is the arbiter.
 
 The fourth writing.
 
@@ -1085,7 +1110,8 @@ The entries for the poster, for the later notice, for the byte that takes and fo
 - Emilia played by a fresh agent, and what is wrong with it (sections 4 and 10).
 - Whether her seat, `outside/seat`, may stand for `outside/trial` when she sits (section 10).
 - How the time at the machine is counted when nobody held a watch (section 10).
-- Whether the first program is accepted. Acceptance is Emilia's, and then the word is Flores's (section 5).
+- Emilia's five conditions, and above all whether asking may wipe the figure: the machine mended, or the card, or both. They are in `inside/node/emilia-sat.txt`.
+- Whether the first program is accepted. Emilia says yes with conditions. The word is Flores's (section 5).
 
 ## 14. What was checked
 

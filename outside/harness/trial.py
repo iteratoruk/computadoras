@@ -112,6 +112,8 @@ def trial(proms, keys, case="letters", seats=("4002-1",) * 4, quiet=QUIET, line_
                     locked.place, locked.seen = place, Seen(printed, case)
                     raise
                 node.teleprinter.type(character)
+                # Her own shift key moves her lock as it goes down, whether or not she waits for her printer.
+                now = teleprinter.case_after(character, now)
             hurried = keys[place + 1:place + 2] == [AT_ONCE]
             printed.append([] if hurried else _until_quiet(node, quiet))
         if pin is not None:

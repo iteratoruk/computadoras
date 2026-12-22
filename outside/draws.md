@@ -15,7 +15,7 @@ The odds in force are those of phase 0.
 | 3 | 29 November to 5 December 1971 | No draw applied. |
 | 4 | 6 to 12 December 1971 | The suitcase of order 1 was drawn on Christopher's number: whole. Peter's node was finished on the Thursday. |
 | 5 | 13 to 19 December 1971 | The part was drawn on Christopher's number: no part died. Peter's echo, his first program and mend B ran. He waited from the Wednesday. |
-| 6 | 20 to 26 December 1971 | The part and the street were drawn on Christopher's number: no part died, and the street stayed open. The week is marked. The bench is closed on Friday 24 December on Christopher's word, with no draw. Peter's fourth writing ran. |
+| 6 | 20 to 26 December 1971 | The part and the street were drawn on Christopher's number: no part died, and the street stayed open. The week is marked. The bench is closed on Friday 24 December on Christopher's word, with no draw. Peter's fourth writing ran. Emilia sat at it. |
 
 ## How a draw is made
 
