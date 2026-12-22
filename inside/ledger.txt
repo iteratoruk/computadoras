@@ -411,3 +411,110 @@ ASKED OF THE MINISTER
    Whether the first program is ready for Emilia to sit at.
    Whether a line end drops the figure before it. Eight bytes, an hour
    of writing, an hour and a half at the programmer.
+
+------------------------------------------------------------------------
+
+WEEK 6.  Monday 20 to Sunday 26 December 1971.  Open. I stop on Tuesday
+for the minister's word.
+
+THE CALENDAR
+   The bench is closed on Friday 24 December. The team keeps Christmas.
+   The week has thirty-two hours.
+   From Marcela: a march to Plaza Bulnes on Monday at six in the
+   evening, in the paper since the 14th. Christmas Day and New Year's
+   Day are Saturdays.
+
+DOLLARS
+   Paid to date                       2,658.03
+   Committed                              0.00
+   Left of the allowance              1,341.97
+   Left under the ceiling           497,341.97
+
+NODES BUILT
+   One. It runs the first program, fourth writing, in two PROMs.
+
+HOURS
+   Charged so far this week                  4 h 24 min
+      writing, the fourth writing            1 h 00     8 bytes differ
+      at the programmer                      1 h 24
+         the shelf PROM erased                  10 min
+         the fourth writing, first PROM       1 h 07    246 bytes
+         the second PROM patched                 7 min  6 bytes
+      trial 7                                   30 min  seated, and a
+                                                        quarter at the
+                                                        machine
+      trial 8                                   30 min  the same
+      Emilia's sitting                       1 h 00     seated, and
+                                                        three quarters
+                                                        at the machine.
+                                                        Nobody held a
+                                                        watch. It may
+                                                        be corrected.
+   Left in the week                         27 h 36 min
+   Charged to date                         166 h 42 min
+
+WHAT HAS RUN
+   The first program, fourth writing, on Monday. At its first trial.
+   A line end drops the figure before it.
+   Typing over the machine's answer, then the line keys, then asking:
+   the figure held comes back. Monday, trial 8.
+   Emilia sat at the machine with the third card on Tuesday. 270 keys.
+   The two trials are in node/trials-week-6.txt, each with its page.
+   Her sitting is in node/emilia-sat.txt, with her page whole.
+
+WHAT HAS NOT RUN
+   A break shorter than a third of a second.
+   Mains off and on with a figure held, with the same paper in the
+   machine.
+   Anything on a line.
+
+PARTS IN STOCK
+   Spares, as order 1 listed them: one 4004, one 4002-1, one of each
+   TTL type, and the small parts in its SPARE column.
+   The programmer, built.
+   Three 1702s, all burned:
+      in the node, first socket      the fourth writing, 246 bytes.
+                                     Was the shelf PROM.
+      in the node, second socket     mend B and the line end, 52 bytes
+      on the shelf                   the third writing, first PROM,
+                                     246 bytes. The only copy.
+   No blank 1702.
+
+ON LOAN
+   A meter and a bench supply, from Armando.
+   An oscilloscope from a university laboratory. Not used this week.
+
+FOUND HERE, PAID IN ESCUDOS, NOT IN THIS LEDGER'S DOLLARS
+   As week 4.
+
+ORDERS
+   No new order.
+
+ON PAPER
+   node/cifra-4.lst                298 bytes in two PROMs. The first
+                                   program, fourth writing: a line end
+                                   drops the figure. Burned. Ran.
+   node/cifra-3.lst                292 bytes. Burned. Ran. Kept.
+   node/trials-week-6.txt          the bench book of trials 7 and 8.
+   node/tarjeta-3.txt              the third card: the ministry's two
+                                   promises set apart, one line
+                                   corrected.
+   node/tarjeta-3-check.txt        the card against the machine.
+   node/emilia-sat.txt             her sitting, her word and her page.
+   thirty-plants.txt               what stands between today and
+                                   thirty plants. One page.
+
+OWED TO THE MINISTER
+   Nothing. The page on thirty plants is delivered.
+   Held for the gate: Thomas's fourth condition, on a live line.
+
+EMILIA'S WORD
+   Yes, with five conditions. Three are lines on the card. One is the
+   name after "Avise a". One asks that asking cannot wipe the figure,
+   and the space bar brushed after the 1... key does wipe it today.
+
+ASKED OF THE MINISTER
+   Condition 2: the machine mended, at twelve to sixteen bytes not yet
+   counted, or the card line alone, or both.
+   Whose name stands after "Avise a" while there is no plant.
+   Whether Emilia writes the fourth card now or after that answer.

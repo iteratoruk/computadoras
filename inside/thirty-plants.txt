@@ -1,0 +1,70 @@
+WHAT STANDS BETWEEN TODAY AND THIRTY PLANTS
+P. Hillier, Santiago. Week 6, December 1971.
+For the minister. One page. Nothing here is built or ordered.
+
+The longest first. Where I can count I give bench weeks, at the rates
+the ledger uses and with one bench. Where I cannot, I say what is
+missing. Several run side by side, so the sum is not the time.
+
+1. THE SECTOR MACHINE.  Not counted. The longest, and it has not begun.
+   Thirty nodes with nothing to report to are thirty machines that
+   print a figure back. Which machine is copied is not ruled. Its chip
+   count is a lookup still owed. Nothing of it is drawn, priced or
+   ordered, and every order is three weeks on the road. At the node's
+   rates, an hour a package to draw and half an hour to build, each
+   hundred packages is nearly four bench weeks. I do not know how many
+   hundreds there are.
+
+2. THE MESSAGE AND THE PROTOCOL.  Not counted. It waits on rulings.
+   The node says "produccion" and a figure. It does not say which
+   plant, which day or what unit, and it sends nothing up. The format
+   beyond the first program is open. Thomas's proof that the plan
+   settles needs it fixed at both ends, and the break rule written at
+   the sector's end too. Emilia's rule that a norm changed in the plant
+   is seen above has no line of program yet. All of it must fit in what
+   is left: 726 bytes of program of 1,024, and 128 bytes of RAM of 160.
+
+3. BUILDING THIRTY NODES.  About nineteen bench weeks.
+   A node is 49 packages and stages, 24 1/2 hours. Thirty are 735
+   hours. With testing it is half a year of this bench. It needs more
+   hands, trained here, or an etched board, whose price is not known.
+   Armando's rule decides which: whatever is done must be done again in
+   Santiago from our own paper.
+
+4. THE LINE.  Not counted. Nothing of it is drawn.
+   What stands between the telephone company's line and the node is not
+   on any sheet. The line current in Chile is a lookup owed. The hand
+   switch needs a third pole before a line is wired to it, or the node
+   will not see the move. Thirty lines must be asked of the telephone
+   company, and the node must be shown to hold its figure and catch up
+   when one is cut. None of that has run.
+
+5. PARTS BY SUITCASE.  Six weeks at the least, and dollars.
+   Thirty nodes want 30 processors, 120 RAM chips and 60 PROMs, and
+   spares. With two PROMs a node is about 510 dollars bought in
+   hundreds, and up to 820 bought in ones. Thirty are 15,000 to 25,000
+   dollars, before spares and trips. The pilot's allowance is set at
+   the gate. A suitcase that comes short costs three weeks more.
+   Whether one seller has 120 RAM chips to sell I do not know.
+
+6. THE MAINS.  Not counted. A design question first.
+   The figure is lost when the mains go. In phase 0 the node says so
+   with its +?. In a plant, with the line cut the same day, that is the
+   only copy gone. Whether the node keeps its RAM alive on a battery is
+   not asked yet, and would be drawn, priced and built thirty times.
+
+7. BURNING.  About one bench week.
+   Sixty PROMs, 298 bytes a node: an hour and twenty-five minutes a node
+   on the one programmer, 42 hours. More if the program grows, and it
+   will.
+
+8. PEOPLE IN THE PLANTS.  Not mine to count.
+   The teleprinters are in the ENTEL store. Each plant needs someone
+   who keys, a card that Emilia has passed, and a name to write in the
+   blank at its foot. Nobody outside this room has sat at the machine.
+
+9. TEST GEAR.  One oscilloscope, on loan.
+   Enough for one bench. Not for three.
+
+The first two decide the rest. Until the message is ruled, a node
+built today is built to a program that will be burned again.

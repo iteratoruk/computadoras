@@ -1,0 +1,429 @@
+; CIFRA, fourth writing. Takes the day's figure, keeps it, prints it back.
+; P. Hillier, Santiago. Week 6, December 1971.
+;
+; The third writing, cifra-3.lst, was burned and ran on the node in
+; week 5. This one changes one thing, on the minister's ruling. Eight
+; bytes differ. They are marked *. Two are in the first PROM: a jump
+; out. Six are new, in the second PROM after mend B. Nothing was moved.
+;   A line end drops the figure before it. If she strikes the line keys
+;   and then ends her turn with no new figure, she has asked, and the
+;   figure held is not changed.
+;
+; The bytes on the left of the bar are the program, and they are what
+; goes to the PROM programmer. The mnemonics on the right are how it was
+; worked out.
+;
+; For the node as drawn: the clock of sheet 1, the one loop of sheet 3,
+; the RAM of sheet 5. The delays and the line are those of eco-2.lst.
+;
+; What it does.
+;   She types. The node prints nothing while she does.
+;   Her turn ends when she types + and then ?.
+;   The node then prints PRODUCCION and the last figure of her turn, and
+;   gives the turn with +? and a letter shift.
+;   A line end drops the figure before it and begins again.
+;   A turn with no figure in it is answered with the figure held.
+;   When it starts, it gives the turn. A +? she did not ask for means the
+;   node has woken and holds nothing.
+;   A turn she has not ended changes nothing. A break in the loop drops
+;   what she had typed of it.
+;   The reasons are in the four pages program-1-answers.
+;
+; Price: 298 bytes. Two PROMs: 246 in the first, 000 to 0F5, and 52 in
+; the second, 100 to 133. 278 of program, 20 of text.
+; Sixty-four RAM characters, all on the first chip. Three levels of the
+; address stack, which is all there are.
+;
+; Two bytes are marked #. They name the RAM chip. The five 4002s that
+; came are all the first kind, marked 4002-1, so the chip with the line
+; on it is chip 0 and the two bytes stand as first written.
+;
+; The line, as the node is wired:
+;   in    TEST is 1 while the line is at space.
+;   out   bit 0 of the port of the first RAM chip. A 1 puts the line to
+;         space. Reset leaves the port at 0, so the line rests at mark.
+;
+; A character is kept the way the line carries it: a 1 is space. So each
+; code here is the code of the international telegraph alphabet no. 2
+; with every current made no current. The first impulse sent is the low
+; bit. The letter shift is 00, and so is an empty cell of the PROM.
+;
+;   letter shift 00    figure shift 04    carriage return 17
+;   line feed    1D    space        1B
+;   + is Z in figures: 0E.    ? is B in figures: 06.
+;
+; Time: 625 kHz clock, 12.8 microseconds a cycle. One bit at 50 baud is
+; 1,562.5 cycles. One-cycle instructions are marked 1, two-cycle 2, where
+; the count matters.
+;
+; Registers. All sixteen are in use.
+;   R0 R1     where the next character of text is, for FIN.
+;   R2 R3     RAM address of the low half of a kept character.
+;             R2 is chip and register: 0 or 2, the pair she is typing
+;             into. R3 is the cell, and it is also the count of
+;             characters in the figure now being typed. It is 0 when
+;             she has typed no figure in this turn.
+;   R4 R5     RAM address of the high half. R4 is R2 and one more.
+;             R5 is copied from R3.
+;   R6        0: the next character kept begins a figure. 1: one is going.
+;   R7        1: the character before this one was +.
+;   R8 R9     the character in hand. R8 is its fifth bit. R9 is the
+;             first four. In text, the top bit of R8 ends a piece.
+;   RA        a count of bits. Between characters, what R7 was.
+;   RB        how many characters the node holds as the day's figure.
+;   RC        the case she is in: 0 letters, 4 figures.
+;   RD RE RF  delay counts.
+;
+; RAM, one chip. Two pairs of registers. One pair holds the day's
+; figure. She types into the other. When her turn ends with a figure in
+; it, the two change places.
+;   Registers 0 and 2, cells 0 to 15: the low halves.
+;   Registers 1 and 3, cells 0 to 15: the high halves.
+;   Cell 0 holds the shift she was in when the figure began. Its high
+;   half is 0 and nothing writes it after the start.
+;   Cells 1 to 14 hold what she typed. Cell 15 takes whatever is over.
+
+; Start. Reset has cleared the registers and the accumulator.
+
+000: 22 00 | START FIM P1,$00    ; #  chip 0, register 0. R3 = 0.
+002: 24 10 |       FIM P2,$10    ; #  chip 0, register 1. R5 = 0.
+004: 25    |       SRC P2
+005: E0    |       WRM           ;    high half of cell 0 is 0, whatever the RAM woke with
+006: 40 E8 |       JUN GIVE      ;    give the turn, and come back to MAIN
+
+; Wait for a character, and take it in.
+
+008: 11 08 | MAIN  JCN TZ,MAIN   ; 2  stay here while the line is at mark
+00A: 50 92 |       JMS RX        ;    back in the middle of her stop
+00C: 19 5B |       JCN TN,CUT    ;    no stop: it was no character
+00E: F0    |       CLB
+00F: B7    |       XCH R7        ;    R7 = 0
+010: BA    |       XCH RA        ;    RA = what R7 was: 1 if a + came before this
+
+; What is it? The fifth bit first. Shifts, + and ? all have it 0.
+
+011: A8    |       LD R8
+012: 1C 4A |       JCN AN,HIGH
+014: A9    |       LD R9
+015: 14 43 |       JCN AZ,SHIFT  ;    00: letter shift
+017: DC    |       LDM 12
+018: F1    |       CLC
+019: 89    |       ADD R9
+01A: 14 43 |       JCN AZ,SHIFT  ;    04: figure shift
+01C: AC    |       LD RC
+01D: 14 2C |       JCN AZ,OTHER  ;    she is in letters: no + or ? to be had
+01F: D2    |       LDM 2
+020: F1    |       CLC
+021: 89    |       ADD R9
+022: 14 58 |       JCN AZ,PLUS   ;    0E in figures: +
+024: AA    |       LD RA
+025: 14 2C |       JCN AZ,OTHER  ;    no + before it
+027: DA    |       LDM 10
+028: F1    |       CLC
+029: 89    |       ADD R9
+02A: 14 5F |       JCN AZ,TURN   ;    06 in figures, after +: her turn has ended
+
+; Any other character is kept. If no figure is going, begin one: put the
+; shift she is in into cell 0, and go on from cell 1. But a figure does
+; not begin in letters: BEGIN sees to that, and comes back to BEG2.
+
+02C: A6    | OTHER LD R6
+02D: 1C 35 |       JCN AN,KEEP   ;    a figure is going
+02F: 40 EE |       JUN BEGIN     ;
+031: AC    | BEG2  LD RC
+032: E0    |       WRM           ;    04: the figure shift itself, low half
+033: 63    |       INC R3        ;    cell 1
+034: 66    |       INC R6        ;    a figure is going
+
+035: 23    | KEEP  SRC P1
+036: A9    |       LD R9
+037: E0    |       WRM           ;    the first four bits
+038: A3    |       LD R3
+039: B5    |       XCH R5        ;    the same cell in the other register
+03A: 25    |       SRC P2
+03B: A8    |       LD R8
+03C: E0    |       WRM           ;    the fifth bit
+03D: 73 08 |       ISZ R3,MAIN   ;    next cell, and wait for the next character
+03F: DF    |       LDM 15        ;    the cells are full. Stay on the last.
+040: B3    |       XCH R3
+041: 40 08 |       JUN MAIN
+
+; A shift. Follow it. Inside a figure it is kept like any character.
+
+043: A9    | SHIFT LD R9
+044: BC    |       XCH RC        ;    0 letters, 4 figures
+045: A6    |       LD R6
+046: 1C 35 |       JCN AN,KEEP
+048: 40 08 |       JUN MAIN
+
+; The fifth bit is 1. A carriage return or a line feed drops the figure
+; she was typing. LEND2 does it. 056 is not reached now.
+
+04A: D9    | HIGH  LDM 9
+04B: F1    |       CLC
+04C: 89    |       ADD R9
+04D: 14 54 |       JCN AZ,LEND   ;    17: carriage return
+04F: D3    |       LDM 3
+050: F1    |       CLC
+051: 89    |       ADD R9
+052: 1C 2C |       JCN AN,OTHER  ;    not 1D, line feed, either
+054: 41 2E | LEND  JUN LEND2     ; *
+056: 40 08 |       JUN MAIN
+
+058: 67    | PLUS  INC R7        ;    remember the +. It is not kept.
+059: 40 08 |       JUN MAIN
+
+; The line is at space where a stop should be. It is a spoiled
+; character or a break. BREAK finds out which. 05D is not reached now.
+
+05B: 41 1E | CUT   JUN BREAK     ;
+05D: 40 08 |       JUN MAIN
+
+; Her turn has ended. TURN2 says which pair holds the day's figure now,
+; and comes back to TGO with R2 and R4 on it.
+
+05F: 41 10 | TURN  JUN TURN2     ;
+061: 26 00 | TGO   FIM P3,$00    ;    R6 = 0: no figure is going
+063: D0    |       LDM 0
+064: BA    |       XCH RA
+065: 50 C9 | TW    JMS BIT       ;    sixteen bits off the loop, a third of a
+067: 7A 65 |       ISZ RA,TW     ;    second. Her letter shift passes here.
+069: 20 D4 |       FIM P0,$D4    ;    the text
+06B: 50 87 |       JMS WORDS     ;    new line, PRODUCCION, a space
+06D: F0    |       CLB
+06E: B3    |       XCH R3        ;    from cell 0
+06F: A3    | PF    LD R3
+070: F1    |       CLC
+071: 9B    |       SUB RB
+072: 14 81 |       JCN AZ,PFX    ;    all of it printed, or nothing held
+074: 23    |       SRC P1
+075: E9    |       RDM
+076: B9    |       XCH R9
+077: A3    |       LD R3
+078: B5    |       XCH R5
+079: 25    |       SRC P2
+07A: E9    |       RDM
+07B: B8    |       XCH R8
+07C: 50 AA |       JMS TX
+07E: 63    |       INC R3
+07F: 40 6F |       JUN PF
+081: 50 87 | PFX   JMS WORDS     ;    new line, +?, letter shift. R0 R1 stand there already.
+083: 2C 00 |       FIM P6,$00    ;    RC = 0: she is in letters
+085: 41 19 |       JUN TEND      ;    she types into the other pair now
+
+; Print text from the table, up to and with the character whose top bit
+; is 1. This is the deepest place: WORDS calls TX, and TX calls BIT.
+
+087: 38    | WORDS FIN P4        ;    R8 R9 = the byte at R0 R1, in this page
+088: 50 AA |       JMS TX
+08A: 71 8D |       ISZ R1,WD1    ;    the next byte
+08C: 60    |       INC R0
+08D: A8    | WD1   LD R8
+08E: F5    |       RAL           ;    the top bit into carry
+08F: 1A 87 |       JCN NC,WORDS
+091: C0    |       BBL 0
+
+; Take in one character. Called when her start has begun. A 1 is space.
+; First look at the line: 2 + 779 + 2 + 1,555 + 3, and one for the wait
+; at MAIN: 2,342 cycles after her start begins. A bit and a half is 2,344.
+; From one look to the next: 1,563, or 1,564 after a space.
+
+092: 50 C3 | RX    JMS HALF      ;    to the middle of the start bit
+094: DC    |       LDM 12        ; 1  four bits by the loop
+095: BA    |       XCH RA        ; 1
+096: 50 C9 | RXB   JMS BIT       ;    1,555 cycles, to the middle of the bit
+098: F1    |       CLC           ; 1  suppose mark
+099: 11 9C |       JCN TZ,RXM    ; 2  TEST is 0: it is mark
+09B: FA    |       STC           ; 1  no, space
+09C: A9    | RXM   LD R9         ; 1
+09D: F6    |       RAR           ; 1  the new bit in at the top. After four, the first is lowest.
+09E: B9    |       XCH R9        ; 1
+09F: 7A 96 |       ISZ RA,RXB    ; 2
+0A1: 50 C9 |       JMS BIT       ;    the fifth bit
+0A3: D1    |       LDM 1         ; 1  suppose space
+0A4: 19 A7 |       JCN TN,RXS    ; 2  TEST is 1: it is space
+0A6: D0    |       LDM 0         ; 1  no, mark
+0A7: B8    | RXS   XCH R8        ; 1
+0A8: 40 C9 |       JUN BIT       ;    to the middle of her stop. BIT goes back to the caller.
+
+; Send the character in R8 and R9. R9 is spent. R8 is left as it was.
+; From one change of the line to the next: 1,561. The start bit lasts
+; 1,559 and the fifth bit 1,557. The whole is 15 cycles short in 9,375.
+; The stop is a bit and a half before the caller can send again.
+
+0AA: 23    | TX    SRC P1        ; 1  the chip with the line on it
+0AB: D1    |       LDM 1         ; 1
+0AC: E1    |       WMP           ; 1  line to space: the start bit
+0AD: DC    |       LDM 12        ; 1  four bits by the loop
+0AE: BA    |       XCH RA        ; 1
+0AF: 50 C9 | TXB   JMS BIT       ;    1,555 cycles
+0B1: A9    |       LD R9         ; 1
+0B2: E1    |       WMP           ; 1  the low bit onto the line
+0B3: F6    |       RAR           ; 1
+0B4: B9    |       XCH R9        ; 1  the next bit is now the low one
+0B5: 7A AF |       ISZ RA,TXB    ; 2
+0B7: 50 C9 |       JMS BIT       ;    let the fourth bit last
+0B9: A8    |       LD R8         ; 1
+0BA: E1    |       WMP           ; 1  the fifth bit
+0BB: 50 C9 |       JMS BIT
+0BD: D0    |       LDM 0         ; 1
+0BE: E1    |       WMP           ; 1  line to mark: the stop
+0BF: 50 C9 |       JMS BIT
+0C1: 40 C3 |       JUN HALF      ;    HALF goes back to the caller
+
+; Delays, as in eco-2.lst, on other registers. HALF takes 779 cycles
+; from call to return. BIT takes 1,555. A jump in costs what a call does.
+
+0C3: 2E 98 | HALF  FIM P7,$98    ; 2  RE = 9, RF = 8
+0C5: DE    |       LDM 14        ; 1
+0C6: BD    |       XCH RD        ; 1
+0C7: 40 CD |       JUN DLY       ; 2
+0C9: 2E 2B | BIT   FIM P7,$2B    ; 2  RE = 2, RF = 11
+0CB: DD    |       LDM 13        ; 1
+0CC: BD    |       XCH RD        ; 1
+0CD: 7F CD | DLY   ISZ RF,DLY    ; 2
+0CF: 7E CD |       ISZ RE,DLY    ; 2
+0D1: 7D CD |       ISZ RD,DLY    ; 2
+0D3: C0    |       BBL 0         ; 1
+
+; The text. One byte a character, as the line carries it. 80 added to
+; the last character of a piece. It is the last thing in the PROM, so
+; that a word can be changed and nothing else moved.
+
+0D4: 17    | TEXT  carriage return
+0D5: 1D    |       line feed
+0D6: 00    |       letter shift
+0D7: 09    |       P
+0D8: 15    |       R
+0D9: 07    |       O
+0DA: 16    |       D
+0DB: 18    |       U
+0DC: 11    |       C
+0DD: 11    |       C
+0DE: 19    |       I
+0DF: 07    |       O
+0E0: 13    |       N
+0E1: 9B    |       space, and the end of the piece
+0E2: 17    |       carriage return
+0E3: 1D    |       line feed
+0E4: 04    |       figure shift
+0E5: 0E    |       +
+0E6: 06    |       ?
+0E7: 80    |       letter shift, and the end of the piece
+
+; Added in the second writing, in cells that were empty.
+
+; Give the turn at starting. The last piece of the text is a new line,
+; +? and a letter shift. WORDS calls TX and TX calls BIT: three levels,
+; from the main line.
+
+0E8: 20 E2 | GIVE  FIM P0,$E2    ;    the last piece of the text
+0EA: 50 87 |       JMS WORDS     ;
+0EC: 41 00 |       JUN INIT      ;    and on to MAIN
+
+; Begin a figure, but not in letters. On her keyboard no figure can be
+; struck in letters, so what is dropped here is nothing she could mean.
+; It is the z and b of a +? typed without the figure key.
+
+0EE: AC    | BEGIN LD RC         ;
+0EF: 14 08 |       JCN AZ,MAIN   ;    the node counts her in letters: drop it
+0F1: F0    |       CLB           ;
+0F2: B3    |       XCH R3        ;    back to cell 0
+0F3: 23    |       SRC P1        ;
+0F4: 40 31 |       JUN BEG2      ;
+
+; 0F6 to 0FF are empty: ten cells.
+
+; THE SECOND PROM. Added in the third writing. All of it is mend B.
+
+; At starting. The high half of cell 0 of the second pair is made 0, as
+; START made the first. The accumulator is 0: WORDS came back with it.
+
+100: 24 30 | INIT  FIM P2,$30    ;    chip 0, register 3, cell 0
+102: 25    |       SRC P2        ;
+103: E0    |       WRM           ;
+104: 24 10 |       FIM P2,$10    ;    she types into the first pair
+106: 40 08 |       JUN MAIN      ;
+
+; The other pair. R2 is 0 or 2 and becomes 2 or 0. R4 is one more.
+; Called from the main line: one level.
+
+108: D2    | SWAP  LDM 2         ;
+109: F1    |       CLC           ;
+10A: 92    |       SUB R2        ;    2 less R2
+10B: B2    |       XCH R2        ;
+10C: A2    |       LD R2         ;
+10D: F2    |       IAC           ;
+10E: B4    |       XCH R4        ;
+10F: C0    |       BBL 0         ;
+
+; Her turn has ended. If she typed a figure, its count is in R3 and it
+; lies in the pair she typed into: that pair holds the day's figure
+; from now. If she typed none, the day's figure is in the other pair
+; and its count stays.
+
+110: A3    | TURN2 LD R3         ;
+111: 1C 16 |       JCN AN,TCOM   ;    she typed a figure
+113: 51 08 |       JMS SWAP      ;    she asked: go to the pair that holds
+115: AB    |       LD RB         ;
+116: BB    | TCOM  XCH RB        ;    the count held
+117: 40 61 |       JUN TGO       ;
+
+; The node has printed and given the turn. She types into the other
+; pair, and has typed nothing yet. SWAP comes back with 0.
+
+119: 51 08 | TEND  JMS SWAP      ;
+11B: B3    |       XCH R3        ;    R3 = 0
+11C: 40 08 |       JUN MAIN      ;
+
+; No stop. Watch the line for sixteen bits more. If current comes back
+; in that time it was a spoiled character, and nothing is changed. If
+; not, the loop has been open for 330 milliseconds at the least: a
+; break. What she had typed of a figure is dropped, and the + before
+; it. The figure held is in the other pair and is not touched.
+; The telex service takes 300 to 1,000 milliseconds of no current for
+; its clearing signal. This is 330 to 460.
+
+11E: F0    | BREAK CLB           ;
+11F: BA    |       XCH RA        ;    sixteen passes
+120: 50 C9 | BRK1  JMS BIT       ;
+122: 11 2C |       JCN TZ,BRK3   ;    current: it was no break
+124: 7A 20 |       ISZ RA,BRK1   ;
+126: 26 00 |       FIM P3,$00    ;    R6 = 0, R7 = 0: no figure going, no +
+128: F0    |       CLB           ;
+129: B3    |       XCH R3        ;    she has typed nothing in this turn
+12A: 19 2A | BRK2  JCN TN,BRK2   ;    wait for current
+12C: 40 08 | BRK3  JUN MAIN      ;
+
+; Added in the fourth writing. A line end. The next character kept
+; begins a figure, and until then she has typed none in this turn.
+
+12E: 26 00 | LEND2 FIM P3,$00    ; *  R6 = 0 and R7 = 0
+130: F0    |       CLB           ; *
+131: B3    |       XCH R3        ; *  she has typed nothing in this turn
+132: 40 08 |       JUN MAIN      ; *
+
+; 134 to 1FF are empty.
+
+; How the codes were worked. The alphabet gives each character five
+; impulses, current or no current. Write 1 for no current, the first
+; impulse lowest.
+;   P is no current on impulses 1 and 4:        01001 = 09
+;   R on 1, 3 and 5:                            10101 = 15
+;   O on 1, 2 and 3:                            00111 = 07
+;   D on 2, 3 and 5:                            10110 = 16
+;   U on 4 and 5:                               11000 = 18
+;   C on 1 and 5:                               10001 = 11
+;   I on 1, 4 and 5:                            11001 = 19
+;   N on 1, 2 and 5:                            10011 = 13
+;   space on 1, 2, 4 and 5:                     11011 = 1B
+;   carriage return on 1, 2, 3 and 5:           10111 = 17
+;   line feed on 1, 3, 4 and 5:                 11101 = 1D
+;   figure shift on 3 only:                     00100 = 04
+;   Z on 2, 3 and 4:                            01110 = 0E
+;   B on 2 and 3:                               00110 = 06
+;   letter shift on none:                       00000 = 00
+;
+; How the tests were worked. To ask whether R9 is some number, load 16
+; less that number, clear carry, add R9, and see whether the sum is 0.
+;   04: 12.   0E: 2.   06: 10.   17, low half 7: 9.   1D, low half 13: 3.

@@ -1,0 +1,222 @@
+EMILIA AT THE MACHINE.
+P. Hillier, Santiago. Tuesday 21 December 1971.
+For the minister. The card was node/tarjeta-3.txt. The program was the
+fourth writing, cifra-4.lst, as burned on Monday.
+
+She had the card and the keyboard. I told her nothing of the program.
+She followed the card first. Then she did what a tired worker would do.
+She struck 270 keys in 54 turns and switched the machine off and on
+once. What follows is her page, her word, and my reading of it.
+
+HER WORD
+
+"Yes, with conditions. The thing I care about holds: the machine shows
+the plant its own figure, in Spanish, every time, and what it shows is
+what it keeps. A worker who reads the answer is never deceived. But the
+card as written tells her the figure is lost when it is not, and does
+not tell her when it is."
+
+Her conditions. She does not accept without these.
+
+   1. Rewrite the +? rule. The card must say that +? after an answer is
+      the machine waiting, and give the real test for a lost figure. A
+      line such as: "Después de cada respuesta sale +? : la máquina
+      espera. Si usted pregunta y contesta produccion sin ninguna
+      cifra, la máquina no guarda nada. Anótela de nuevo."
+   2. Asking must not be able to wipe the figure. Either the machine
+      does not take a blank as a figure, or, at the least, the line in
+      condition 1 is on the card and the asking rule says: "Si hay algo
+      escrito en la línea, apriete primero las dos teclas de línea
+      nueva."
+   3. Replace the zb remedy with one that is safe when a figure was
+      half typed: "SI SALE zb, O LAS TECLAS DE CIFRAS NO BAJAN: faltó
+      la tecla 1... Apriete las dos teclas de línea nueva, apriete 1...
+      y empiece otra vez."
+   4. Under "Léala": "Si no es la cifra que usted quiso escribir,
+      anótela otra vez." The whole safety of this machine rests on that
+      reading; the card must say what to do when it is wrong.
+   5. The name after "Avise a" is written in before the card goes to
+      any plant.
+
+Her wishes.
+
+   6. Under "MIENTRAS LA MÁQUINA ESCRIBE": "Lo que usted escribió
+      mientras tanto no vale."
+   7. The machine refuses a "figure" that is not figures (480?, 32zb,
+      4 50) instead of keeping it.
+   8. The machine says something when it cuts a figure at fourteen
+      signs.
+   9. A word on the card that the A... key is not to be touched, or
+      what it does.
+
+WHAT SHE FOUND, IN HER ORDER
+
+   By the card, all as the card says: noting 340, asking, changing to
+   352, the line keys after a mistake and 360, zb and its remedy.
+
+   The first +? she saw under produccion 340 she took, from the card,
+   for a machine that had gone off and come back. The card says a +?
+   she did not ask for means the figure is lost. The machine prints +?
+   after every answer.
+
+   A figure key struck without the 1... key does not go down. The card
+   speaks only of zb.
+
+   A figure begun and left, 55, and then 420 +? without the line keys:
+   produccion 55420.
+
+   A figure typed and left without +?, 500, and then asking:
+   produccion 500. The asking noted it.
+
+   A space inside a figure is kept: produccion 4 50.
+
+   One line key alone, either of the two, drops the figure as both do.
+   The paper is ugly and the figure is right.
+
+   ? and then + and then ?: produccion 480?
+
+   Off and on, then asking: produccion and nothing after it.
+
+   32, then the A... key, then z b for +?, then the card's remedy for
+   zb: produccion 32zb. Following the card to the letter put 32zb into
+   the machine as the figure.
+
+   Asking with the space bar brushed after the 1... key: produccion and
+   a blank. The 350 held before it was gone.
+
+   Thirty-five figures: the first fourteen kept, and no word.
+
+   Typing over the machine's answer, three times: the paper spoiled,
+   the figure held kept, the card's remedy good.
+
+   Every time she asked, the machine held what its last produccion line
+   had said.
+
+HER PAGE, BEFORE SHE SWITCHED OFF AND ON
+Where I write # the sign was spoiled.
+
+      +?340+?
+      produccion 340
+      +?+?
+      produccion 340
+      +?352+?
+      produccion 352
+      +?+?
+      produccion 352
+      +?99
+      360+?
+      produccion 360
+      +?zb+?
+      produccion 360
+      +?hola410+?
+      produccion 410
+      +?55420+?
+      produccion 55420
+      +?1234567890+?
+      produccion 1234567890
+      +?420+?43##7##89# 420
+      +?
+      +?
+      produccion 420
+      +?500+?
+      produccion 500
+      +?4 50+?
+      produccion 4 50
+      ####?
+      produccion 460
+      +?88
+          470+?
+      produccion 470
+      +?480?+?
+      produccion 480?
+      +?
+
+HER PAGE, AFTER
+
+      +?+?
+      produccion
+      ########89# 300
+      +?zb+?
+      produccion 300
+      +?32zb+?
+      produccion 32zb
+      +?+?
+      produccion 32zb
+      +?hola+?
+      produccion 32zb
+      +?350+?
+      produccion 350
+      +? +?
+      produccion
+      +?+?
+      produccion
+      +?350+?
+      produccion 350
+      +?99
+      +?
+      produccion 350
+      +?11111111112222222222333333333344444+?
+      produccion 11111111112222
+      +?360+?
+      produccion 360
+      +?+370+?
+      produccion 370
+      +?+?4#049#7##89# 370
+      +?05+?
+      produccion 05
+      +?99
+      380+?
+      produccion 380
+      +?390+?
+      produccion 390
+      +?395+?
+      produccion 395
+      +?
+
+MY READING
+
+Nothing she found is a fault against the listing. The machine did what
+is written. What she found is what the writing and the card leave open.
+
+   Conditions 1, 3 and 4, and wishes 6 and 9, are lines on the card.
+   They cost no bytes. Each is true of the machine as it stands:
+   produccion with no figure is what a machine holding nothing answers,
+   and the line keys drop a figure half typed, zb and all. The card is
+   Emilia's to write and mine to check.
+
+   Condition 2 is the one that is not settled by the card alone. The
+   minister ruled that asking must never lose the figure. From the
+   machine's side she did not ask: she typed a figure of one space.
+   From her seat she asked, and 350 was gone. Her card line would cover
+   the figure left by someone else. It does not cover the space bar
+   brushed after the 1... key.
+      To mend it in the machine: a space with no figure going is
+      dropped, as a letter is now. I put it at twelve to sixteen bytes.
+      I have not written it and will count before I ask for the hours.
+      About two hours of writing. At the programmer the first PROM is
+      erased and burned whole again, an hour and seventeen minutes, and
+      a few bytes patched into the second. The PROM on the shelf is the
+      only one to erase, and it is the last copy of the third writing.
+
+   Condition 5 is not mine to fill. Nobody in a plant has been taught
+   the machine.
+
+   Wish 7, a machine that refuses what is not a figure, is the question
+   the minister has kept for the phase 1 gate. 480?, 32zb and 4 50 are
+   the first cases of it from a seat.
+
+   Wish 8, a word when a figure is cut at fourteen: not priced. It is a
+   new message, and the text table has no room for one without bytes.
+
+   What I did not know before she sat: that a letter shift inside a
+   figure is kept, with the letters after it. I wrote that letters are
+   dropped. They are dropped only when no figure is going.
+
+ASKED OF THE MINISTER
+
+   1. Condition 2. The machine mended at twelve to sixteen bytes, or
+      the card line alone, or both.
+   2. Condition 5. Whose name stands after "Avise a" while there is no
+      plant.
+   3. Whether Emilia writes the fourth card on conditions 1, 3 and 4
+      now, or after the answer to 1.

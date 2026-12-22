@@ -1,0 +1,95 @@
+BENCH BOOK. THE TRIALS OF WEEK 6.
+P. Hillier, Santiago. From Monday 20 December 1971.
+
+As in week 5: the PROMs seated, the node switched on, keys struck one
+at a time at her machine, the page read. I looked at no pin. What is
+written here is what the page showed, and which keys were locked.
+
+TRIAL 7. Monday. The first program, fourth writing, cifra-4.lst, 298
+bytes. The shelf PROM, erased and burned whole, in the first socket.
+The second PROM patched with six bytes, in the second.
+
+   Switched on: a new line and +?, and the figure keys locked.
+
+   (1...) 1 2 3 4 + ?                            produccion 1234
+   (1...) 5 (cr) (lf) + ?                        produccion 1234
+      The line keys dropped the 5. This is the change. In week 5 the
+      same keys gave produccion 5.
+   (1...) 9 9 (cr) (lf) 7 + ?                    produccion 7
+      As before. The 99 dropped, the 7 taken.
+   Asking, with (1...) + ?                       produccion 7
+   (1...) 8 8, the hand switch to the line
+   terminals and back, then (1...) + ?           produccion 7
+      The break still drops the figure she had not ended.
+   z b in letters, then (1...) + ?               produccion 7
+   (cr) (lf) and then asking                     produccion 7
+   (1...) 4 2 + ?                                produccion 42
+
+   The page, whole:
+
+      +?1234+?
+      produccion 1234
+      +?5
+      +?
+      produccion 1234
+      +?99
+      7+?
+      produccion 7
+      +?+?
+      produccion 7
+      +?88+?
+      produccion 7
+      +?zb+?
+      produccion 7
+      +?
+      +?
+      produccion 7
+      +?42+?
+      produccion 42
+      +?
+
+   It ran at the first trial. Eight bytes, and nothing else moved.
+
+   Two things the page shows that are not faults of the program.
+   After the line keys her + and ? begin the new line with no +? from
+   the node before them: the node prints its +? only when it answers.
+   And where she struck the line keys with nothing typed, the page has
+   a line with the node's +? alone on it.
+
+TRIAL 8. Monday. The same PROMs, taken out and seated again. The third
+card's line about typing while the machine writes: the paper spoiled,
+the figure kept, the line keys and then asking.
+
+   (1...) 1 2 + ?                                produccion 12
+   Asking, and five figures struck over the
+   answer with no wait: 3 4 5 6 7                the line spoiled
+      The page had my figures and the machine's letters on top of one
+      another, some of them signs I cannot name, and a 12 at the end of
+      it. Then the machine's +? on a new line, and the figure keys
+      locked.
+   (cr) (lf), then asking                        produccion 12
+   Asking, and two figures over the answer,
+   3 4, then (1...) 9 9 when it had finished     the line spoiled, and
+                                                 99 after the +?
+   (cr) (lf), then asking                        produccion 12
+
+   The page, whole. Where I write # the sign was spoiled.
+
+      +?12+?
+      produccion 12
+      +?+?34#49#7##89# 12
+      +?
+      +?
+      produccion 12
+      +?+?34#produccion 12
+      +?99
+      +?
+      produccion 12
+      +?
+
+   As the card says. The figure held was 12 throughout. The 99 begun
+   after the machine had finished was dropped by the line keys.
+
+   This is one machine and one pair of hands. Another teleprinter, or a
+   faster typist, will spoil the line differently. What the card
+   promises does not rest on how it is spoiled.
