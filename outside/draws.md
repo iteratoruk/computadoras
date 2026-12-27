@@ -36,7 +36,7 @@ The tool cannot know when Christopher gave his number. It proves that the reques
 
 | Request | Applies | Note |
 |---|---|---|
-| None | | Request 0007 was drawn on 27 December 2026. The request for week 11 is pushed with the report that closes week 10. |
+| `outside/draws/0008-week-11.toml` | The start of week 11, Monday 24 January 1972 | The part and the street, for a week that is not marked. Asked of Christopher on 27 December 2026. |
 
 ## Draws due later, with no request yet
 
