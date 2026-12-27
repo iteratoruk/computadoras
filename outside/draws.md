@@ -36,7 +36,7 @@ The tool cannot know when Christopher gave his number. It proves that the reques
 
 | Request | Applies | Note |
 |---|---|---|
-| `outside/draws/0007-week-10.toml` | The start of week 10, Monday 17 January 1972 | The suitcase of order 2, the part and the street. The week is marked. Asked of Christopher on 27 December 2026. |
+| None | | Request 0007 was drawn on 27 December 2026. The request for week 11 is pushed with the report that closes week 10. |
 
 ## Draws due later, with no request yet
 
@@ -116,3 +116,17 @@ The tool writes each draw below this line. A request named here has been drawn a
 - which: not rolled. It is rolled only if part is dies.
 - street: 10 of 20, open
 - more: not rolled. It is rolled only if street is closed.
+
+### Week 10: the suitcase of order 2, the part and the street
+
+- Request: `outside/draws/0007-week-10.toml`
+- Commit of the request: `504f4c14c60718afdc1a397bc626a1c628f54f50`
+- Commit that recorded the asking: `80a442d49fd8f1e9b7197bdb5c38e44df18254a2`
+- Christopher's number: 623265
+- A roll is 1 + (SHA-256 of "commit:number:die", read as a whole number, modulo the die's sides).
+- suitcase: 3 of 6, whole
+- unit: not rolled. It is rolled only if suitcase is short.
+- part: 31 of 100, lives
+- which: not rolled. It is rolled only if part is dies.
+- street: 1 of 4, closed
+- more: 6 of 6, the whole week
