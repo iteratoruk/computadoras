@@ -181,3 +181,103 @@ WHO WOULD SAY WHAT
    The minister's rule: the cheapest machine that does the job. If the
    job is a figure that survives a cut, this is the cheapest I can
    draw from what I can read.
+
+
+ADDED IN WEEK 9. Monday 10 January 1972. THE LAMP, AND A BUTTON.
+
+   The minister takes this sheet for the pilot in principle, puts it on
+   the pilot's order, and asks for a lamp that shows the accumulators
+   are holding. What stands above is as drawn. This is one stage more,
+   and a button. Not built. Nothing of it has been tried.
+
+P   The lamp
+    R104 1 megohm from RESET, the node of sheet 3, to the base of Q25.
+    Q25 and Q26 2N2222, as a pair: the emitter of Q25 to the base of
+    Q26, the two collectors together, the emitter of Q26 to the -10
+    rail.
+    R105 100 k from the base of Q26 to the -10 rail.
+    LP1, a panel lamp of 12 V and 40 mA, from GND to the collectors.
+    RESET stands at +5 while the node runs. The megohm takes 14
+    microamperes from it, and R30 of sheet 3 then holds RESET at
+    +4.86 V. A 0 on RESET is +3.5 V or higher, so it is still a 0.
+    The pair turns that into the lamp's 40 mA.
+    While stage N holds RESET at -10, the pair has no base current and
+    the lamp is out.
+
+S3  The test button
+    A push button that opens while it is pressed, in the mains lead of
+    the node's own transformers and of nothing else. Found here.
+
+WHAT THE LAMP SAYS
+
+   Lit: the node is running, and RESET is not held. What it holds, it
+   still holds.
+   Out: RESET is held, or the node has no supply at all. What it held
+   is gone.
+   With the mains on, the lamp is lit whether the accumulators are good
+   or not. Stages L and M read the accumulators' own nodes, and with
+   the mains on the charge resistors hold those up even if a fuse is
+   out or a cell is dead. So the lamp alone does not say that they
+   would hold. The button says it.
+   The test: press S3 and count to ten. The lamp stays lit: both
+   accumulators carried the node, and nothing is lost. The lamp goes
+   out: one of them did not, and what the node held is gone. So the
+   test is made when the node holds nothing that matters: in the
+   morning, before the day is keyed, or after the sector has read it.
+   In a cut, the lamp is the only thing in the room that is lit. While
+   it is lit the report is kept. If it goes out before the mains are
+   back, the report is lost, and she knows it then and not from a +?
+   afterwards.
+
+WHAT IT DOES NOT SAY
+
+   How long they would hold. Ten seconds on the button is not eight
+   hours. An accumulator that is nearly spent passes the test.
+   Which of the two failed.
+   That the water is low.
+
+WHAT CHANGES ABOVE
+
+   The -10 rail carries 40 mA more: about 0.49 A, and 3.9 ampere-hours
+   in an eight-hour cut.
+   Parts: 2N2222 5, not 3. Resistors 11. One lamp and its holder, one
+   push button, both found here.
+   Price from the courier: 1.90 more. Under nine dollars a node.
+   Six stages, not five. One hour to draw, charged this week. Three
+   hours a node to build.
+   The pulse on RESET at the button of sheet 3 puts the lamp out for
+   as long as it is pressed. That is right: it has cleared the node.
+
+FOR THE PILOT'S ORDER, A NODE
+
+   From the courier: five 2N2222, two 1N4004, one 1N968B, one 1N752A,
+   one trimmer of 1 k, a heat sink for a TO-3 can larger than the one
+   on sheet 4. The 20 V zener is on no list of ours yet. If it cannot
+   be had, stage L is drawn again round the 5.6 V one, as stage M is.
+   Found here: two accumulators of 12 V, a transformer with a 12 V
+   winding at 1.5 A in place of the 9 V one, two fuses and holders,
+   eleven resistors, the lamp, the button.
+
+CAN IT BE BUILT NOW, FROM THE SPARES? NO.
+
+   The shelf has one 2N2222 and the sheet wants five. It has no 20 V
+   zener, no larger heat sink and no 12 V winding. It has the diodes,
+   the 5.6 V zener and the trimmer. The second node's parts come in
+   week 10 and are not mine to take from.
+
+WHO LOOKS AFTER IT, BY THE MINISTER'S WORD
+
+   The plant's own electrician tops the cells with water, and Armando
+   writes that into the pilot. What Armando would ask of this sheet:
+   How the electrician knows when. Nothing here tells him. A day of
+   the month on the card, and the button on the same day.
+   What a plant does when the test fails. It has lost nothing if it
+   tested in the morning. It sends for an accumulator, which is bought
+   in its own town, and the node runs meanwhile as it runs today.
+   Whether acid stands beside a teleprinter. The accumulators go in a
+   box of their own on the floor, with a lid, and the leads are fused
+   at the box.
+   Who is hurt if a lead is crossed. F3 and F4 are for that. A lead
+   put on the wrong way round is not drawn against. To be drawn
+   before the pilot: a diode in each lead costs half a volt of the
+   window, and a plug that goes in one way costs nothing.

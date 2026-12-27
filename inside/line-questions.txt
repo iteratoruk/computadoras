@@ -1,0 +1,77 @@
+WHAT THE BENCH NEEDS TO KNOW ABOUT THE LINE. ONE PAGE.
+P. Hillier, Santiago. Monday 10 January 1972.
+For Marcela, who carries it to whoever runs the telex, by the
+minister's word. He asked for it last week. The week was closed.
+
+WHO ASKS, AND WHY
+
+   We are joining a small machine to a teleprinter in each of twenty
+   textile mills, so that a sector office in Santiago can read each
+   mill's figures once a day. The small machine sits in the loop with
+   the teleprinter and speaks as a teleprinter does: five units, fifty
+   bauds. I have one Siemens 100 on my bench, from the ENTEL store,
+   with no unit beside it. I need to know what the line is before I
+   draw anything that touches it.
+
+1. THE MILLS
+
+   Which of these has telex today, with what number, on which
+   exchange? For each that has not: can it have it, in how many weeks,
+   and through which town?
+      Tomé: Paños Bellavista, FIAP, Paños Oveja
+      Chiguayante: Caupolicán
+      Punta Arenas: Lanera Austral        Coquimbo: Lanera Austral
+      Quillota: Rayón Said                Llo-Lleo: Rayonhil
+      Renca: Caupolicán                   Maipú: Rayón Said
+      In or near Santiago: Yarur, Hirmas 1 and 2, Sumar algodón, Sumar
+      Pol y Pola, Sumar Sederías y Nylon, Fabrilana, Confecciones
+      Rudoff, Textil Progreso, Banvarte
+   How does a message reach Punta Arenas, and how often does it fail?
+
+2. WHAT STANDS BESIDE THE MACHINE
+
+   My teleprinter came with no remote control unit. What is the unit
+   called here, what is in it, and can one be had for the bench as the
+   machine was? Is there a description of it that I may read?
+
+3. THE CURRENT
+
+   Who puts the current on a subscriber's line: the exchange, or the
+   subscriber? How many milliamperes, at how many volts, and which way
+   round? Is there current on the line when nobody is calling? Two
+   wires or four? Does a subscriber's machine print what it sends?
+
+4. A CALL, STEP BY STEP
+
+   What does the subscriber do to call, and what does the line do at
+   each step: the call, the sign to dial, the number, the connection,
+   the end? Is the number dialled or keyed? How long a break clears a
+   call? Does the exchange ask every machine who it is, and what
+   happens to a machine that does not answer? Can a call be taken
+   with nobody in the room? Is there a limit to the length of a call?
+
+5. A BOX OF OURS ON THE LINE
+
+   May a machine that is not a teleprinter be joined to the line, in
+   the loop with the teleprinter? Who must pass it, and what does he
+   want to see? My box makes its own line current today, 150 volts
+   through a resistor, for a loop on my bench. May that stand on your
+   line, or must the box work as a contact in a loop that you feed?
+
+6. A LINE THAT IS NOT DIALLED
+
+   Can a mill have a line that is always joined to one place in
+   Santiago? What is on such a line all day? What can be had for the
+   mills beyond Santiago?
+
+7. THE COST, AND THE WAIT
+
+   What does a subscriber pay: by the month, by the call, in what
+   money? How long does a new subscriber wait?
+
+8. THE BENCH
+
+   May I have one line to the bench to try on, and may I come to the
+   Santiago exchange with a meter and see a call made?
+
+If any of this cannot be answered on paper, say which, and I will come.

@@ -945,3 +945,119 @@ OWED
    as ruled.
    The pilot's card, when the program is written. It is Emilia's.
    The second node, when order 2 comes, in week 10.
+
+------------------------------------------------------------------------
+WEEK 9.  Monday 10 to Sunday 16 January 1972.  Closed.
+The books came, and Quintana's letter. I read them. On Monday I wrote
+what the minister had asked in the closed week: the page for the
+line, which went with Marcela, the spares priced, and the lamp on
+sheet 6. Then the pilot's program to its end, on paper, and on Friday
+the page from which he chooses the sector machine.
+
+THE CALENDAR
+   Forty hours. Nothing closed a day.
+
+DOLLARS
+   Paid to date                       2,732.63
+      order 1                            2,658.03
+      the maker's books, seven lines        22.30   as priced
+      the 8/S maintenance manual            52.30   50.00, his ceiling
+                                                    to the dollar, and
+                                                    2.30 of air post
+                                                    that I had not
+                                                    counted in it
+   Committed                          2,482.80
+      order 2                            2,482.80
+   Left of the allowance                 84.57
+   Left under the ceiling           494,784.57
+
+NODES BUILT
+   One. It runs the accepted program, the sixth writing, in two PROMs.
+
+HOURS
+   Charged this week                        16 h 08 min
+      the lamp, sheet 6                      1 h 00     one stage
+      writing, the pilot's program          15 h 08     121 bytes
+                                                        differ from the
+                                                        first writing
+                                                        in part
+   Not charged                              23 h 52 min
+      Reading the eight books and the letter, and the pages below.
+      Nothing waits on the bench until order 2 comes.
+   Charged to date                         228 h 24 min
+
+RULED BY THE MINISTER ON MONDAY
+   No paper is dated in a week closed by a feast.
+   Marcela takes my page to whoever runs the telex. The answer is on
+   my desk at the start of week 11, not week 10.
+   Sheet 6 goes on the pilot's order, with a lamp. The plant's own
+   electrician tops the cells with water, and Armando writes that
+   into the pilot.
+   I say how many 1702s and 4002s the pilot carries beyond one in
+   five, and price it.
+   I read the books and bring him one page, and he chooses the model
+   from it.
+   Between times, the pilot's program on paper.
+
+WHAT HAS RUN
+   Nothing this week.
+   The pilot's program is whole on paper: informe-2.lst, 494 bytes in
+   two PROMs, eighteen cells free. It has not run, and it cannot
+   before the blank PROMs come. It is under the minister's 500 by six.
+
+FOUND IN THE WRITING
+   The first writing in part had lost the rule that the node counts
+   her in letters once it has given her the turn. Figures keyed in
+   letters after an answer would have been taken. It is back, two
+   bytes.
+   Item 0 must be five figures, or the day cannot be found by its
+   place. Four or six is silence. Six bytes. I have taken that as
+   within what he ruled, and say so.
+   An item that has not been keyed has no line in the whole report.
+   The start empties the store before it gives the turn, so one piece
+   of text gives the turn everywhere.
+
+FOUND IN THE BOOKS
+   The maker's serial machine can be drawn from its maintenance
+   manual. The newest cannot be built from its handbook. FOCAL names
+   the serial machine. Every tape of the maker's is eight-channel.
+   The maker's teleprinter card has a strap for five units.
+   The MCS-4 data sheet says the RAM keeps its cells by the clock. It
+   is why sheet 6 floats the whole node.
+
+PARTS IN STOCK
+   As last week. No part has failed.
+   No blank 1702. Two are in order 2.
+
+ON LOAN
+   A meter and a bench supply, from Armando.
+   An oscilloscope from a university laboratory.
+
+ORDERS
+   Order 2 is with the courier. Due Monday 17 January.
+   The books are in and paid.
+
+ON PAPER THIS WEEK
+   line-questions.txt              what the bench needs to know about
+                                   the line. With Marcela.
+   answers-week-9.txt              the spares priced, the word to
+                                   Emilia, the books as they came.
+   node/sheet-6-battery.txt        the lamp and a test button, added
+                                   after it. Six stages now, under
+                                   nine dollars a node.
+   node/informe-2.lst              the pilot's program, whole.
+   model-for-santiago.txt          which machine Santiago builds.
+
+ASKED OF THE MINISTER
+   The model. My page says which I would build and what it costs him.
+   Whether someone goes to Havana before the gate, and who.
+   Whether I send for FOCAL's listing and for the maintenance book of
+   one parallel machine.
+   Spares beyond one in five: 20 PROMs and 24 RAM chips, 2,040 dollars
+   more in hundreds, 2,800 in ones. His to rule.
+
+OWED
+   The pilot's program burned and tried, when the blank PROMs come.
+   The pilot's card. It is Emilia's.
+   The second node, when order 2 comes, in week 10.
+   The line. The answer is due at the start of week 11.

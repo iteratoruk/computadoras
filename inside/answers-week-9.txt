@@ -1,0 +1,63 @@
+WHAT THE MINISTER ASKED ON MONDAY 3 JANUARY, ANSWERED.
+P. Hillier, Santiago. Monday 10 January 1972.
+The week it was asked in was closed. These are the answers that need
+no drawing. The lamp is on sheet 6, added after it. The page for the
+line is line-questions.txt and went with Marcela today.
+
+1. SPARES BEYOND ONE IN FIVE: THE 1702 AND THE 4002
+
+   One in five, as priced, is 8 PROMs for 40 seated and 16 RAM chips
+   for 80.
+
+   The 1702. I would carry 20, twelve more.
+      A node needs no spare PROM because one has died. None has. It
+      needs one because the program changes. The first program had six
+      writings in five weeks. Each change to the pilot's program is
+      burned into PROMs that are not in a node, carried out, changed
+      over, and the old ones brought back and erased. With 8 on the
+      shelf a change reaches four mills a round, if both PROMs change,
+      and twenty mills are five rounds, two of them to the ends of the
+      country. With 20 it is every mill in one round when one PROM
+      changes, and two rounds when both do. I keep my mends in the
+      second PROM for that reason.
+      Twelve more: 1,920 dollars in hundreds, 2,400 in ones.
+
+   The 4002. I would carry 24, eight more.
+      Two sets of four that travel, one north and one south, beyond
+      the 16 on the bench. A RAM chip that is dead stops a mill until
+      someone comes, and the man who comes to Punta Arenas should not
+      come back for a part.
+      Eight more: 120 dollars in hundreds, 400 in ones.
+
+   Both: 2,040 in hundreds, 2,800 in ones, on a bill of about 16,500
+   or 24,100.
+
+   What no spare mends. A RAM chip with one cell gone does not stop
+   the node. It gives a wrong figure, and nothing in the program can
+   tell. The pilot's program prints every item back as it is keyed
+   and whole when asked, so she sees the figure the node holds. That
+   is the only guard there is.
+
+2. SHEET 6
+
+   It cannot be built now from the spares. What is missing, the lamp,
+   the test button and what Armando would ask are on the sheet, added
+   after it. It goes on the pilot's order.
+
+3. EMILIA, AND THE HALF LINE
+
+   Told today. Her fifth line of 27 December says that with one line
+   key alone the new figure is printed over the old and cannot be
+   read. That is true of the first line key. With the second alone
+   the new figure is on a new line, further along, and can be read.
+   The seventh card stands as she wrote it, by the minister's word.
+   She corrects it on the pilot's card.
+
+4. THE MAKER'S BOOKS
+
+   All eight are on the desk today, with Quintana's letter.
+   The seven lines came as I priced them: 22.30.
+   The maintenance manual of the PDP-8/S came. The maker's price is
+   50.00, the ceiling to the dollar. The air post on it was 2.30,
+   which I had not counted inside the ceiling: twenty ounces. I paid
+   it under my rule for small lines and say so here. 52.30.

@@ -1,0 +1,139 @@
+WHICH MACHINE SANTIAGO BUILDS. ONE PAGE, FOR THE MINISTER TO CHOOSE.
+P. Hillier, Santiago. Week 9, Friday 14 January 1972.
+From the eight books that came on Monday and Quintana's letter of 4
+January. Nothing is drawn, ordered or built. Where I counted, I say
+how. My page of week 6, sector-machine.txt, was from memory. This is
+from the books.
+
+THE THREE MACHINES ON THE DESK
+
+1. The maker's serial machine, the PDP-8/S, from its maintenance
+   manual, fifth edition, October 1970.
+   The book prints the logic whole: twelve logic sheets, two flow
+   charts, the chart of what stands in every slot, and the circuit of
+   nearly every card with its values. Page 3-1: "the manual drawings
+   are complete for the standard computer". It does not print the wire
+   list or the parts lists, and the transistors carry the maker's own
+   numbers.
+   All work on a word is serial. Six registers, every one a shift
+   register, a one-bit adder with a carry flip-flop. It adds in 32 or
+   36 microseconds: the two books differ.
+   It is built of transistors on cards, not of packages: about 200
+   cards in six panels, by my count of the slot chart, and something
+   over 900 transistors. Nobody would build that today. I would draw
+   the same logic again in the packages we already buy.
+   The whole order code is the maker's, with the interrupt. FOCAL's
+   manual names the 8/S among its machines. So the maker's tapes run.
+
+2. The maker's newest, the PDP-8/E, from its handbook of 1971.
+   Nine large boards on a bus. Fast: 2.6 microseconds to add. The
+   handbook has block diagrams and the bus, so that a user can build
+   an interface. It has no logic of the processor or the memory, and
+   it names no book that has. It cannot be built from what is on the
+   desk, and its speed buys us nothing. I set it aside.
+
+3. Havana's machine, from Quintana's letter.
+   Serial, in integrated circuits of a Japanese family, 40
+   microseconds to add. The drawings exist and do not leave Havana.
+   One of ours may go and read them. The order code is the maker's
+   only where it addresses the memory. No interrupt. The maker's
+   programs do not run on it. Its language is Havana's own.
+
+WHAT I WOULD BUILD
+
+   The first: the logic of the 8/S, taken sheet by sheet from the
+   maintenance manual and drawn again in TTL, with the memory that
+   Havana can get us.
+   From which books: the maintenance manual for the logic. The Small
+   Computer Handbook of 1967 for the order code and the bus. FOCAL's
+   two books, the paper tape guide and the assembler's manual for what
+   runs on it.
+   With which memory: cores. One set of twelve planes of 64 by 64,
+   bought strung in Japan, which Havana orders with its own next
+   order. The maker's machine keeps its processor and its memory on
+   separate clocks that never run together (manual, page 1-1), so the
+   processor stands still for as long as the memory takes. A memory
+   with other times than the maker's can be put under this logic.
+   Havana's planes have no thirteenth for parity. I leave parity out.
+   The drivers and the sense amplifiers are not in a book I can build
+   from: the manual gives the maker's for his own stack and says how
+   to adjust them, not how to make them. Quintana offers to show how
+   the block is stacked and the amplifier set up. That offer is the
+   memory.
+   What runs on it: the maker's loaders, FOCAL of 1969 from the
+   maker's tape, which leaves the planner about 700 words, and
+   programs of our own in the maker's assembler. Our own assembler
+   for the nodes is still to be written.
+
+IN PACKAGES, AS FAR AS I CAN COUNT
+
+   From the slot chart, card by card. It wants counting again, gate
+   by gate, from the twelve sheets.
+      92 flip-flops on 46 cards                   46 packages
+      147 inverters on 21 cards                   25
+      165 gates on 41 cards, with diodes added    45 to 80
+      timing: 20 pulse cards, clocks, delays      10 to 20
+      lamps and switches: 77 lamp drivers         13, or 77 transistors
+      the processor                               about 140 to 185
+      two teleprinter ports, console and line     20 to 30
+      the memory's drivers and amplifiers         about 200 transistors
+                                                  on the maker's
+                                                  pattern. Havana's is
+                                                  not known to me.
+   So some 160 to 215 packages and the memory's electronics, against
+   22 in a node. At my own rates that is eight to ten bench weeks to
+   draw and build the first, before it is made to work. Havana took
+   six months with a dozen people, from a block diagram.
+   In dollars I can price the packages, some hundreds. I cannot price
+   the memory. Quintana cannot either.
+
+WHAT I CANNOT YET SAY
+
+   When the planes come. He says to ask him at the gate. So no memory
+   is on the bench before the gate, whatever is chosen.
+   Whether Havana's drivers suit our parts. Theirs are Japanese.
+   The console. Every program of the maker's comes on eight-channel
+   tape and talks to an eight-unit teleprinter at 110 bauds. Ours are
+   five-unit. Either one eight-unit teleprinter with its reader comes
+   in a suitcase, for the console only, or FOCAL is changed, and for
+   that I want its listing, which is sold apart and is not on the
+   desk. The maker's own teleprinter card has a strap marked "remove
+   for 5 bit", so the line port in five units is his own design.
+   The supply. The book's is for 115 volts and 60 cycles. Ours is
+   drawn here.
+   The parallel machines of the family. I sent for none of their
+   maintenance books.
+
+WHAT EACH PUSHES TOWARD
+
+   Thomas: the first. The sector's end must hear a plant while it
+   prints for the minister, and that is the interrupt, which the
+   maker's machine has and Havana's has not. And the same programs at
+   every one of twenty-five sector machines.
+   Armando: the first, for the logic. The book is in Santiago, in a
+   language his people read, and the logic can be drawn from it by
+   someone who is not me. Havana's drawings can be read and not kept.
+   For the memory his rule is not met by either: no book on the desk
+   builds a stack or its amplifiers. He would ask that whoever goes to
+   Havana comes back with drawings of the memory's electronics that
+   are ours to keep.
+   Quintana's letter: a serial machine, a memory of cores bought as
+   planes through Havana and not from California, and logic of our
+   own to the maker's plan, which is how Havana did it. It pushes
+   toward sending someone to Havana before the gate. It pushes against
+   expecting parts by that road: it was not a road.
+
+THE OTHER WAY, IF THE MINISTER PREFERS IT
+
+   Havana's machine, copied from a reading of its drawings. It has run
+   since 1970 with these very planes, and eighteen have been built.
+   It costs the maker's programs, the interrupt, and a book in
+   Santiago. I would not choose it, and I can build it if it is
+   chosen.
+
+ASKED OF THE MINISTER
+
+   1. The model.
+   2. Whether someone goes to Havana before the gate, and who.
+   3. Whether I send for FOCAL's listing, and for the maintenance
+      book of one parallel machine, to have read them before the gate.
