@@ -26,6 +26,12 @@ _HER_SHIFT_KEYS = {"<1...>": "figures", "<A...>": "letters"}
 # The mains at the wall. Off, the node is dead and its RAM keeps nothing. On, it wakes as at switching on.
 # Her page is the same page. The room shows nothing of what her printer does on a dead loop.
 _MAINS = {"<mains off at the wall>": "taken off", "<mains on at the wall>": "put on"}
+# Her machine on a loop with no current. Siemens' description of December 1964 has no sentence for it.
+# It says a no-current step lets the armature fall and starts the receiver's shaft, and that the current of
+# the stop step holds the armature again (5.32). So with no current nothing stops the shaft: the room's step,
+# not the book's. Sign 32, five no-currents, has no character in either case (figure 8). Whether the carriage
+# moves for it is not said, and the room leaves the carriage where it was.
+_DEAD_LOOP = "   her machine runs on: the loop has no current, and every turn takes the sign that has no character"
 
 
 class MainsOff(Exception):
@@ -81,6 +87,8 @@ class Seen:
                 lines.append(f"she moves S2 to {_S2[step]}")
             elif step in _MAINS:
                 lines.append(f"the mains are {_MAINS[step]} at the wall")
+                if step == "<mains off at the wall>":
+                    lines.append(_DEAD_LOOP)
             elif place:
                 lines.append(f"she strikes {step}" + (", and at once" if hurried else ""))
             else:

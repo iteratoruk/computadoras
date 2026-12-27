@@ -195,10 +195,23 @@ class WhatTheRoomTellsOfATrial(unittest.TestCase):
         seen = bench.Seen([[], [], [A]], "letters")
         self.assertEqual(seen.told(["<mains off at the wall>", "<mains on at the wall>"])[3:], [
             "the mains are taken off at the wall",
+            "   her machine runs on: the loop has no current, and every turn takes the sign that has no character",
             "   nothing on the page",
             "the mains are put on at the wall",
             "   |a",
         ])
+
+    def test_her_machine_is_told_as_running_on_and_printing_nothing_while_the_loop_is_dead(self):
+        # Siemens' description of December 1964: no current starts the receiver's shaft, and only the
+        # current of the stop step holds it again. Sign 32, five no-currents, has no character in either case.
+        seen = trial(proms(REMEMBERS), ["<mains off at the wall>", "<mains on at the wall>"])
+        told = seen.told(["<mains off at the wall>", "<mains on at the wall>"])
+        off = told.index("the mains are taken off at the wall")
+        self.assertEqual(told[off + 1:off + 3], [
+            "   her machine runs on: the loop has no current, and every turn takes the sign that has no character",
+            "   nothing on the page",
+        ])
+        self.assertNotIn("her machine runs on", " ".join(told[off + 3:]))
 
     def test_the_hand_switch_is_told_as_a_move(self):
         seen = bench.Seen([[], [0x00], []], "letters")
