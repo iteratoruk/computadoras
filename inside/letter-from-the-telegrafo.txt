@@ -1,0 +1,269 @@
+CARTA DEL TELEGRAFO DEL ESTADO A P. HILLIER.
+Brought by Marcela. On the bench's desk at the start of week 11, Monday
+24 January 1972, and not read before. It answers the page of 10
+January, line-questions.txt, which she took to the telephone company
+and was sent on with. The letter first, as it was written. A
+translation for the English staff is under it.
+
+------------------------------------------------------------------------
+
+Santiago, 24 de enero de 1972.
+
+Señor Hillier:
+
+La compañera Aravena me trajo su hoja. La mandaron a mí porque el
+télex no es de la compañía de teléfonos. El servicio télex lo atiende
+Correos y Telégrafos, el Telégrafo del Estado. ENTEL nos provee el
+medio de transmisión entre las ciudades. Al exterior los
+concesionarios son Correos y Telégrafos, ITT Comunicaciones Mundiales
+y Transradio Chilena. La red la inauguró el Presidente el 29 de enero
+de 1970. Contesto en el orden de su hoja.
+
+1. Las fábricas.
+
+Hay centrales en Arica, Iquique, Antofagasta, Coquimbo, Viña del Mar,
+Valparaíso, Santiago, Rancagua, San Fernando, Curicó, Talca, Linares,
+Cauquenes, Chillán, Concepción, Los Angeles, Angol, Temuco, Valdivia
+y Punta Arenas. Son veinte, de Arica a Magallanes, con capacidad para
+1.300 abonados. En marzo de 1970 teníamos alrededor de 500.
+
+De sus lugares, entonces, tienen central Santiago, Coquimbo,
+Concepción y Punta Arenas. Tomé, Chiguayante, Quillota y Llo-Lleo no
+tienen. Una fábrica de Tomé o de Chiguayante es abonada de Concepción.
+Una de Quillota, de Viña del Mar o de Valparaíso. Una de Llo-Lleo, de
+Santiago o de Valparaíso. Cada una necesita un canal telegráfico desde
+su pueblo hasta esa central. En San Antonio, al lado de Llo-Lleo, no
+hay télex. El Registro Civil proyectó allí un teleimpresor en un
+circuito telegráfico propio.
+
+Cuatro de sus veinte ya tienen máquina y línea: Fabrilana, Textil
+Progreso, Rayón Said y Algodones Hirmas. Cada una está unida
+directamente a una máquina en el edificio central de la CORFO. Rayón Said es la planta de Maipú, e
+Hirmas la primera planta. Una quinta máquina de la CORFO está unida al
+Comité Textil y la sexta es una perforadora de cinta para preparar
+mensajes. Lo instalamos ENTEL y Correos. Son circuitos permanentes, de
+la fábrica a la CORFO y a ninguna otra parte. No están en la red
+conmutada. Si resulta bien se ampliará a todas las filiales e
+industrias a lo largo del país.
+
+De las otras dieciséis no le puedo dar lista. Mi oficina no tiene a la
+mano los nombres de las firmas. La mayoría de las fábricas no son
+abonadas. El Comité Textil tendrá que preguntarle a cada una.
+
+Punta Arenas se une a Santiago por onda corta y no por la red de
+microondas, que termina en Puerto Montt. En ese enlace a veces se
+pierde o se cambia un carácter, y hay días en que está caído por
+horas.
+
+2. Lo que va al lado de la máquina.
+
+Se llama teleconectador. La máquina se enchufa en él. Tiene una tecla
+de llamada con su lámpara, una tecla de fin con su lámpara, y un
+disco. Donde la central es una mesa manual no hay disco: la tecla
+llama a la operadora, que contesta en su propia máquina. El
+teleconectador pone en marcha el motor de la máquina cuando entra una
+llamada y lo detiene cuando la llamada termina. No hace falta que haya
+nadie junto a la máquina.
+
+Las máquinas que usted conoce como del depósito de ENTEL se compraron
+para el Telégrafo y son existencia nuestra. El Estado pidió propuestas
+en 1963: 13 centrales automáticas, 3 mesas de conmutación manual, 146
+canales de telegrafía armónica, 849 teleimpresores a página y a cinta,
+15 perforadoras, 15 transmisores automáticos y 741 teleconectadores.
+Las centrales fueron a L. M. Ericsson, de Suecia, y los teleimpresores
+y la telegrafía armónica a Siemens, de Alemania. Se compraron para
+abonados: la red tiene capacidad para 1.300 y tiene unos 500. Quedan
+cuatrocientas o quinientas máquinas. Hay también teleconectadores, y
+se le puede entregar uno como se le entregó la máquina.
+
+3. La corriente.
+
+La máquina trabaja en corriente simple, cuarenta miliamperes, a dos
+hilos, en un sentido a la vez, a cincuenta baudios y en el alfabeto
+internacional número 2.
+
+En la línea de un abonado la corriente la da la central, no el
+abonado. Mientras nadie llama hay unos cinco miliamperes en la línea.
+En una llamada, cuarenta. Cuando contesta el otro extremo, la central
+invierte la corriente. Una interrupción de uno o dos segundos corta la
+llamada. Así se construyeron las máquinas para trabajar. Traiga su
+instrumento a la central de Santiago y mídalo usted mismo.
+
+4. Una llamada, paso por paso.
+
+El abonado aprieta la tecla de llamada. Cuando se enciende en ella la
+lámpara de invitación a marcar, marca el número. Establecida la
+comunicación se enciende la lámpara de la tecla de fin. Para terminar
+aprieta la tecla de fin.
+
+La central le pregunta a la máquina quién es, y la máquina contesta
+sin que nadie la toque. Una llamada se puede recibir sin nadie en la
+pieza.
+
+5. Un aparato suyo en la línea.
+
+Nada que sea del abonado se une a la línea antes de que el Telégrafo
+lo haya aprobado. Iré a ver su aparato en el banco.
+
+La tensión de su aparato no puede estar en nuestra línea. La corriente
+de la línea es nuestra. Su caja tiene que trabajar como un contacto en
+nuestro circuito.
+
+6. Una línea que no se marca.
+
+Las cuatro de la CORFO lo son. Un circuito permanente no tiene llamada
+ni fin. La corriente está en él todo el día.
+
+7. El costo y la espera.
+
+El abonado paga un arriendo mensual en escudos, y cada llamada por su
+duración. No le doy cifras.
+
+Un abonado nuevo espera algunas semanas en una ciudad con central. En
+un pueblo sin central hay que conseguir primero el canal, y eso son
+meses.
+
+8. Lo que no sé decirle.
+
+Con qué número figura cada fábrica. Cuántos volts hay en la línea. Si
+la máquina del abonado escribe lo que ella misma envía en nuestra
+línea. Si hay una descripción del teleconectador que usted pueda leer.
+Qué le pasa a una máquina que no contesta cuando la central le
+pregunta quién es. Si una llamada tiene límite de duración. Qué
+circuito permanente se les puede dar a las fábricas de fuera de
+Santiago. Si se le puede dar una línea hasta su banco.
+
+Lo saluda atentamente,
+
+Un ingeniero del Telégrafo del Estado
+Correos y Telégrafos
+
+------------------------------------------------------------------------
+
+TRANSLATION, FOR THE ENGLISH STAFF.
+
+Santiago, 24 January 1972.
+
+Mr Hillier:
+
+Compañera Aravena brought me your page. She was sent on to me because
+telex is not the telephone company's. The telex service is run by
+Correos y Telégrafos, the Telégrafo del Estado. ENTEL gives us the
+means of transmission between the towns. Abroad, the concessions are
+Correos y Telégrafos, ITT Comunicaciones Mundiales and Transradio
+Chilena. The network was opened by the President on 29 January 1970.
+I answer in the order of your page.
+
+1. The mills.
+
+There are exchanges at Arica, Iquique, Antofagasta, Coquimbo, Viña del
+Mar, Valparaíso, Santiago, Rancagua, San Fernando, Curicó, Talca,
+Linares, Cauquenes, Chillán, Concepción, Los Angeles, Angol, Temuco,
+Valdivia and Punta Arenas. Twenty, from Arica to Magallanes, with room
+for 1,300 subscribers. In March 1970 we had about 500.
+
+So of your places, Santiago, Coquimbo, Concepción and Punta Arenas
+have an exchange. Tomé, Chiguayante, Quillota and Llo-Lleo have none.
+A mill at Tomé or Chiguayante is a subscriber of Concepción. One at
+Quillota, of Viña del Mar or Valparaíso. One at Llo-Lleo, of Santiago
+or Valparaíso. Each needs a telegraph channel from its town to that
+exchange. San Antonio, beside Llo-Lleo, has no telex. The Registro
+Civil planned a teleprinter there on a telegraph circuit of its own.
+
+Four of your twenty already have a machine and a line: Fabrilana,
+Textil Progreso, Rayón Said and Algodones Hirmas. Each is joined
+directly to a machine in CORFO's central building. Rayón Said is the plant at Maipú, and Hirmas is the
+first plant. A fifth machine at CORFO is joined to the textile
+committee, and the sixth is a tape punch for preparing messages. ENTEL
+and Correos installed it. They are permanent circuits, from the mill
+to CORFO and nowhere else. They are not on the dialled network. If it
+goes well it is to be widened to every branch and plant along the
+country.
+
+Of the other sixteen I can give you no list. My office does not have
+the firms' names to hand. Most mills are not subscribers. The textile
+committee must ask each firm.
+
+Punta Arenas is joined to Santiago by short wave and not by the
+microwave network, which ends at Puerto Montt. On that link a
+character is sometimes lost or changed, and on some days it is down
+for hours.
+
+2. What stands beside the machine.
+
+It is called a teleconectador. The machine plugs into it. It has a
+calling key with its lamp, a clearing key with its lamp, and a dial.
+Where the exchange is a manual table there is no dial: the key calls
+the operator, who answers on her own machine. The teleconectador
+starts the machine's motor when a call comes in and stops it when the
+call ends. Nobody need be at the machine.
+
+The machines you know as the ENTEL store's were bought for the
+Telégrafo and are our stock. The State asked for bids in 1963: 13
+automatic exchanges, 3 manual tables, 146 channels of carrier
+telegraphy, 849 page and tape teleprinters, 15 punches, 15 automatic
+transmitters and 741 teleconectadores. The exchanges went to L. M.
+Ericsson of Sweden, and the teleprinters and the carrier telegraphy to
+Siemens of Germany. They were bought for subscribers: the network has
+room for 1,300 and has about 500. Four or five hundred machines are
+left. There are teleconectadores as well, and one can be had as the
+machine was.
+
+3. The current.
+
+The machine works on single current, forty milliamperes, on two wires,
+one way at a time, at fifty bauds and in the international alphabet
+number 2.
+
+On a subscriber's line the exchange gives the current, not the
+subscriber. While nobody calls, about five milliamperes stand on the
+line. In a call, forty. When the far end answers, the exchange turns
+the current round. A break of one or two seconds clears the call. That
+is how the machines were built to work. Bring your meter to the
+Santiago exchange and measure it yourself.
+
+4. A call, step by step.
+
+The subscriber presses the calling key. When the lamp in it that
+invites him to dial lights, he dials the number. When the connection
+is made the lamp in the clearing key lights. To end, he presses the
+clearing key.
+
+The exchange asks the machine who it is, and the machine answers
+without a hand. A call can be taken with nobody in the room.
+
+5. A box of yours on the line.
+
+Nothing of a subscriber's own is joined to the line before the
+Telégrafo has passed it. I will come and see your box on the bench.
+
+Your box's voltage may not stand on our line. The current on the line
+is ours. Your box must work as a contact in our loop.
+
+6. A line that is not dialled.
+
+The four at CORFO are such. A permanent circuit has no calling and no
+clearing. The current stands on it all day.
+
+7. The cost and the wait.
+
+A subscriber pays a monthly rent in escudos, and each call by its
+length. I give you no figures.
+
+A new subscriber waits some weeks in a town with an exchange. In a
+town without one a channel must be found first, and that is months.
+
+8. What I cannot tell you.
+
+Under what number each mill is listed. How many volts are on the line.
+Whether a subscriber's machine prints what it sends itself on our
+line. Whether there is a description of the teleconectador that you
+may read. What happens to a machine that does not answer when the
+exchange asks who it is. Whether a call has a limit of length. What
+permanent circuit can be had for the mills outside Santiago. Whether a
+line to your bench can be had.
+
+Yours faithfully,
+
+An engineer of the Telégrafo del Estado
+Correos y Telégrafos

@@ -21,42 +21,42 @@
 [[book]]
 book = "PDP-8/S Users Handbook, F-85/S. Printed: \"Copyright 1966\" (PDF 2) on the page; back cover \"Printed in U.S.A. 25-12/66\" (PDF 128) on the page."
 shelf = "library"
-url = "https://bitsavers.org/pdf/dec/pdp8/pdp8s/F-85S_PDP-8S_usersManual.pdf"
+url = "https://bitsavers.trailing-edge.com/pdf/dec/pdp8/pdp8s/F-85S_PDP-8S_usersManual.pdf"
 sha256 = "ceace0f1e9fca2a01b9675cfa728bd8ef464530f50029115f204a21c8a7f88a9"
 file = "F-85S_PDP-8S_usersManual.pdf"
 
 [[book]]
 book = "PDP-8/S Maintenance Manual, F-87S. \"1st Edition October 1967 ... 5th Edition October 1970\" (PDF 2) on the page."
 shelf = "library"
-url = "https://bitsavers.org/pdf/dec/pdp8/pdp8s/F-87S_8sMaint_Oct70.pdf"
+url = "https://bitsavers.trailing-edge.com/pdf/dec/pdp8/pdp8s/F-87S_8sMaint_Oct70.pdf"
 sha256 = "68697cb6a9daf4386f8d937f52e6451e07dc13888bf15952caf27eb7aab6944f"
 file = "F-87S_8sMaint_Oct70.pdf"
 
 [[book]]
 book = "Same, earlier printing: \"1st Printing October 1967 ... 4th Printing August 1969\" (PDF 2) on the page."
 shelf = "library"
-url = "https://bitsavers.org/pdf/dec/pdp8/pdp8s/PDP8S_MaintMan.pdf"
+url = "https://bitsavers.trailing-edge.com/pdf/dec/pdp8/pdp8s/PDP8S_MaintMan.pdf"
 sha256 = "8fb619a83a64f19bebf04de84925ac93b6c3a4a3255b78b3ca2a0bc2a003679f"
 file = "PDP8S_MaintMan.pdf"
 
 [[book]]
 book = "1967 edition, C-800 (contains the PDP-8, PDP-8/S and LINC-8 Users Handbooks). \"SMALL COMPUTER HANDBOOK 1967 EDITION\" (PDF 2), \"Copyright 1967\" (PDF 3), back cover \"1750-3/67\" (PDF 504) on the page."
 shelf = "library"
-url = "https://bitsavers.org/pdf/dec/pdp8/handbooks/SmallComputerHandbook_Mar67.pdf"
+url = "https://bitsavers.trailing-edge.com/pdf/dec/pdp8/handbooks/SmallComputerHandbook_Mar67.pdf"
 sha256 = "946a4ed839c49e87db995a37f394f7399d119ba1b69809c258ef141f6916376e"
 file = "SmallComputerHandbook_Mar67.pdf"
 
 [[book]]
 book = "1967-68 edition, C-800 (8/I). \"1967-68 EDITION\" (PDF 2), \"Copyright 1967\" (PDF 3) on the page. Its last scanned page (PDF 399) is a back cover reading \"1750-3/67\" and naming \"the new PDP-8/S\", which looks like the March 1967 cover bound into this scan on the page."
 shelf = "library"
-url = "https://bitsavers.org/pdf/dec/pdp8/handbooks/SmallComputerHandbook_67-68.pdf"
+url = "https://bitsavers.trailing-edge.com/pdf/dec/pdp8/handbooks/SmallComputerHandbook_67-68.pdf"
 sha256 = "4ed278dd8fb1179d3278942e49c0a44092d5e4be2e5c98279a37f035ac6c3b31"
 file = "SmallComputerHandbook_67-68.pdf"
 
 [[book]]
 book = "1970 edition (8/I and 8/L). \"1970 EDITION\" (PDF 3), \"Copyright 1967, 1969\" (PDF 4), back cover \"082X 01169 AJF\" (PDF 419) on the page."
 shelf = "library"
-url = "https://bitsavers.org/pdf/dec/pdp8/handbooks/SmallComputerHandbook_1970.pdf"
+url = "https://bitsavers.trailing-edge.com/pdf/dec/pdp8/handbooks/SmallComputerHandbook_1970.pdf"
 sha256 = "24a5f785e4cf2eafa134408cb6d931fee48db3697835d0fd40100175aac6592a"
 file = "SmallComputerHandbook_1970.pdf"
 
@@ -70,98 +70,98 @@ file = "dec-1971-pdp8e-small-computer-handbook.pdf"
 [[book]]
 book = "Small Computer Handbook 1973. \"Copyright © 1970, 1971, 1972, 1973\" (PDF 3) in the text."
 shelf = "witness"
-url = "https://bitsavers.org/pdf/dec/pdp8/handbooks/Small_Computer_Handbook_1973.pdf"
+url = "https://bitsavers.trailing-edge.com/pdf/dec/pdp8/handbooks/Small_Computer_Handbook_1973.pdf"
 sha256 = "a8ea4da430fdc619de51e138d873e01a96ac61b50e929b97a6d7ddf22d339927"
 file = "Small_Computer_Handbook_1973.pdf"
 
 [[book]]
 book = "PDP-8 Users Handbook F-85. Cover \"F-85 5/66\" (PDF 1), \"Copyright 1966\" (PDF 3) on the page."
 shelf = "library"
-url = "https://bitsavers.org/pdf/dec/pdp8/pdp8/F-85_PDP-8_Users_Handbook_May66.pdf"
+url = "https://bitsavers.trailing-edge.com/pdf/dec/pdp8/pdp8/F-85_PDP-8_Users_Handbook_May66.pdf"
 sha256 = "d516fd90b717c7ff6d0d0d4094fc44c65cdd67ac25d483cd6ffc32e3b281e48e"
 file = "F-85_PDP-8_Users_Handbook_May66.pdf"
 
 [[book]]
 book = "PDP-8 Maintenance Manual F-87. \"F-87 2/66\" (PDF 1), \"Copyright 1966 ... 10.0-3/66\" (PDF 2) on the page."
 shelf = "library"
-url = "https://bitsavers.org/pdf/dec/pdp8/pdp8/F-87_PDP-8_Maintenance_Manual_Feb66.pdf"
+url = "https://bitsavers.trailing-edge.com/pdf/dec/pdp8/pdp8/F-87_PDP-8_Maintenance_Manual_Feb66.pdf"
 sha256 = "91ad55b7b97667bc2d1d347f24d9fe83be79bc85b9870ae3f656adb6725871d4"
 file = "F-87_PDP-8_Maintenance_Manual_Feb66.pdf"
 
 [[book]]
 book = "PDP-8 Price List F-82. \"AUGUST 1, 1967\" (PDF 1) on the page."
 shelf = "library"
-url = "https://bitsavers.org/pdf/dec/pdp8/pdp8/F-82_PDP-8_Price_List_Aug67.pdf"
+url = "https://bitsavers.trailing-edge.com/pdf/dec/pdp8/pdp8/F-82_PDP-8_Price_List_Aug67.pdf"
 sha256 = "bbb3e0f33fe25237888d34de240f3a250a6187929d5f7fed529eaf9fa8aefd78"
 file = "F-82_PDP-8_Price_List_Aug67.pdf"
 
 [[book]]
 book = "PDP-8 brochure Nov 1964: \"Copyright 1964 ... 500-11/64\" in the text."
 shelf = "library"
-url = "https://bitsavers.org/pdf/dec/pdp8/pdp8/PDP-8_Brochure_Nov64.pdf"
+url = "https://bitsavers.trailing-edge.com/pdf/dec/pdp8/pdp8/PDP-8_Brochure_Nov64.pdf"
 sha256 = "9605169e7d078b0957fe0ad96b58da44950162d365db546bf2c3ee06a8f7a937"
 file = "PDP-8_Brochure_Nov64.pdf"
 
 [[book]]
 book = "F-85 Change Notice 4, \"May 9, 1967\" in the text."
 shelf = "library"
-url = "https://bitsavers.org/pdf/dec/pdp8/pdp8/F-85_Change_Notice_4-PDP-8_Users_Handbook.pdf"
+url = "https://bitsavers.trailing-edge.com/pdf/dec/pdp8/pdp8/F-85_Change_Notice_4-PDP-8_Users_Handbook.pdf"
 sha256 = "d7b587352d8e4d39a47fb4b11edfcc053cd0758479dc9cc83f2c43f2e1cdb1fc"
 file = "F-85_Change_Notice_4-PDP-8_Users_Handbook.pdf"
 
 [[book]]
 book = "PDP-8 Users Handbook 1966 (same text as F-85), \"Copyright 1966\" in the text."
 shelf = "library"
-url = "https://bitsavers.org/pdf/dec/pdp8/handbooks/1966_PDP8_UsersHandbook.pdf"
+url = "https://bitsavers.trailing-edge.com/pdf/dec/pdp8/handbooks/1966_PDP8_UsersHandbook.pdf"
 sha256 = "28e9f5405600ced8c9b379105f6406c168843564ec30e8b575920f8e4948bc24"
 file = "1966_PDP8_UsersHandbook.pdf"
 
 [[book]]
 book = "PDP-8/I Maintenance Manual Vol I, DEC-8I-HR1A-D, \"5th Printing March 1970\" (PDF 2) in the text."
 shelf = "library"
-url = "https://bitsavers.org/pdf/dec/pdp8/pdp8i/DEC-8I-HR1A-D_8Imaint_Mar70.pdf"
+url = "https://bitsavers.trailing-edge.com/pdf/dec/pdp8/pdp8i/DEC-8I-HR1A-D_8Imaint_Mar70.pdf"
 sha256 = "d72c3d887ef68fe32434e6374bb86fc7c118b5ee62443daa7f325169d3f7e692"
 file = "DEC-8I-HR1A-D_8Imaint_Mar70.pdf"
 
 [[book]]
 book = "PDP-8/L Maintenance Manual Vol I, DEC-8L-HR1B-D, \"4th Printing July 1970\" (PDF 2) in the text."
 shelf = "library"
-url = "https://bitsavers.org/pdf/dec/pdp8/pdp8l/DEC-8L-HR1B-D_8LmaintVol1.pdf"
+url = "https://bitsavers.trailing-edge.com/pdf/dec/pdp8/pdp8l/DEC-8L-HR1B-D_8LmaintVol1.pdf"
 sha256 = "08e66956079b2577c258b2fe3b7a65514bb44c86b9c3fabef7cc4c18a7f80337"
 file = "DEC-8L-HR1B-D_8LmaintVol1.pdf"
 
 [[book]]
 book = "PDP-8/L Users Handbook, \"Copyright 1968\" (PDF 3) in the text."
 shelf = "library"
-url = "https://bitsavers.org/pdf/dec/pdp8/pdp8l/Digital_PDP8-L_Users_Handbook_1968.pdf"
+url = "https://bitsavers.trailing-edge.com/pdf/dec/pdp8/pdp8l/Digital_PDP8-L_Users_Handbook_1968.pdf"
 sha256 = "fd38dc6c07b11cd6657403dc778560f6bfd4cfd4eaa39c827e89e443863882c4"
 file = "Digital_PDP8-L_Users_Handbook_1968.pdf"
 
 [[book]]
 book = "PDP-8/E Maintenance Manual Vol 1, DEC-8E-HR1C-D: only the \"6th Printing, February 1973\" was found (\"1st Edition, April 1971\" in its history, PDF 3; \"Price: $25.00\", PDF 2) in the text."
 shelf = "witness"
-url = "https://bitsavers.org/pdf/dec/pdp8/pdp8e/DEC-8E-HR1C-D_8eMaint_Feb73.pdf"
+url = "https://bitsavers.trailing-edge.com/pdf/dec/pdp8/pdp8e/DEC-8E-HR1C-D_8eMaint_Feb73.pdf"
 sha256 = "22a8c00d43e7c353367bf5062ad78dba3d04c3c9f07cf353e1585fc2c3a1cb02"
 file = "DEC-8E-HR1C-D_8eMaint_Feb73.pdf"
 
 [[book]]
 book = "KM8-E Memory Extension, DEC-8E-HR2B-D, \"Copyright © 1971\" (PDF 2) in the text; file name says Nov 71."
 shelf = "library"
-url = "https://bitsavers.org/pdf/dec/pdp8/pdp8e/DEC-8E-HR2B-D-KM8_Mem_Extension_Nov71.pdf"
+url = "https://bitsavers.trailing-edge.com/pdf/dec/pdp8/pdp8e/DEC-8E-HR2B-D-KM8_Mem_Extension_Nov71.pdf"
 sha256 = "60bfbfeb4af60c492fd26f0f0ac637283dff86f9702fcd9a06bf7cf1430b5a59"
 file = "DEC-8E-HR2B-D-KM8_Mem_Extension_Nov71.pdf"
 
 [[book]]
 book = "Introduction to Programming. \"First Printing, January 1969; Second Printing, July 1969; Copyright © 1968, 1969\" (PDF 2) on the page."
 shelf = "library"
-url = "https://bitsavers.org/pdf/dec/pdp8/handbooks/IntroToProgramming1969.pdf"
+url = "https://bitsavers.trailing-edge.com/pdf/dec/pdp8/handbooks/IntroToProgramming1969.pdf"
 sha256 = "53ab41943ffe726bb3fb95da1f1536c255b1e5c6099f60c642ab9ba52e80a4c5"
 file = "IntroToProgramming1969.pdf"
 
 [[book]]
 book = "FOCAL-8 Programming Manual, DEC-08-AJAD-D, \"Price $2.00\" (PDF 2), \"6th Printing (Rev) January 1970; Copyright © 1968, 1969, 1970\" (PDF 3) on the page. Note: the bitsavers file name says AJAB but the page says AJAD."
 shelf = "library"
-url = "https://bitsavers.org/pdf/dec/pdp8/focal/DEC-08-AJAB-D_FOCAL_Programming_Manual_Jan70.pdf"
+url = "https://bitsavers.trailing-edge.com/pdf/dec/pdp8/focal/DEC-08-AJAB-D_FOCAL_Programming_Manual_Jan70.pdf"
 sha256 = "bb4a17ddec9c8a5b39e9253565c2a914b53d2a341514e5b4778fdb12d022c4cd"
 file = "DEC-08-AJAB-D_FOCAL_Programming_Manual_Jan70.pdf"
 
@@ -175,70 +175,70 @@ file = "dec-08-ajad-d-300dpi.pdf"
 [[book]]
 book = "FOCAL Programming Manual for PDP-8, PDP-8/S, PDP-8/I, LAB-8, LINC-8, DEC-08-AJAB-D, \"Price $1.00\" (PDF 2) on the page; \"Copyright 1968\" (PDF 3) in the text."
 shelf = "library"
-url = "https://bitsavers.org/pdf/dec/pdp8/focal/DEC-08-AJAB-D_FOCAL_Programming_Manual_1968.pdf"
+url = "https://bitsavers.trailing-edge.com/pdf/dec/pdp8/focal/DEC-08-AJAB-D_FOCAL_Programming_Manual_1968.pdf"
 sha256 = "ebbef2d014524f1e48f085c16e6a4622944111a4b96e937e700f7cffca15e746"
 file = "DEC-08-AJAB-D_FOCAL_Programming_Manual_1968.pdf"
 
 [[book]]
 book = "Advanced FOCAL Technical Specifications, DEC-08-AJBB-DL, \"Price: $5.00\" (PDF 2) on the page; \"1st Printing April 1969\" (PDF 3) in the text."
 shelf = "library"
-url = "https://bitsavers.org/pdf/dec/pdp8/focal/DEC-08-AJBB-DL_Advanced_FOCAL_Technical_Specification_Apr69.pdf"
+url = "https://bitsavers.trailing-edge.com/pdf/dec/pdp8/focal/DEC-08-AJBB-DL_Advanced_FOCAL_Technical_Specification_Apr69.pdf"
 sha256 = "284ad1af5380e0df4b296f31e269ea7079b0bc3dc248ffdfda8f587e36977aa3"
 file = "DEC-08-AJBB-DL_Advanced_FOCAL_Technical_Specification_Apr69.pdf"
 
 [[book]]
 book = "An Introduction to FOCAL, DEC-08-AJAA-D, \"March 1968\" in the text."
 shelf = "library"
-url = "https://bitsavers.org/pdf/dec/pdp8/focal/DEC-08-AJAA-D_An_Introduction_to_FOCAL_196803.pdf"
+url = "https://bitsavers.trailing-edge.com/pdf/dec/pdp8/focal/DEC-08-AJAA-D_An_Introduction_to_FOCAL_196803.pdf"
 sha256 = "da9e963e3068672c18fafc154c9e04f6a9513f8c0f246ed90818d1cc1cf87bb9"
 file = "DEC-08-AJAA-D_An_Introduction_to_FOCAL_196803.pdf"
 
 [[book]]
 book = "PAL III Symbolic Assembler, DEC-08-ASAC-D, \"Price $1.00\" (PDF 3), \"6th Printing February 1969\" (PDF 4) on the page."
 shelf = "library"
-url = "https://bitsavers.org/pdf/dec/pdp8/software/DEC-08-ASAC-D_PAL-III_Symbolic_Assembler_Programming_Manual.pdf"
+url = "https://bitsavers.trailing-edge.com/pdf/dec/pdp8/software/DEC-08-ASAC-D_PAL-III_Symbolic_Assembler_Programming_Manual.pdf"
 sha256 = "25beac6cd173db6cb8f3239700128a3cd11654aa6771163f63531177c863c0a9"
 file = "DEC-08-ASAC-D_PAL-III_Symbolic_Assembler_Programming_Manual.pdf"
 
 [[book]]
 book = "MACRO-8 Programmer's Reference Manual, DEC-08-CMAB-D, \"Price $3.00\" (PDF 1), \"5th Printing (Rev) November 1969\" (PDF 2) on the page."
 shelf = "library"
-url = "https://bitsavers.org/pdf/dec/pdp8/software/DEC-08-CMAB-D_MACRO8.pdf"
+url = "https://bitsavers.trailing-edge.com/pdf/dec/pdp8/software/DEC-08-CMAB-D_MACRO8.pdf"
 sha256 = "63f4cd3b14a1ea349fcb366a117de6cbfb5274cc9cb524205785cdff0aee66db"
 file = "DEC-08-CMAB-D_MACRO8.pdf"
 
 [[book]]
 book = "PDP-8 Family Paper Tape System User's Guide, DEC-08-NGCC-D, \"Price $3.00\" (PDF 1), \"6th Printing January 1970\" (PDF 2) on the page."
 shelf = "library"
-url = "https://bitsavers.org/pdf/dec/pdp8/software/DEC-08-NGCC-D_PaperTapeSW.pdf"
+url = "https://bitsavers.trailing-edge.com/pdf/dec/pdp8/software/DEC-08-NGCC-D_PaperTapeSW.pdf"
 sha256 = "4eae5929b073048655ff203ed896194843a908dc1d1b5270435f57c3ad7f2db9"
 file = "DEC-08-NGCC-D_PaperTapeSW.pdf"
 
 [[book]]
 book = "Binary Loader, DEC-08-LBAA-D, \"Date Created: May 10, 1967\" (PDF 1) on the page."
 shelf = "library"
-url = "https://bitsavers.org/www.computer.museum.uq.edu.au/pdf/DEC-08-LBAA-D%20Binary%20Loader.pdf"
+url = "https://bitsavers.trailing-edge.com/www.computer.museum.uq.edu.au/pdf/DEC-08-LBAA-D%20Binary%20Loader.pdf"
 sha256 = "43dc49b8cb34a1ec631b80413889f543cd8f6d2ef5d68b5854922ff75e1f216e"
 file = "DEC-08-LBAA-D-Binary-Loader.pdf"
 
 [[book]]
 book = "Read-In-Mode Loader, DEC-08-LRAA-D, \"Date Created: February 23, 1965\" (PDF 1) in the text."
 shelf = "library"
-url = "https://bitsavers.org/www.computer.museum.uq.edu.au/pdf/DEC-08-LRAA-D%20Read-In-Mode%20Loader.pdf"
+url = "https://bitsavers.trailing-edge.com/www.computer.museum.uq.edu.au/pdf/DEC-08-LRAA-D%20Read-In-Mode%20Loader.pdf"
 sha256 = "d6592e5083b4b8ab3257a30cc9329663d8e2f6c071364400b9453a117a79f006"
 file = "DEC-08-LRAA-D-Read-In-Mode-Loader.pdf"
 
 [[book]]
 book = "DEC Communications Equipment. The file name says Aug 67 and the back cover reads \"2-8/67\" (PDF 81), but PDF 3 reads \"Copyright 1968\" on the page, both."
 shelf = "library"
-url = "https://bitsavers.org/pdf/dec/comm/DECcommEquipment_aug67.pdf"
+url = "https://bitsavers.trailing-edge.com/pdf/dec/comm/DECcommEquipment_aug67.pdf"
 sha256 = "7638b0b855635ad6f6e3b93a8706cc0572d6c86598fe98de3daecb62aaa89852"
 file = "DECcommEquipment_aug67.pdf"
 
 [[book]]
 book = "DEC Publications Index, \"JULY 1972\" (PDF 1) in the text."
 shelf = "witness"
-url = "https://bitsavers.org/pdf/dec/catalog/DEC_PublicationsIndex_Jul72.pdf"
+url = "https://bitsavers.trailing-edge.com/pdf/dec/catalog/DEC_PublicationsIndex_Jul72.pdf"
 sha256 = "670fc32cc746b6dafe6a3913fb298a59918a7555d807ce2dabd403eef95d424c"
 file = "DEC_PublicationsIndex_Jul72.pdf"
 

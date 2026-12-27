@@ -80,3 +80,12 @@ Week 6 was drawn as a marked week: the street stayed open. Week 7 was drawn as a
 - A holiday, in advance: Christmas Day and New Year's Day, both Saturdays.
 - An event, from the day the paper announced it. For week 6: the march of Monday 20 December has been in the paper since 14 December. The rest of week 6's entries were reported after the day.
 - He may ask Marcela what is on the calendar. She tells him no odds and no marking.
+
+## Notices that are not political, and what Peter learns from them
+
+Added on 27 December 2026, on Christopher's word.
+
+| Week | Day | What the paper shows | What Peter learns, and when | Where |
+|---|---|---|---|---|
+| 10 | Thursday 20 January 1972 | "A través de un moderno sistema de Télex: CORFO se comunica con las industrias textiles". Six telex machines in CORFO's central building. Four are joined directly to Fabrilana, Progreso, Rayón Said and Algodones Hirmas, a fifth to the textile committee, and the sixth is a tape punch. Installed by ENTEL and Correos. | In the fiction it is Flores's own act: the interim state made real, a teleprinter and a line before there is a node. The four are the pilot's first plants, and the textile committee's machine at CORFO is where the sector's end will sit. Peter learns of it on that Thursday, from the paper, and Flores confirms it to him that day. Nothing of it reaches him before. | 20 January, page 4. Read by the room on the page image. |
+| 18 | Wednesday 15 March 1972 | 1,617 batteries requisitioned at Helvetia, which had stopped delivering to its distributors and charged 55 per cent over the price in February. | Peter learns of a shortage of accumulators on that day and not before. | 15 March, page 1. Read by the room on the page image. |

@@ -255,6 +255,12 @@ Nothing inside the system may know more economics than the team could.
 - **[settled]** Sheet 6 is taken for the pilot in principle. If it can be built from the spares on the bench and two accumulators found in Santiago, Peter builds it in week 8 or 9 and tries it with the mains pulled many times. If it cannot, he says what is missing and it goes on the pilot's order. Ruled the same day.
 - **[settled]** Marcela carries Peter's question to the telephone company: which of the twenty plants have telex, what stands between a plant's machine and the line, and what the line current is. Peter writes down exactly what he needs to know, on one page. The answer is on his desk at the start of week 10. Ruled the same day.
 - **[settled]** The seventh card stands. Peter tells Emilia of the half line about the second line key, and she corrects it on the pilot's card. Ruled the same day.
+- **[settled]** Flores said "the telephone company" loosely. Marcela takes Peter's page to whoever runs the telex. The answer is on his desk at the start of week 11, not week 10. Ruled by Flores on 27 December 2026. In the campaign it is Monday 10 January 1972.
+- **[settled]** Peter says how many 1702s and 4002s the pilot carries beyond one in five, and prices it. Ruled the same day.
+- **[settled]** Sheet 6 goes on the pilot's order, with a lamp that shows the accumulators are holding. The plant's own electrician tops them with water, and Armando writes that into the pilot. Ruled the same day.
+- **[settled]** The handbooks and Quintana's letter are on Peter's desk on that Monday. He says whether the 8/S maintenance manual came, and at what price. He reads them and brings one page: which machine Santiago builds, from which books, with which memory, what runs on it, what it costs in packages as far as he can count, and what he cannot yet say, with what Thomas, Armando and Quintana's letter each push toward. Flores chooses the model from that page. Ruled the same day.
+- **[settled]** Between times Peter goes on with the pilot's program on paper. Ruled the same day.
+- **[settled]** CORFO's telex to four mills is, in the fiction, Flores's own act: the interim state made real, a teleprinter and a line before there is a node. The four are the pilot's first plants, and the textile committee's machine at CORFO is where the sector's end will sit. Peter learns of it on Thursday 20 January 1972, from the paper, and Flores confirms it to him that day. Ruled by Christopher on 27 December 2026. What it departs from is in section 12.
 - Held under the open format, from Peter's page of week 3, as Emilia's objections to PRODUCCION. It is the planner's noun and carries no unit. A fresh figure and an old one print alike. The word does not say that the figure is still in the plant.
 
 ## 6. Scope and phases
@@ -389,6 +395,7 @@ Settled by Flores on the same day:
 - **[settled]** A meter and a bench supply are on the bench from week 1, from Armando. The oscilloscope is a university laboratory's, and comes on loan from week 4.
 
 - **[settled]** One teleprinter from the ENTEL store is on Peter's bench from the start of week 2, with whatever came in its crate. It costs no dollars. Ruled by Flores on 20 December 2026.
+- Correction. The stock is the Telégrafo's. The machines were bought for it. The line above stands as written. Ruled by Christopher on 27 December 2026.
 - **[settled]** Armando will have the mains transformers by week 4. Ruled by Flores on the same day.
 - **[settled]** What is found in Santiago is paid for in escudos and is outside the dollar ledger. Peter's ledger lists it as found here. Whether a thing is found is Flores's to say. Ruled by Christopher on 20 December 2026.
 - **[settled]** It covers mains transformers, and resistors and capacitors of the kinds a radio uses. The second rests on the radio-spares trade. Ruled by Christopher on the same day. What the page will bear is in section 10.
@@ -469,6 +476,7 @@ The project is played under fragile political and economic conditions. Part of t
 Feasts. Proposed by Christopher on 21 December 2026, and settled by him with amendments on the same day, after the room had said what was wrong with them. That is in section 10. They start with the request for week 6. Weeks already charged stand.
 
 - **[settled]** The bench sometimes closes for a feast. A closed day takes eight hours from the week. Nothing is built, written, burned or tried, and nothing is charged. The courier is not affected.
+- **[settled]** A feast closes the desk as well as the bench. No paper is dated in a week closed by a feast. Ruled by Christopher on 27 December 2026.
 - **[settled]** Three kinds.
   - Feasts on the calendar: public holidays and the days around them, from the library. No draw. There is no calendar feast in phase 0: the room found none on a working day.
   - Milestone feasts: when the first program is accepted, and when the gate is accepted. The first follows Flores's word that the first program is accepted, not the trial. Three days, and one die for more. The feast is taken at the start of the following week, with its die in that week's request.
@@ -792,6 +800,7 @@ Both by a search. The room did not read the pages.
 - Verified by reading the page, from the library. Siemens' description of December 1964, figure 49. In the two-wire single-current arrangement the receiving magnet and the send contact are in series between pins 1 and 4 of a four-pin plug. Pins 2 and 3 are bridged in the wall socket. The mains lead is separate.
 - Finding, from the same description. The machine holds no source of line current. The one built-in supply it names is for the two-colour magnet. Siemens' instructions of March 1965 have a remote control unit standing beside the machine in a telex installation.
 - Not found: what the ENTEL store's crates held, and still not the make of the machines in store.
+- Correction. The stock is the Telégrafo's. The machines were bought for it. The line above stands as written. Ruled by Christopher on 27 December 2026.
 - **[settled]** The teleprinter is a Siemens 100 with its cord and four-pin plug, a roll of paper, and the operating instructions the library holds. It has the narrow keyboard, with + on Z and ? on B. There is no remote control unit in the crate. Ruled by Christopher on 20 December 2026. The keyboard was first entered in section 12 as resting on no document. It now rests on the description of December 1964, and the entry is struck.
 - What the room has told Peter he finds by looking. The plug has four pins. By the description, the send contact is between pins 1 and 2 and the magnet between pins 3 and 4. The wall socket that bridges 2 and 3 did not come, so he bridges them himself. Nothing in the crate makes line current. The description of December 1964, page 7, gives the narrow keyboard four rows and the motor about half a second to come up.
 - The room has given him no reading of the meter on the plug. No document on hand gives the magnet's resistance.
@@ -860,6 +869,7 @@ Written on 21 December 2026.
 - So no line of order 1 is refused any longer. The five admissions are in `outside/catalogue/admitted.toml`, which `outside/order` reads. It prints each of the five as admitted by ruling and refuses none. An admission is for one line of one order. The request for the suitcase stands as it was pushed.
 - **[settled]** All five 4002s are the first kind, the 4002-1. Christopher's word, on 21 December 2026. Peter is told when the suitcase opens.
 - **[settled]** One wall socket for the four-pin plug comes from the ENTEL store, and ten disc capacitors from the importer, both on the bench on the Monday of week 4. The capacitors are what the importer had, not a value Peter chose. Ruled by Flores on the same day.
+- Correction. The stock is the Telégrafo's. The machines were bought for it. The line above stands as written. Ruled by Christopher on 27 December 2026.
 
 #### The keyboard
 
@@ -1445,6 +1455,70 @@ The line. The lookup for the telephone company's answer.
 - The lookup said an archive refused it Medina's dissertation and that it did not take the copy from elsewhere. Her book was seen only in a search excerpt.
 - `outside/spike0` was run again: 169 checks. `outside/faults` was not run: the wiring was not touched.
 
+### Week 9: the desk and the feast, the maker's books, the Telégrafo's answer, CORFO's telex, and the shelf at the mirror
+
+Ruled by Christopher on 27 December 2026, with his throws for request 0006. His message was cut off in its fifteenth item, after the words "Move the thirty shelf records to the". The room took the item to end with the mirror, which was the question open in section 13. It took the stop from his two messages before: at a decision that is his, or when the week closes with the next request pushed. Anything he wrote after those words did not arrive.
+
+- **[settled]** A feast closes the desk as well as the bench. No paper is dated in a week closed by a feast. Peter's page for Marcela is written on Monday 10 January, and the answer is on his desk at the start of week 11. It is in section 8.
+- **[settled]** The answer on the line is written by an engineer of the Telégrafo del Estado, to whom Marcela was sent on. He is not named and is not added to the cast.
+- **[settled]** Every line of the draft marked found or inferred stands as drafted. The invented lines are settled one by one. Each is in section 12.
+- **[settled]** Where this document and Peter's papers say "the ENTEL store", they stand as written with a correction after them: the stock is the Telégrafo's.
+- **[settled]** The answer is fitted to Peter's questions from the settled lines only. What they do not cover is answered "I do not know", or comes to Christopher first. It is in Spanish with a translation, dated for the start of week 11.
+- **[settled]** CORFO's telex to the four mills is Flores's own act in the fiction. It is in section 5, on the calendar, and in section 12.
+- The thirty shelf records at the archive are moved to its mirror. This is the room's reading of the item that was cut.
+
+The draw and the week.
+
+- Week 9's draw, on Christopher's number: no part died, and the street was open. The log is `outside/draws.md`.
+- So Peter had forty hours. He charged 16 hours 8 minutes: one hour for a stage drawn, and 15 hours 8 minutes for 121 bytes written. Reading and pages that draw nothing are not charged.
+- Flores's rulings of the same message are in section 5. Peter's answers are `inside/answers-week-9.txt`, the lamp is added after sheet 6, and his page on the model is `inside/model-for-santiago.txt`.
+- Nothing ran in week 9. No blank PROM is on the bench until order 2 comes.
+- Request 0007, for week 10, is pushed and waits for a number. The week is marked, for the march of Thursday 20 January, so its street die has four sides and a closing would begin on that Thursday. Order 2's suitcase is in the same request: 108 pieces and two lots, 110 units.
+
+The maintenance manual's price.
+
+- Finding, from a witness. The only price found for the PDP-8/S maintenance manual is in the maker's publications index of July 1972: $50.00. That is Flores's ceiling to the dollar. No document of 1971 prices it. It is in section 12.
+- Peter's ledger has the book at 50.00 and 2.30 of air post at his own rate for twenty ounces: 52.30. The post is over the ceiling. He paid it under his rule for small lines and says so. Whether the ceiling held the post is Flores's.
+- The seven other lines came as he priced them, 22.30. Phase 0 has 84.57 left.
+
+The maker's books. Two lookups read what Peter sent for, so that his page could rest on pages and not on memory.
+
+- Verified by the room on the image. Maintenance manual F-87S, fifth edition, October 1970, page 1-1: "In the processor all operations on words are serial". "All timing is synchronous, but processor and memory operate on separate clocks, which cannot run simultaneously. Thus every time that the processor requests memory access its clock stops; when the memory cycle is complete, the processor restarts." The processor has 12 bits and the memory 13 with parity. A processor cycle is 10.5 microseconds.
+- Verified by the room on the image. Page 3-1: "although the manual drawings are complete for the standard computer, maintenance personnel should use the separate prints for work on the equipment".
+- Verified by the room on the image. Page 1-2: six mounting panels of forty modules each. The table model weighs 84 pounds. "115 ± 17 Vac, 60 cycle (±2%), single phase". Memory cycles of 6.3 and 6.5 microseconds.
+- Verified by the room on the image. Drawing A-59, the teleprinter transmitter card W707: "IC'S ARE MOTOROLA 700 SERIES PLASTIC". It has a link marked "REMOVE FOR 5 BIT", a selector for 5, 6, 7 or 8 bits, and a stop of 1 or 1.5 units. So the maker's own card sends five units.
+- Finding, by the lookup, not checked by the room. The slot chart D-MU-8S-0-26 labels every slot. The lookup counted 197 cards on it, 46 of them the two-flip-flop card R202. The book prints no count and no parts list. The room saw the chart and did not count it.
+- Finding, by the lookup. The book prints twelve logic sheets, two flow charts and the circuits of the cards with their values. It does not print the wire list, the parts lists, or the circuits of the memory's cards G803, G607 and G608. The transistors carry the maker's own numbers.
+- Finding, by the lookup. No integrated circuit is in the processor or the memory. The only ones are on the two teleprinter cards.
+- Finding, by the lookup. The two books disagree on times. The manual has 32.2 microseconds for TAD direct, and the Small Computer Handbook has 36. Section 10 already carries both footings.
+- Finding, by the lookup. The stack has thirteen planes of 64 by 64 and four wires, or six and a half mats of 64 by 128 from serial 200. The manual says how the memory is adjusted and not how a stack is made.
+- Finding, by the lookup. Fifty cycles is in the manual only as two titles in the drawing index. No other mains voltage is given.
+- Finding, by the lookup, not checked by the room. The PDP-8/E handbook of 1971 has block diagrams and the bus, and no logic of the processor or the memory. It names no maintenance manual. Its teleprinter control is for eight bits at 110 bauds, with other rates "upon special order". Nothing in it is five-unit.
+- Finding, by the lookup, not checked by the room. FOCAL's manual of January 1970 names the 8/S among its machines and leaves the user about 700 locations. The Advanced FOCAL specification of April 1969 gives the four locations to change "To run FOCAL without interrupts". The listing is sold apart, and its price was not found. Every tape of the maker's is eight-channel.
+- The 8/E maintenance manual on the shelf is a witness, of February 1973, and Peter does not have it. The 8/I and 8/L maintenance manuals are on the library shelf, and he did not send for them. His page says he set the 8/E aside on its handbook alone, and that he has read no maintenance book of a parallel machine.
+- Peter's count of packages, 160 to 215 and the memory's electronics, is his own, from the card counts. The room has not checked it.
+
+The pilot's program.
+
+- `inside/node/informe-2.lst` is the pilot's program whole on paper: 494 bytes, eighteen cells free, in two PROMs. The room counted the bytes and the bytes that differ by address from the first writing in part, 121. It has not checked the listing or run it.
+- It is six bytes under the 500 of Flores's ruling. Peter settled three things inside that ruling and says so in the listing and the ledger: item 0 is five figures or it is silence, an item not keyed has no line in the whole report, and the start empties the store.
+
+The line.
+
+- Peter's page is `inside/line-questions.txt`, dated Monday 10 January 1972, under eight heads.
+- The answer is `inside/letter-from-the-telegrafo.txt`, dated 24 January 1972, in Spanish with a translation. Peter does not read it before week 11. The room wrote it from the settled lines and from nothing else.
+- Eight things Peter asked are answered "I do not know": the number of each mill, the volts on the line, whether a subscriber's machine prints what it sends, whether a description of the teleconectador may be read, what happens to a machine that does not answer the exchange, whether a call has a limit, what permanent circuit can be had outside Santiago, and whether a line to the bench can be had.
+- Left out of the answer, though they stand in the draft: the twenty milliamperes of another German maker, the short break that says dial, and the clearing signal of 300 to 1,000 milliseconds, which is a witness. The ruled line has forty, names no sign to dial, and has a second or two.
+- Left out because it was not ruled: that the teleconectador belongs to the service. The draft marked that clause invented.
+- Finding. Peter asked whether the number is dialled or keyed. The answer says dialled, from Siemens' instructions, which the room read. The draft also carries, as found by a search excerpt only, that Ericsson's national networks took the number from the keyboard. The two disagree, and the exchanges were Ericsson's. The answer leaves the second out. It is in section 13.
+- Finding. The ruled line that the node's own voltage may not stand on the line changes sheets 3 and 4. Peter learns it in week 11. The second node is built in week 10, to the sheets as they are.
+- Peter's correction to his own papers on the store comes when he has read the answer, and not before.
+
+The shelf.
+
+- The thirty records that pointed at the archive now point at its mirror, in `outside/library/handbooks.toml`. With the data sheet's, thirty-one are there. Each answered with the size of the scan on hand. `outside/library/fetch` passes, 39 of 39.
+- `outside/spike0` was run again: 169 checks. `outside/faults` was not run: the wiring was not touched.
+
 ## 11. Spikes still needed
 
 A spike is a short experiment that proves one thing before anything is built on it. These are in order. Each ends in findings written into this document.
@@ -1529,7 +1603,21 @@ Every rule names the departure from the period that it answers. Compromises are 
 | Quintana's letter: two questions left unanswered | Peter asked how long the second machine took. Nobody asked how it was paid. | Not found, and not invented. He says he does not answer the first on paper. The second is left out. |
 | Her machine on a dead loop prints nothing, and its carriage stays | The description says how a no-current step starts the receiver and how current stops it. It has no sentence for a loop with no current, and does not say whether sign 32 moves the carriage. | On a dead loop the carriage stays where it was and nothing prints. It rests on no document. Ruled by Christopher on 27 December 2026. |
 | Accumulators are found in Santiago | La Nación has a battery factory in Santiago in December 1971 and Helvetia's batteries going to distributors until early 1972. No source gives a voltage, a price, or one on sale over a counter in January 1972. From March 1972 the paper has them short and overpriced. | That two six-cell accumulators of 12 volts can be had for a node, in escudos, rests on Flores's word of 27 December 2026. |
-| The question goes to "the telephone company" | The telex service was Correos y Telégrafos's, and ENTEL carried it between towns. La Nación, 23 August 1971. | Flores's words stand until Christopher settles who answers. The draft offers three. |
+| The question goes to "the telephone company" | The telex service was Correos y Telégrafos's, and ENTEL carried it between towns. La Nación, 23 August 1971. | Flores said it loosely, by his own word of 27 December 2026. Marcela takes the page to whoever runs the telex. |
+| The Telégrafo's answer: who writes it | None. No engineer of the Telégrafo is in any source for this. | Invented. An engineer of the Telégrafo del Estado, to whom Marcela was sent on from the telephone company. He is not named and is not in the cast. Ruled by Christopher on 27 December 2026, as are the nine rows below. |
+| The Telégrafo's answer: the short-wave link to Punta Arenas sometimes loses or changes a character, and on some days is down for hours | ENTEL's map of April 1971 has short wave to Punta Arenas. No source says how the link behaved. | Invented. It is what short wave does. |
+| The Telégrafo's answer: no list of subscribers among the other sixteen mills | No telex directory and no number for any of the twenty was found. | Invented. His office does not have the firms' names to hand, most mills are not subscribers, and the textile committee must ask each firm. The room's own list was struck. |
+| The Telégrafo's answer: Rayón Said is the plant at Maipú, and Hirmas is the first plant | The notice of 20 January 1972 names the firms and not the plants. | Invented. |
+| The Telégrafo's answer: the store is the Telégrafo's stock, four or five hundred machines, with teleconectadores, and one can be had as the machine was | The tender of 1963 bought 849 teleprinters and 741 teleconectadores for Correos y Telégrafos. Two witnesses have about 400 and about 500 in store, one of them at ENTEL. | Invented as to whose it is and what it holds. It corrects "the ENTEL store" in this document and in Peter's papers, which stand as written. |
+| The Telégrafo's answer: the exchange gives the line current. About five milliamperes while nobody calls, forty in a call, turned round when the far end answers, and a break of a second or two clears | Found for a German network, in a Lorenz book of 1961. No Chilean figure for the current, the voltage or the wires was found. | Invented for Chile. He says it is how the machines were built to work, and that Peter may bring his meter to the Santiago exchange and measure it. It decides sheets 3 and 4. |
+| The Telégrafo's answer: nothing of a subscriber's own is joined to the line until the Telégrafo has passed it | No Chilean rule was found. | Invented. He will come and see the node on the bench. |
+| The Telégrafo's answer: the node's own voltage may not stand on the line | None. It follows the German practice, where the exchange feeds the line. | Invented. The box must work as a contact in the Telégrafo's loop. |
+| The Telégrafo's answer: a monthly rent in escudos, and each call by its length | No tariff was found. | Invented. No figure is given. |
+| The Telégrafo's answer: a new subscriber waits some weeks in a town with an exchange, and months in a town without one | La Nación of 19 December 1970 has Curicó joined eleven months after the network opened. | Invented. |
+| The Telégrafo's answer says nothing of whose pair of wires runs from a plant to its exchange | No source says. | The room's invented line was struck. He does not say. |
+| CORFO's telex to four mills is Flores's own act | La Nación of 20 January 1972, page 4, has it as CORFO's, installed by ENTEL and Correos de Chile. | In the fiction it is the interim state made real, a teleprinter and a line before there is a node. Ruled by Christopher on 27 December 2026. |
+| The pilot sector was chosen before CORFO's telex was found | The notice is of 20 January 1972. Textiles and the twenty plants were ruled on 27 December 2026, before the room had read it. | So the fit between the pilot and the four mills was found, not designed. The four are now the pilot's first plants. |
+| The 8/S maintenance manual costs $50.00 | The only price found is in the maker's publications index of July 1972, a witness. | Peter is charged a price that no document of 1971 gives. The index is six months later than his order. |
 
 The entries for the poster, for the later notice, for the byte that takes and for thinking were ruled by Christopher on 20 December 2026. The entries for the line and for the far teleprinter were accepted by him on the same day. The entry for the board was ruled by him on the same day, as one umbrella over the clock, the reset, the supplies and the bus logic.
 
@@ -1538,7 +1626,7 @@ The entries for the poster, for the later notice, for the byte that takes and fo
 - What the project is called inside the fiction.
 - The release tags, and the technical seal for phases 1 and 2 (section 3).
 - The delegate's rule (section 2).
-- Which PDP-8 model is copied.
+- Which PDP-8 model is copied. Peter's page is `inside/model-for-santiago.txt`, and Flores chooses from it. With it: whether someone goes to Havana before the gate, and whether Peter sends for FOCAL's listing and the maintenance book of one parallel machine.
 - How much Soviet work the team knows, and who carries it.
 - The two voices, apart from the settled lines (section 4).
 - Programmer hours in the ledger (section 7).
@@ -1548,11 +1636,11 @@ The entries for the poster, for the later notice, for the byte that takes and fo
 - The sector machine for thirty plants. `inside/sector-machine.txt`. The memory waits for Quintana.
 - Whether Jones's emulator stands beside Open SIMH as a second core. A copy is kept. Nothing runs it (section 10).
 - The family of goods for phase 2.
-- The answer on the line: who writes it, and its fourteen invented lines. `outside/letters/telephone-company-answer-draft.md`. Christopher's, before week 10.
-- What CORFO's own telex to four of the twenty plants, in La Nación of 20 January 1972, does to the pilot. Flores's and Christopher's (section 10).
-- Whether paper that costs no hours may be dated in a week closed by a feast (section 10).
-- Whether the shelf's thirty records at the archive are moved to its mirror, or `outside/library/fetch` names a client. Christopher's (section 10).
-- Whether the store was ENTEL's or the Telégrafo's. Section 7 has ENTEL's, by Flores's ruling. The tender has the machines bought for Correos y Telégrafos (section 10).
+- Spares beyond one in five. Peter's figures are 20 PROMs and 24 RAM chips: $2,040 more in hundreds, $2,800 in ones. Flores's (`inside/answers-week-9.txt`).
+- Whether Flores's ceiling of $50 for the maintenance manual held the post. Peter paid 2.30 over it (section 10).
+- Whether the number is dialled or keyed on the Telégrafo's network. The answer says dialled. Christopher's, before week 11 (section 10).
+- Whether the answer under `inside/` stands as the room fitted it. Christopher's, before week 11.
+- What the end of Christopher's message of week 9 said, after "Move the thirty shelf records to the" (section 10).
 
 ## 14. What was checked
 
@@ -1612,6 +1700,9 @@ Checked by search on 20 December 2026. Where sources disagree, both are given.
 | TTL prices | Allied's catalogue for 1972, plastic, 100 to 999: 7400, 7402 and 7403 at 48 cents, 7404 at 59, 7475 at $1.70, 7493 at $1.90, 7442 at $2.10. Mail-order dealers in Radio-Electronics from November 1971 are cheaper. No price was found for Intel's 3205 or 3404. |
 | TTL on sale by November 1971 | Texas Instruments' catalogue of 1971 lists the 7442, 7475, 7493, 74121, 74123, 74153 and 74164. Dealers advertise the 7442, 7475 and 7493 in Radio-Electronics that month. |
 | The SIM4-01 | First named in an Intel advertisement in Electronics, 25 September 1972. No period price was found. The first Users Manual is said to be March 1972, from a library record that was not opened. |
+| The PDP-8/S from its maintenance manual | Library: F-87S, fifth edition, October 1970. Serial throughout, separate clocks for processor and memory, six panels of forty cards, drawings "complete for the standard computer". Read by the room on pages 1-1, 1-2 and 3-1. The count of 197 cards is a lookup's, from the slot chart. |
+| Five units on the maker's teleprinter card | Library: the same manual, drawing A-59, card W707: a link marked "REMOVE FOR 5 BIT". Read by the room on the image. |
+| The price of the 8/S maintenance manual | Witness: the maker's publications index of July 1972, $50.00. No price of 1971 was found. |
 
 ### Main sources
 
