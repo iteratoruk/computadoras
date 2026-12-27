@@ -36,7 +36,7 @@ The tool cannot know when Christopher gave his number. It proves that the reques
 
 | Request | Applies | Note |
 |---|---|---|
-| None | | Request 0005 was drawn on 27 December 2026. The request for week 9 is pushed with the report that closes week 8. |
+| `outside/draws/0006-week-9.toml` | The start of week 9, Monday 10 January 1972 | The part and the street, for a week that is not marked. Pushed on 27 December 2026 with the report that closes week 8. Christopher is asked for a number in that report. |
 
 ## Draws due later, with no request yet
 
