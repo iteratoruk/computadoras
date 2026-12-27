@@ -283,3 +283,13 @@ shelf = "library"
 url = "https://archive.org/download/bitsavers_decpdp11meoucementPlans_1013831/710621_Product_Annoucement_Plans.pdf"
 sha256 = "f34477f50d676573bb69b111fa54b10f50027b9c5eab7a70e1db0ad5e90ee678"
 file = "710621_Product_Annoucement_Plans.pdf"
+
+# Not one of the maker's books, and not held back to week 9: Peter has read this sheet since
+# week 1. It is entered here on Christopher's word of 27 December 2026, so that the shelf holds
+# it by its hash. The room read all twelve pages on the image on that day, at 100 dots to the inch.
+[[book]]
+book = "Intel, MCS-4 Micro Computer Set, data sheet. \"NOVEMBER 1971\" and \"Copyright Intel Corporation 1971\" (PDF 1) on the page. Twelve pages. The scan carries a stamp, \"DEC 13 1971\"."
+shelf = "library"
+url = "https://bitsavers.trailing-edge.com/components/intel/MCS4/MCS4_Data_Sheet_Nov71.pdf"
+sha256 = "4672da4d81b75c98ef7c8892c9f33d522aa55922d48d6cd4952ecffe9a739622"
+file = "MCS4_Data_Sheet_Nov71.pdf"

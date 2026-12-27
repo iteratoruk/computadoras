@@ -75,7 +75,7 @@ A seal is a line that nothing inside the system may cross: no part, no document 
 - **[settled]** A release is dated at its gate. Phase 0's gate is March 1972. The catalogue is fixed when a phase opens, with the gate as its horizon. The tag is cut on acceptance. Ruled by Christopher on 20 December 2026.
 - **[settled]** The exercise ends when phase 2 is accepted, nominally March 1973. What happens to the country afterwards is outside the build.
 - **[settled]** Two shelves. The library is what Peter may read: documents dated on or before the release. Witnesses are later documents that the room may use as evidence of what was true earlier. Peter never cites a witness. Ruled by Christopher on 20 December 2026.
-- **[proposed]** A later document may speak for what a person in the room would have known that week from his own office. Peter may not cite it. On that footing Sebastián knows which firms are in the social area at the end of 1971. Proposed by Christopher on 27 December 2026. Sebastián's page went to Peter's desk on it, on Christopher's word of the same day.
+- **[settled]** A later document may speak for what a person in the room would have known that week from his own office. Peter may not cite it. On that footing Sebastián knows which firms are in the social area at the end of 1971. Proposed by Christopher on 27 December 2026. Sebastián's page went to Peter's desk on it, on Christopher's word of the same day. Settled by him on 27 December 2026.
 - **[settled]** A document dated only by year counts from the first day of that year. The doubt: such a document may have come out late in its year, after a gate that falls in the same year. Ruled by Christopher on 20 December 2026.
 - **[settled]** A document dated only by quarter counts from the first day of that quarter. Ruled by Christopher on 20 December 2026. So the 1702A and the 4008 and 4009, dated to the last quarter of 1972, count from 1 October 1972. That is the Sunday that ends week 46. The record keeps week 47, the first whole week.
 - In the phase 0 library so far: Intel's data sheet for the 1601, 1701, 1602 and 1702 of September 1971. Intel's MCS-4 data sheet of November 1971. The trade press to March 1972: Electronics, EDN, Electronic Design and Radio-Electronics. Texas Instruments' catalogue of 1971. Allied's catalogue for 1972, by the rule for a year. Teletype's handbook of 1965 and its Bulletin 215B of May 1971. Siemens' description of its Fernschreiber 100 of December 1964 and its operating instructions of March 1965. La Nación of Santiago, 1964 to 1970. The CCITT's White Book of 1968, volume II-B, which holds the telex rules.
@@ -247,6 +247,14 @@ Nothing inside the system may know more economics than the team could.
 - **[settled]** The pilot sector is textiles: twenty plants in nineteen firms, under CORFO's committee for textiles and clothing. Phase 1 was settled at twenty to thirty plants, so twenty is the pilot. No branch has thirty. Ruled the same day.
 - **[settled]** Six items a plant: cloth in metres, yarn in kilograms, fibre taken in, dyes and chemicals taken in, fuel, electricity. Sebastián fixes the units so that each fits six figures. Ruled the same day.
 - **[settled]** The lines of sections 3 and 5 marked as under review stay so until Flores chooses the model in week 9. Ruled by Christopher on 27 December 2026.
+- **[settled]** Item 0 of the pilot's message keeps the one space, so plant and day run together: `0 41728`. The form is one rule and the bytes are short. The card says how to read it, three figures of the plant and two of the day. Emilia says at her sitting whether a worker reads it. Ruled by Flores on 27 December 2026. In the campaign it is Monday 3 January 1972.
+- **[settled]** Item 0 keyed when no day is held leaves what was keyed before it. Ruled the same day.
+- **[settled]** The pilot carries spares at one in five. Peter says which parts he would carry more of than that, and why. Ruled the same day.
+- **[settled]** Peter goes on writing the pilot's program. If it passes 500 bytes on paper he stops and tells Flores what he would take out. Ruled the same day.
+- **[settled]** Accumulators are found in Santiago and paid for in escudos. Ruled the same day. What it rests on is in section 12.
+- **[settled]** Sheet 6 is taken for the pilot in principle. If it can be built from the spares on the bench and two accumulators found in Santiago, Peter builds it in week 8 or 9 and tries it with the mains pulled many times. If it cannot, he says what is missing and it goes on the pilot's order. Ruled the same day.
+- **[settled]** Marcela carries Peter's question to the telephone company: which of the twenty plants have telex, what stands between a plant's machine and the line, and what the line current is. Peter writes down exactly what he needs to know, on one page. The answer is on his desk at the start of week 10. Ruled the same day.
+- **[settled]** The seventh card stands. Peter tells Emilia of the half line about the second line key, and she corrects it on the pilot's card. Ruled the same day.
 - Held under the open format, from Peter's page of week 3, as Emilia's objections to PRODUCCION. It is the planner's noun and carries no unit. A fresh figure and an old one print alike. The word does not say that the figure is still in the plant.
 
 ## 6. Scope and phases
@@ -1385,6 +1393,58 @@ Sebastián's page and Quintana's letter.
 - The letter holds one line that is in neither the draft nor the settlement: "How long the second took I do not answer here." Christopher ruled that it is left unanswered. Peter's letter had asked him to say which questions he could not answer on paper, so the room had him say so. It is the room's wording.
 - How it was paid is left out, as settled. Peter did not ask it.
 
+### Week 8: the feast takes the week, the data sheet on the shelf, accumulators, and the line
+
+Ruled by Christopher on 27 December 2026, with his throws for request 0005.
+
+- **[settled]** The line of section 3 on a later document is settled.
+- **[settled]** On a dead loop the carriage of her machine stays where it was and nothing prints. It rests on no document. It is entered in section 12.
+- **[settled]** The room's one added line in Quintana's letter stands, and so does its date, 4 January 1972.
+- **[settled]** The telephone company's answer is drafted outside the seal, from the library and the witnesses, with every line marked. Christopher settles it line by line before week 10, and nothing of it reaches Peter first.
+- **[settled]** The slips of week 7 are noted and nothing is charged again.
+
+The draw and the week.
+
+- Week 8's draw: no part died, the street was open, and the milestone feast's die for more gave six, the whole week. The log is `outside/draws.md`.
+- So the bench was closed from Monday 3 to Friday 7 January 1972. Nothing was built, written, burned or tried, and nothing is charged. Peter's ledger has the week at no hours.
+- Flores's rulings of the same message are in section 5. They reach Peter on the Monday. What he asked of Peter is owed: which parts to carry more of, whether sheet 6 can be built from the spares, what Armando would ask about a battery, the page for the telephone company, and the word to Emilia.
+- Finding. Flores asked for the page for the telephone company "this week", before the throws were made. The feast rule says nothing is written on a closed day. The room read that as covering paper that is not charged, and Peter wrote nothing. Whether paper that costs no hours may be dated in a week closed by a feast is not ruled. It is in section 13.
+- Request 0006, for week 9, is pushed and waits for a number. Week 9 is not marked, so its street die has twenty sides.
+
+The data sheet. Christopher asked for it on the shelf and for Peter's claim to be checked.
+
+- Verified by reading the pages. Intel's MCS-4 data sheet of November 1971 is on the shelf by its hash, in `outside/library/handbooks.toml`. The room read all twelve pages on the image, at 100 dots to the inch. The scan carries a stamp of 13 December 1971.
+- Peter's claim on sheet 6 is that the sheet gives the 4002 one supply of 15 volts within 5 per cent and its two clock phases and SYNC, that it has no figure for a RAM that keeps its contents on less, and that a 1 on RESET clears the RAM. It stands.
+- Page 7: "VDD = -15V ±5%", with the two clock times, for every figure in the table. Page 8 draws the supply current at 14.25, 15.0 and 15.75 volts and at no other. No page has a figure for a lower supply, for a stopped clock or for keeping data.
+- Page 2 says more than Peter did. "Timing is internally generated using two clock signals, φ1 and φ2, and a sync signal provided by the 4004. Internal refresh circuitry maintains data levels in the cells." Page 1 has "2-Phase Dynamic Operation". So the cells are kept by the clock. That is the sheet's own reason why a battery for the RAM alone cannot be drawn from it.
+- Page 2: "When the external RESET signal goes low, the memory and all static flip-flops (including the output registers) will be cleared. To fully clear the memory the RESET signal must be maintained for at least 32 memory cycles (32 x 8 clock periods)." Peter's sheets do not give that time. At his clock it is 256 periods, about four tenths of a millisecond. Sheet 3 holds RESET for about a second at switching on, and sheet 6 holds it until the supplies return. A reset shorter than that would leave figures in the RAM. The room has not looked for one.
+- Finding. `outside/library/fetch` was refused by the archive on 27 December 2026, with the answer 403, both for this sheet and for a book already on the shelf. The archive's mirror answered. The new record points at the mirror. Thirty older records point at the archive itself. The scans already fetched still check by their hashes, 39 of 39. A fresh fetch of those thirty would fail today. Whether the records are moved to the mirror is in section 13.
+
+Accumulators. Flores ruled that they are found in Santiago. Christopher asked for a dated source.
+
+- Finding, from the library, read by the room on the image. La Nación of 11 December 1971, page 14, has the notice of a union formed in Santiago on 7 December 1971 at the "Fábrica de Baterías Metropolitan Ltda." The room read the notice. The date and page of the issue are the lookup's.
+- Finding, from the library, read by the room on the image. La Nación of 15 March 1972, page 1: 1,617 batteries were requisitioned at "la Industria Helvetia", which had stopped delivering to its distributors. The lookup gives the rest of the sentence as "de Santiago y de provincias", and the address as Gaspar Villarroel 1930. The workers said production had fallen "de 18.368 en 1970 a 16.677 en 1971". The paper prints no unit. Inspectors had found it charging 55 per cent over the price in February.
+- Finding, from the library, by the lookup. A parts shop in 10 de Julio advertised "Baterías Helvetia" in La Nación in 1967 and 1968. A list of companies of 28 February 1970 has "Acumuladores Helvetia S.A." That one was read in the text only.
+- So batteries were made in Santiago in 1971, by at least two makers, and one of them sold through distributors there until early 1972. That is as far as the sources go.
+- Not found: a voltage, a price in escudos, or an advertisement of 1971 offering one for sale. The lookup searched the text of 456 issues of La Nación and says the small advertisements read badly by machine. It did not search the Diario Oficial.
+- The paper of 15 March 1972 is later than week 8. Peter does not know of the requisition, or of a shortage, until that day. Forty accumulators for a pilot would be bought into it.
+
+The line. The lookup for the telephone company's answer.
+
+- The draft is `outside/letters/telephone-company-answer-draft.md`. It has fourteen lines marked invented and waits for Christopher.
+- Finding, from the library, read by the room on the image. Telex is not a telephone company's. La Nación of 23 August 1971 carries ENTEL's own page, dated April 1971: "El servicio telex es atendido por Correos y Telégrafos. ENTEL provee el medio de transmisión". The international concessions are Correos y Telégrafos, ITT Comunicaciones Mundiales and Transradio Chilena.
+- Finding, from the library, read by the room on the image. The tender of 1963 was for Correos y Telégrafos: 13 automatic exchanges, 3 manual tables, 146 channels of carrier telegraphy, 849 teleprinters, 15 tape punches, 15 automatic transmitters and 741 "teleconectadores". La Nación, 4 July 1963, page 23.
+- Finding, from the library, read by the room on the image. The exchanges went to L M Ericsson of Sweden. The teleprinters and the carrier telegraphy went to Siemens. La Nación, 23 August 1971. So section 10's earlier line, that the state's telex equipment was bought from Siemens, is true of the machines and not of the exchanges.
+- Finding, from the library, read by the room on the image. Exchanges were installed at Valparaíso, Concepción, Arica, Iquique, Antofagasta, Coquimbo, Viña del Mar, Santiago, Rancagua, San Fernando, Curicó, Talca, Linares, Cauquenes, Chillán, Los Angeles, Angol, Temuco, Valdivia and Punta Arenas. La Nación, 30 January 1970, page 1. Of the pilot's places, Santiago, Coquimbo, Concepción and Punta Arenas have one. Tomé, Chiguayante, Quillota and Llo-Lleo are not named anywhere as telex points.
+- Finding, from the library, by the lookup. The network had room for 1,300 subscribers and about 500 in March 1970. Punta Arenas is reached by short wave: the microwave trunk ends at Puerto Montt. The counts of exchanges disagree: 13 and 3 in the tender, 20 at the opening, 16 and 3 in August 1971.
+- Finding, from the library, read by the room on the image. La Nación of 20 January 1972, page 4, "CORFO se comunica con las industrias textiles": six telex machines are in CORFO's central building, and four are joined directly to Fabrilana, Progreso, Rayón Said and Algodones Hirmas. A fifth is joined to the textile committee. ENTEL and Correos installed it, and it is to be widened to every plant.
+- All four are among the pilot's twenty. The pilot sector was chosen on 27 December 2026 without this. The paper is of the Thursday of week 10, so by the calendar's rule Peter learns of it that day. What it does to the pilot is Flores's and Christopher's.
+- What the store's machines were for. The tender bought 849 teleprinters against about 500 subscribers. That three or four hundred were never issued is the room's step, and no library source counts the store. The tender has them as Correos y Telégrafos's. Medina, a witness, has 400 in store at ENTEL. Espejo, a witness, has about 500. Section 7 has the store as ENTEL's by Flores's ruling. Both are given.
+- Not found: any Chilean figure for the line current, the voltage or the wires. Siemens gives 40 milliamperes single current for the machine. A Lorenz book of 1961 has a German exchange feeding the subscriber's line: about 5 milliamperes at rest, 40 on a call, a short break to say dial, and the current turned round on connection. A book of Telefonbau und Normalzeit has 20 milliamperes and 60 volts. Neither is Chile, and Chile's exchanges are Ericsson's. The two German books were read by the lookup in the text and are not on the shelf's record.
+- Not found: a telex number for any of the twenty firms, a telex directory, tariffs, whose wire a subscriber's line is, and a book of Ericsson's.
+- The lookup said an archive refused it Medina's dissertation and that it did not take the copy from elsewhere. Her book was seen only in a search excerpt.
+- `outside/spike0` was run again: 169 checks. `outside/faults` was not run: the wiring was not touched.
+
 ## 11. Spikes still needed
 
 A spike is a short experiment that proves one thing before anything is built on it. These are in order. Each ends in findings written into this document.
@@ -1467,7 +1527,9 @@ Every rule names the departure from the period that it answers. Compromises are 
 | Quintana's letter: the road to Japan cannot carry Santiago's parts | The witnesses describe one journey of 1969. None says whether it was made again. | Invented. "A journey of a few men with hand cases and one friend at the embassy, not a road." |
 | Quintana's letter: about a dozen people made the first machine | The witnesses name about a dozen by their work and list fifty-eight in all. | Invented as a count. |
 | Quintana's letter: two questions left unanswered | Peter asked how long the second machine took. Nobody asked how it was paid. | Not found, and not invented. He says he does not answer the first on paper. The second is left out. |
-| Her machine on a dead loop prints nothing, and its carriage stays | The description says how a no-current step starts the receiver and how current stops it. It has no sentence for a loop with no current, and does not say whether sign 32 moves the carriage. | The room tells that her machine runs on and prints nothing, which is its own step from the mechanism, and leaves the carriage where it was. |
+| Her machine on a dead loop prints nothing, and its carriage stays | The description says how a no-current step starts the receiver and how current stops it. It has no sentence for a loop with no current, and does not say whether sign 32 moves the carriage. | On a dead loop the carriage stays where it was and nothing prints. It rests on no document. Ruled by Christopher on 27 December 2026. |
+| Accumulators are found in Santiago | La Nación has a battery factory in Santiago in December 1971 and Helvetia's batteries going to distributors until early 1972. No source gives a voltage, a price, or one on sale over a counter in January 1972. From March 1972 the paper has them short and overpriced. | That two six-cell accumulators of 12 volts can be had for a node, in escudos, rests on Flores's word of 27 December 2026. |
+| The question goes to "the telephone company" | The telex service was Correos y Telégrafos's, and ENTEL carried it between towns. La Nación, 23 August 1971. | Flores's words stand until Christopher settles who answers. The draft offers three. |
 
 The entries for the poster, for the later notice, for the byte that takes and for thinking were ruled by Christopher on 20 December 2026. The entries for the line and for the far teleprinter were accepted by him on the same day. The entry for the board was ruled by him on the same day, as one umbrella over the clock, the reset, the supplies and the bus logic.
 
@@ -1480,19 +1542,17 @@ The entries for the poster, for the later notice, for the byte that takes and fo
 - How much Soviet work the team knows, and who carries it.
 - The two voices, apart from the settled lines (section 4).
 - Programmer hours in the ledger (section 7).
-- How many spares the pilot carries (section 7).
 - The message format beyond the first program (section 5).
 - Whether the turn in figures comes back for the pilot, behind a check of form. Flores has asked and not ruled (section 5).
 - The date of the phase 0 gate (section 5).
 - The sector machine for thirty plants. `inside/sector-machine.txt`. The memory waits for Quintana.
 - Whether Jones's emulator stands beside Open SIMH as a second core. A copy is kept. Nothing runs it (section 10).
 - The family of goods for phase 2.
-- Whether a later document may speak for what a person in the room knew from his own office. Proposed by Christopher on 27 December 2026 (section 3).
-- Item 0 of the pilot's message. The form as ruled has one space, so the plant and the day run together as five figures. Peter's paper of 23 December showed a space between them. Flores's (`inside/node/informe.lst`).
-- Whether item 0 keyed when no day is held empties what was keyed before it. Flores's (the same listing).
-- Whether accumulators are found in Santiago, and whether the battery of sheet 6 is built. Flores's, at the gate.
-- Which of the twenty plants have telex, and how the line is carried to those beyond Santiago. Nothing of it is drawn or priced (`inside/twenty-plants.txt`).
-- Whether the carriage of her machine moves on a dead loop. The description does not say (section 10).
+- The answer on the line: who writes it, and its fourteen invented lines. `outside/letters/telephone-company-answer-draft.md`. Christopher's, before week 10.
+- What CORFO's own telex to four of the twenty plants, in La Nación of 20 January 1972, does to the pilot. Flores's and Christopher's (section 10).
+- Whether paper that costs no hours may be dated in a week closed by a feast (section 10).
+- Whether the shelf's thirty records at the archive are moved to its mirror, or `outside/library/fetch` names a client. Christopher's (section 10).
+- Whether the store was ENTEL's or the Telégrafo's. Section 7 has ENTEL's, by Flores's ruling. The tender has the machines bought for Correos y Telégrafos (section 10).
 
 ## 14. What was checked
 
@@ -1509,7 +1569,10 @@ Checked by search on 20 December 2026. Where sources disagree, both are given.
 | 8008 | April 1972, $120. |
 | Intel's own tools | A cross-assembler and simulator in FORTRAN IV, and an assembler held in four PROMs. Dated in 1973 documents; first availability not established. |
 | Telex | 50 baud, five-bit code, about 6.67 characters a second. |
-| Teleprinters in Chile | 400 or 500 unused machines, depending on the source. Medina gives 400, in store at ENTEL, and names no make. Library: La Nación in 1964 has the state's telex equipment bought from Siemens. Witness: a tender of 1980 names the Siemens T 100. |
+| Teleprinters in Chile | 400 or 500 unused machines, depending on the source. Medina gives 400, in store at ENTEL, and names no make. Library, read on the page: La Nación of 4 July 1963 has the tender for Correos y Telégrafos, 849 teleprinters and 741 teleconectadores, and La Nación of 23 August 1971 has the teleprinters awarded to Siemens and the exchanges to L M Ericsson. Witness: a tender of 1980 names the Siemens T 100. |
+| Where telex was | Library, read on the page: La Nación, 30 January 1970, page 1, names twenty towns with an exchange. La Nación, 23 August 1971: Correos y Telégrafos runs the service and ENTEL carries it. La Nación, 20 January 1972, page 4: CORFO joined by telex to four textile firms. |
+| The 4002 keeps its contents by the clock | Library, read on the page: MCS-4 data sheet, November 1971, page 2. "Internal refresh circuitry maintains data levels in the cells." To clear it fully RESET is held for 32 memory cycles. |
+| Accumulators in Santiago | Library, read on the page: La Nación, 11 December 1971, a battery factory in Santiago, and 15 March 1972, page 1, Helvetia's batteries requisitioned. No voltage and no price. |
 | A courier's fare | No fare for 1971 was found. Witness, from a search result only: a guide of 1973 has Santiago to San Francisco and back at $834 in economy. The trip is booked at $1,250. |
 | Parts over a counter in Santiago | Library, by a search of La Nación for 1970 and 1971: an importer of radio spares, a customs auction of capacitors and resistors, and a maker of capacitors and potentiometers in Arica. No advertisement for resistors, capacitors or transistors over a counter was found, and no integrated circuit on sale. |
 | Regulators in one package | Library: the LM309 in National's advertisement in Electronics, 25 October 1971, and the 723 in dealers' advertisements in Radio-Electronics, November 1971. Neither is admitted to the catalogue. |
@@ -1568,7 +1631,7 @@ Checked by search on 20 December 2026. Where sources disagree, both are given.
 - Intel's MCS-4 data sheet, November 1971.
 - CCITT Recommendation F.60, Operational provisions for the international telex service, 1988 edition.
 - C.C.I.T.T. White Book, Volume VII, Mar del Plata 1968, published Geneva 1969: Recommendation U.1. From the ITU's history library.
-- La Nación, Santiago, 10 December 1971 to 27 March 1972, as text taken from the scans.
+- La Nación, Santiago, 10 December 1971 to 27 March 1972, as text taken from the scans. Single issues of 1962 to 1972 from the Universidad Diego Portales archive, read on the page, for telex and for accumulators.
 - CCITT, White Book, volume II-B, Telegraph operation and tariffs, Mar del Plata 1968, published by the ITU in 1969, at the ITU's history library. The Red Book of 1960, the Blue Book of 1964 and the Green Book of 1972 are beside it.
 - A classiccmp list thread on TTL prices in the 1970s. A recollection, not a price list.
 - The trade press at bitsavers and worldradiohistory.com: EDN, Electronic Design, Electronics and Radio-Electronics, October 1971 to January 1973.
