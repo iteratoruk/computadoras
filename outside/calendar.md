@@ -73,7 +73,7 @@ The room marked by a narrower reading, and Christopher settled it on 21 December
 | 18 | 13 to 19 March | Yes | The bus workers' march, 14 March |
 | 19 | 20 to 26 March | Yes | 22, 23 and 24 March |
 
-Week 6 was drawn as a marked week: the street stayed open.
+Week 6 was drawn as a marked week: the street stayed open. Week 7 was drawn as a marked week: the street stayed open.
 
 ## What Peter may know
 

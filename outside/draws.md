@@ -15,7 +15,8 @@ The odds in force are those of phase 0.
 | 3 | 29 November to 5 December 1971 | No draw applied. |
 | 4 | 6 to 12 December 1971 | The suitcase of order 1 was drawn on Christopher's number: whole. Peter's node was finished on the Thursday. |
 | 5 | 13 to 19 December 1971 | The part was drawn on Christopher's number: no part died. Peter's echo, his first program and mend B ran. He waited from the Wednesday. |
-| 6 | 20 to 26 December 1971 | The part and the street were drawn on Christopher's number: no part died, and the street stayed open. The week is marked. The bench is closed on Friday 24 December on Christopher's word, with no draw. Peter's fourth writing ran. Emilia sat at it. The mend is priced and waits for Flores. |
+| 6 | 20 to 26 December 1971 | The part and the street were drawn on Christopher's number: no part died, and the street stayed open. The week is marked. The bench is closed on Friday 24 December on Christopher's word, with no draw. Peter's fourth writing ran. Emilia sat at it. The mend was burned on the Thursday and ran. Emilia sat at the mended machine: yes on one condition on the machine. The bench stopped for Flores, and his word was not given. Closed on Christopher's word of 27 December 2026. |
+| 7 | 27 December 1971 to 2 January 1972 | The part and the street were drawn on Christopher's number: no part died, and the street stayed open. The week is marked. No milestone feast. The number was given before the request was written: the request says so. |
 
 ## How a draw is made
 
@@ -32,7 +33,7 @@ The tool refuses a request that is not pushed, and a second draw on the same req
 
 | Request | Applies | Note |
 |---|---|---|
-| None | | Request 0003 was drawn on 21 December 2026. The request for week 7 is written when week 6 closes. |
+| None | | Request 0004 was drawn on 27 December 2026. The request for week 8 is written when week 7 closes. |
 
 ## Draws due later, with no request yet
 
@@ -75,4 +76,15 @@ The tool writes each draw below this line. A request named here has been drawn a
 - part: 75 of 100, lives
 - which: not rolled. It is rolled only if part is dies.
 - street: 2 of 4, open
+- more: not rolled. It is rolled only if street is closed.
+
+### Week 7: the part and the street
+
+- Request: `outside/draws/0004-week-7.toml`
+- Commit of the request: `fb987c0534d998cdfa733c78569d710ee708baac`
+- Christopher's number: 564232
+- A roll is 1 + (SHA-256 of "commit:number:die", read as a whole number, modulo the die's sides).
+- part: 73 of 100, lives
+- which: not rolled. It is rolled only if part is dies.
+- street: 3 of 4, open
 - more: not rolled. It is rolled only if street is closed.
