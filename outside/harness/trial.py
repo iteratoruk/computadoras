@@ -4,6 +4,8 @@ Seat the PROMs, switch on, strike one key at a time and wait for her printer
 to fall quiet. The room keeps what the printer printed, in order, and nothing
 else: no trace, no register, no memory cell.
 """
+import contextlib
+
 from harness import teleprinter
 from harness.node import Node, Silence, Stopped
 
@@ -20,6 +22,15 @@ _S2 = {"<S2 to the line>": "the line terminals", "<S2 to her machine>": "her mac
 
 # Her keyboard's lock is moved by these two keys of hers.
 _HER_SHIFT_KEYS = {"<1...>": "figures", "<A...>": "letters"}
+
+# The mains at the wall. Off, the node is dead and its RAM keeps nothing. On, it wakes as at switching on.
+# Her page is the same page. The room shows nothing of what her printer does on a dead loop.
+_MAINS = {"<mains off at the wall>": "taken off", "<mains on at the wall>": "put on"}
+
+
+class MainsOff(Exception):
+    """Something was asked of a node whose mains are off, or that the room cannot do across them."""
+
 
 # Between two keys: she strikes the second as fast as her machine will send it, without waiting for the printer.
 AT_ONCE = "<and at once>"
@@ -68,6 +79,8 @@ class Seen:
             hurried = steps[place + 1:place + 2] == [AT_ONCE]
             if step in _S2:
                 lines.append(f"she moves S2 to {_S2[step]}")
+            elif step in _MAINS:
+                lines.append(f"the mains are {_MAINS[step]} at the wall")
             elif place:
                 lines.append(f"she strikes {step}" + (", and at once" if hurried else ""))
             else:
@@ -99,13 +112,32 @@ def trial(proms, keys, case="letters", seats=("4002-1",) * 4, quiet=QUIET, line_
     """
     if pin is not None and pin not in PINS:
         raise LookupError(f"the room's node has no pin {pin!r} to look at. It has: {', '.join(PINS)}")
+    if pin is not None and any(name in _MAINS for name in keys):
+        raise MainsOff("a look at a pin does not outlast the mains")
     printed, now, changes = [], case, None
-    with Node("banco", proms, seats=seats, seconds=line_seconds, probes=pin is not None) as node:
+
+    def switched_on():
+        return Node("banco", proms, seats=seats, seconds=line_seconds, probes=pin is not None)
+
+    with contextlib.ExitStack() as mains:
+        node = mains.enter_context(switched_on())
         printed.append(_until_quiet(node, quiet))
         for place, name in enumerate(keys):
             if name == AT_ONCE:
                 printed.append([])
                 continue
+            if name == "<mains off at the wall>":
+                mains.close()
+                node = None
+                printed.append([])
+                continue
+            if name == "<mains on at the wall>":
+                if node is None:
+                    node = mains.enter_context(switched_on())
+                printed.append(_until_quiet(node, quiet))
+                continue
+            if node is None:
+                raise MainsOff(f"{name} was asked for with the mains off")
             if name in _S2:
                 node.move_s2(_S2[name])
             else:

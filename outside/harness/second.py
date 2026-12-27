@@ -28,7 +28,7 @@ import os
 import sys
 
 from harness import teleprinter
-from harness.trial import AT_ONCE, Seen, _S2
+from harness.trial import AT_ONCE, MainsOff, Seen, _S2
 
 TREE = os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", "emulators", "inside4004")
 CYCLES_A_BIT = 1562.5
@@ -189,6 +189,17 @@ def trial(proms, keys, case="letters", quiet_bits=QUIET_BITS):
         if name == AT_ONCE:
             printed.append([])
             continue
+        if name == "<mains off at the wall>":
+            bench = None
+            printed.append([])
+            continue
+        if name == "<mains on at the wall>":
+            # A node that wakes is a new one: nothing of the old is carried over.
+            bench = bench or Bench(proms)
+            printed.append(bench.run_until_quiet(quiet_bits))
+            continue
+        if bench is None:
+            raise MainsOff(f"{name} was asked for with the mains off")
         if name in _S2:
             bench.move_s2(_S2[name] == "the line terminals")
         else:

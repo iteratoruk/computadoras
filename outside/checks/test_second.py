@@ -41,6 +41,17 @@ class TheSecondEmulator(unittest.TestCase):
         self.assertNotIn(reads_as(5), seen.printed[1])
         self.assertEqual(seen.printed[2][-1:], [reads_as(5)])
 
+    def test_its_ram_keeps_nothing_with_the_mains_off_as_the_firsts_does_not(self):
+        # If a RAM cell is empty when the node wakes, fill it and hold the line at space for one bit. If full, for five.
+        program = (
+            LINE + "        RDM\n        JCN AN,FULL\n        LDM 1\n        WRM\n" + space_for(1) + HALT
+            + "FULL:   NOP\n" + space_for(5) + "STOP:   JUN STOP\n" + BIT
+        )
+        keys = ["<mains off at the wall>", "<mains on at the wall>"]
+        seen = second.trial(proms(program), keys, quiet_bits=QUIET)
+        self.assertEqual(seen.printed, [[reads_as(1)], [], [reads_as(1)]])
+        self.assertEqual(seen.printed, first.trial(proms(program), keys).printed)
+
     def test_it_keeps_a_character_in_ram_and_gives_it_back(self):
         # Write 5 to chip 0, register 2, character 9. Read it back. Five bits if it is the same, two if not.
         program = LINE + """

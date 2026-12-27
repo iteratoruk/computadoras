@@ -40,6 +40,9 @@ class ALineOfAnOrder(unittest.TestCase):
     def test_a_part_may_carry_a_description_after_its_name(self):
         self.assertEqual(self.refused("    2  1N746A zener, 3.3 V           .60       1.20   est        1      1", THE_FIRST_WEEK), [])
 
+    def test_a_line_that_comes_to_less_than_a_dollar_is_read(self):
+        self.assertEqual(self.refused("    1  7400                          .77        .77   AL", THE_FIRST_WEEK), [])
+
     def test_a_part_the_catalogue_does_not_hold_is_refused(self):
         self.assertEqual(
             self.refused("    1  Z80                         20.00      20.00   est        1      0", THE_FIRST_WEEK),

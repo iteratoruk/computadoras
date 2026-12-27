@@ -21,7 +21,7 @@ _REPOSITORY = os.path.realpath(os.path.join(os.path.dirname(os.path.abspath(__fi
 _ADMITTED = os.path.join(_REPOSITORY, "outside", "catalogue", "admitted.toml")
 
 _STARTS_WITH_A_QUANTITY = re.compile(r"^\s+(\d+)\s+(\S.*)$")
-_LINE = re.compile(r"^\s+(\d+)\s+(\S.*?)\s+[\d,]*\.\d\d\s+[\d,]+\.\d\d\s+\S+(\s+\d+\s+\d+)?\s*$")
+_LINE = re.compile(r"^\s+(\d+)\s+(\S.*?)\s+[\d,]*\.\d\d\s+[\d,]*\.\d\d\s+\S+(\s+\d+\s+\d+)?\s*$")
 
 
 def _lines(paper):

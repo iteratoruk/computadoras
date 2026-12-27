@@ -76,6 +76,12 @@ class HerKeyboard(unittest.TestCase):
             [FIGURE_SHIFT, LETTER_SHIFT, CARRIAGE_RETURN, LINE_FEED, 0x04],
         )
 
+REMEMBERS = (
+    "        FIM P0,$00\n        SRC P0\n        RDM\n        JCN AN,FULL\n        LDM 1\n        WRM\n"
+    + space_for(1) + "HALT:   JUN HALT\n"
+    + "FULL:   NOP\n" + space_for(5) + "STOP:   JUN STOP\n" + BIT
+)
+
 
 class ATrial(unittest.TestCase):
     def test_it_gives_what_was_printed_before_the_first_key_and_after_each(self):
@@ -111,6 +117,26 @@ class ATrial(unittest.TestCase):
         seen = trial(proms(program), ["<S2 to the line>", "<S2 to her machine>"])
         self.assertNotIn(reads_as(5), seen.printed[1])
         self.assertEqual(seen.printed[2][-1:], [reads_as(5)])
+
+    def test_the_mains_are_taken_off_at_the_wall_and_put_on_like_a_key_is_struck(self):
+        # The room's program looks at one RAM cell when it wakes. If the cell is empty it fills it and holds the line
+        # at space for one bit. If the cell is full it holds the line at space for five.
+        seen = trial(proms(REMEMBERS), ["<mains off at the wall>", "<mains on at the wall>"])
+        self.assertEqual(seen.printed, [[reads_as(1)], [], [reads_as(1)]])
+
+    def test_a_node_switched_on_twice_without_the_mains_off_is_not_how_the_cell_is_emptied(self):
+        # The same program with a key between: the key does not wake it again, so the cell is asked once.
+        seen = trial(proms(REMEMBERS), ["a"])
+        self.assertEqual(seen.printed[0], [reads_as(1)])
+        self.assertNotIn(reads_as(1), seen.printed[1])
+
+    def test_no_key_is_struck_while_the_mains_are_off(self):
+        with self.assertRaises(bench.MainsOff):
+            trial(proms(REMEMBERS), ["<mains off at the wall>", "a"])
+
+    def test_a_look_at_a_pin_does_not_outlast_the_mains(self):
+        with self.assertRaises(bench.MainsOff):
+            trial(proms(REMEMBERS), ["<mains off at the wall>", "<mains on at the wall>"], pin="TEST")
 
     def test_two_keys_may_be_struck_with_no_wait_between_them(self):
         seen = trial(proms(ANSWER), ["a", "<and at once>", "b"])
@@ -163,6 +189,15 @@ class WhatTheRoomTellsOfATrial(unittest.TestCase):
             "she strikes a, and at once",
             "she strikes b",
             "   |ab",
+        ])
+
+    def test_the_mains_are_told_as_taken_off_and_put_on(self):
+        seen = bench.Seen([[], [], [A]], "letters")
+        self.assertEqual(seen.told(["<mains off at the wall>", "<mains on at the wall>"])[3:], [
+            "the mains are taken off at the wall",
+            "   nothing on the page",
+            "the mains are put on at the wall",
+            "   |a",
         ])
 
     def test_the_hand_switch_is_told_as_a_move(self):
