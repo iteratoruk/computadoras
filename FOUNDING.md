@@ -1590,7 +1590,19 @@ What is wrong with the proposal. Christopher asked for this before the room did 
 The answer on the line, and the lookups.
 
 - The clause is added to `inside/letter-from-the-telegrafo.txt`: "Es del servicio", "It belongs to the service".
-- A lookup for Ericsson's exchange was started on 27 December 2026.
+- The lookup for Ericsson's exchange reported on 27 December 2026, stopped early at the day's end. The room has checked none of it on the page. Nothing of it has reached Peter, and the Telégrafo's answer is not changed. What follows is the lookup's.
+- For Christopher, before anything rests on it. Ericsson's own site refused the lookup with 403, once, and that one request had gone out under a client name written like a browser's. The lookup then read the same issues of Ericsson Review from the Internet Archive's copy of 2016 of the firm's former history site, which Project Runeberg's index links to. Whether that is another source or a way round a refusal is Christopher's. If it is the second, every line below from Ericsson Review falls back to unread.
+- Finding, by the lookup, read on the page image. Ericsson Review, volume 42, 1965, number 4, page 140, "Telex Contract with Chile": on 28 October 1965 L M Ericsson signed with the Dirección de Aprovisionamiento del Estado for "El Servicio de Correos y Telégrafos de Chile": "13 automatic terminal exchanges for altogether 660 subscribers, 2 manual exchanges and 4 trunk exchanges with a total capacity of 500 lines for automatic transiting of telex calls between the capital, Santiago, and Valparaiso, Talca and Concepción", with delivery expected in the second half of 1967. The tender of 1963 asked for three manual tables. The item names no type of exchange and no way of selecting.
+- Finding, by the lookup, read on the page image. Ericsson Review, volume 45, 1968, number 1, "Signalling in L M Ericsson Telex System", is the article that refused the reader before. Page 6: the system's signalling is "CCITT Type B with keyboard selection and printed service signals". Page 12: the subscriber "sends the B subscriber's number preceeded by figure-shift (keyboard selection)", and "A printed proceed-to-select signal GA is sent". Volume 44, 1967, number 2, page 70: "Keyboard selection is the normal procedure".
+- Finding, by the lookup, read on the page image. The same exchange serves a subscriber with a dial, marked line by line: volume 45, page 7, "The possibility both of keyboard and dial selection". Ericsson made four control units, for single or double current and for keyboard or dial: volume 44, page 76. So Siemens' instructions with a dial and an Ericsson exchange do not contradict each other.
+- Finding, by the lookup, read on the page image. Volume 45, page 12: "In the free line condition a current of about 5 mA flows through the subscriber's loop", it "rises to about 40 mA" on a call, and "the polarity of the subscriber's line is reversed for starting of the teleprinter motor". So the line of the Telégrafo's answer on the current, invented for Chile from a German book, is also Ericsson's own, of 1968. It is still not Chile's.
+- Finding, by the lookup, read on the page image. What the exchange prints back: the time in hours and minutes and then the called machine's answer-back, and the codes OCC, NC, NA, ABS, DER and NP, each after the time. Volume 45, pages 7, 8 and 12.
+- Finding, by the lookup, read on the page image. The Siemens T100 on Ericsson exchanges with keyboard selection is attested for Australia: volume 45, pages 25 and 30.
+- Finding, by the lookup. The terminal exchange is the ARB 111, a crossbar exchange of 40 to 400 lines, under ARM transit exchanges. Volume 44, page 66, in the text of the scan.
+- Not found: which exchange Chile had, how a Chilean subscriber selected, what was printed back in Chile, and any Chilean figure for the loop. Not found: the volts on a single-current loop.
+- Left unread when the lookup was stopped: Ericsson Review of 1962, 1973 and 1974, the White Book's Recommendation U.1, and the rest of the article on Spain's network in volume 47. A Spanish patent for a "teleconector" and Ericsson's Spanish house paper of 1968 were seen in search excerpts only.
+- So Christopher's ruling that dialled stands until the page is read now meets the page, as a lookup read it: the exchange's normal way was the keyboard, a dial was possible, and nothing says which Chile had. Whether the answer changes before week 11 is Christopher's. It is in section 13.
+- The lookup's files are under the session's scratch folder and are not kept.
 - A lookup read the twelve logic sheets of the 8/S for Peter's count, D-BS-8S-0-9 to -20, at the scan's own 400 dots to the inch. It reported after week 10 was closed, so the count is Peter's paper in week 11. The room has checked none of it on the page. What follows is the lookup's.
 - Finding, by the lookup. Every sheet is legible, and it says it read every symbol. Over the twelve sheets: 90 flip-flops, 153 inverters, 125 gates of two inputs, 24 of three, 13 of four, one of five, seven of six and one of nine. 46 of the 61 gates of the wider card are widened through diode cards, by 88 inputs in all. 27 wired nodes join 96 gate outputs. 48 pulse amplifiers, two clocks at 1.33 and 2 megacycles, four delays, one decoder of three bits to eight, and 68 lamp drivers.
 - Finding, by the lookup. By sheet, as flip-flops, inverters and gates: Memory Buffer 16, 48, 15. Link and Skip Control 1, 1, 12. Bit Timing 7, 5, 6. Memory Address 13, 7, 9. Word Timing 8, 30, 36. Adder 2, 4, 18. Control 5, 4, 9. Instruction Register 4, 21, 25. In-Out 3, 13, 20. Memory Control for 4K 6, 2, 7. Program Counter 12, 1, 4. Accumulator 13, 17, 10.
@@ -1639,7 +1651,7 @@ A spike is a short experiment that proves one thing before anything is built on 
 - A Spanish type chart for the Siemens T100, so that the harness can print the figures it now shows as unknown.
 - The Siemens service manual, Ba T App 100, for a sentence on whether a shift received from the line moves the keyboard's lock. The description of 1964 names only her own two keys.
 - What a T100 prints for a spoiled character.
-- Ericsson's telex exchange as sold for national networks in the 1960s: how a subscriber selects a number, by dial or from the keyboard, and what the exchange prints back. Owed by Christopher's word of 27 December 2026.
+- Which of Ericsson's two ways of selecting a number Chile's telex subscribers had in 1971, the dial or the keyboard. The exchange allowed both. The lookup of 27 December 2026 found the system and not Chile's use of it (section 10).
 - A price for the maker's listing of FOCAL, DEC-08-AJAE-LA.
 
 ## 12. Register of known departures
@@ -1730,6 +1742,7 @@ The entries for the poster, for the later notice, for the byte that takes and fo
 - Flores's letter to Quintana, that Santiago's engineer may copy the memory's circuits and carry the copies home. Peter has asked.
 - Whether Peter writes a page as built after each sheet before the gate. He has asked, and counts a day.
 - The price of FOCAL's listing when it comes (section 10).
+- Whether reading Ericsson Review from the Internet Archive's copy, after Ericsson's own site refused, is allowed. And, if it is, whether the Telégrafo's answer keeps the dial now that the article has been read. Christopher's, before week 11 (section 10).
 
 ## 14. What was checked
 
