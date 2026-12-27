@@ -221,7 +221,14 @@ Nothing inside the system may know more economics than the team could.
   - Known and accepted for the pilot: the node holds one report. If the line is cut for a day and she keys the next day's figures, the earlier day is lost, and the sector sees the gap by the day and the count.
   - Owed from Peter: the message priced again as ruled, in bytes and in RAM, with what is still open in it, and the price of holding two days.
 - **[settled]** The sector machine, ruled by Flores on the same day. The maker's handbooks and FOCAL's manual may be sought now, and are on the shelf at the start of week 9. Quintana may be asked Peter's four questions by letter. The letter goes by the embassy bag in week 6 and his answer is on Peter's desk at the start of week 9. Flores does not choose the model until both are in. Until then Peter sizes the assembler as far as he can and says what the two tapes need.
-- Asked by Flores and not ruled: the date of the phase 0 gate. Peter owes one page on what must be true for the gate to be taken, and the earliest week each thing could be true.
+- Asked by Flores and not ruled: the date of the phase 0 gate. Peter owes one page on what must be true for the gate to be taken, and the earliest week each thing could be true. It is `inside/gate.txt`.
+- **[settled]** The turn in figures is withdrawn. The node gives the turn as before, with its `+?` and the letter shift. The figure key is the catch that a sleeve or a noisy line does not make alone, and pressing it every time is the price of that. Armando's refusal stands: asking must never lose the figure. Ruled by Flores on 27 December 2026.
+- **[settled]** The node does not answer `zb` typed in letters. An answer is how she knows a figure was taken, and silence cannot be mistaken for a yes. Ruled by Flores on the same day.
+- **[settled]** The mend is written alone: the space and the letters together, 21 bytes and one erase. It is the fifth writing, `inside/node/cifra-5.lst`.
+- **[settled]** The card says to press 1... before every figure, and what it means when the machine does not answer. Emilia adds the letters to the `zb` heading. Peter checks that each line is true of the machine in every case where it is silent: letters dropped, a turn not ended, and the mains. Ruled by Flores on the same day. The card is `inside/node/tarjeta-5.txt` and the check is `inside/node/tarjeta-5-check.txt`.
+- **[settled]** Emilia sits at the mended machine with that card, and it is the sitting that counts. If her yes carries no condition on the machine, Flores's word is given and the first program is accepted. Conditions on the card she writes in herself, and Peter checks them. A condition on the machine goes back to Flores. Ruled by Flores on the same day.
+- Asked by Flores and not ruled: whether the pilot's form, an item, a space and a figure, closes the door Peter found, so that the turn in figures could come back for the pilot. Peter's answer is in `inside/pilot-message-2.txt`: yes, if the node takes a turn only when it is whole in form and is silent otherwise, and not if it keeps whatever is typed.
+- **[settled]** A stop at the bench does not stop paper. Ruled by Flores on the same day. The letter to Quintana is written on the Thursday of week 6 and goes in that week's bag. It is `inside/letter-to-quintana.txt`.
 - Held under the open format, from Peter's page of week 3, as Emilia's objections to PRODUCCION. It is the planner's noun and carries no unit. A fresh figure and an old one print alike. The word does not say that the figure is still in the plant.
 
 ## 6. Scope and phases
@@ -1117,6 +1124,8 @@ The second round of 22 December.
 
 - **[settled]** Peter's earlier papers stand as written, with his correction after them. Nothing already committed is amended. Trial 9's half hour is charged in full. Ruled by Christopher on 22 December 2026.
 - Christopher closed his question on the teleprinter. A held key was not the fault. The lock was.
+- The turn in figures was Flores's proposal. Peter refused it, with reasons, on Flores's own instruction to stop at a fault. His page stands: `inside/node/program-1-turn-in-figures.txt`. Flores withdrew the proposal on 27 December 2026. Recorded on Christopher's word of the same day.
+- **[settled]** If Flores's word is given in week 6, the milestone feast is taken at the start of week 7, and its die goes in that week's request. When week 6 closes the room pushes the request for week 7 and asks for the number. It does not open week 7. Ruled by Christopher on 27 December 2026.
 - Peter stopped at Flores's second item, on Flores's own instruction to stop at a fault. The room has run nothing and counted nothing for it.
 - **[settled]** Quintana's answer is drafted by the room, outside the seal, before week 9, from what the library and the witnesses say of Havana's machine. Each line is marked as found, with its source, or as invented. Christopher settles it line by line, and only then does it go under `inside/`. Nothing of the draft reaches Peter first. Ruled by Christopher on the same day. Not begun.
 - **[settled]** The dated scans of the handbooks go on the library shelf with their dates. Peter may read them from week 9 and not before. Until then his paper on the family stays marked as from memory. Ruled by Christopher on the same day. Not begun.
@@ -1130,6 +1139,53 @@ Peter's paper of Wednesday 22 December.
 - A second look, `32`, the A... key and `0`, was refused at the keyboard before anything was sent. No trial was made of it and none is charged.
 - The price of the mend is in `inside/node/program-1-mend-c.txt`. It is a price and a sketch, not a listing. The room has counted nothing in it.
 - The message for the pilot and the sector machine are proposals to Flores. Peter cites no witness in them. What he says of the PDP-8 family he marks as from memory, to be checked against the maker's books.
+
+### Week 6, Thursday: the mend, the fifth card, Emilia at the mended machine and her condition
+
+Flores's rulings of 27 December 2026 are in section 5. This is what the room did and found after them.
+
+The draw. Request 0003 stands for the whole of week 6: the part rolled 75 of 100 and no chip died, and the street rolled 2 of 4 and was open. Nothing more was rolled.
+
+The fifth writing.
+
+- Peter wrote the mend alone, as ruled, and burned it on the Thursday of week 6. It is `inside/node/cifra-5.lst`. The room counted it and did not check it before it was burned: 316 bytes, 246 in the first PROM and 70 in the second, and 21 that differ from the fourth writing.
+- Trial 10, the burned fifth writing at its first run, and trial 11, every case where the fifth card says the machine is silent, were made with `outside/trial` and charged at half an hour each. Their pages are in `inside/node/trials-week-6.txt`.
+- Verified. Trial 10's keys and a break, on both emulators with `outside/second`: the two agree, 56 keys and moves and 247 characters.
+- The mains is half tried. The node was switched off and on. A cut at the wall is not something the room's node has.
+
+Emilia's sitting of Thursday.
+
+- She sat at the fifth writing with the fifth card, `inside/node/tarjeta-5.txt`, through `outside/seat`. Sixty uses: 55 visits with keys, three looks at the page and two switchings off and on. Her word and her page are in `inside/node/emilia-sat-2.txt`.
+- Her word is yes on one condition on the machine, and without it no. Flores ruled that a condition on the machine stops the bench and comes to him. The bench is stopped. His word is not given and the first program is not accepted.
+- Her condition. She types a figure without the figure key and letters come out. She then presses the figure key and types `+?`. The node answers `produccion` and the figure it held before. It happened three times: `ypp+?` answered 450, `ippzb+?` answered 700, `opp+?` answered 800.
+- Finding. It is true of the machine. The room played all her keys again at a seat of its own, in the same visits, and the three pages came out the same as hers, character for character.
+- Finding. It is the fifth writing doing what was ruled. Letters are dropped, so a `+?` after them stands on a line with no figure, and a turn with no figure is an asking. Flores refused the node answering `zb` because an old figure answered after a forgotten key is taken for a yes. The mend leaves another road to the same answer. Peter did not see it when he priced the mend, and his check of the card tried only the cases where the machine is silent. He says so in his ledger.
+- Peter's four ways and their prices are in `inside/node/program-1-answer-after-letters.txt`. They are estimates. Nothing is written. The room has counted nothing in them.
+- She gave seven lines for the card, an eighth for as long as the condition is not met, and five wishes. Peter set each card line against her own page and made no trial for them. No sixth card is made until Flores rules.
+- The sitting is charged at one hour: 54 turns, 312 keys and 197 seconds on the line come to 3,029 seconds with the seating. The count is the room's, from the replay. Her own sitting made 55 visits, because the replay joined two of them. Half a minute more does not change the hour.
+- Finding. The ledger counts hours by the week and has no rule for a day. Peter reads Thursday as eight hours, of which six hours and five minutes are charged. A mend for her condition is six to eight hours with her sitting, by his estimate. It does not fit in what is left of Thursday, and Friday is closed. Whether that reading of a day is right is Christopher's.
+
+What is wrong with the sitting.
+
+- Finding. Rule 10's isolation was not met, and this time the sitter was given Flores's rulings. The tool that starts an agent copies the user's last messages into the new agent's context. The sitter's transcript shows three such copies before its brief. One is Flores's and Christopher's message of 27 December, whole. It holds the sentence "If she forgets the key and the node answers with the old figure, a worker who does not read walks away believing."
+- The sitter also had the project's `CLAUDE.md` and a git status naming Peter's files, as before. It opened no file, and its sixty commands were all the seat. One departure from the brief: two of them were joined on one line.
+- The sitter said this itself, and said how far it was led: the trials of the forgotten key it would have made in any case, and the late key it tried sooner and weighed heavier for having read Flores. Its judgement that the matter is the machine's and not the card's is where it says it was most likely leaned on.
+- What stands without her. The three pages are the machine's, and the room has repeated them. Flores's own ruling of Wednesday names the behaviour and refuses it. So the stop does not rest on her judgement alone.
+- What does not stand. That an unprompted worker would have found it, or would have called it the machine's.
+- A sitter started by this tool cannot be kept from the user's last messages. Whether the sitting counts, and how the next sitter is started, are Christopher's. The room has changed no tool.
+
+Quintana's answer.
+
+- The room's draft is `outside/letters/quintana-answer-draft.md`. Every line is marked found in the library, found in a witness, or invented. Nothing of it has reached Peter. It waits for Christopher, line by line.
+- A lookup read the sources on Havana's machine. The room checked its library quotations against the text of the scans the lookup kept, and found each. It has not read the scans as page images.
+- Verified in the library. The CID-201 had a ferrite core memory of 4,096 twelve-bit words with a cycle of 1.5 microseconds, serial arithmetic, 59 instructions and an add time of 40 microseconds. Boletín del Centro de Cálculo de la Universidad de Madrid no. 17, December 1971. It was finished in April 1970, and eighteen of the 201-A had been built by early 1972. Carnota, Economía y Desarrollo no. 9, January to February 1972. Its teleprinter and its tape reader ran at seven characters a second. The same bulletin.
+- Finding. No document dated on or before March 1972 names Japan as the source of the parts, or names the maker's model that was followed. Both rest on witnesses. "8/S" is one later writer's deduction. Section 5's line that one Cuban source describes Havana's machine as following the 8/S rests on that.
+- Finding. By the witnesses Havana's machine shares the maker's memory instructions and nothing else, has no interrupt, and did not run FOCAL as issued: the language was written again. A Santiago copy of Havana's drawings would not run the 1969 tape the seal names. This bears on which model is copied. It is Flores's and is not settled here.
+- Finding. By the witnesses Havana's teleprinter was a five-unit machine. Havana answered Peter's question of the two tapes with five-unit tape throughout.
+- Finding. The register of departures says no link between Cuba and the Chilean project is known. That is still so of the project. Of the two countries it is not: Datamation, December 1973, page 71, says "three CID machines were given to Chilean universities in exchange for software development", hedged with "seems", and credits a table to a 1972 report by a professor of the Universidad de Concepción on a visit to Havana. Witness. The room read the sentence in the text of the scan. No Chilean source was found that confirms it. The register is not changed.
+- Not found: who made the core planes and what they cost, where any drawing of the machine is held, and how the parts were paid for.
+
+Still running when this was written: the lookups for the handbooks and for exact replay on Open SIMH. Nothing is pinned.
 
 ## 11. Spikes still needed
 
@@ -1213,12 +1269,15 @@ The entries for the poster, for the later notice, for the byte that takes and fo
 - How many spares the pilot carries (section 7).
 - The message format beyond the first program (section 5).
 - Whether the node ever refuses her. It comes back to Flores at the phase 1 gate (section 5).
-- Whether the node gives the turn in figures. Peter found something wrong and stopped. `inside/node/program-1-turn-in-figures.txt`.
+- Whether the turn in figures comes back for the pilot, behind a check of form. Flores has asked and not ruled (section 5).
+- Whether the node refuses a turn that is not in form. The pilot's program cannot be written without it (`inside/pilot-message-2.txt`).
 - The date of the phase 0 gate (section 5).
 - What is still open in the pilot's message as ruled. Peter owes the list (section 5).
 - The sector machine for thirty plants. `inside/sector-machine.txt`. The memory waits for Quintana.
 - Whether Jones's emulator stands beside Open SIMH as a second core. A copy is kept. Nothing runs it (section 10).
-- Whether the first program is accepted. Emilia says yes with conditions. The word is Flores's (section 5).
+- Whether the first program is accepted. Emilia sat at the mended machine and says yes on one condition on the machine. Flores's word is not given. Peter has priced four ways (`inside/node/program-1-answer-after-letters.txt`).
+- Whether Emilia's sitting of Thursday counts, and how a sitter is started so that rule 10 holds. The tool that starts an agent gave her Flores's rulings (section 10).
+- Whether a day at the bench is eight hours (section 10).
 
 ## 14. What was checked
 
