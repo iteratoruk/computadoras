@@ -1,0 +1,217 @@
+CARTA DE ROLANDO QUINTANA FERRER A P. HILLIER.
+Came in the bag. On the bench's desk at the start of week 9, Monday 10
+January 1972, with the maker's books, and not read before. His letter
+first, as he wrote it. A translation for the English staff is under it.
+
+------------------------------------------------------------
+
+La Habana, 4 de enero de 1972.
+
+Compañero Hillier:
+
+Recibí sus cuatro preguntas. Le contesto en su mismo orden. Lo que no
+puedo contestar por carta se lo digo, y me lo pregunta en la sala.
+
+1. La memoria.
+
+Nuestra memoria es de núcleos de ferrita: 4096 palabras de doce bits.
+Su ciclo es de un microsegundo y medio. Son doce planos de 64 por 64, y
+no tiene paridad.
+
+No ensartamos los núcleos. Los planos se compraron con sus 4096
+ferritas ya ensartadas, y nuestros montadores apilan doce en un bloque.
+Los planos vinieron de Japón.
+
+No puedo darle el precio de una memoria aparte de la máquina. La
+primera máquina entera, con piezas, pasajes y hoteles, se compró con
+entre quince y veinte mil dólares.
+
+Los núcleos no son lo difícil. Lo difícil son las corrientes: un cuarto
+de amperio en cada hilo, una señal de cincuenta milivoltios que hay que
+encontrar a su lado, y el ruido de la conmutación que no debe entrar en
+los amplificadores de lectura. Un hombre diseñó el amplificador y
+cuatro hicieron los excitadores.
+
+La Habana pedirá un juego de planos de memoria para Santiago con su propio pedido,
+el próximo. No puedo decirle cuándo sale ese pedido. Pregúntemelo en la
+sala.
+
+Podemos enseñar a su gente cómo se apila el bloque y cómo se ajusta el
+amplificador.
+
+2. Los planos de la máquina.
+
+La máquina es serie. La aritmética trabaja en serie. Sólo son paralelas
+las transferencias con la memoria, la entrada y salida y los
+interruptores.
+
+Está hecha con circuitos integrados. Son de lógica de diodos y
+transistores, de la familia M5900 de Mitsubishi, con un reloj de un
+megaciclo. Suma en cuarenta microsegundos, 25 000 sumas por segundo, y
+tiene 59 instrucciones.
+
+No tuvimos ninguna máquina del fabricante ni ninguno de sus planos
+lógicos. Tuvimos un librito suyo, comprado en París, con los esquemas
+estructurales de la PDP-8 y no sus circuitos, y después del viaje su
+manual de programación con la lista de instrucciones.
+
+Así que la lógica es nuestra, sobre el plan de él. Las instrucciones
+que direccionan la memoria son las suyas. Las demás no. No hay
+registros de autoíndice ni interrupción.
+
+Los programas del fabricante no corren en ella tal como salen. Nuestro
+lenguaje es LEAL. Se parece a su FOCAL, y es nuestro.
+
+Nuestro teletipo es de cinco unidades, de la República Democrática
+Alemana, siete caracteres por segundo, con su lector y su perforador.
+Toda nuestra cinta es de cinco unidades. Nunca vi en el centro la cinta
+de ocho canales del fabricante.
+
+El primer año no guardamos ninguna norma para los planos. Desde
+entonces se han construido dieciocho, la misma máquina en caja nueva,
+de modo que los planos de ésa existen en el centro. No salen de él. Uno
+de los suyos puede venir a La Habana y leerlos.
+
+3. Las piezas.
+
+Fuimos primero a Inglaterra y a Francia, en septiembre y octubre de
+1969, a comprar en la calle y no a una casa con nombre. No encontramos
+lo que hacía falta. Después, Japón.
+
+Quince días en Tokio, alojados en nuestra misión. Muchas firmas no
+quisieron recibirnos. Un compañero de la embajada abrió las puertas.
+Las firmas fueron TDK, Mitsubishi, Toshiba, Hitachi y Nichicon, en el
+mercado interno japonés.
+
+Lo trajimos nosotros mismos, en más de diez maletines de mano, en la
+cabina. Con ello vinieron cuatro máquinas para hacer circuitos
+impresos. El teletipo y el lector son alemanes, de la República
+Democrática. Las grabadoras son japonesas.
+
+Ese camino no puede llevar las piezas de Santiago. Fue un viaje de unos
+pocos hombres con maletines de mano y un amigo en la embajada. No fue
+un camino.
+
+4. El tiempo y las manos.
+
+El centro se formó en junio de 1969: cuatro ingenieros eléctricos, un
+ingeniero mecánico y un matemático. El diseño general fue de mayo a
+agosto de 1969. El viaje fue en septiembre y octubre.
+
+El diseño que se construyó se empezó en noviembre de 1969 y se terminó
+en abril de 1970. Un primer diseño, en transistores, se dejó de lado y
+se hizo de nuevo en circuitos integrados. La máquina funcionó en abril
+de 1970.
+
+La primera máquina la hizo una docena de personas, más o menos. A fines
+de 1971 el centro tiene 153 trabajadores, cuarenta de ellos graduados.
+
+Cuánto tardó la segunda no se lo contesto aquí.
+
+Fraternalmente,
+Rolando Quintana Ferrer
+
+------------------------------------------------------------
+
+TRANSLATION, FOR THE ENGLISH STAFF.
+
+Havana, 4 January 1972.
+
+Compañero Hillier:
+
+I have your four questions. I answer in your own order. What I cannot
+answer by letter I say so, and you ask me in the room.
+
+1. The memory.
+
+Our memory is of ferrite cores: 4,096 words of twelve bits. Its cycle
+is a microsecond and a half. It is twelve planes of 64 by 64, and it
+has no parity.
+
+We did not string the cores. The planes were bought with their 4,096
+cores already threaded, and our assemblers stack twelve into one block.
+The planes came from Japan.
+
+I cannot give you the price of a memory apart from the machine. The
+whole first machine, parts, fares and hotels, was bought with between
+fifteen and twenty thousand dollars.
+
+The cores are not the hard part. The currents are: a quarter of an
+ampere in each wire, a signal of fifty millivolts to find beside it,
+and the switching noise that must not get into the sense amplifiers.
+One man designed the amplifier and four built the drivers.
+
+Havana will order one set of planes for Santiago with its own next
+order. I cannot tell you when that order goes. Ask me in the room.
+
+We can show your people how the block is stacked and how the amplifier
+is set up.
+
+2. The drawings.
+
+The machine is serial. The arithmetic works in series. Only the
+transfers to and from the memory, the input and output and the switches
+are parallel.
+
+It is built of integrated circuits. They are diode-transistor logic,
+Mitsubishi's M5900 family, on a clock of one megacycle. It adds in
+forty microseconds, 25,000 additions a second, and has 59 instructions.
+
+We had none of the maker's machines and none of his logic drawings. We
+had a booklet of his, bought in Paris, with the block diagrams of the
+PDP-8 and not its circuits, and after the journey his programming
+manual with the list of instructions.
+
+So the logic is ours, to his plan. The instructions that address the
+memory are his. The rest are not. There are no self-indexing registers
+and no interrupt.
+
+The maker's programs do not run on it as issued. Our language is LEAL.
+It is like his FOCAL, and it is ours.
+
+Our teleprinter is of five units, from the German Democratic Republic,
+seven characters a second, with its reader and its punch. All our tape
+is five-unit tape. I never saw the maker's eight-channel tape at the
+centre.
+
+In the first year we kept no standard for drawings. Eighteen have been
+built since, the same machine in a new box, so the drawings of that one
+exist at the centre. They do not leave it. One of your people may come
+to Havana and read them.
+
+3. The parts.
+
+We went to England and France first, in September and October of 1969,
+to buy in the street and not from a named house. We did not find what
+we needed. Then Japan.
+
+Fifteen days in Tokyo, lodged at our mission. Many firms would not
+receive us. A compañero of the embassy opened the doors. The firms were
+TDK, Mitsubishi, Toshiba, Hitachi and Nichicon, on the Japanese home
+market.
+
+We carried it home ourselves, in more than ten hand cases, in the
+cabin. With it came four machines for making printed circuits. The
+teleprinter and the reader are German, from the Democratic Republic.
+The recorders are Japanese.
+
+That road cannot carry Santiago's parts. It was a journey of a few men
+with hand cases and one friend at the embassy. It was not a road.
+
+4. The time and the hands.
+
+The centre was made in June 1969: four electrical engineers, a
+mechanical engineer and a mathematician. The general design ran from
+May to August 1969. The journey was in September and October.
+
+The design as built was begun in November 1969 and finished in April
+1970. A first design, in transistors, was put aside and done again in
+integrated circuits. The machine ran in April 1970.
+
+About a dozen people made the first machine. At the end of 1971 the
+centre has 153 workers, forty of them graduates.
+
+How long the second took I do not answer here.
+
+Fraternally,
+Rolando Quintana Ferrer
