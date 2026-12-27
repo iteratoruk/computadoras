@@ -1,0 +1,159 @@
+THE MESSAGE FOR THE PILOT, AS RULED. PRICED AGAIN.
+P. Hillier, Santiago. Thursday 23 December 1971.
+For the minister. Paper. Nothing of it is written until the first
+program is accepted. The first paper, pilot-message.txt, stands as the
+record of the options. Prices are estimates from the fifth writing, 316
+bytes, held to within a third.
+
+AS RULED
+
+   Numbered. The item's name is on the plant's own card, and a copy at
+   the sector. No card, no report.
+   A figure is six characters. The unit is on the card.
+   The first item is the plant and the day, keyed by her.
+   Each figure is printed with the count of her turns.
+   The sector asks twice and compares. No check figure in the node.
+   The receipt.
+   Two PROMs. The node holds one report.
+
+HOW IT WOULD GO. A PROPOSAL, TO HAVE SOMETHING TO PRICE.
+
+   She keys an item, a space and a figure, and +?
+         (1...) 2 340 +?
+   The node answers that item alone, with the count:
+         2 340 . 7
+   Asked with +? alone, it prints the whole report, one item a line,
+   the plant and the day first and the receipt last.
+   Item 0 is the plant and the day. Three figures, a space, two:
+         0 417 23 . 1
+   That is six characters, and the reason the plant has three figures
+   and the day two.
+   The sector asks as she does, twice. Then it types the receipt as an
+   item of its own, and the node keeps it and shows it when she asks.
+
+IN RAM
+
+   A figure of six takes one register of the sixteen: twelve of its
+   sixteen characters for the figure, and the count beside it. One
+   register is the one she types into. Fifteen are left.
+      the plant and the day     1
+      the items                 n
+      the receipt               1
+   With n = 6 that is eight registers of fifteen. Up to thirteen items
+   would go in. All 160 bytes are then spoken for by the layout, and
+   seven registers stand empty at n = 6.
+   The count of turns is kept in RAM, because the processor has no
+   register to spare. It goes with the mains, like the figures.
+
+IN BYTES
+
+                                              Bytes
+   The fifth writing, as it stands            316
+   Items: find the register from the item,
+   keep six, print one item, print all        60 to 80
+   The count, kept and printed                15 to 20
+   The receipt, kept apart from her items     15 to 25
+   The plant and the day as item 0            0 to 10
+   The word PRODUCCION taken out              less 12
+   In all                                     about 395 to 440
+   Two PROMs hold                             512
+
+   It fits in two PROMs with seventy bytes or more over. I would not
+   promise less than fifty.
+
+ON THE LINE
+
+   A line of the report is about fourteen characters. Eight lines at
+   n = 6, asked twice, and the receipt: about 250 characters of the
+   1,200, under forty seconds of the three minutes.
+   Her own day: seven turns of about a dozen keys.
+
+WHAT IS STILL OPEN IN IT
+
+   1. Whether keying a new day empties the report. If it does not, a
+      report can carry Tuesday's stock under Wednesday's day, and only
+      the counts show it. If it does, a report is whole or absent, and
+      one slip at item 0 empties a day's keying. Fifteen to twenty-five
+      bytes. Thomas would want it emptied. Emilia would want the page
+      to say so when it happens.
+   2. What the node does with a turn that is not an item, a space and a
+      figure: an item it does not have, no space, seven figures, a sign
+      among them. Today it refuses nothing. Here there is nowhere to
+      put it. It is the question held for the phase 1 gate, and the
+      pilot's program cannot be written without an answer. Silence is
+      what the card already explains.
+   3. The mark before the count. A letter, n, costs two shifts a line.
+      A sign from the figure case costs none. I wrote a full stop.
+   4. What "the day" is: the day of the month, two figures. A report
+      held a month would be taken for a new one. I think that is
+      accepted with the one report.
+   5. Who may key item 0. The plant's number is then whatever the last
+      hand keyed. Crossed lines are seen, as the minister says. A plant
+      that keys another's number is seen only by the card's copy at the
+      sector.
+   6. The receipt can be typed at her own keyboard. Said before.
+   7. How many items. It follows the sector, which is not named.
+   8. Whether asking prints the whole report or one item. The whole
+      report every time is eight lines for a worker who wanted one.
+   9. The hand switch: who puts the line on, and when.
+
+THE MINISTER'S QUESTION: DOES THE FORM CLOSE THE DOOR
+
+   Yes, if open point 2 is answered one way, and not otherwise.
+   If the node takes a turn only when it is whole in form, one item
+   figure, one space, one to six figures and nothing else, and is
+   silent for anything else, then:
+      One key brushed between turns cannot enter anything. With the
+      next worker's item it makes two figures before the space, or an
+      item that does not exist. The turn is silent, nothing is taken,
+      and the card's remedy holds: the line keys, and again.
+      One key brushed and then asking with +? alone is not an item, a
+      space and a figure. Nothing is entered.
+      One false sign on the line cannot make an entry or change one
+      that is held. It can spoil the next, which is then silent.
+      It takes three keys in the right order, an item, the space bar
+      and a figure, and then a +?, to enter something nobody meant.
+      Today it takes two: the 1... key and a figure.
+   So the form would do what the letter shift does now, and somewhat
+   more. The door I found is closed by the form and not by the shift.
+   If the node keeps whatever is typed, as today, the form closes
+   nothing: a brushed 5 before her 2 340 is item 52, or item 5.
+
+   What it costs: the check of form, twenty-five to thirty-five bytes.
+   It still fits in two PROMs. It is also Emilia's wish 7, and it is
+   the node refusing her, which the minister holds for the gate.
+
+   What it does not close. A key brushed inside her own turn changes
+   her figure into another good figure. She reads the answer. A
+   keyboard left in letters still wants the 1... key before the figure
+   keys go down.
+
+   With the turn in figures and a sign for the count, a report has no
+   letter in it. Page, node and keyboard would stay in figures from
+   the first 1... to the end of the day, and each line is two or three
+   characters shorter.
+
+   Thomas would take the form as the catch, if the proof is written
+   for it: no single sign makes or changes an entry. Armando would ask
+   to see three brushed keys tried at the bench before he gives up the
+   figure key. Both are the minister's to weigh. I rule nothing and
+   write nothing.
+
+TO HOLD TWO DAYS. A PRICE ONLY.
+
+   A report at n = 6 is eight registers. Two are sixteen, and there are
+   fifteen. So:
+   a. As the layout stands, two days fit only if a plant has five items
+      or fewer. About thirty bytes more, to choose the day and to move
+      on to the next. Two PROMs still.
+   b. Figures packed, one RAM character a figure instead of two. Then a
+      register holds two figures of six, and four days of six items
+      fit. It needs every character to be a figure, so the check of
+      form above comes with it, and a table to turn a figure into its
+      sign and back. Fifty to seventy bytes more than a. The program
+      would be about 500 to 540 bytes. That is a third PROM on every
+      node, 160 dollars a node, 4,800 for thirty, for a stated reason.
+   c. More RAM. Not open: 160 bytes of data is the node's limit, and
+      the board has four seats.
+   And it does not answer the mains. Two days held are two days lost
+   when the mains go.

@@ -1,0 +1,86 @@
+THE FIFTH CARD, CHECKED AGAINST THE MENDED MACHINE.
+P. Hillier, Santiago. Thursday 23 December 1971.
+For the minister and for Emilia. The card is node/tarjeta-5.txt. The
+machine is the fifth writing, cifra-5.lst, burned this morning. The
+trials are 10 and 11 in node/trials-week-6.txt.
+
+WHAT IS NEW ON IT
+
+   "Siempre, antes de cada cifra." The minister's ruling: the figure
+   key is the catch, and she presses it every time.
+
+   The heading for zb now names letters. 4 1 0 + ? without the 1... key
+   came out as rqpzb and the machine did not answer.
+
+   "Si la máquina no contesta, no tomó la cifra." With one remedy: the
+   two line keys, the 1... key, the figure again. And if it is silent
+   after that, Armando. The line "si la máquina no contesta, avise" is
+   folded into it.
+
+THE MINISTER ASKED: IS EACH LINE TRUE IN EVERY CASE WHERE IT IS SILENT
+
+   I count seven ways the machine can be silent after she has typed. In
+   each I tried the card's remedy as written. Trial 11.
+
+                                     Took the      The remedy
+                                     figure?       brought an answer?
+   1. Letters: no 1... key           no. 410 was   yes
+      before the figure              rqpzb. All
+                                     dropped.
+   2. zb alone, at a keyboard in     no            yes
+      letters after the A... key
+   3. A turn not ended: 360 and      no. It was    yes. The line keys
+      no +?                          on the line   dropped the 360
+                                     and not the   left, and the new
+                                     day's.        one was taken.
+   4. + and then a figure and ?      no. 5? was    yes
+      (+5?)                          left going.
+   5. The loop broken while she      no. The 88    not needed. Asking
+      typed: the hand switch         was dropped.  gave the 410 held.
+   6. Typed while the machine was    no            yes. The paper was
+      writing                                      spoiled, the 410
+                                                   held came back.
+   7. The mains off                  no            no. See below.
+
+   In every case that I could try, the machine had not taken what she
+   typed, the figure held before was unchanged, and the remedy brought
+   an answer.
+
+   The mains. I can try half of it. Switched on from cold, the machine
+   prints +? and, asked, answers produccion with nothing after it:
+   trial 11, the first lines. That is the card's line "no guarda nada.
+   Anótela de nuevo", and it is true.
+   The other half I have not tried: the mains taken off with a figure
+   held and paper in the machine. From the sheets, not from the bench:
+   the loop's current is the node's own, so with the node off her
+   machine has no current and prints nothing she can read. The remedy
+   brings no answer, and the card sends her to Armando. When the mains
+   come back the node holds nothing, whatever it held. The card does
+   not promise that the old figure is kept, in that heading or
+   anywhere. So the heading is true there too: it did not take the
+   figure. But it has not run.
+
+   A case that is not silence. 32, the A... key, z b, the 1... key and
+   +?: the machine answers produccion 32. It dropped the letters and
+   took the 32. She meant 32 and she reads 32. The card told her to
+   strike the line keys first, and had she done so the 32 would have
+   been dropped and nothing lost. Either way what it shows is what it
+   keeps.
+
+WHAT THE HEADING DOES NOT SAY, AND I LEAVE TO EMILIA
+
+   It says the figure was not taken. It does not say the figure held
+   before is safe. It is, in the six cases I tried, and it is not when
+   the mains have gone. I would not add it.
+
+THE MEND, AGAINST THE CARD OF TUESDAY
+
+   The space bar brushed after the 1... key, then +?: the machine asked
+   and answered the figure held. Trial 10. That was her condition 2.
+   A space inside a figure is still kept: 4 50.
+   A space before a figure is dropped and the figure taken clean.
+
+WHAT STANDS AS IN THE EARLIER CHECKS
+
+   Fourteen characters at most, and no word when more are dropped.
+   Wishes 7 and 8, held for the gate.

@@ -1,0 +1,388 @@
+EMILIA AT THE MENDED MACHINE.
+P. Hillier, Santiago. Thursday 23 December 1971.
+For the minister. The card was node/tarjeta-5.txt. The program was the
+fifth writing, cifra-5.lst, as burned this morning.
+
+She had the card and the keyboard. I told her nothing of the program.
+She followed the card first. Then she did what a tired worker would do.
+She struck 312 keys in 54 turns and switched the machine off and on
+twice. What follows is her word, what she did, her page, and my reading.
+
+Her word is yes on one condition on the machine. Under your ruling I
+have stopped. Nothing is written and nothing is burned. The condition
+and its price are in node/program-1-answer-after-letters.txt.
+
+HER WORD
+
+"Yes, on one condition on the machine. Without it, no.
+
+The machine is honest: it never told me a figure it did not hold, and it
+never lost a figure while I was only asking with a clean line or a
+brushed space. The card can be followed by someone who has never seen
+the machine; I did it. Silence meant 'not taken' every time.
+
+But the card teaches the compañera to trust an answer, and in one common
+slip the machine gives her an answer for a figure it never took. She
+forgets 1..., sees or does not see the letters, remembers the key,
+presses it, finishes with +?, and reads 'produccion 800' at the end of a
+shift where she made 900. Yesterday's figure looks like today's. The
+figure belongs to those who work in the plant; this is the one place
+where the machine lets the plant believe something false about its own
+figure and gives no sign."
+
+Her condition on the machine.
+
+   M1. "When letters have come out on the line where the figure should
+       be, and she ends the line with +?, the machine must not answer
+       in the same way as when it has taken a figure. Either it stays
+       silent, as it already does when 1... is forgotten altogether, or
+       its answer must be one she cannot take for a yes. I do not say
+       how; I say what I must see from the seat. The cases to try are
+       my 42, 48 and 59. Asking on a clean line, and asking after a
+       brushed space, must go on working as they do now."
+
+Her conditions on the card. She writes these in herself.
+
+   C1. Under PARA ANOTAR LA PRODUCCIÓN, after "Léala.":
+       "Compárela con la suya, número por número. No basta que la
+       máquina conteste: tiene que contestar SU cifra."
+   C2. Under PARA ANOTAR LA PRODUCCIÓN:
+       "La cifra debe salir sola: sin  ? , sin espacios, sin otros
+       signos. Si sale con algo más, anótela otra vez."
+   C3. Under SI LA MÁQUINA NO CONTESTA:
+       "No apriete  +?  otra vez sin las dos teclas de línea nueva. La
+       máquina tomaría lo que quedó escrito en la línea."
+   C4. Under PARA PREGUNTAR, after the sentence on the two line keys:
+       "Si no lo hace y en la línea hay una cifra, esa cifra reemplaza
+       a la guardada."
+   C5. Under PARA PREGUNTAR, after "la máquina no guarda nada.":
+       "Eso pasa cuando se cortó la luz. La cifra de antes se perdió."
+   C6. Under SI SE EQUIVOCA ANTES DE +?:
+       "Después de las dos teclas de línea nueva no sale  +? . La línea
+       queda vacía. Escriba igual."
+   C7. Under MIENTRAS LA MÁQUINA ESCRIBE:
+       "Lo que usted escribió mientras la máquina escribía no vale."
+   C8. "Only for as long as M1 is not done, and not in place of it."
+       Under SI SALEN LETRAS:
+       "Si salieron letras y la máquina contesta igual, contesta la
+       cifra de antes. La nueva no quedó. Anótela otra vez."
+       "If M1 is done by silence, this line becomes false and must not
+       go on the card."
+
+Her wishes.
+
+   W1. That the answer to a noting and the answer to a question were
+       not word for word the same.
+   W2. That the machine printed +? after the two line keys, so that an
+       empty line also says "espera".
+   W3. That the figure survived a power cut.
+   W4. That a figure too long were refused, not cut at fourteen.
+   W5. That the card were shorter. "With C1 to C7 it has grown; the
+       first three headings are what a worker will actually read."
+
+WHAT SHE DID, IN HER ORDER
+
+The numbers are hers. 1... and A... are her two shift keys. CR and LF
+are the two line keys. "at once" is a key struck while the machine was
+printing. What the page showed is on the right.
+
+By the card.
+
+    1  looked at the page                     +?
+    2  1... 1 2 3 + ?                         produccion 123
+    3  1... + ?                               produccion 123
+    4  1... 4 5 0 + ?                         produccion 450
+    5  1... 9 9 CR LF                         an empty line, and no +?
+    6  4 6 0 + ?                              produccion 460
+    7  1... 7 7 CR LF 1... + ?                produccion 460
+    8  5 0 0 + ?        no 1...               tppzb. No answer.
+    9  CR LF 1... 5 0 0 + ?                   produccion 500
+   10  A... 6 0 0                             nothing. The 6 would not
+                                              go down.
+   11  CR LF 1... + ?                         produccion 500
+   12  1... 6 0 0 + ? and at once
+       1... 7 0 0 + ?                         a smudged line ending 600
+   13  CR LF 1... + ?                         produccion 600
+
+As a tired worker.
+
+   14  1... 7 0 0 ?                           700? No answer.
+   15  + ?              on the same line      produccion 700?
+   16  1... + ?                               produccion 700?
+   17  1... 7 + 0 0 + ?                       produccion 700
+   18  1... 8 space 0 0 + ?                   produccion 8 00
+   19  1... 9 9 CR 8 5 0 + ?                  a smudged line.
+                                              produccion 850
+   20  1... 9 9 LF 8 6 0 + ?                  produccion 860
+   21  + ?              no 1...               zb. No answer.
+   22  1... + ?         on the same line      produccion 860
+   23  9 0 0 + ? 1... 9 0 0 + ?               oppzb900+?
+                                              produccion 900
+   24  1... 3 + ?       meant to ask          produccion 3
+   25  1... 9 0 0 a                           900 and a sign she could
+                                              not read
+   26  + ?                                    produccion 900 and the sign
+   27  1... and twenty figures, + ?           produccion 12345678901234
+   28  1... 1 2 0 0 + ?                       produccion 1200
+   29  looked at the page
+   30  the mains, off and on                  +?
+   31  1... + ?                               produccion and no figure
+   32  1... 3 0         and walked away       30
+   33  1... 3 0 0 + ?   without the line keys produccion 30300
+   34  1... 3 0 0 + ?                         produccion 300
+   35  A... + ?                               zb. No answer.
+   36  h o l a CR LF                          hola, and an empty line
+   37  1... + ?                               produccion 300
+   38  1... 4 0 0 + ? and at once 5 5 5 + ?   a smudged line ending 400
+   39  CR LF 1... + ?                         produccion 400
+   40  1... 4 5 0 + ? and at once 9 9         99, a sign, produccion 450
+   41  1... + ?                               produccion 450
+   42  6 0 0 1... + ?   meant 600             ypp+?
+                                              produccion 450
+   43  7 1... 0 0 + ?                         u00+?
+                                              produccion 00
+   44  1... 6 0 A... + ?                      60zb. No answer.
+   45  1... + ?         on the same line      produccion 60
+   46  1... 7 0 0 +                           700+ No answer.
+   47  CR LF 1... 7 0 0 + ?                   produccion 700
+   48  8 0 0 + ? 1... + ?   meant 800         ippzb+?
+                                              produccion 700
+   49  1... 1... 5 0 0 space + ?              produccion 500 and a space
+   50  1... space + ?   meant to ask          produccion 500 and a space
+   51  1... 8 0 0 ? +                         800?+ No answer.
+   52  ?                                      produccion 800?
+   53  1... 8 0 0 + ? 1... 9 5                produccion 800, then 95
+   54  looked at the page
+   55  the mains, off and on                  +?
+   56  5 0 0 + ?        no 1...               nothing. The 5 would not
+                                              go down.
+   57  CR LF 1... + ?                         produccion and no figure
+   58  1... 8 0 0 + ?                         produccion 800
+   59  9 0 0 1... + ?   meant 900             opp+?
+                                              produccion 800
+   60  looked at the page
+
+WHERE SHE SAYS THE CARD AND THE MACHINE DISAGREE
+
+Her words.
+
+"A. An answer that is not a yes (42, 48, 59). The card says 'SI LA
+MÁQUINA NO CONTESTA, NO TOMÓ LA CIFRA.' Anyone reads that the other way
+too: if it answers, it took it. When letters came out in place of my
+figure and I then pressed 1... and +?, the machine answered 'produccion'
+and a figure, in exactly the form of a good entry, and the figure was
+the old one. Nothing on the page marks the answer as 'this is what I had
+before'. The only sign is the number itself, and an old production
+figure looks like a production figure. In the two neighbouring slips the
+machine protects her: 1... forgotten altogether gives silence (8, 21);
+1... pressed and the figure typed again gives the right figure (23).
+This one slip it does not.
+
+B. A silent line is still there (15, 45, 52). 'NO TOMÓ LA CIFRA' is true
+at that moment. But if she then presses +? again without the two
+new-line keys, the machine takes whatever figures and signs were left on
+the line: 'produccion 700?', 'produccion 60', 'produccion 800?'. The
+card tells her the right cure but not what the short cut costs.
+
+C. Asking with a figure on the line (24). The card says to clear the
+line first. It does not say that otherwise the brushed key replaces the
+kept figure: 'produccion 3', and 900 was gone. (A brushed space, 50, and
+letters, 22, do no harm.)
+
+D. Signs kept inside the figure (15-16, 18, 26, 52). 'produccion 700?',
+'produccion 8 00', 'produccion 900' and a sign. The card says only 'Si
+no es la cifra que usted quiso escribir'. A worker who wanted 700 may
+well take '700?' as her figure.
+
+E. A long figure is cut at fourteen figures with no warning (27). The
+card is silent. No real plant figure is that long; I only note it.
+
+F. After the two new-line keys no +? comes out (5, 9, 11). The card says
++? means 'La máquina espera', so an empty line left me unsure it was
+waiting. It was.
+
+G. The mains (30-31, 55-57). The card's line about 'produccion sin
+ninguna cifra' is true. The card does not say that this is what a power
+cut does, nor that after one the figure keys do not go down until 1...
+is pressed (its 'NO BAJAN' heading does cover the cure, and the cure
+worked).
+
+H. Typing while it prints (12, 38, 40). The card is true in all three:
+smudge, kept figure safe. It does not say that what she typed meanwhile
+is thrown away; 'pregunte' leads her to find out.
+
+I. 'SI SE EQUIVOCA ANTES DE +?' does not mention 1... and did not need
+it (6, 47). Consistent with the machine.
+
+Everything else on the card was true each time I tried it: noting,
+asking, changing, the letters and zb heading, the A... heading, the
+empty answer."
+
+And of the tired worker:
+
+"In every case I could get back to a good state from the card alone. In
+every case but one, a wrong state either showed as silence or as a
+figure that looks wrong. The one is the old figure answered after
+letters."
+
+HER PAGE, WHOLE
+
+Up to the first time she switched it off.
+
+      +?123+?
+      produccion 123
+      +?+?
+      produccion 123
+      +?450+?
+      produccion 450
+      +?99
+      460+?
+      produccion 460
+      +?77
+      +?
+      produccion 460
+      +?tppzb
+      500+?
+      produccion 500
+      +?
+      +?
+      produccion 500
+      ######## and a sign, then  600
+      +?
+      +?
+      produccion 600
+      +?700?+?
+      produccion 700?
+      +?+?
+      produccion 700?
+      +?7+00+?
+      produccion 700
+      +?8 00+?
+      produccion 8 00
+      ####?
+      produccion 850
+      +?99
+          860+?
+      produccion 860
+      +?zb+?
+      produccion 860
+      +?oppzb900+?
+      produccion 900
+      +?3+?
+      produccion 3
+      +?900 and a sign, then +?
+      produccion 900 and the sign
+      +?12345678901234567890+?
+      produccion 12345678901234
+      +?1200+?
+      produccion 1200
+      +?
+
+Switched on again, up to the second time.
+
+      +?+?
+      produccion
+      +?30300+?
+      produccion 30300
+      +?300+?
+      produccion 300
+      +?zbhola
+      +?
+      produccion 300
+      +?400+?55, a sign, 049, a sign, 7, two signs, 89, a sign, then  400
+      +?
+      +?
+      produccion 400
+      +?450+?99, a sign, then produccion 450
+      +?+?
+      produccion 450
+      +?ypp+?
+      produccion 450
+      +?u00+?
+      produccion 00
+      +?60zb+?
+      produccion 60
+      +?700+
+      700+?
+      produccion 700
+      +?ippzb+?
+      produccion 700
+      +?500 +?
+      produccion 500
+      +? +?
+      produccion 500
+      +?800?+?
+      produccion 800?
+      +?800+?
+      produccion 800
+      +?95
+
+Switched on again, to the end.
+
+      +?
+      +?
+      produccion
+      +?800+?
+      produccion 800
+      +?opp+?
+      produccion 800
+      +?
+
+MY READING
+
+Nothing she found is a fault against the listing. The machine did what
+is written, and what is written is what you ruled. The trouble is in
+what the ruling and my writing of it leave open.
+
+M1 is true of the machine. I had not seen it. Her 42, 48 and 59 are one
+case. The node counts her in letters and drops what she types. She
+presses 1... and the node counts her in figures. She types +?. There is
+no figure on the line, so the node takes it for a question and answers
+with the figure held. From her seat she noted a figure and the machine
+said yes.
+
+It is the case you ruled on yesterday. I had asked whether the node
+should answer zb typed in letters, and you said no: an answer is how
+she knows a figure was taken, and if she forgets the key and the node
+answers with the old figure, a worker who does not read walks away
+believing. This is that, by another road. She forgets the key for the
+figure and remembers it for the +?.
+
+The mend made it. By the fourth listing the letters would have been
+kept and printed back to her, and she would have seen ypp under
+produccion. I did not try that on the fourth writing. The fifth drops
+them, and what is left is a bare +?.
+
+My check of the card did not catch it. You told me to check each line
+in every case where the machine is silent, and I tried seven. This is a
+case where the machine is not silent, and I did not go looking for
+those.
+
+Her conditions on the card, against her own page. I have tried nothing
+more at the machine for them.
+
+   C1  A line of advice. Nothing of the machine rests on it.
+   C2  True. Her 15, 18, 26 and 52: a ?, a space and a sign are kept
+       with the figure.
+   C3  True. Her 15, 45 and 52.
+   C4  True. Her 24. A space brushed there does no harm, her 50.
+   C5  True of the machine switched off and on, her 31 and 57. A cut of
+       the mains at the wall is still not tried.
+   C6  True. Her 5, 9 and 11.
+   C7  True. Her 13, 39 and 41.
+   C8  True of the machine as it stands. It is hers to put on or leave
+       off when you have ruled on M1.
+
+I have not made a sixth card. C8 and the heading for letters both wait
+on your ruling, and a card that is true today may not be true of the
+machine you rule for.
+
+Her wishes are yours. W1 is the second way she allows for M1. W3 is the
+memory, and it is not in this machine. W4 is her wish 8 of Tuesday,
+held for the gate.
+
+WHAT IT COST
+
+   One hour: a quarter to seat her, and three quarters at the machine.
+   54 turns, 312 keys and 197 seconds of printing come to fifty minutes
+   and a half.

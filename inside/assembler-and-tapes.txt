@@ -1,0 +1,107 @@
+THE ASSEMBLER, SIZED WITHOUT THE HANDBOOKS. AND THE TWO TAPES.
+P. Hillier, Santiago. Thursday 23 December 1971.
+For the minister. Paper. What I say of the family's own programs is
+from memory, and is to be checked against the maker's books in week 9.
+
+THE ASSEMBLER FOR THE NODES
+
+   What it does. It reads a node's program as written: a name for a
+   place, a mnemonic, what it works on. It gives the bytes for the PROM
+   programmer, each with its address, and a listing. Today that is done
+   by hand at eight bytes an hour. A node's full 1,024 bytes are 128
+   hours of one man.
+
+   It cannot be written in FOCAL. FOCAL reckons with numbers. It does
+   not take a line of letters apart. So the assembler is written in the
+   sector machine's own language, and needs the maker's assembler to
+   make it, once. That one I know only from memory.
+
+   Its size, counted from what it must hold:
+      the node's mnemonics, 46, each a name and    about 140 words
+      a pattern, three words
+      the names in one node's program: I count     about 400 words
+      43 in the fifth writing, which is a third
+      of a node. Say 130 names of three words.
+      the work: read a line, find the fields,      600 to 900 words
+      look up, reckon a number, twice through,
+      print and punch
+      In all                                       1,150 to 1,450 words
+   Of 4,096. It fits with room, if FOCAL is not in the machine at the
+   same time. The two would be loaded in turn, from tape.
+
+   Its time. A full node is about 700 lines. On the teleprinter's own
+   reader, at under seven characters a second:
+      the tape read twice, about 10,000 characters a time   50 minutes
+      the listing printed, about 20,000 characters          50 minutes
+   Under two hours a node, against 128. The PROM is still burned by
+   hand from the listing, at 240 bytes an hour, until the programmer
+   reads a tape. That is not designed.
+
+   What our teleprinter's alphabet does to it. One case of letters, and
+   the figures behind a shift. My listings write addresses with the
+   letters A to F among the figures. On this keyboard that is a shift
+   between every two characters. The assembler's numbers should be
+   written in eights, as the family does, or in tens.
+
+   What I cannot size before the handbooks: the maker's assembler that
+   makes ours, how many words it leaves for names, and what it wants of
+   the tape.
+
+THE FIVE-UNIT AND THE EIGHT-UNIT TAPE
+
+   The matter. The teleprinters in the ENTEL store are five-unit
+   machines at 50 baud. The family's programs, FOCAL among them, are
+   issued on tape of eight channels, punched for a teleprinter of eight
+   units at 110 baud. Two things follow, and the second is the larger.
+
+   1. The tape cannot be read. A five-unit reader has five pins.
+
+   2. FOCAL speaks the other alphabet. It prints and reads signs that
+      our machine does not have. The star, for one, is its prompt and
+      its sign for multiplying, and I believe the semicolon and the
+      quotation mark are in its language too. So even carried over,
+      FOCAL as issued cannot be typed at a Siemens. Its reading and
+      printing would have to be changed, and other signs chosen.
+
+   What the question needs before it can be answered:
+      a. Whether the store's machines have the tape reader and the
+         punch fitted. I have seen one machine and it has neither.
+      b. FOCAL's manual: which signs it uses, and how much of it reads
+         and prints.
+      c. Whether Havana has FOCAL running, on which teleprinter, and
+         whether they changed it. That is in my letter.
+      d. The price of one eight-unit teleprinter with reader and punch,
+         and whether it is sold to Chile.
+
+   The roads, as far as I can see them without the books:
+
+                      A. An eight-unit     B. Carry FOCAL     C. Do without
+                      teleprinter for      over once, and     FOCAL in the
+                      each sector          change its         pilot
+                      machine              alphabet
+   FOCAL runs         as issued            after the change   no
+   Tape               as issued            ours: five units,  ours
+                                           three characters
+                                           a word, a loader
+                                           keyed in by hand
+   Loading FOCAL      from its tape        about half an      none
+                                           hour at 50 baud
+   Bought abroad      one machine a        nothing            nothing
+                      sector, 25 in the
+                      end. From memory,
+                      over a thousand
+                      dollars each
+   Armando's rule     a machine Santiago   all of it ours,    all of it ours
+                      cannot rebuild       and the change
+                                           is on our paper
+   Quintana           a Californian        asks nothing of    asks nothing
+                      supplier, or         California after
+                      near it              the first tape
+   The planners       have FOCAL           have FOCAL with    have the
+                                           other signs        morning sheet
+                                                              and no more
+
+   I would not choose before the books and the letter. B is the most
+   work for this bench and the least bought. C costs the planners their
+   language and costs the pilot nothing it has promised: the morning
+   sheet is a program of ours either way.

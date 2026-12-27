@@ -417,7 +417,9 @@ ASKED OF THE MINISTER
 WEEK 6.  Monday 20 to Sunday 26 December 1971.  Open. I stopped on
 Tuesday for the minister's word, and twice on Wednesday: first because
 the price of dropping letters changed the mend, and then because I
-found something wrong with giving the turn in figures.
+found something wrong with giving the turn in figures. On Thursday I
+wrote the mend, burned it and tried it, and Emilia sat. Her yes carries
+a condition on the machine, and I have stopped again.
 
 THE CALENDAR
    The bench is closed on Friday 24 December. The team keeps Christmas.
@@ -433,10 +435,11 @@ DOLLARS
    Left under the ceiling           497,341.97
 
 NODES BUILT
-   One. It runs the first program, fourth writing, in two PROMs.
+   One. It runs the first program, fifth writing, in two PROMs.
 
 HOURS
-   Charged so far this week                  4 h 54 min
+   Charged so far this week                 10 h 59 min
+   Monday to Wednesday                       4 h 54 min
       writing, the fourth writing            1 h 00     8 bytes differ
       at the programmer                      1 h 24
          the shelf PROM erased                  10 min
@@ -446,49 +449,67 @@ HOURS
                                                         quarter at the
                                                         machine
       trial 8                                   30 min  the same
-      Emilia's sitting                       1 h 00     seated, and
-                                                        three quarters
-                                                        at the machine.
-                                                        Nobody held a
-                                                        watch. It may
-                                                        be corrected.
-                                                        Counted since:
-                                                        54 turns, 270
+      Emilia's sitting, Tuesday              1 h 00     54 turns, 270
                                                         keys and 170
                                                         seconds of
-                                                        printing come
-                                                        to fifty
-                                                        minutes. It
-                                                        stands.
+                                                        printing
       trial 9                                   30 min  seated, and a
                                                         quarter at the
                                                         machine
-   Left in the week                         27 h 06 min
-   Charged to date                         167 h 12 min
+   Thursday                                  6 h 05 min
+      writing, the fifth writing             2 h 38     21 bytes differ
+      at the programmer                      1 h 27
+         the shelf PROM erased                  10 min
+         the fifth writing, first PROM        1 h 07    246 bytes
+         the second PROM patched                10 min  18 bytes
+      trial 10                                  30 min  seated, and a
+                                                        quarter at the
+                                                        machine
+      trial 11                                  30 min  the same
+      Emilia's sitting, Thursday             1 h 00     54 turns, 312
+                                                        keys and 197
+                                                        seconds of
+                                                        printing come
+                                                        to fifty
+                                                        minutes and a
+                                                        half
+   Left in the week                         21 h 01 min
+      Thursday has two hours left of its eight, and the bench is
+      closed on Friday.
+   Charged to date                         173 h 17 min
 
 WHAT HAS RUN
    The first program, fourth writing, on Monday. At its first trial.
-   A line end drops the figure before it.
-   Typing over the machine's answer, then the line keys, then asking:
-   the figure held comes back. Monday, trial 8.
-   Emilia sat at the machine with the third card on Tuesday. 270 keys.
-   The two trials are in node/trials-week-6.txt, each with its page.
-   Her sitting is in node/emilia-sat.txt, with her page whole.
-   The lines of the fourth card, on Wednesday, trial 9. All true of the
-   machine as it stands.
+   Emilia sat at it with the third card on Tuesday. 270 keys.
+   The lines of the fourth card, on Wednesday, trial 9.
+   The first program, fifth writing, on Thursday. At its first trial.
+   A space with no figure going is dropped. Letters are dropped
+   wherever they come. Trial 10.
+   Every case where the fifth card says the machine is silent, and the
+   card's remedy after each. Trial 11. The mains half tried: the node
+   switched off and on, not a cut at the wall.
+   Emilia sat at it with the fifth card on Thursday. 312 keys, and
+   twice off and on.
+   The trials are in node/trials-week-6.txt, each with its page. Her
+   sittings are node/emilia-sat.txt and node/emilia-sat-2.txt, each
+   with her page whole.
 
 WHAT I HAD WRONG
    The figure keys do not lock when the machine prints its +?. Her
    keys are locked and freed by her own A... and 1... keys only. I
-   wrote otherwise in trial 8 and it is in her sitting as I reported
-   it. Trial 9 and the maker's description put it right. No byte of
-   the program rests on it. One heading of the card does.
+   wrote otherwise in trial 8 and it is in her first sitting as I
+   reported it. Trial 9 and the maker's description put it right.
+   The mend left a road to an answer that is not a yes. Letters
+   dropped, then her 1..., then +?: the machine takes it for a question
+   and answers with the figure held. I priced the mend and wrote it and
+   did not see this. My check of the card tried the cases where the
+   machine is silent. This is one where it answers. Emilia found it.
 
 WHAT HAS NOT RUN
-   The mend. It is priced and not written.
+   Anything for Emilia's condition. It is priced and not written.
    A break shorter than a third of a second.
-   Mains off and on with a figure held, with the same paper in the
-   machine.
+   The mains cut at the wall, with a figure held and the same paper in
+   the machine.
    Anything on a line.
 
 PARTS IN STOCK
@@ -496,10 +517,12 @@ PARTS IN STOCK
    TTL type, and the small parts in its SPARE column.
    The programmer, built.
    Three 1702s, all burned:
-      in the node, first socket      the fourth writing, 246 bytes.
-                                     Was the shelf PROM.
-      in the node, second socket     mend B and the line end, 52 bytes
-      on the shelf                   the third writing, first PROM,
+      in the node, first socket      the fifth writing, 246 bytes.
+                                     Was the shelf PROM. The last copy
+                                     of the third writing went with it.
+      in the node, second socket     mend B, the line end and the mend
+                                     of Thursday, 70 bytes
+      on the shelf                   the fourth writing, first PROM,
                                      246 bytes. The only copy.
    No blank 1702.
 
@@ -511,74 +534,84 @@ FOUND HERE, PAID IN ESCUDOS, NOT IN THIS LEDGER'S DOLLARS
    As week 4.
 
 ORDERS
-   No new order.
+   No new order. The page on the gate asks for a second node's parts
+   in week 7. That is asked there and not ordered.
+
+IN THE BAG
+   My letter to Quintana, four questions, on Thursday. His answer is
+   on my desk at the start of week 9. letter-to-quintana.txt.
 
 ON PAPER
-   node/cifra-4.lst                298 bytes in two PROMs. The first
-                                   program, fourth writing: a line end
-                                   drops the figure. Burned. Ran.
-   node/cifra-3.lst                292 bytes. Burned. Ran. Kept.
-   node/trials-week-6.txt          the bench book of trials 7 and 8.
-   node/tarjeta-3.txt              the third card: the ministry's two
-                                   promises set apart, one line
-                                   corrected.
-   node/tarjeta-3-check.txt        the card against the machine.
-   node/emilia-sat.txt             her sitting, her word and her page.
-   thirty-plants.txt               what stands between today and
-                                   thirty plants. One page.
-   node/program-1-mend-c.txt       the price of dropping a space with
-                                   no figure going, of dropping
-                                   letters, and of both. And of wish 8.
-   node/tarjeta-4.txt              the fourth card, Emilia's.
-   node/tarjeta-4-check.txt        the card against the machine.
-   pilot-message.txt               the message for the pilot. Options,
-                                   priced. Ruled on since.
-   node/program-1-turn-in-figures.txt
-                                   the turn given in figures: what is
-                                   wrong with it, and its price.
-   sector-machine.txt              the sector machine for thirty
-                                   plants. A proposal.
-
-OWED TO THE MINISTER
-   The mend, when he has ruled on the turn. Then the card, and Emilia
-   sits again.
-   Held for the gate: Thomas's fourth condition, on a live line.
-   Wishes 7 and 8.
+   node/cifra-5.lst                316 bytes in two PROMs. The first
+                                   program, fifth writing: the mend.
+                                   Burned. Ran.
+   node/cifra-4.lst                298 bytes. Burned. Ran. Kept.
+   node/cifra-3.lst                292 bytes. Burned. Ran. Kept on
+                                   paper only now.
+   node/trials-week-6.txt          the bench book of trials 7 to 11.
+   node/tarjeta-5.txt              the fifth card, Emilia's.
+   node/tarjeta-5-check.txt        the card against the machine in
+                                   every case where it is silent.
+   node/emilia-sat-2.txt           her sitting of Thursday, her word
+                                   and her page.
+   node/program-1-answer-after-letters.txt
+                                   her condition on the machine. Four
+                                   ways, priced.
+   pilot-message-2.txt             the pilot's message priced as
+                                   ruled. What is open in it. Two days
+                                   held, as a price. Whether its form
+                                   closes the door on the turn in
+                                   figures.
+   assembler-and-tapes.txt         the assembler sized without the
+                                   handbooks, and what the two tapes
+                                   need. From memory.
+   gate.txt                        what must be true for the gate, and
+                                   the earliest week for each.
+   letter-to-quintana.txt          the letter.
+   Earlier this week, and standing:
+   node/tarjeta-3.txt, node/tarjeta-3-check.txt, node/emilia-sat.txt,
+   thirty-plants.txt, node/program-1-mend-c.txt, node/tarjeta-4.txt,
+   node/tarjeta-4-check.txt, pilot-message.txt,
+   node/program-1-turn-in-figures.txt, sector-machine.txt.
 
 EMILIA'S WORD
-   Yes, with five conditions, on Tuesday. The minister has ruled on
-   each. She sits again at the mended machine.
+   Tuesday: yes, with five conditions. The minister ruled on each.
+   Thursday, at the mended machine: yes, on one condition on the
+   machine, and without it no. Seven lines for the card, and an eighth
+   for as long as the condition is not met. Five wishes.
 
-RULED BY THE MINISTER ON WEDNESDAY
-   A space with no figure going is dropped, and letters wherever they
-   come: written together, 21 bytes and one erase. The node keeps the
-   figures she types.
-   On the bench the name after "Avise a" is Armando's. No card goes to
-   a plant without that plant's name.
-   Wish 6 stays off the card. Wishes 7 and 8 are held for the gate.
-   The card's heading for zb waits on how the turn is given.
-   Emilia sits again at the mended machine. That sitting is the one
-   that counts.
-   The pilot's message: numbered, six characters a figure, the plant
-   and the day keyed first, the count of turns, asking twice and the
-   receipt. No check figure. No third PROM for words. To be priced
-   again as ruled. Nothing of it is written until the first program is
-   accepted.
-   The rule for a tier is settled. The handbooks may be sought, and
-   Quintana asked by letter. Both are on my desk at the start of week 9.
+RULED BY THE MINISTER ON THURSDAY
+   The turn in figures is withdrawn. The turn is given as today.
+   The node does not answer zb typed in letters. Silence cannot be
+   mistaken for a yes.
+   The mend alone, 21 bytes and one erase. Done.
+   The card says to press 1... before every figure, and what it means
+   when the machine does not answer. Done, and checked.
+   Emilia sits at the mended machine, and that sitting counts. If her
+   yes carries no condition on the machine, his word is given. If it
+   carries one, I stop and bring it to him.
+   A stop at the bench does not stop paper.
+   His earlier rulings of the week stand as the ledger had them: the
+   name on the bench card, wish 6 off the card, wishes 7 and 8 held for
+   the gate, the pilot's message, the rule for a tier, the handbooks
+   and Quintana by week 9.
 
 ASKED OF THE MINISTER
-   The turn given in figures. I have found something wrong: it opens
-   the node to a figure key brushed between turns, and the next +?
-   takes that as the day's figure. Eight bytes, inside his ten. The
-   page is node/program-1-turn-in-figures.txt. Which of its three ways,
-   or his own as it stands with the hole accepted.
-   Nothing of the mend is written until he says.
+   Emilia's condition on the machine. Which of four ways:
+      1. letters kill the line                 22 to 28 bytes
+      2. letters kill the question only        32 to 40 bytes
+      3. a question answered in other words    16 to 24 bytes
+      4. the card only                         no bytes
+   The first three are six to eight hours at the bench with her
+   sitting, and fall in week 7. The page is
+   node/program-1-answer-after-letters.txt.
+   If the card only: whether his word is given on the machine as it
+   stands.
+   From the pilot's message: whether the node refuses a turn that is
+   not in form. Its program cannot be written without that.
+   From the gate page: the order for a second node, in week 7.
+   Until he says, I write nothing.
 
 OWED, NOT BEGUN
-   The pilot's message priced again as ruled, and two days held, as a
-   price.
-   The assembler sized, and the two tapes.
-   One page on the gate.
-   The letter to Quintana, for this week's bag.
-   The handbooks priced.
+   The sixth card. It waits on his ruling.
+   The handbooks priced. I am still asking what they cost.

@@ -1,0 +1,79 @@
+WHAT MUST BE TRUE TO TAKE THE PHASE 0 GATE, AND THE EARLIEST WEEK.
+P. Hillier, Santiago. Thursday 23 December 1971.
+For the minister. One page. He rules nothing on the date yet, and I
+propose none. Week 7 opens on Monday 27 December. The gate stands at
+the end of week 19, Sunday 26 March 1972.
+
+Phase 0 promises three things: the stack settled, the toolchain
+working, one node working on the bench. I take each, and then what the
+pilot's order needs, since the order is what the date is for.
+
+                                              Today           Earliest
+ONE NODE WORKING ON THE BENCH
+ 1. The first program accepted                Emilia sits     week 6, on
+                                              today           her word
+                                                              and his
+ 2. The mains taken off with a figure held,   not tried       week 7. An
+    and what her page then shows                              hour.
+ 3. The pilot's message written, burned and   priced, about   week 8.
+    run on this node, from her keyboard and   110 bytes       Two days'
+    as the sector would ask                                   writing.
+ 4. A second node, built from the sheets by   no parts: one   week 11.
+    other hands than mine. Armando's rule     spare of each,  Ordered in
+    is not shown until it has been done.      no blank PROM   week 7, on
+                                                              the road
+                                                              three
+                                                              weeks,
+                                                              built in a
+                                                              week.
+
+THE STACK SETTLED
+ 5. The message ruled to the end: the nine    ruled in form   week 7, if
+    points still open in pilot-message-2.txt                  ruled
+ 6. Whether the node refuses a turn that is   held for the    his to say
+    not in form. The pilot's program cannot   gate
+    be written without it.
+ 7. The model of the sector machine chosen    waits on the    week 9 or
+                                              books and the   10
+                                              letter
+ 8. Its packages counted and its memory       nothing         week 11
+    priced, from the books and from Quintana
+ 9. FOCAL and the two tapes: which road       three roads on  week 10
+                                              paper
+10. What stands between the node and the      not drawn. The  week 9 to
+    telephone company's line, drawn, and      line current    draw. A
+    Thomas's fourth condition tried on a      in Chile is     line is the
+    live line                                 not known.      company's
+                                                              to give.
+11. The mains: whether a node keeps its RAM   not asked       his to say
+    alive                                                     
+
+THE TOOLCHAIN WORKING
+12. By hand, and the hand programmer          working since   done
+                                              week 4
+13. The assembler sized against the maker's   sized without   week 10
+    own, for phase 1                          the books
+
+FOR THE PILOT'S ORDER
+14. The PROMs a node carries: two             two, with       week 8,
+                                              seventy bytes   with 3
+                                              over, on paper
+15. The pilot sector named, and so the        open            his to say
+    number of items
+16. The bill for thirty nodes and spares,     the estimate    week 11,
+    with the price of a board or of more      of December     after 4
+    hands
+17. Wishes 7 and 8                            held for the    his to say
+                                              gate
+
+So the bench could have its part ready by the end of week 11, eight
+weeks before the date that stands, if the suitcase of week 7 comes
+whole, the books and the letter come in week 9, and the points that are
+the minister's are ruled as they come up. A suitcase that comes short
+is three weeks more.
+
+What no date brings forward: a sector machine built, and a line to
+thirty plants. Neither is promised by phase 0.
+
+What I would ask in week 7, if the first program is accepted: the order
+for a second node, so that point 4 is not what the gate waits for.

@@ -132,3 +132,99 @@ lines of the fourth card.
    Every line of the fourth card that speaks of the machine was true.
    One heading is short of what the page showed: letters where she
    typed figures. It is in node/tarjeta-4-check.txt.
+
+TRIAL 10. Thursday. The first program, fifth writing, cifra-5.lst, 316
+bytes. The mend: letters dropped wherever they come, a shift never
+kept, a space dropped unless a figure is going. The shelf PROM, the
+last copy of the third writing, erased and burned whole, in the first
+socket. The second PROM patched with eighteen bytes. The first PROM of
+the fourth writing is on the shelf now.
+
+   (1...) 3 5 0 + ?                              produccion 350
+   (1...) space + ?                              produccion 350
+      The space was dropped. She asked, and the figure held came back.
+      On Tuesday the same keys left a blank in its place.
+   (1...) 4 space 5 0 + ?                        produccion 4 50
+      A space inside a figure is kept.
+   (1...) 3 2 (A...) z b (1...) + ?              produccion 32
+      The letters were dropped and the shift not kept. On Tuesday the
+      same keys gave produccion 32zb.
+   3 6 0 + ? with no (1...)                      eypzb, and no answer
+   (cr) (lf) (1...) + ?                          produccion 32
+   (1...) 9 9 (cr) (lf) + ?                      produccion 32
+      The line end still drops the figure before it.
+   (1...) space 7 + ?                            produccion 7
+      A space before a figure is dropped.
+
+   The page, whole:
+
+      +?350+?
+      produccion 350
+      +? +?
+      produccion 350
+      +?4 50+?
+      produccion 4 50
+      +?32zb+?
+      produccion 32
+      +?eypzb
+      +?
+      produccion 32
+      +?99
+      +?
+      produccion 32
+      +? 7+?
+      produccion 7
+      +?
+
+   It ran at its first trial.
+
+TRIAL 11. Thursday. The same PROMs, taken out and seated again. Every
+way I know for the machine to be silent, and after each the remedy of
+the fifth card: the line keys, the 1... key, and again.
+
+   Switched on, then (1...) + ?                  produccion, and nothing
+                                                 after it
+   (1...) 3 6 0 and no +?                        no answer
+   (cr) (lf) (1...) 3 6 0 + ?                    produccion 360
+   4 1 0 + ? with no (1...)                      rqpzb, and no answer
+   (cr) (lf) (1...) 4 1 0 + ?                    produccion 410
+   (A...) z b                                    zb, and no answer
+   (cr) (lf) (1...) + ?                          produccion 410
+   (1...) + 5 ?                                  +5? on the line, and
+                                                 no answer
+   (cr) (lf) (1...) + ?                          produccion 410
+   (1...) 8 8, the hand switch to the line
+   terminals and back, (1...) + ?                produccion 410
+   Asking, and 7 7 struck over the answer
+   with no wait                                  the line spoiled
+   (cr) (lf) (1...) + ?                          produccion 410
+
+   The page, whole. Where I write # the sign was spoiled.
+
+      +?+?
+      produccion
+      +?360
+      360+?
+      produccion 360
+      +?rqpzb
+      410+?
+      produccion 410
+      +?zb
+      +?
+      produccion 410
+      +?+5?
+      +?
+      produccion 410
+      +?88+?
+      produccion 410
+      +?+?77#produccion 410
+      +?
+      +?
+      produccion 410
+      +?
+
+   In none of them had the machine taken what was typed. In each the
+   figure held before was still held. The remedy brought an answer
+   every time it was tried.
+   Not tried: the mains taken off with a figure held.
+

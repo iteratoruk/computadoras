@@ -1,0 +1,151 @@
+AN ANSWER AFTER LETTERS. EMILIA'S CONDITION ON THE MACHINE, AND ITS PRICE.
+P. Hillier, Santiago. Thursday 23 December 1971.
+For the minister. Emilia's yes carries a condition on the machine, so I
+have stopped, as you ruled. Nothing is written and nothing is burned.
+Her sitting is node/emilia-sat-2.txt.
+
+WHAT SHE FOUND
+
+   She types a figure and forgets the 1... key. Letters come out. She
+   remembers the key, presses it, and ends with +?. The machine answers
+   produccion and the figure it held before. Three times:
+
+      +?ypp+?                she meant 600
+      produccion 450
+
+      +?ippzb+?              she meant 800
+      produccion 700
+
+      +?opp+?                she meant 900
+      produccion 800
+
+   The card says that when the machine does not answer it did not take
+   the figure. She reads that the other way too: it answered, so it
+   took it. Here it answers and has taken nothing.
+
+WHY THE MACHINE DOES IT
+
+   It does what is written. While the node counts her in letters,
+   whatever she types is dropped. Her 1... puts the count in figures.
+   Then +? comes on a line that holds no figure, and a turn with no
+   figure in it is a question. The node answers a question with the
+   figure held.
+   The mend made it. By the fourth listing the letters would have been
+   kept and printed back, and the answer would have been produccion
+   ypp. I did not try that then. Dropping the letters took the warning
+   off her page with them.
+   It is what you ruled out on Wednesday, when you refused the node
+   answering zb typed in letters: if she forgets the key and the node
+   answers with the old figure, a worker who does not read walks away
+   believing. I wrote the mend and checked the card, and did not see
+   that the mend leaves one road to the same place.
+
+WHAT IS NOT WRONG
+
+   The figure held is never lost by it. Asking on a clean line, and
+   asking after a brushed space, are answered truly.
+   A worker who reads the answer against her own figure is not
+   deceived. The answer is true. It is the answer to a question she did
+   not ask.
+
+FOUR WAYS. NONE IS WRITTEN. THE BYTES ARE MY ESTIMATE, AND I COUNT
+BEFORE I ASK FOR THE HOURS.
+
+   1. Letters kill the line.
+      Once a letter has been dropped, the node takes nothing more from
+      that line and answers nothing, until one of the two line keys. A
+      space is no letter: it prints nothing, and it kills nothing.
+         From her seat: letters on the page, and silence. The card's
+         remedy is already the right one, word for word: the two line
+         keys, 1..., and note it again.
+         Bytes: 22 to 28. Three are changed in the first PROM and the
+         rest are new, in the second. It needs no new register: the
+         one that says a figure is going can carry a third state.
+         Her three cases become silent. So do four that are answered
+         today: a question asked on the line where zb came out (her
+         22), a figure typed again after letters without the line
+         keys (her 23), u00 (her 43) and 60zb (her 45). In each the
+         card already tells her to use the line keys.
+
+   2. Letters kill the question only.
+      After a letter has been dropped, a +? with no figure on the line
+      is not answered. A figure typed after the letters on the same
+      line is still taken.
+         From her seat: her 23 goes on working. Her three cases are
+         silent.
+         Bytes: 32 to 40. The state must outlast a figure begun after
+         the letters, and all sixteen registers are in use, so it goes
+         into the RAM, which costs more to reach.
+         The card cannot say it in one line. Letters on the page would
+         sometimes mean silence and sometimes not.
+
+   3. A question is answered in other words than a noting.
+      It is Emilia's wish W1, and the second form of her condition.
+      The node answers a noting as now, and a question with another
+      word before the figure.
+         From her seat: an answer comes in all three cases, and its
+         word is different.
+         Bytes: 16 to 24, most of them in the first PROM, which has
+         ten cells free. The word is text.
+         It rests on reading. A worker who does not read sees that the
+         machine answered.
+
+   4. The card only.
+      Her lines C1 and C8 go on the card: compare the answer with your
+      own figure, and if letters came out and the machine answers all
+      the same, it is the old figure.
+         No bytes. The machine stays as burned.
+         It is the thing you refused on Wednesday, left in and written
+         on the card.
+
+WHAT EACH COSTS AT THE BENCH
+
+                          1          2          3          4
+   bytes that differ      22 to 28   32 to 40   16 to 24   none
+   writing                2 h 45     4 h 00     2 h 00     none
+                          to 3 h 30  to 5 h 00  to 3 h 00
+   first PROM             erased and burned whole, 1 h 17  as it is
+   second PROM            patched, about a quarter         as it is
+   trials                 two, an hour                     none
+   Emilia sits again      an hour                          not needed
+   in all, about          6 to 7 h   7½ to 8½ h 5½ to 6½ h none
+   program after, about   340        350        335        316
+                          of 512
+
+   The PROM to erase is the one on the shelf. It holds the first PROM
+   of the fourth writing, and it is the last copy. There is no blank.
+   Thursday has two hours left and the bench is closed tomorrow. Ways 1
+   to 3 are work for the first days of week 7.
+
+WHO WOULD SAY WHAT
+
+   Emilia accepts 1 or 3. Her words: either it stays silent, or its
+   answer must be one she cannot take for a yes. She does not accept 4
+   in place of the machine. Her C8 is for the meantime only.
+   Armando would take 1. Silence and letters on the page is what warns
+   her today, and no figure is lost. He would ask that the card's one
+   remedy go on being the same for every silence, and under 1 it is.
+   Under 2 it is not.
+   Thomas would ask what a false sign on a line does under each. Under
+   1 a false letter between turns kills the plant's next line, and the
+   sector sees no answer and asks again after a line end. Under 3 and 4
+   nothing changes. He would take 1 if the sector's own turn begins
+   with the line keys, and under the telex rule it does.
+   Sebastián has no part in this one.
+
+WHAT YOUR RULINGS ALREADY SAY
+
+   Silence cannot be mistaken for a yes. That is yours, of Wednesday.
+   Ways 1 and 2 are silence. Way 3 is an answer that is not a yes only
+   to someone who reads. Way 4 is an answer.
+   Asking must never lose the figure. All four keep it.
+   The node keeps the figures she types. All four keep it.
+
+ASKED OF THE MINISTER
+
+   Which of the four, or another of your own.
+   If 1, 2 or 3: I write it, erase the shelf PROM and burn in week 7,
+   try it, and Emilia sits again. Whether that sitting is then the one
+   that counts is yours to say.
+   If 4: whether your word is given on the machine as it stands.
+   Until then I write nothing.

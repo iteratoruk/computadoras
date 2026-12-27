@@ -1,0 +1,44 @@
+LETTER TO ROLANDO QUINTANA FERRER.
+P. Hillier, Santiago. Thursday 23 December 1971.
+By the minister's leave. It goes in this week's bag. I read nothing of
+the answer before the start of week 9, Monday 10 January 1972.
+
+Compañero Quintana:
+
+The minister has asked me to put four questions to you before the gate,
+so that the choice of the sector machine does not wait on it. We mean
+to build in Santiago a machine of twelve bits on the pattern Havana
+followed in 1970, with 4,096 words, a teleprinter and paper tape. One
+is needed for a pilot of thirty plants, and about twenty-five in the
+end. Nothing of it is drawn. What you answer decides what is drawn
+first.
+
+1. The memory. 4,096 words of twelve bits. Is Havana's memory of
+   cores? Where did the cores come from, and from whom? Were the planes
+   bought strung, or strung in Havana, and by how many hands in how
+   many weeks? What did one memory cost, in what money? Would Havana
+   supply a second set, or teach us to make one? I will not price a
+   memory before I have your answer.
+
+2. The drawings. Can Havana's drawings be had in Santiago? In what
+   state are they: the logic complete, the memory, the wiring lists,
+   the parts named? Which of the maker's machines did they follow, and
+   from which of the maker's books? Is the machine serial or parallel?
+   Do the maker's programs run on it as issued, and from which tape?
+
+3. The parts. Which parts did Havana buy, where, and by what road? I
+   have read that most were Japanese. Which firms, which families of
+   logic, and could the same road carry parts for Santiago? What could
+   not be had that way and had to be found elsewhere?
+
+4. The time and the hands. From the first drawing to the first program
+   run: how many months, and how many people, of what trades? How many
+   machines have been built since, and how long did the second take? It
+   is the only measure I have for my own bench.
+
+If any of these cannot be answered on paper, say which, and I will ask
+it in the room at the gate.
+
+With thanks,
+P. Hillier
+The bench, Santiago
