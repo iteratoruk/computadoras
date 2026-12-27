@@ -627,7 +627,8 @@ OWED, NOT BEGUN
 
 WEEK 7.  Monday 27 December 1971 to Sunday 2 January 1972.  Open.
 On Monday the minister ruled, and I wrote the mend, burned it and
-tried it three times. Emilia sits next.
+tried it three times. Emilia sat. Her yes carries no condition on the
+machine. I wait for the minister's word.
 
 THE CALENDAR
    Forty hours. Nothing on the calendar closes a day. New Year's Day
@@ -650,17 +651,19 @@ NODES BUILT
    One. It runs the first program, sixth writing, in two PROMs.
 
 HOURS
-   Charged so far this week                  6 h 21 min
-      Monday                                 6 h 21
+   Charged so far this week                  7 h 06 min
+      Monday                                 7 h 06
          writing, the sixth                  3 h 23     27 bytes differ
          at the programmer                   1 h 28
             the shelf PROM erased and
             burned whole                     1 h 17     246 bytes
             the second PROM patched             11 min  24 bytes
          trials 12, 13 and 14                1 h 30     30 min each
-   Left in the week                         33 h 39 min
-      Monday has 1 h 39 left of its eight.
-   Charged to date                         179 h 38 min
+         Emilia's sitting                       45 min  38 turns, 208
+                                                        keys
+   Left in the week                         32 h 54 min
+      Monday has 54 minutes left of its eight.
+   Charged to date                         180 h 23 min
 
 RULED BY THE MINISTER ON MONDAY
    Way 1: letters kill the line until a line key.
@@ -685,6 +688,17 @@ WHAT HAS RUN
    produccion alone when she asks. The card says so already.
    Trial 14. Every heading of the sixth card, where the machine
    answers and where it is silent.
+
+EMILIA'S WORD
+   Yes, with conditions on the card and none on the machine. It is the
+   sitting that counts. Her condition of Thursday is met: she tried it
+   four ways and the machine was silent each time.
+   Seven lines for the card, each true against her own page. Four
+   wishes, which are the minister's.
+   By his ruling of Monday his word is then given. I have not had it
+   from him, and I do not write the first program as accepted until I
+   have.
+   node/emilia-sat-3.txt.
 
 WHAT I HAD WRONG
    My first draft of the mend held the node's count of her case at
@@ -744,17 +758,21 @@ ON PAPER THIS WEEK
    node/trials-week-7.txt          trials 12, 13 and 14.
    node/tarjeta-6.txt              the sixth card.
    node/tarjeta-6-check.txt        its check, answers and silences.
+   node/emilia-sat-3.txt           her sitting, her word and her page.
    order-2.txt                     the second node.
    wishes-for-the-gate.txt         Emilia's five wishes, priced.
    pilot-message-3.txt             the message as ruled, and four ways
                                    to show a report emptied.
 
 ASKED OF THE MINISTER
+   His word that the first program is accepted, now that her yes
+   carries no condition on the machine.
    Whether a break in the loop may wake a dead line, or the eight
    bytes are written.
    Which of four ways shows her that the report has been emptied.
+   Her four wishes of Monday.
 
 OWED
-   Emilia sits at the mended machine with the sixth card. It is the
-   sitting that counts.
+   The seventh card: the sixth with her seven lines of Monday, and its
+   check.
    Sebastián's page of candidates for the pilot sector.

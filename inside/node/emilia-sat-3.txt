@@ -1,0 +1,376 @@
+EMILIA AT THE MACHINE MENDED A SECOND TIME. THE SITTING THAT COUNTS.
+P. Hillier, Santiago. Monday 27 December 1971.
+For the minister. The card was node/tarjeta-6.txt. The program was the
+sixth writing, cifra-6.lst, as burned this morning.
+
+She had the card and the keyboard. I told her nothing of the program.
+She followed the card first. Then she did what a tired worker would do.
+She struck 208 keys in 38 turns and switched the machine off and on
+once. What follows is her word, what she did, her page, and my reading.
+Where I write # the sign on the page was spoiled, or one I cannot name.
+
+Her word is yes, with conditions on the card and none on the machine.
+
+HER WORD
+
+   "Yes, with conditions on the card. I sat down knowing nothing and the
+   card carried me through every heading; when I was careless the
+   machine never kept a figure I could not see on the paper. What I do
+   not like is that it keeps 64 5 and 645? without complaint, and that
+   it stays mute, with no sign at all, when I forget a key. A worker at
+   the end of a shift reads silence as "done". The card says the
+   opposite in capitals, and that line is the most important one on it."
+
+Her conditions on the machine.
+
+   "None."
+
+Her conditions on the card. She writes these in herself.
+
+   - (b1) ADD under "SI LA MÁQUINA NO CONTESTA", as the first line: Casi
+     siempre es porque faltó la tecla  1...  o faltó el  + . Mire la
+     línea: si hay letras, es eso.
+   - (b2) CHANGE under "SI SALEN LETRAS O zb", the line "Faltó la tecla
+     1..." to: Faltó la tecla  1...  A veces las teclas de cifras bajan
+     y escriben letras; a veces no bajan. Es lo mismo.
+   - (b3) CHANGE under "SI SE EQUIVOCA ANTES DE +?", the first line to:
+     Apriete las dos teclas de línea nueva, apriete  1...  y escriba la
+     cifra otra vez.
+   - (b4) ADD under "SI SE EQUIVOCA ANTES DE +?": No corrija con la
+     tecla  1...  sola: la máquina junta lo viejo con lo nuevo.
+   - (b5) ADD under "SI SE EQUIVOCA ANTES DE +?": Siempre las DOS teclas
+     de línea nueva. Con una sola, lo nuevo sale encima de lo viejo y no
+     se puede leer.
+   - (b6) ADD under "MIENTRAS LA MÁQUINA ESCRIBE": La respuesta puede
+     salir cortada o en la misma línea. No la crea: pregunte.
+   - (b7) ADD under "PARA PREGUNTAR QUÉ CIFRA GUARDA LA MÁQUINA", as the
+     last line: Antes de irse, pregunte siempre. Lo que contesta la
+     máquina es lo que queda.
+
+Her wishes.
+
+   - (c1) That the machine refuse a figure with a space or ? in it and
+     say so, instead of keeping it.
+   - (c2) That the machine print something, anything, when it gets +?
+     and cannot take the line, instead of silence.
+   - (c3) That forgetting 1... always behave one way (keys locked), not
+     sometimes letters.
+   - (c4) That the answer always start on its own line even if I typed
+     over it.
+
+WHAT SHE DID, IN HER ORDER, IN HER WORDS
+
+   By the card.
+
+   1. Looked at the page. It showed an empty line and then +?. The card
+   says "DESPUÉS DE CADA RESPUESTA SALE +? La máquina espera", so I took
+   it as waiting. Expected.
+   2. Entered a figure (PARA ANOTAR LA PRODUCCIÓN). Keys: 1... 4 7 2 +
+   ?. Nothing printed for 1...; I was told the letter-only keys locked.
+   Page: +?472+?, then produccion 472, then +?. As the card says.
+   3. Asked what figure is kept (PARA PREGUNTAR). Keys: 1... + ?. Page:
+   +?+? / produccion 472 / +?. As the card says.
+   4. Changed the figure (LA PLANTA PUEDE CAMBIAR LA CIFRA). Keys: 1...
+   5 0 8 + ?. Page: +?508+? / produccion 508 / +?. As expected.
+   5. Asked again. Keys: 1... + ?. Page: produccion 508. The last one
+   counts, as the card says.
+   6. Made a mistake before +? (SI SE EQUIVOCA ANTES DE +?). Keys: 1...
+   5 9 CR LF. Page: +?59, then an empty line with no +?, exactly as the
+   card warns. That heading says only "escriba la cifra otra vez", so I
+   did not press 1... again. Keys: 5 1 9 + ?. Page: 519+? / produccion
+   519 / +?. It worked.
+   7. Touched A... (NO TOQUE LA TECLA A...). Keys: A... 5 2 0. Nothing
+   printed; the figure keys locked and 5 would not go down. As the card
+   says.
+   8. Got letters (SI SALEN LETRAS O zb). Still without 1..., keys: z b.
+   Page: +?zb. As the card describes.
+   9. Recovered as the card says. Keys: CR LF 1... 5 2 0 + ?. Page: new
+   line, 520+? / produccion 520 / +?. Good.
+   10. Typed while the machine wrote (MIENTRAS LA MÁQUINA ESCRIBE).
+   Keys: 1... 6 0 1 + ? and at once 7 and at once 7. Page:
+   +?601+?77#produccion 601 then +?. The answer came on the same line as
+   my typing with a sign I cannot read; "manchado" is fair.
+   11. Did what that heading says: line keys and ask. Keys: CR LF 1... +
+   ?. Page: +? (left alone), new line, +? / produccion 601 / +?. The 77
+   did not count and the figure was not lost, as the card says.
+
+   As a tired worker.
+
+   12. Brushed a figure key, then asked without the line keys. Keys: 7
+   1... + ?. The 7 key went down and printed u. Page: +?u+? and no
+   answer. I looked at the page again: still nothing.
+   13. Recovered with line keys and asked. Keys: CR LF 1... + ?. Page:
+   produccion 601. Nothing was lost.
+   14. Forgot 1... for a whole figure. Keys: 6 1 2 + ?. Page: +?yqwzb.
+   No answer. This is the card's "SI SALEN LETRAS O zb".
+   15. Recovered with only ONE line key (cr), in a hurry. Keys: CR 1...
+   6 1 2 + ?. My figure printed on top of the old letters: #####zb. Then
+   produccion 612 / +?. It took the figure, but the line I typed is
+   unreadable.
+   16. Used only the OTHER line key (lf) after a mistake. Keys: 1... 6 3
+   LF 6 3 0 + ?. Page: +?63, then     630+? pushed to the right, then
+   produccion 630. It took 630, not 63630.
+   17. Corrected a mistake by pressing 1... instead of the line keys.
+   Keys: 1... 6 4 1... 6 4 5 + ?. Page: +?64645+? / produccion 64645.
+   Wrong figure kept, but the page says so plainly.
+   18. Brushed the space bar. Keys: 1... 6 4   5 + ?. Page: produccion
+   64 5. The machine keeps a figure with a space; the card warns of this
+   ("sin espacios").
+   19. Struck ? too early. Keys: 1... 6 4 5 ? + ?. Page: produccion
+   645?. The card warns of this ("sin ?").
+   20. Walked away mid-entry. Keys: 1... 6 4 5 +. Page: +?645+, no
+   answer.
+   21. Came back and asked, forgetting the line keys. Keys: 1... + ?.
+   Page: +?645++? / produccion 645. The figure left on the line replaced
+   the kept one, as the card warns. The answer came out clean although
+   the line had two +.
+   22. Looked at the page, then switched the machine off and on. The
+   page came back as an empty line and +?; I was told the figure keys
+   were locked.
+   23. Asked after the power cut. Keys: 1... + ?. Page: +?+? /
+   produccion  / +?. "produccion" with no figure, exactly as the card
+   says.
+   24. Typed a figure without 1.... Keys: 7 1 0. The keys went down and
+   printed +?uqp.
+   25. Pressed 1... and typed the figure but forgot the line keys. Keys:
+   1... 7 1 0 + ?. Page: +?uqp710+?. No answer.
+   26. Pressed +? again, which the card forbids. Keys: + ?. Page:
+   +?uqp710+?+?. Still no answer.
+   27. Recovered by the card. Keys: CR LF 1... 7 1 0 + ?. Page: 710+? /
+   produccion 710 / +?.
+   28. Changed my mind halfway, then asked without 1.... Keys: 1... 7 2
+   CR LF + ?. Page: +?72, new line, +? / produccion 710. The 72 was
+   thrown away and 710 was still kept.
+   29. Typed a whole second figure before the machine finished. Keys:
+   1... 7 3 0 + ?, then at once 1... 7 4 0 + ?. Page: +?730+?730##7##89#
+   730 then +?. A mess; I could not tell from that line what was kept.
+   30. Line keys and asked. Keys: CR LF 1... + ?. Page: produccion 730.
+   The 740 did not count, as the card says.
+   31. Brushed A... in the middle of a figure. Keys: 1... 7 5 A... 0.
+   Figure keys locked; 0 would not go down. Page: +?75.
+   32. Pressed only 1... and went on, no line keys. Keys: 1... 0 + ?.
+   Page: +?750+? / produccion 750. It worked, and this time I meant 750.
+   33. Typed a word, which the card does not mention. Keys: A... h o l a
+   z b. Page: +?holazb. Nothing happened.
+   34. Asked with the word still on the line. Keys: 1... + ?. Page:
+   +?holazb+?. No answer.
+   35. Line keys and asked. Keys: CR LF 1... + ?. Page: produccion 750.
+   The word did no harm.
+   36. Line keys in the wrong order, then twice. Keys: 1... 9 9 LF CR CR
+   LF 1... 7 6 0 + ?. Page: +?99, an empty line, 760+? / produccion 760.
+   Order and repetition did not matter.
+   37. Forgot the +. Keys: 1... 7 7 0 ?. Page: +?770?. No answer.
+   38. Added +? after it. Keys: + ?. Page: +?770?+? / produccion 770?. A
+   figure with a ? is kept.
+   39. Entered it properly. Keys: 1... 7 7 0 + ?. Page: produccion 770 /
+   +?.
+   40. Looked at the whole page last. It is given in section 5.
+
+WHERE SHE FINDS THE CARD SILENT OR LOOSE, IN HER WORDS
+
+   I found no place where the card says one thing and the machine did
+   the opposite. These are the places where the card is silent or loose:
+
+   - Three different things happen when 1... is forgotten. After
+     switching on, the figure keys are locked. After A..., they are
+     locked. After an answer, they go down and print letters (u, yqw,
+     uqp). The card's heading covers all three, but a worker who has
+     once felt the keys lock will be surprised when her figure comes out
+     as yqw.
+   - "SI NO CONTESTA" does not say the commonest cause. Every time the
+     machine stayed silent for me (steps 12, 14, 25, 26, 34, 37) there
+     were letters on the line or the + was missing. The remedy on the
+     card worked each time.
+   - A second +? without the line keys. The card says "La máquina
+     tomaría lo que quedó escrito en la línea." When there were letters
+     on the line (step 26) it took nothing and still did not answer.
+     When there was a figure (steps 21, 38) it did take it. The warning
+     is right in the dangerous case.
+   - "SI SE EQUIVOCA ANTES DE +?" does not mention 1... again. I did not
+     press it and it worked (step 6). That contradicts the card's
+     "Siempre, antes de cada cifra" only in letter; either way worked.
+   - The card says "las dos teclas". One alone also cleared the line
+     (steps 15, 16), but with only CR the new figure prints over the old
+     line and cannot be read back. The card's rule is the right one; it
+     does not say why.
+   - Typing during printing. The card says "el papel sale manchado" and
+     that what I typed "no vale". Both were true. It does not say the
+     answer may come on the same line as my typing and be half-eaten
+     (step 29 showed only  730 at the end).
+   - A + left on the line. 645++? gave a clean produccion 645. The card
+     is silent on this; it did no harm.
+   - Words. The card is silent on what happens if a worker types letters
+     and +?. Nothing happens and nothing is lost.
+
+WHAT A TIRED WORKER WOULD GET WRONG, IN HER WORDS
+
+   - Forgetting 1.... I did this several times on purpose. The page
+     shows letters or the keys lock; the machine never took a wrong
+     figure from it. The card got me back every time.
+   - Forgetting the line keys before asking. This is the one mistake
+     that silently changes the kept figure (step 21). The page does tell
+     the truth, because the answer shows the new figure, but only a
+     worker who reads the answer and remembers the old figure will
+     notice. The card warns of it clearly.
+   - Correcting with 1... instead of the line keys. It produced 64645.
+     The page shows it; entering again fixes it.
+   - Space or ? inside the figure. The machine keeps 64 5 and 645? as if
+     they were figures. The card tells the worker to check and enter
+     again, and that works, but a worker who only glances will leave a
+     bad figure in the machine.
+   - Typing over the machine. The line is unreadable and I could not
+     tell from it what was kept. Line keys and asking, as the card says,
+     always told me, and the kept figure was always the one from before
+     I interfered.
+   - Touching A.... Harmless. Pressing 1... alone was enough to go on.
+   - Power cut. produccion  with nothing after it is easy to tell apart
+     from a figure.
+
+   In every case I could find out what the machine held by pressing the
+   two line keys, 1..., +?, and I could get back to a good state from
+   the card alone. I never needed Armando Sepúlveda.
+
+HER PAGE, WHOLE
+
+Before she switched off and on.
+
+      
+      +?472+?
+      produccion 472
+      +?+?
+      produccion 472
+      +?508+?
+      produccion 508
+      +?+?
+      produccion 508
+      +?59
+      519+?
+      produccion 519
+      +?zb
+      520+?
+      produccion 520
+      +?601+?77#produccion 601
+      +?
+      +?
+      produccion 601
+      +?u+?
+      +?
+      produccion 601
+      #####zb
+      produccion 612
+      +?63
+          630+?
+      produccion 630
+      +?64645+?
+      produccion 64645
+      +?64 5+?
+      produccion 64 5
+      +?645?+?
+      produccion 645?
+      +?645++?
+      produccion 645
+      +?
+
+Switched on again, to the end.
+
+      
+      +?+?
+      produccion
+      +?uqp710+?+?
+      710+?
+      produccion 710
+      +?72
+      +?
+      produccion 710
+      +?730+?730##7##89# 730
+      +?
+      +?
+      produccion 730
+      +?750+?
+      produccion 750
+      +?holazb+?
+      +?
+      produccion 750
+      +?99
+      
+      760+?
+      produccion 760
+      +?770?+?
+      produccion 770?
+      +?770+?
+      produccion 770
+      +?
+
+MY READING
+
+Her condition of Thursday is met. She tried it four ways without being
+asked: her 12, her 14, her 25 with 26, and her 34. Letters on the line,
+then the 1... key, then +?. Each time the machine was silent, and each
+time the two line keys brought it back with the figure held before. On
+Thursday each of those was answered with the old figure.
+
+She names no condition on the machine. Nothing she found is a fault
+against the listing.
+
+Her conditions on the card, against her own page. I have tried nothing
+more at the machine for them.
+
+   b1  Advice, and true of every silence she met: letters on the line
+       in her 12, 14, 25, 26 and 34, the + missing in her 37, and a
+       turn not ended in her 20.
+   b2  True. After an answer the figure keys go down and print letters,
+       her 12, 14 and 24. After switching on, and after the A... key,
+       they are locked, her 7, 22 and 31. It is her keyboard's own
+       lock, which only her two shift keys move. The machine's letter
+       shift moves her printer and not her keys.
+   b3  True, and harmless. The 1... key is not needed after the line
+       keys, her 6, and it does nothing wrong there, her 9.
+   b4  True. Her 17: 64 and then 645 with only the 1... key between
+       them gave produccion 64645.
+   b5  True of the first line key alone, her 15: the new figure is
+       printed over the old line. With the second alone, her 16, the
+       new figure comes on the next line pushed to the right, and can
+       be read. Either one alone clears the line in the machine. Her
+       line is the safe rule and is true as far as it goes.
+   b6  True. Her 10 and 29.
+   b7  Advice, and true: asking gives what is held. Her own line in the
+       same heading still stands over it. Asked with a figure left on
+       the line, that figure replaces the one held, her 21.
+
+A seventh card with these seven lines is owed. It needs its check, the
+answers and the silences both.
+
+What she found that I had not tried.
+
+   One line key is enough for the machine, her 15 and 16, and the order
+   of the two does not matter, her 36. The listing says so. I had not
+   tried it.
+   A second + before the ? does no harm: 645++? gave produccion 645,
+   her 21.
+   A whole second figure struck while the machine was answering is not
+   taken, her 29 and 30.
+
+The break in the loop that wakes a dead line, which I put to you this
+morning, she could not meet: no key of hers makes one.
+
+Her wishes are yours.
+   c1 is the check of form, which you have ruled for the pilot.
+   c2 is a word of refusal. You have ruled silence.
+   c3 is her keyboard's lock and not the machine's. The machine could
+      stop giving a letter shift after its answer, which is the turn in
+      figures: withdrawn for this program and open for the pilot.
+   c4 I cannot give. The machine begins its answer on a new line
+      already. What she typed over it went onto the same paper at the
+      same moment.
+
+WHAT I ASK
+
+Under your ruling of this morning, if her yes carries no condition on
+the machine your word is given. It carries none. I write the first
+program as accepted only when I have it from you.
+
+WHAT IT COST
+
+   Three quarters of an hour: a quarter to seat her, and half an hour
+   at the machine. 38 turns, 208 keys and 122 seconds of printing come
+   to thirty-nine minutes and a half.
