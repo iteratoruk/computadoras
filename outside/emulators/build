@@ -4,6 +4,7 @@
 # Fetches MAME at the pin, checks the commit, checks that no pinned file has been
 # edited, fetches the second emulator at its own pin and checks it the same way,
 # fetches Open SIMH at its own pin, checks it the same way and builds its PDP-8,
+# fetches FOCAL's tape if it is not there and checks it against the hash in its pin,
 # lays our wiring beside MAME, and builds one binary holding three machines:
 #   busicom  MAME's own Busicom 141-PF, the conformance rig
 #   banco    the factory node as Peter drew it, wired in outside/wiring
@@ -92,6 +93,26 @@ make -C "$simh" pdp8 NOVIDEO=1 TESTS=0 > "$simh/BIN/make.log" 2>&1 || {
 }
 test -x "$simh/BIN/pdp8"
 echo "build: $simh/BIN/pdp8"
+
+# FOCAL's tape, for the sector machine's stand-in. Fetched once, checked against the hash in its pin, and never committed.
+focal_pin="$here/focal.pin"
+focal_url=$(sed -n "s/^url=//p" "$focal_pin")
+focal_hash=$(sed -n "s/^sha256=//p" "$focal_pin")
+focal="$here/focal/$(basename "$focal_url")"
+if [ ! -f "$focal" ]; then
+    mkdir -p "$here/focal"
+    curl --silent --show-error --fail --location --max-time 120 --output "$focal.fetched" "$focal_url" || {
+        echo "build: FOCAL's tape could not be fetched from $focal_url" >&2
+        exit 1
+    }
+    mv "$focal.fetched" "$focal"
+fi
+found=$(sha256sum "$focal" | cut -d " " -f 1)
+if [ "$found" != "$focal_hash" ]; then
+    echo "build: FOCAL's tape at $focal has sha256 $found, the pin says $focal_hash" >&2
+    exit 1
+fi
+echo "build: $focal"
 
 rm -rf "$tree/src/mame/computadoras"
 mkdir -p "$tree/src/mame/computadoras"

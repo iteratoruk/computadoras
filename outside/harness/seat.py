@@ -15,7 +15,7 @@ import math
 import os
 
 from harness import teleprinter
-from harness.trial import AT_ONCE, _S2, trial
+from harness.trial import AT_ONCE, _MAINS, _S2, trial
 
 # The room waits for a quiet printer after each key, and the node's clock runs on while it waits.
 # So a sitting is given eight hours of the node's time. It is the room's limit and not a time at the machine.
@@ -69,6 +69,8 @@ class Sitting:
         for key in keys:
             if key in _S2:
                 raise LookupError("the hand switch is on the node's box, not at her seat")
+            if key in _MAINS:
+                raise LookupError("the plug is at the wall, not at her seat")
         before, shown, turns = self._kept()
         turns += 1 if keys else 0
         every = before + list(keys)

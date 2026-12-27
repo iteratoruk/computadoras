@@ -3,12 +3,16 @@
 
     outside/draw outside/draws/0001-the-suitcase-order-1.toml 352614
 
-The first argument is a request that has been committed and pushed. The second
-is Christopher's number: six throws of a die, in order. The faces are computed from the hash of the request's
-commit and the number, printed, and written to outside/draws.md. The room then
-commits and pushes the log on its own, before Peter is told anything.
+The first argument is a request that has been committed and pushed. The room
+has then listed it in outside/draws.md under "Requests waiting for a number",
+in a later commit of its own, and pushed that: it records that Christopher was
+asked. The second argument is Christopher's number: six throws of a die, in
+order. The faces are computed from the hash of the request's commit and the
+number, printed, and written to outside/draws.md. The room then commits and
+pushes the log on its own, before Peter is told anything.
 
-Refuses a request that is not pushed, and a second draw on the same request.
+Refuses a request that is not pushed, a request with no pushed commit after it
+that records the asking, and a second draw on the same request.
 """
 import os
 import sys

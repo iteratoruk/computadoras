@@ -1,0 +1,100 @@
+#!/usr/bin/env python3
+"""Her keyboard and her page, as the only tools a sitter has. Outside the seal.
+
+Rule 10: whoever plays Emilia at the machine is given the card and her
+keyboard and nothing else. This wraps her seat, outside/seat, as three tools
+of the model context protocol, on standard input and output: strike, page and
+off_and_on. A session started with these tools and no other can strike keys
+and read the page, and can do nothing else at all.
+
+What a tool tells the sitter is what outside/seat prints, word for word. The
+names and descriptions below are all she is told of the tools, so they name
+her machine and nothing behind it.
+
+The seat's folder is given in SEAT, as outside/seat takes it.
+"""
+import json
+import os
+import subprocess
+import sys
+
+SEAT = os.path.join(os.path.dirname(os.path.abspath(__file__)), "seat")
+
+TOOLS = [
+    {
+        "name": "strike",
+        "description": (
+            "Strike keys on the teleprinter, one after another, and see what the page shows after each. "
+            "A key is a small letter, a figure, + or ?, \"<1...>\" or \"<A...>\" for the two keys at the ends of the "
+            "bottom row, \"<cr>\" or \"<lf>\" for the two line keys, or \" \" for the space bar. "
+            "\"<and at once>\" between two keys strikes the second without waiting for the machine to stop printing."
+        ),
+        "inputSchema": {
+            "type": "object",
+            "properties": {"keys": {"type": "array", "items": {"type": "string"}, "minItems": 1}},
+            "required": ["keys"],
+        },
+    },
+    {
+        "name": "page",
+        "description": "Look at the whole page again. Nothing is struck.",
+        "inputSchema": {"type": "object", "properties": {}},
+    },
+    {
+        "name": "off_and_on",
+        "description": "Switch the machine off and on again. The page starts clean: what was on it is thrown away.",
+        "inputSchema": {"type": "object", "properties": {}},
+    },
+]
+
+
+def _seat(*words):
+    done = subprocess.run([sys.executable, SEAT, *words], capture_output=True, text=True)
+    return {"content": [{"type": "text", "text": (done.stdout + done.stderr).rstrip("\n")}], "isError": False}
+
+
+def _call(name, arguments):
+    if name == "strike":
+        keys = arguments.get("keys") or []
+        # A key that starts with a dash would be read as the seat's own command, and "on" and "page" as its words.
+        if not keys or any(not isinstance(key, str) or key.startswith("-") or key in ("on", "page") for key in keys):
+            return {"content": [{"type": "text", "text": "That is not a key. Nothing was struck."}], "isError": False}
+        return _seat(*keys)
+    if name == "page":
+        return _seat("page")
+    if name == "off_and_on":
+        return _seat("on")
+    return {"content": [{"type": "text", "text": "There is no such thing at this machine."}], "isError": True}
+
+
+def main():
+    for line in sys.stdin:
+        if not line.strip():
+            continue
+        asked = json.loads(line)
+        method, number = asked.get("method"), asked.get("id")
+        if number is None:
+            continue
+        if method == "initialize":
+            result = {
+                "protocolVersion": asked.get("params", {}).get("protocolVersion", "2025-06-18"),
+                "capabilities": {"tools": {}},
+                "serverInfo": {"name": "teleprinter", "version": "1"},
+            }
+        elif method == "tools/list":
+            result = {"tools": TOOLS}
+        elif method == "tools/call":
+            result = _call(asked["params"]["name"], asked["params"].get("arguments") or {})
+        elif method == "ping":
+            result = {}
+        else:
+            answer = {"jsonrpc": "2.0", "id": number, "error": {"code": -32601, "message": "not known"}}
+            sys.stdout.write(json.dumps(answer) + "\n")
+            sys.stdout.flush()
+            continue
+        sys.stdout.write(json.dumps({"jsonrpc": "2.0", "id": number, "result": result}) + "\n")
+        sys.stdout.flush()
+
+
+if __name__ == "__main__":
+    main()

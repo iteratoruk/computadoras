@@ -22,12 +22,15 @@ The odds in force are those of phase 0.
 
 Settled by Christopher on 20 December 2026. No draw is made on the room's own number.
 
-1. The room writes a request under `outside/draws/`. It names each die, the odds, and how a roll maps to each face. The room commits and pushes it on its own. One request a week names every draw of that week, and one number answers it.
-2. Christopher gives his number: six throws of a die, in order.
-3. The room runs `outside/draw <the request> <the number>`. A roll is 1 + (SHA-256 of "commit:number:die", read as a whole number, modulo the die's sides). The tool writes the faces below.
-4. The room commits and pushes this log on its own. Only then is Peter told what he sees.
+1. The room writes a request under `outside/draws/`. It names each die, the odds, and how a roll maps to each face. The room commits and pushes it on its own. One request a week names every draw of that week, and one number answers it. From week 8 the request for the next week is pushed with the report that closes a week.
+2. The room records the asking: in a second commit of its own it lists the request below, under "Requests waiting for a number", and pushes that. Only then is Christopher asked.
+3. Christopher gives his number: six throws of a die, in order. A number that arrives when no request is pushed and waiting is not used. The room pushes the request, records the asking, and asks for a fresh one. Ruled by Christopher on 27 December 2026, after week 7's number came before its request.
+4. The room runs `outside/draw <the request> <the number>`. A roll is 1 + (SHA-256 of "commit:number:die", read as a whole number, modulo the die's sides). The tool writes the faces below, and names the commit that recorded the asking.
+5. The room commits and pushes this log on its own. Only then is Peter told what he sees.
 
-The tool refuses a request that is not pushed, and a second draw on the same request. A request is known by its file. It may be withdrawn before its number is given, by a commit that removes the file and says why, and never after.
+The tool refuses a request that is not pushed, a request with no later pushed commit that adds it to the list of those waiting, and a second draw on the same request. A request is known by its file. It may be withdrawn before its number is given, by a commit that removes the file and says why, and never after.
+
+The tool cannot know when Christopher gave his number. It proves that the request was pushed and the asking recorded before the draw was run. That the number came after the asking is the room's word and Christopher's.
 
 ## Requests waiting for a number
 

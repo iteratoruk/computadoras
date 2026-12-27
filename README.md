@@ -98,3 +98,5 @@ The first build fetches the whole of MAME and took about five minutes on a sixte
 - [MAME](https://github.com/mamedev/mame), for its 4004 core and its Busicom calculator.
 - The recovered Busicom 141-PF program at [4004.com](https://www.4004.com), which is the program the 4004 was designed to run and is used here to check that the emulated chip behaves.
 - The [bitsavers](https://bitsavers.org) archive, for the period manuals.
+- [Open SIMH](https://github.com/open-simh/simh), for its PDP-8, which stands for the sector machine. It is under an MIT-style licence, with a clause that the authors' names are not used to promote anything. It is fetched at a pinned commit and never kept here.
+- Douglas Jones's [PDP-8/E emulator](https://homepage.divms.uiowa.edu/~jones/pdp8/), of the University of Iowa. Its README says: "This is freeware, of uncertain function and uncertain utility. There are no restrictions on reuse or further distribution of this code for any purpose whatsoever." A copy is kept under `outside/emulators/jones/` with that README beside it. Nothing here runs it yet.

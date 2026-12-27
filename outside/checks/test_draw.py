@@ -1,9 +1,11 @@
 """How a campaign draw is made. Outside the seal.
 
 The room commits and pushes a request that names each die and how a roll maps
-to each face. Christopher then gives a number: six throws of a die, in order.
-The faces are computed from the hash of the request's commit and his number,
-and written to the draw log.
+to each face. In a second commit it lists the request in the draw log as
+waiting for a number, which records that Christopher has been asked, and pushes
+that. Christopher then gives a number: six throws of a die, in order. The faces
+are computed from the hash of the request's commit and his number, and written
+to the draw log.
 """
 import itertools
 import os
@@ -15,7 +17,26 @@ from unittest import mock
 from harness.draw import Refused, draw, roll
 
 REQUEST = "outside/draws/0001-a-suitcase.toml"
+ANOTHER_REQUEST = "outside/draws/0002-another-suitcase.toml"
 LOG = "outside/draws.md"
+NOBODY_WAITS = "| None | | |"
+NOTHING_DUE = "| Nothing | | |"
+A_LOG = f"""# The room's draw log
+
+## Requests waiting for a number
+
+| Request | Applies | Note |
+|---|---|---|
+{NOBODY_WAITS}
+
+## Draws due later, with no request yet
+
+| Draw | When it applies | Note |
+|---|---|---|
+{NOTHING_DUE}
+
+## Draws made
+"""
 SIX_THROWS = "352614"
 SIX_OTHER_THROWS = "111111"
 A_SUITCASE = '''
@@ -55,7 +76,7 @@ class ADraw(unittest.TestCase):
         subprocess.run(["git", "init", "-q", "--bare", "-b", "main", self.origin], check=True)
         subprocess.run(["git", "init", "-q", "-b", "main", self.repo], check=True)
         self.git("remote", "add", "origin", self.origin)
-        self.write(LOG, "# The room's draw log\n\n## Draws made\n")
+        self.write(LOG, A_LOG)
         self.git("add", "-A")
         self.git("commit", "-q", "-m", "The log")
         self.git("push", "-q", "-u", "origin", "main")
@@ -69,14 +90,34 @@ class ADraw(unittest.TestCase):
         with open(path, "w", encoding="utf-8") as paper:
             paper.write(text)
 
-    def request(self, text=A_SUITCASE, commit=True, push=True):
+    def request(self, text=A_SUITCASE, commit=True, push=True, ask=True):
         self.write(REQUEST, text)
         if commit:
             self.git("add", REQUEST)
             self.git("commit", "-q", "-m", "A request")
         if commit and push:
             self.git("push", "-q")
+        if commit and push and ask:
+            self.ask()
         return self.git("log", "-1", "--format=%H", "--", REQUEST)
+
+    def row(self, request=REQUEST):
+        return f"| `{request}` | The start of week 1 | Christopher is asked for a number. |"
+
+    def ask(self, push=True, request=REQUEST, where=NOBODY_WAITS):
+        """Record the asking as the room does: a commit of its own that lists the request as waiting."""
+        self.write(LOG, self.log().replace(where, self.row(request)))
+        self.git("add", LOG)
+        self.git("commit", "-q", "-m", "Christopher is asked for a number")
+        if push:
+            self.git("push", "-q")
+        return self.git("log", "-1", "--format=%H")
+
+    def refuses(self, why):
+        logged = self.log()
+        with self.assertRaisesRegex(Refused, why):
+            self.draw(SIX_THROWS)
+        self.assertEqual(self.log(), logged)
 
     def draw(self, number):
         return draw(REQUEST, number, repo=self.repo, log=LOG)
@@ -132,11 +173,76 @@ class ADraw(unittest.TestCase):
         self.assertEqual(self.log(), logged)
 
     def test_a_request_the_log_lists_as_waiting_can_still_be_drawn(self):
-        self.write(LOG, f"# The room's draw log\n\n| `{REQUEST}` | waiting for a number |\n\n## Draws made\n")
-        self.git("commit", "-q", "-am", "A request is waiting")
-        self.git("push", "-q")
         self.request()
+        self.assertIn(self.row(), self.log())
         self.assertEqual(len(self.draw(SIX_THROWS)) >= 1, True)
+
+    def test_a_request_that_nobody_was_asked_about_is_refused(self):
+        self.request(ask=False)
+        self.refuses("no later commit records that Christopher was asked")
+
+    def test_an_asking_that_is_not_pushed_is_refused(self):
+        self.request(ask=False)
+        self.ask(push=False)
+        self.refuses("asking .* is committed but not pushed")
+
+    def test_an_asking_that_is_not_committed_is_refused(self):
+        self.request(ask=False)
+        self.write(LOG, self.log().replace(NOBODY_WAITS, self.row()))
+        self.refuses("no later commit records that Christopher was asked")
+
+    def test_an_asking_recorded_in_the_request_s_own_commit_is_refused(self):
+        self.write(LOG, self.log().replace(NOBODY_WAITS, self.row()))
+        self.git("add", LOG)
+        self.request(ask=False)
+        self.refuses("no later commit records that Christopher was asked")
+
+    def unrelated(self):
+        self.write("something-else.txt", "nothing to do with the request\n")
+        self.git("add", "something-else.txt")
+        self.git("commit", "-q", "-m", "Something else")
+        self.git("push", "-q")
+
+    def test_an_asking_in_the_request_s_own_commit_is_not_made_good_by_a_later_commit_of_something_else(self):
+        self.write(LOG, self.log().replace(NOBODY_WAITS, self.row()))
+        self.git("add", LOG)
+        self.request(ask=False)
+        self.unrelated()
+        self.refuses("no later commit records that Christopher was asked")
+
+    def test_a_request_changed_after_the_asking_is_not_made_good_by_a_later_commit_of_something_else(self):
+        self.request()
+        self.request(A_SUITCASE + "\n# a second thought\n", ask=False)
+        self.unrelated()
+        self.refuses("no later commit records that Christopher was asked")
+
+    def test_an_asking_for_another_request_is_refused(self):
+        self.request(ask=False)
+        self.ask(request=ANOTHER_REQUEST)
+        self.refuses("no later commit records that Christopher was asked")
+
+    def test_a_request_the_log_names_elsewhere_than_as_waiting_is_refused(self):
+        self.request(ask=False)
+        self.ask(where=NOTHING_DUE)
+        self.refuses("no later commit records that Christopher was asked")
+
+    def test_a_request_changed_after_the_asking_is_refused_until_it_is_asked_again(self):
+        self.request()
+        self.request(A_SUITCASE + "\n# a second thought\n", ask=False)
+        self.refuses("no later commit records that Christopher was asked")
+
+    def test_the_log_names_the_first_commit_that_recorded_the_asking(self):
+        commit = self.request(ask=False)
+        asking = self.ask()
+        self.write("outside/calendar.md", "# The weeks\n")
+        self.git("add", "-A")
+        self.git("commit", "-q", "-m", "Other work")
+        self.git("push", "-q")
+        self.draw(SIX_THROWS)
+        self.assertNotEqual(asking, commit)
+        self.assertIn(f"- Commit of the request: `{commit}`", self.log())
+        self.assertIn(f"- Commit that recorded the asking: `{asking}`", self.log())
+        self.assertIn(f"suitcase: {roll(commit, SIX_THROWS, 'suitcase', 6)} of 6", self.log())
 
     def test_a_request_drawn_once_stays_drawn_however_its_path_is_spelled(self):
         self.request()
@@ -148,7 +254,7 @@ class ADraw(unittest.TestCase):
     def test_a_request_drawn_once_stays_drawn_after_it_is_committed_again(self):
         self.request()
         self.draw(SIX_THROWS)
-        self.request(A_SUITCASE + "\n# a second thought\n")
+        self.request(A_SUITCASE + "\n# a second thought\n", ask=False)
         with self.assertRaisesRegex(Refused, "already been drawn"):
             self.draw(SIX_OTHER_THROWS)
 

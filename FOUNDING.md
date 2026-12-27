@@ -95,7 +95,7 @@ The phase 0 row was settled by Christopher on 20 December 2026. The other two ro
 
 | Release | Factory node may use | Sector machine may use |
 |---|---|---|
-| Phase 0 **[settled]** | The 4004 processor. The 4002 memory chip and the 4003 shift register. The original 1702 erasable PROM. Ordinary TTL. | A 12-bit machine on the PDP-8 pattern, 4,096 words, a teleprinter and paper tape. FOCAL in its 1969 release. |
+| Phase 0 **[settled]** | The 4004 processor. The 4002 memory chip and the 4003 shift register. The original 1702 erasable PROM. Ordinary TTL. | A 12-bit machine on the PDP-8 pattern, 4,096 words, a teleprinter and paper tape. FOCAL in its 1969 release. **Under review since 27 December 2026: see section 10, "Week 7, Monday". The words are not changed.** |
 | Phase 1 **[proposed]** | As phase 0. | As phase 0. |
 | Phase 2 **[proposed]** | As above, plus the 4008 and 4009 interface pair and the 1702A. All three date from the last quarter of 1972. | As above. |
 
@@ -146,6 +146,7 @@ Nothing inside the system may know more economics than the team could.
 - **[settled]** The room may count the bytes of a listing, and the bytes that differ between two, to charge for them. It does not check a listing or run one before it is burned. Ruled by Christopher on the same day.
 - **[settled]** A look at a pin is given by `outside/pin`, for the pins the room models and no others. Until the tool existed Peter could not be charged for a look. Ruled by Christopher on 22 December 2026, and built the same day. The pins are TEST at the 4004, the loop at the terminals, and the four pins of the port of U17. The rest is in section 10.
 - **[settled]** Emilia at the machine is played by a fresh agent. It is given the card and her keyboard through `outside/trial`, and nothing else: no listing, no sheet, no report of Peter's, no section of this document. It is briefed as a literature student who has not used the machine, who follows the card, and who also does what a tired worker would do. Her page is reported whole and her words as she gives them. Her trials are charged at the trial rate. Proposed by Christopher on 21 December 2026. What the room finds wrong with it is in section 10. Settled by him on 22 December 2026: the rule stands, and its limits are entered in section 12.
+- **[settled]** A sitter is started the room's way A: a separate headless session in an empty folder, with only the card and a wrapper to her seat. Before her word counts the room reads her whole context back and shows Christopher that it holds nothing else. If way A cannot be made to work the room does not fall back to the Agent tool: Christopher sits. Thursday's sitting of week 6 counts for its pages, which replay. Her judgement of that day is not relied on. Ruled by Christopher on 27 December 2026. The command is `outside/sit`.
 - **[settled]** `outside/seat` is accepted as her keyboard. Ruled by Christopher on 22 December 2026.
 
 ### Two voices
@@ -171,11 +172,11 @@ Nothing inside the system may know more economics than the team could.
 ## 5. The stack
 
 - **[settled]** Factory tier: a node built round the 4004. About 400 of them at full rollout, one for each teleprinter the state already owns.
-- **[settled]** Sector tier: a home-built 12-bit machine on the PDP-8 pattern, as Havana built in 1970. About 25.
+- **[settled]** Sector tier: a home-built 12-bit machine on the PDP-8 pattern, as Havana built in 1970. About 25. **Under review since 27 December 2026: see section 10, "Week 7, Monday". The words are not changed.**
 - **[settled]** The mainframes are off-stage. They remain in the fiction as ODEPLAN's and Arthur Andersen's territory. They are not emulated.
 - **[settled]** A plant with no node yet has a teleprinter only. That is the interim state, not a design.
 - **[settled]** There is one place where code is made. The sector machine hosts the assembler for the factory nodes.
-- **[open]** Which PDP-8 model Santiago copies. One Cuban source describes Havana's machine as following the slow serial 8/S.
+- **[open]** Which PDP-8 model Santiago copies. One Cuban source describes Havana's machine as following the slow serial 8/S. **Under review since 27 December 2026: see section 10, "Week 7, Monday". The words are not changed.**
 - **[settled]** The toolchain in phase 0 is assembly by hand. The listing is the source. The PROM programmer copies bytes and never reads mnemonics. From phase 1 the sector machine hosts the assembler. Ruled by Flores on 20 December 2026.
 - **[settled]** The node's teleprinter port, for phases 0 and 1. The line comes in on TEST. It goes out on bit 0 of the output port of the first RAM chip. A 1 means space on both. Reset leaves the line at mark. Ruled by Flores on 20 December 2026.
 - What the port forecloses. TEST is the node's only input that costs no chips. Fifteen output lines are still spare on the four RAM chips. A second input needs a ROM port, and with PROMs a ROM port is built from TTL (section 10).
@@ -229,6 +230,13 @@ Nothing inside the system may know more economics than the team could.
 - **[settled]** Emilia sits at the mended machine with that card, and it is the sitting that counts. If her yes carries no condition on the machine, Flores's word is given and the first program is accepted. Conditions on the card she writes in herself, and Peter checks them. A condition on the machine goes back to Flores. Ruled by Flores on the same day.
 - Asked by Flores and not ruled: whether the pilot's form, an item, a space and a figure, closes the door Peter found, so that the turn in figures could come back for the pilot. Peter's answer is in `inside/pilot-message-2.txt`: yes, if the node takes a turn only when it is whole in form and is silent otherwise, and not if it keeps whatever is typed.
 - **[settled]** A stop at the bench does not stop paper. Ruled by Flores on the same day. The letter to Quintana is written on the Thursday of week 6 and goes in that week's bag. It is `inside/letter-to-quintana.txt`.
+- **[settled]** Emilia's condition is met by silence: letters kill the line until a line key, and a space is no letter. Ruled by Flores on 27 December 2026, in his second message of that day. It is the first of Peter's four ways. One remedy serves every silence, and the sector's own turn begins with the line keys. It is the sixth writing, `inside/node/cifra-6.lst`.
+- **[settled]** The sitting after it is the one that counts. If Emilia's yes then carries no condition on the machine, Flores's word is given. The sixth card is the fifth with her seven lines, and her line for the meantime is dropped. From now on the check of a card tries every case where the machine answers, as well as every case where it is silent. Ruled by Flores on the same day.
+- **[settled]** The pilot's node takes a turn only when it is whole in form: one item, one space, one to six figures, or `+?` alone. Anything else is silence, nothing held is changed, and the card's remedy is the same. No word of refusal. Ruled by Flores on the same day. He had held it for the gate until slips had been counted. Emilia's two sittings gave `480?`, `32zb` and `4 50`.
+- **[settled]** The pilot's message, ruled by Flores on the same day on Peter's open points. Keying a new day empties the report, so that a report is whole or absent, and her page must show that it has been emptied. The mark before the count is a sign from the figure case, and the full stop stands. The day is the day of the month, two figures, and a report held a month is accepted as a risk with the one report. `+?` alone prints the whole report. Any hand may key item 0 and the receipt can be typed at her own keyboard: accepted for the pilot, with the card's copy at the sector as the check. The number of items waits on the sector. The hand switch waits on Armando in the pilot.
+- **[open]** The turn in figures stays open for the pilot until Armando has seen brushed keys tried on the pilot's program and Thomas has the proof on paper. Flores, the same day.
+- **[settled]** A second node is approved, to $2,500 with the trip. Armando's people build it from the sheets, and nobody is added to the cast. The order carries at least two blank PROMs beyond the node's own. Ruled by Flores on the same day. It is order 2, `inside/order-2.txt`.
+- **[settled]** The pilot sector is chosen by Flores from one page of Sebastián's: two or three candidates, and for each the plants, the rows of his table a plant touches, and how many items that makes. Ruled the same day. The page is not written. A draft is outside the seal.
 - Held under the open format, from Peter's page of week 3, as Emilia's objections to PRODUCCION. It is the planner's noun and carries no unit. A fresh figure and an old one print alike. The word does not say that the figure is still in the plant.
 
 ## 6. Scope and phases
@@ -357,6 +365,8 @@ Settled by Christopher on 20 December 2026:
 Settled by Flores on the same day:
 
 - **[settled]** The trip falls on the allowance. The allowance stays at $4,000.
+- **[settled]** A day at the bench is eight hours. Ruled by Christopher on 27 December 2026.
+- **[settled]** Phase 0's allowance is raised to $5,300, for a stated reason: Armando's rule is not shown until other hands than Peter's have built a node from the sheets, and the bench has no blank PROM. Ruled by Flores on 27 December 2026. The lines above that give $4,000 stand as they were written.
 - **[settled]** Peter decides any line under $25 himself, and reports it.
 - **[settled]** A meter and a bench supply are on the bench from week 1, from Armando. The oscilloscope is a university laboratory's, and comes on loan from week 4.
 
@@ -427,6 +437,7 @@ The project is played under fragile political and economic conditions. Part of t
 
 - Tests are seeded. History is not. A check uses a fixed seed so that it can be replayed. A campaign draw is made once, logged in the room's draw log, and never re-rolled.
 - **[settled]** Each draw is committed and pushed on its own before Peter is told the outcome. Peter's ledger names no draw. Ruled by Christopher on 20 December 2026.
+- **[settled]** The request for the next week is pushed with the report that closes a week. A number that arrives when no request is pushed and waiting is not used: the room pushes the request and asks for a fresh one. `outside/draw` refuses a number unless a pushed commit later than the request's own records the asking. Ruled by Christopher on 27 December 2026. Week 7's draw stands as made: a draw is made once.
 - No peeking. Peter learns what is in the suitcase when it is opened, not before he plans.
 - The draw is made in the room. These are events in the world, not in the machine, so the harness draws.
 - There is no draw for people.
@@ -1259,6 +1270,73 @@ The maker's books.
 - Whether the draw stands is Christopher's. A draw is not rolled again.
 - Peter's bench stays stopped for Flores. His ledger opens week 7 with no hours charged.
 
+### Week 7, Monday: the sixth writing, the mains at the wall, order 2, and the room's tools for them
+
+Flores and Christopher ruled again on 27 December 2026. The rulings are in sections 5, 7 and 8.
+
+Peter's Monday.
+
+- The sixth writing, `inside/node/cifra-6.lst`, is 340 bytes, and 27 differ from the fifth. Peter priced the mend at 22 to 28. It was burned in campaign time on Monday 27 December 1971 and ran at its first trial.
+- Finding. Peter's first draft was wrong and was never burned. It held the node's count of her case at letters on a dead line, so that after the line key her figures would have been taken for letters. He found it on paper. The room had counted that draft's bytes, 24, and run nothing.
+- Verified. Trial 12: Emilia's three cases of Thursday are silent, the line keys bring the machine back, and a space typed in letters kills nothing. Trial 14: every heading of the sixth card, where the machine answers and where it is silent. On the same keys the two emulators agree: 85 keys and moves, 259 characters printed.
+- Verified. Trial 13: the mains off at the wall with a figure held. The figure is lost. When the mains come back her page shows `+?` unasked, and `produccion` alone when she asks. The two emulators agree: 17 keys and moves, 95 characters.
+- Finding, and Flores's to rule. A break in the loop wakes a dead line as a line key does. Letters, a break, the 1... key and `+?` is answered with the figure held. No key of hers makes a break. Peter prices closing it at about eight bytes and an erase of the second PROM.
+- Order 2 is closed on the ministry's form: one whole node and two blank PROMs, 108 pieces and two lots, $2,482.80 with the trip. `outside/order` passes it for week 7 with no line refused and none admitted. It is due at the start of week 10, and its suitcase is drawn then.
+- Finding. Peter's price for the pilot's message no longer has seventy bytes over. Counted from 340 bytes the plain sum is 460 to 535 against 512. He expects 410 to 485 and promises nothing until it is written. `inside/pilot-message-3.txt`.
+
+What the room built for it. Each was a failing check first unless it says otherwise.
+
+- A trial takes the mains off at the wall and puts them on: `<mains off at the wall>` and `<mains on at the wall>`, on both emulators. Off, the node is stopped. On, a new one is started with the same PROMs. Her page is the same page and her lock is where she left it.
+- Finding. The room shows nothing of what her printer does while the loop is dead. The loop's supply is the node's, so a real machine has no current then. The room has no record of what a T100 prints on a dead loop. Peter's page says "not noted", and no claim rests on it.
+- Finding. On both emulators a node that wakes has empty RAM. A real 4002 wakes with anything, until reset clears it. The room has not found in the maker's books how long reset must be held to clear a 4002, and Peter's program does not lean on a clean RAM: it writes the one cell it reads before a figure is held.
+- The wall plug is not at her seat: her seat refuses the two moves, as it refuses the hand switch. Not seen to fail first: the check was written first and misplaced, so it never ran until the mend was in.
+- The order check read no line that comes to less than a dollar, such as `.77`. It was the check's fault and not the order's. Mended.
+- `outside/draw` now refuses a number unless a pushed commit later than the request's own adds the request to the log's list of those waiting. A row the commit only inherited does not count: a helper found that hole in the first mend, and it is closed. 26 checks.
+- Finding. The tool still cannot know when Christopher gave his number. It proves the asking was recorded before the draw was run. The rest is the room's word and his.
+
+- `outside/spike0` runs 168 checks and passes. `outside/faults` was not run again: the wiring was not touched.
+- `outside/emulators/build` was run whole afterwards and ended well. FOCAL's tape was already in place, so the build checked its hash and did not fetch it. The fetch itself was tried by hand by the helper: absent, present, a spoiled copy and a dead address.
+
+Emilia at the machine mended a second time, by way A.
+
+- The sitter was a separate headless session, started by `outside/sit` in a new folder that held the card and nothing else. It read no settings of the user's or the project's. It had no built-in tool. Its only tools were `outside/keyboard`: strike, page, and off and on. Every request it sent went through `outside/harness/wire.py` and was written down whole: 43 requests.
+- The first start never reached her: the command gave the session a path it could not find from her folder. Mended, and started again. The machine had not been touched.
+- Verified, by reading the 43 requests back. What she was given, her own turns and the machine's answers apart: the brief; three lines of system text, of which one is the room's and two are the tool's own; the three tools and a placeholder the tool adds; a note that gives the account's address of electronic mail; a block that gives her folder's path, the system, the model and the date; three nudges to say what she was doing; and one notice that an answer of hers had been cut off. No word of the project is in any of it. The listing is `outside/sittings/week-7/given.txt`, with the address struck out.
+- For Christopher. The address and the date are not the card or her keyboard. The date is 27 December 2026 and her brief says December 1971. Neither says anything of the machine. The room found no way to start a session without them.
+- She used her keyboard 43 times: 38 strikes, 4 looks at the page, and off and on once. She used nothing else, and there was nothing else to use.
+- Her word: "Yes, with conditions on the card." Conditions on the machine: "None." Seven lines for the card and four wishes. Her report is `outside/sittings/week-7/report.txt`, whole. Peter's page is `inside/node/emilia-sat-3.txt`.
+- Verified. All her keys were played again at a separate seat. Both pages came out as in her report: 38 turns, 208 keys, 122 seconds on the line. Three quarters of an hour is charged.
+- Finding. The room looked at her seat once while she sat, with its own count. That plays the sitting again and writes the same keys back, and could have lost a visit of hers made in the same moment. The seat's kept keys match her strikes key for key, so none was lost. The room does not look at a seat in use again.
+- Finding. She tried Thursday's condition four ways without being told of it: letters, then the 1... key, then `+?`. The machine was silent each time.
+- Flores ruled that if her yes carries no condition on the machine his word is given. Christopher ruled that her word counts only when he has seen her context. So the first program is not yet written as accepted, and no milestone feast is due until it is.
+
+The sector machine's stand-in.
+
+- FOCAL's tape is fetched by the build from `pdp8online.com` by its hash and never committed. `outside/emulators/focal.pin`. A fresh download matched.
+- Verified. FOCAL runs in the checks. `TYPE 2+2` answers 4.0000, the same session twice is the same run to the instruction, and the session comes to no refused word.
+- A run is priced from a count of every word it executed, each at the maker's time for an 8/S. The times are in `outside/catalogue/sector.toml` with their pages. Built before any run is charged, as Christopher ruled. None has been charged.
+- Verified. The count sums to the simulator's own: 207,196 instructions for `TYPE 2+2`, 7.10 seconds of a serial machine. The lookup's four lines: 1,020,161 instructions, 35.00 seconds. Most of both is the harness's own wait of 20,000 instructions between keys.
+- Finding. What the price cannot see. An indirect word that names locations 10 to 17 of the page it is in auto-indexes only on page 0. The count is by word and cannot tell, so it charges plain indirection and says how many times: 51 in the four lines, at most 18 microseconds each. It cannot see device time or typing time.
+- For Christopher. The handbook's times rest on a processor cycle of 10 microseconds and a memory cycle of 8. The maintenance manual's 32.2 for an interrupt rests on a memory cycle of 6.3. On the handbook's footing an interrupt would be 36. The room used 32.2, as the earlier finding had it.
+- Verified. A counted stop set after a refusal on the same word replaces the refusal, and the word is obeyed. The harness sets its counts first. The lookup's own counted run had set them last, so it ran with no refusal in force.
+
+The parity instructions, 6101 and 6104. Christopher ruled that the record does not refuse them, since an 8/S obeys them.
+
+- Verified on the page. The 8/S handbook, F-85/S, chapter 5, page 29: every word in memory is 13 bits, 12 of data and one of parity. SMP, 6101, skips the next instruction when the memory parity error flag is 0. CMP, 6104, clears the flag. Both take 38 microseconds.
+- Finding. The handbook does not say what an 8/S without parity does, because it describes none. Parity is in the machine: page 2 has "a word length of 12-bits plus parity". Page 30 calls it "this option" once, in words carried over from the larger machine's book. The 8/L's handbook of 1968 does make it an option, MP8/L.
+- Verified, in the pinned source and by two checks. To Open SIMH's PDP-8, device 10 is the power-fail option. 6101 does nothing and never skips. 6104 does nothing, and would stop the machine only if it were told to stop on an undefined instruction, which the harness does not ask.
+- So the difference is one-sided. A program that puts a jump to its error routine after SMP goes to the error routine on the stand-in and past it on an 8/S. FOCAL puts a no-operation there, so FOCAL comes to the same place on both. It is in section 12.
+
+Quintana's answer. Christopher settles the draft line by line. Until then:
+
+- Finding, entered again at Christopher's word. By the witnesses Havana's machine shares the maker's memory instructions and nothing else, has no interrupt, and did not run FOCAL as issued. "8/S" rests on one later writer's deduction. The findings and their sources are under "Week 6, Thursday" above.
+- Three lines lean on one or the other and are marked as under review, with no word changed: section 3's line for the sector machine in phase 0, and section 5's two lines on the sector tier and on which model is copied. Nothing of this reaches Peter before week 9.
+
+Sebastián's page.
+
+- Finding. The room cannot write it from the library shelf. The table's 54 rows were not found: only its title, its date and its size, from witnesses. No list of plants dated in 1971 was found. No branch has thirty plants in the state's hands at the end of 1971: textiles has about twenty, cement three of four, beet sugar five.
+- A draft is at `outside/letters/sebastian-pilot-sector-draft.md`, every line marked library, witness, inferred or invented. It waits for Christopher. Nothing of it is under `inside/`.
+
 ## 11. Spikes still needed
 
 A spike is a short experiment that proves one thing before anything is built on it. These are in order. Each ends in findings written into this document.
@@ -1326,6 +1404,8 @@ Every rule names the departure from the period that it answers. Compromises are 
 | The poster carries a record of its making | A silkscreen poster of 1972 carried no such record, and none existed. | `inside/cultural-artefacts/la-cinta.svg` is kept as the tool delivered it, with its embedded content-credentials manifest. The manifest is not stripped. It is the one thing under `inside/` that names anything outside the seal. |
 | Emilia at the machine is played | A worker at a teleprinter is a person. She does not know of any emulation, and she does not choose her slips. | She is played by a fresh agent. She knows the machine is emulated, and her slips are chosen. The rule stands with these limits. Ruled by Christopher on 22 December 2026. |
 | The team worked through weeks 1 to 5 | 8 December 1971 was a feast, and Santiago province was an emergency zone from 2 to 9 December. La Nación, 10 December 1971. | The feast rules begin with week 6, and weeks already charged stand. Ruled by Christopher on 21 December 2026. |
+| Any hand may key the plant's number, and the receipt can be typed at the plant | A telex subscriber was known by an answerback that the exchange called for and the far machine gave without a hand. CCITT F.60. | The node cannot tell one hand from another, and it has no answerback. The card's copy at the sector is the check. Accepted for the pilot by Flores on 27 December 2026, as two points of Peter's list. |
+| The stand-in does not skip at 6101 | An 8/S has a parity bit in every word. SMP, 6101, skips when there is no parity error, and CMP, 6104, clears the flag. Users Handbook F-85/S, page 29. | Open SIMH's PDP-8 has no memory parity. To it 6101 does nothing and 6104 does nothing. The record does not refuse them, since an 8/S obeys them: ruled by Christopher on 27 December 2026. A program that jumps after SMP goes the wrong way here. FOCAL does not. |
 
 The entries for the poster, for the later notice, for the byte that takes and for thinking were ruled by Christopher on 20 December 2026. The entries for the line and for the far teleprinter were accepted by him on the same day. The entry for the board was ruled by him on the same day, as one umbrella over the clock, the reset, the supplies and the bus logic.
 
@@ -1341,19 +1421,18 @@ The entries for the poster, for the later notice, for the byte that takes and fo
 - Programmer hours in the ledger (section 7).
 - How many spares the pilot carries (section 7).
 - The message format beyond the first program (section 5).
-- Whether the node ever refuses her. It comes back to Flores at the phase 1 gate (section 5).
 - Whether the turn in figures comes back for the pilot, behind a check of form. Flores has asked and not ruled (section 5).
-- Whether the node refuses a turn that is not in form. The pilot's program cannot be written without it (`inside/pilot-message-2.txt`).
 - The date of the phase 0 gate (section 5).
-- What is still open in the pilot's message as ruled. Peter owes the list (section 5).
 - The sector machine for thirty plants. `inside/sector-machine.txt`. The memory waits for Quintana.
-- Whether FOCAL's tape is fetched by the build, by its hash, as the second emulator is. It carries no licence. Until then no check runs FOCAL (section 10).
-- Whether the stand-in refuses the parity instructions 6101 and 6104, which an 8/S obeys and it cannot. FOCAL executes 6101 (section 10).
 - Whether Jones's emulator stands beside Open SIMH as a second core. A copy is kept. Nothing runs it (section 10).
-- Whether the first program is accepted. Emilia sat at the mended machine and says yes on one condition on the machine. Flores's word is not given. Peter has priced four ways (`inside/node/program-1-answer-after-letters.txt`).
-- Whether Emilia's sitting of Thursday counts, and how a sitter is started so that rule 10 holds. The tool that starts an agent gave her Flores's rulings (section 10).
-- Whether a day at the bench is eight hours (section 10).
-- Whether week 7's draw stands. The number was given before the request was written (section 10).
+- Whether the first program is accepted. Emilia sat by way A at the machine mended a second time and says yes, with no condition on the machine. Her word counts when Christopher has seen her context, and Flores's word follows (section 10, `outside/sittings/week-7/given.txt`).
+- Whether a sitter's context may hold the account's address and the true date, which the room cannot take out (section 10).
+- Whether a break in the loop may wake a line that letters have killed, or Peter writes the eight bytes that keep it dead. Flores's (section 10, `inside/node/trials-week-7.txt`).
+- Which of four ways shows her that the report has been emptied. Flores's (`inside/pilot-message-3.txt`).
+- How many items a plant reports. It waits on the pilot sector.
+- Whether Sebastián's page may be written on rows the room has only inferred, and on plant lists it has only from witnesses. The table's 54 rows were not found (section 10, `outside/letters/sebastian-pilot-sector-draft.md`).
+- Whether an interrupt on the serial machine is priced at the maintenance manual's 32.2 microseconds or at 36 on the handbook's footing (section 10).
+- Whether the README's "Running it" is brought into step with the new commands. Christopher said to change nothing else in that file when "Standing on" was added.
 
 ## 14. What was checked
 

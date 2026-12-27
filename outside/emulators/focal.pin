@@ -1,0 +1,6 @@
+# FOCAL, 1969: the maker's binary tape DEC-08-AJAE-PB, 7,790 bytes. Outside the seal.
+# Digital Equipment Corporation's, as read from paper tape and kept by David Gesswein at pdp8online.com.
+# It carries no licence.
+# It is fetched by outside/emulators/build, checked against this hash and never committed here. Nothing in it is edited.
+url=https://www.pdp8online.com/ftp/software/paper_tapes/alltapes/dec-08-ajae-pb.bin
+sha256=38f837ba089a57cf24f3f71f5218b900d781a3126ee3f1923398b84670c859e6

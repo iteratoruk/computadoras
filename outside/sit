@@ -1,0 +1,127 @@
+#!/usr/bin/env python3
+"""Start a sitter by the room's way A, and read her context back. Outside the seal.
+
+    outside/sit <the brief> <the card> <a folder for the record>
+
+Rule 10: whoever plays Emilia at the machine is given the card and her
+keyboard and nothing else. The room seats the PROMs and switches on first,
+with outside/seat and SEAT set to the seat's folder. Then this command
+
+  makes a new empty folder and puts the card in it, and nothing else;
+  starts a separate headless session there, with no settings of the user's or
+  the project's, no built-in tool, and one set of tools: outside/keyboard;
+  gives it the brief as its one message;
+  writes down every request the session sends, whole;
+  and afterwards lists everything she was given that is not her own turn or
+  the machine's answer, and looks in it for any word of the project.
+
+In the record folder it leaves: brief.txt, given.txt, keys.txt, report.txt,
+and two files that are never committed, wire and said.jsonl. It exits
+non-zero if a word of the project was found outside the brief, or if she
+used anything but her keyboard.
+
+The model is the one named in SITTER_MODEL, or the session's own default.
+"""
+import json
+import os
+import re
+import shutil
+import subprocess
+import sys
+import tempfile
+import time
+
+HERE = os.path.dirname(os.path.abspath(__file__))
+sys.path.insert(0, HERE)
+
+from harness import sitter  # noqa: E402
+
+TOOLS = ["mcp__teleprinter__strike", "mcp__teleprinter__page", "mcp__teleprinter__off_and_on"]
+AN_ADDRESS = re.compile(r"[\w.+-]+@[\w-]+\.[\w.-]+")
+
+
+def main(arguments):
+    if len(arguments) != 3:
+        sys.exit(__doc__)
+    brief_path, card, record = (os.path.abspath(path) for path in arguments)
+    seat = os.path.abspath(os.environ.get("SEAT", os.path.join(HERE, ".seat")))
+    if not os.path.exists(os.path.join(seat, "keys.json")):
+        sys.exit("sit: the machine is off. Seat the PROMs and switch on first.")
+    with open(brief_path, encoding="utf-8") as paper:
+        brief = paper.read()
+    os.makedirs(record, exist_ok=True)
+    shutil.copyfile(brief_path, os.path.join(record, "brief.txt"))
+    folder = tempfile.mkdtemp(prefix="asiento-")
+    shutil.copyfile(card, os.path.join(folder, "tarjeta.txt"))
+    tools = os.path.join(record, "tools.json")
+    with open(tools, "w", encoding="utf-8") as paper:
+        json.dump({"mcpServers": {"teleprinter": {
+            "command": sys.executable, "args": [os.path.join(HERE, "keyboard")], "env": {"SEAT": seat},
+        }}}, paper)
+    port_file, wire = os.path.join(record, "port"), os.path.join(record, "wire")
+    for stale in (port_file, wire):
+        if os.path.exists(stale):
+            os.remove(stale)
+    between = subprocess.Popen([sys.executable, "-I", os.path.join(HERE, "harness", "wire.py"), port_file, wire])
+    try:
+        for _ in range(50):
+            if os.path.exists(port_file) and os.path.getsize(port_file):
+                break
+            time.sleep(0.1)
+        with open(port_file, encoding="ascii") as paper:
+            port = paper.read()
+        model = ["--model", os.environ["SITTER_MODEL"]] if os.environ.get("SITTER_MODEL") else []
+        with open(os.path.join(record, "said.jsonl"), "w", encoding="utf-8") as said:
+            subprocess.run(
+                ["claude", "-p", brief, "--system-prompt", "You are asked to play one person at one machine. The message says how.",
+                 "--tools", "", "--mcp-config", tools, "--strict-mcp-config", "--setting-sources", "",
+                 "--disable-slash-commands", "--no-session-persistence", "--allowedTools", ",".join(TOOLS),
+                 "--output-format", "stream-json", "--verbose", *model],
+                cwd=folder, stdin=subprocess.DEVNULL, stdout=said, stderr=subprocess.STDOUT,
+                env={**os.environ, "ANTHROPIC_BASE_URL": f"http://127.0.0.1:{port}"}, check=False,
+            )
+    finally:
+        between.kill()
+        between.wait()
+
+    report, used = "", []
+    with open(os.path.join(record, "said.jsonl"), encoding="utf-8") as said:
+        for line in said:
+            try:
+                event = json.loads(line)
+            except ValueError:
+                continue
+            if event.get("type") == "assistant":
+                for block in event["message"]["content"]:
+                    if block.get("type") == "tool_use":
+                        used.append((block["name"], block.get("input") or {}))
+            if event.get("type") == "result":
+                report = event.get("result") or ""
+    with open(os.path.join(record, "report.txt"), "w", encoding="utf-8") as paper:
+        paper.write(report + "\n")
+    with open(os.path.join(record, "keys.txt"), "w", encoding="utf-8") as paper:
+        for name, asked in used:
+            paper.write(f"{name.rsplit('__', 1)[-1]} {json.dumps(asked.get('keys', []), ensure_ascii=False) if asked else ''}\n".rstrip() + "\n")
+
+    bodies = sitter.requests(wire)
+    listed = sitter.given(bodies)
+    found = sitter.of_the_project(listed, brief)
+    other_tools = sorted({name for name, _ in used if name not in TOOLS})
+    with open(os.path.join(record, "given.txt"), "w", encoding="utf-8") as paper:
+        paper.write(f"Everything the sitter was given, from {len(bodies)} requests written down whole.\n")
+        paper.write("Her own turns and the machine's answers to her keys are left out. Nothing else is.\n")
+        paper.write("An address of electronic mail is struck out here and stands in the file that is not committed.\n")
+        paper.write(f"The folder she was started in held: {', '.join(sorted(os.listdir(folder)))}\n")
+        paper.write(f"Words of the project outside the brief: {found or 'none'}\n")
+        paper.write(f"Tools she used that are not her keyboard: {other_tools or 'none'}\n")
+        for where, text in listed:
+            shown = "(the brief, word for word: see brief.txt)" if text.strip() == brief.strip() else AN_ADDRESS.sub("[an address]", text)
+            paper.write(f"\n=== {where}\n{shown}\n")
+    print(f"sit: {len(used)} uses of her keyboard, {len(bodies)} requests. The record is in {record}.")
+    print(f"sit: words of the project outside the brief: {found or 'none'}")
+    print(f"sit: tools used that are not her keyboard: {other_tools or 'none'}")
+    sys.exit(1 if found or other_tools or not report else 0)
+
+
+if __name__ == "__main__":
+    main(sys.argv[1:])

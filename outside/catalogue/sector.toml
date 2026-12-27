@@ -1,4 +1,5 @@
-# What the room's sector machine refuses. Outside the seal: this is the room's record.
+# What the room's sector machine refuses, and below that what a run on it costs.
+# Outside the seal: this is the room's record.
 # FOUNDING.md sections 10 and 12 say the same in words.
 #
 # The stand-in is Open SIMH's PDP-8, which is a PDP-8/E. Each entry is something an 8/E
@@ -55,3 +56,101 @@ matches = [
 ]
 on_8e = "Library. PDP-8/E Small Computer Handbook 1971, page 1-11: the console teleprinter 'also has added IOTs to enable or disable TTY flags onto the interrupt bus'. Its instruction list gives 6030 clear keyboard flag, 6035 set or clear interrupt enable, 6040 set teleprinter flag, 6045 skip on printer or keyboard flag."
 on_8s = "Library. PDP-8/S Users Handbook, F-85/S, 1966, pages 35 and 36, and the Small Computer Handbook of 1967, page 273: KSF 6031, KCC 6032, KRS 6034, KRB 6036, TSF 6041, TCF 6042, TPC 6044 and TLS 6046, and no others. The four printer codes were read from the scan's text and not on the page."
+
+# What a run costs on the serial machine. FOUNDING.md section 10 says the same in words.
+#
+# The stand-in counts instructions and has no times. So every word a run executes is
+# counted, and each count is multiplied by the maker's time for that instruction on a
+# PDP-8/S. The sum is the serial machine's time for the run.
+#
+# what          the instruction, in the maker's name for it.
+# matches       as above: a word is matched when the word AND mask equals value. Octal.
+# direct, indirect, auto_index
+#               microseconds for an instruction that refers to memory: with direct
+#               addressing, with indirect addressing, and through locations 10 to 17.
+# microseconds  for an instruction that does not refer to memory.
+# source        where the maker gives the time, and which shelf the document is on.
+#
+# Every figure was read by the room on the page. The handbook's are a processor cycle
+# of 10 microseconds and a memory cycle of 8: AND is two of each. The Small Computer
+# Handbook of 1967, page 402, 'PDP-8/S Basic Execution Time and Indicators', gives the
+# same figures in one table. Library.
+#
+# The maintenance manual's Table 2-2 gives its own, lower times for the same
+# instructions: AND 32.2, ISZ 48.3, DCA 42.7, JMP 26.6, IOT 37.1. It takes a memory
+# cycle of 6.3 microseconds, and says the cycle is 8 with the data channel or more
+# memory. The handbook's times are the ones used. The interrupt is given only in the
+# manual, and is on the manual's footing.
+#
+# A word with no time here is one the machine refuses.
+
+[[time]]
+what = "AND"
+matches = [{ mask = 0o7000, value = 0o0000 }]
+direct = 36
+indirect = 54
+auto_index = 72
+source = "Library. PDP-8/S Users Handbook, F-85/S, 1966, page 8: 'Execution Time: 36 microseconds with direct addressing, 54 microseconds with indirect addressing, 72 microseconds with auto-indexing'."
+
+[[time]]
+what = "TAD"
+matches = [{ mask = 0o7000, value = 0o1000 }]
+direct = 36
+indirect = 54
+auto_index = 72
+source = "Library. PDP-8/S Users Handbook, F-85/S, 1966, page 8: 'Execution Time: 36 microseconds with direct addressing, 54 microseconds with indirect addressing, 72 microseconds with auto-indexing'."
+
+[[time]]
+what = "ISZ"
+matches = [{ mask = 0o7000, value = 0o2000 }]
+direct = 54
+indirect = 72
+auto_index = 90
+source = "Library. PDP-8/S Users Handbook, F-85/S, 1966, page 9: 'Execution Time: 54 microseconds with direct addressing, 72 microseconds with indirect addressing, 90 microseconds with auto-indexing'. It gives one time, skip or no skip."
+
+[[time]]
+what = "DCA"
+matches = [{ mask = 0o7000, value = 0o3000 }]
+direct = 46
+indirect = 64
+auto_index = 82
+source = "Library. PDP-8/S Users Handbook, F-85/S, 1966, page 9: 'Execution Time: 46 microseconds with direct addressing, 64 microseconds with indirect addressing, 82 microseconds with auto-indexing'."
+
+[[time]]
+what = "JMS"
+matches = [{ mask = 0o7000, value = 0o4000 }]
+direct = 46
+indirect = 64
+auto_index = 82
+source = "Library. PDP-8/S Users Handbook, F-85/S, 1966, page 9: 'Execution Time: 46 microseconds with direct addressing, 64 microseconds with indirect addressing, 82 microseconds with auto-indexing.'"
+
+[[time]]
+what = "JMP"
+matches = [{ mask = 0o7000, value = 0o5000 }]
+direct = 28
+indirect = 46
+auto_index = 64
+source = "Library. PDP-8/S Users Handbook, F-85/S, 1966, page 10: 'Execution Time: 28 microseconds with direct addressing, 46 microseconds with indirect addressing, 64 microseconds with auto-indexing.'"
+
+[[time]]
+what = "IOT, the input/output transfer, whatever the device"
+matches = [{ mask = 0o7000, value = 0o6000 }]
+microseconds = 38
+source = "Library. PDP-8/S Users Handbook, F-85/S, 1966, page 10: 'Only one memory reference is required for the IOT instruction, the total time of the instruction therefore is 38 microseconds.'"
+
+[[time]]
+what = "A group 1 operate"
+matches = [{ mask = 0o7400, value = 0o7000 }]
+microseconds = 28
+source = "Library. PDP-8/S Users Handbook, F-85/S, 1966, page 10: 'These instructions require 2 processor cycles and 1 memory reference cycle and therefore execution time is 28 microseconds.'"
+
+[[time]]
+what = "A group 2 operate"
+matches = [{ mask = 0o7401, value = 0o7400 }]
+microseconds = 38
+source = "Library. PDP-8/S Users Handbook, F-85/S, 1966, page 10: 'Group 2 operate instructions are used for testing the accumulator and require 3 processor cycles and 1 memory reference cycle. These instructions therefore require 38 microseconds.'"
+
+# An interrupt is not an instruction and the stand-in does not count it. It is charged on top.
+[interrupt]
+microseconds = 32.2
+source = "Library. PDP-8/S Maintenance Manual, F-87S, 5th edition, October 1970, page 2-7, under Table 2-2: 'A program interrupt takes 32.2 µs (2,2) in addition to instruction execution time.'"

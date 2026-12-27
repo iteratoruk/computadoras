@@ -2,6 +2,7 @@
 /outside/emulators/mame/
 /outside/emulators/inside4004/
 /outside/emulators/opensimh/
+/outside/emulators/focal/
 __pycache__/
 # The editor's own files. Not part of the work.
 /.idea/
@@ -10,3 +11,4 @@ __pycache__/
 /outside/.seat/
 # The maker's books, as scanned. Other people's, fetched by outside/library/fetch, never committed.
 /outside/library/scans/
+/outside/.sittings/

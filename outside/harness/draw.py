@@ -1,7 +1,10 @@
 """How a campaign draw is made. Outside the seal.
 
 No draw is made on the room's own number. The room commits and pushes a
-request. Christopher gives a number. A roll of a die is
+request. In a second commit it lists the request in the log, under "Requests
+waiting for a number", and pushes that: this records that Christopher has been
+asked. Christopher gives a number. A number is refused unless a pushed commit
+later than the request's own records the asking. A roll of a die is
 
     1 + (SHA-256 of "commit:number:die", read as a whole number, modulo the die's sides)
 
@@ -23,6 +26,7 @@ import subprocess
 import tomllib
 
 HOW = '1 + (SHA-256 of "commit:number:die", read as a whole number, modulo the die\'s sides)'
+WAITING = "## Requests waiting for a number"
 
 
 class Refused(Exception):
@@ -53,6 +57,37 @@ def _commit_of(request, repo):
     return commit
 
 
+def _waits(request, at, repo, log):
+    """Whether the log, as one commit has it, lists the request as waiting for a number."""
+    try:
+        paper = _git(repo, "show", f"{at}:{log}")
+    except subprocess.CalledProcessError:
+        return False
+    waiting = re.search(rf"^{re.escape(WAITING)}$(.*?)(?=^## |\Z)", paper, re.MULTILINE | re.DOTALL)
+    return bool(waiting) and any(row.startswith(f"| `{request}` |") for row in waiting[1].splitlines())
+
+
+def _asking_of(request, commit, repo, log):
+    """The first pushed commit later than the request's own that lists it in the log as waiting, and whose parents do not.
+
+    A row that a commit only inherits is no asking: it may have been written with the request, or before the request was changed.
+    """
+    def asks(at):
+        parents = _git(repo, "rev-list", "--parents", "-1", at).split()[1:]
+        return _waits(request, at, repo, log) and not any(_waits(request, parent, repo, log) for parent in parents)
+
+    def first(tip):
+        later = _git(repo, "rev-list", "--reverse", "--topo-order", "--ancestry-path", tip, f"^{commit}").split()
+        return next((at for at in later if asks(at)), None)
+
+    asking = first("--remotes=origin")
+    if asking:
+        return asking
+    if first("HEAD"):
+        raise Refused(f"the asking for {request} is committed but not pushed")
+    raise Refused(f"{request} is pushed, but no later commit records that Christopher was asked for a number")
+
+
 def _face(die, rolled):
     return next(face for face, sides in die["faces"].items() if rolled in sides)
 
@@ -74,6 +109,7 @@ def draw(request, number, repo=".", log="outside/draws.md"):
         if f"- Request: `{request}`" in paper.read():
             raise Refused(f"{request} has already been drawn")
     commit = _commit_of(request, repo)
+    asking = _asking_of(request, commit, repo, log)
     with open(os.path.join(repo, request), "rb") as paper:
         asked = tomllib.load(paper)
     for die in asked["die"]:
@@ -96,6 +132,7 @@ def draw(request, number, repo=".", log="outside/draws.md"):
             "", f"### {asked['draw']}", "",
             f"- Request: `{request}`",
             f"- Commit of the request: `{commit}`",
+            f"- Commit that recorded the asking: `{asking}`",
             f"- Christopher's number: {number}",
             f"- A roll is {HOW}.",
             *lines, "",

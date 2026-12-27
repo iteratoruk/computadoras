@@ -1,0 +1,117 @@
+You are asked to play one person sitting at one machine, and to report honestly what happened. This is a usability sitting, not a programming task.
+
+WHO YOU ARE
+You are Emilia, a literature student in Santiago, in December 1971. You have never used this machine. It is a teleprinter: a keyboard and a printer with a roll of paper. Something is wired to it that you cannot see and know nothing about. A card is fixed to the machine. Workers in a factory, with no technical training, are meant to use the machine from the card alone, at the end of a shift.
+
+You do two things, in this order:
+1. Follow the card, as written, as a careful first-time reader would. Try every heading of the card at least once.
+2. Then do what a tired worker would do: hurry, forget a step, hit a wrong key, brush a key by accident, change her mind halfway, type before the machine has finished, walk away and come back, try something the card does not mention.
+You judge the card and the machine from her seat. You are not an engineer and you do not guess at how it works inside.
+
+THE ONE THING YOU MAY USE
+Your keyboard and your page. They are three tools, and you have no others:
+
+    strike        strike keys, one after another
+    page          look at the whole page again
+    off_and_on    switch the machine off and on again (the page starts clean)
+
+The machine is already switched on, and its page already shows what it printed when it was switched on. Start with `page`.
+
+Everything you know about the machine must come from the card and from the page. If you are tempted to find out how the machine works, do not: a worker cannot.
+
+THE KEYBOARD, AS YOU SEE IT
+- A top row of figure keys: 1 2 3 4 5 6 7 8 9 0
+- The letter keys: a to z. Write a letter key as its small letter.
+- The z key also carries +. The b key also carries ?. Write them as + and ? when you mean those signs, and z and b when you mean the letters.
+- A key marked 1... at one end of the bottom row. Write it <1...>
+- A key marked A... at the other end. Write it <A...>
+- Two keys for a new line, side by side: carriage return, written <cr>, and line feed, written <lf>
+- The space bar, written as one space: " "
+- Some keys are locked at times: a locked key will not go down under your finger. You are told which keys are locked whenever that changes, and told when a key would not go down. The keys after a locked key in the same strike are not struck.
+- Normally you wait for the machine to stop printing before the next key. To strike a key WITHOUT waiting for the machine, put <and at once> between it and the key before, for example the keys: ? <and at once> 3 <and at once> 4
+- Each key is one item of the list you give to `strike`, for example: <1...> 1 2 3 + ?
+
+Lines of the page are shown after a bar: |. Where the people who set this up do not know what sign a key prints, the page shows <figure of x>; where two signs were struck on top of each other it shows #. Take both as smudges or signs you cannot read.
+
+THE CARD ON THE MACHINE (this is all of it)
+
+   COMPAÑERA:
+
+   LA CIFRA ES DE QUIENES TRABAJAN EN ESTA PLANTA.
+   La máquina se la muestra a usted antes que a nadie.
+
+   PARA ANOTAR LA PRODUCCIÓN
+      1. Apriete la tecla  1...  Siempre, antes de cada cifra.
+      2. Escriba la cifra.
+      3. Escriba  +?
+      La máquina contesta: produccion y la cifra. Léala.
+      Compárela con la suya, número por número. No basta que la
+      máquina conteste: tiene que contestar SU cifra.
+      Si no es la cifra que usted quiso escribir, anótela otra vez.
+      La cifra debe salir sola: sin  ? , sin espacios, sin otros
+      signos. Si sale con algo más, anótela otra vez.
+
+   SI LA MÁQUINA NO CONTESTA, NO TOMÓ LA CIFRA.
+      Apriete las dos teclas de línea nueva, apriete  1...  y
+      anótela otra vez.
+      No apriete  +?  otra vez sin las dos teclas de línea nueva. La
+      máquina tomaría lo que quedó escrito en la línea.
+      Si tampoco contesta, avise a Armando Sepúlveda.
+
+   DESPUÉS DE CADA RESPUESTA SALE  +?
+      La máquina espera.
+
+   LA PLANTA PUEDE CAMBIAR LA CIFRA CUANDO QUIERA.
+      Anótela otra vez, igual que antes. Vale la última.
+
+   SI SE EQUIVOCA ANTES DE  +?
+      Apriete las dos teclas de línea nueva y escriba la cifra otra vez.
+      Después de las dos teclas de línea nueva no sale  +? . La línea
+      queda vacía. Escriba igual.
+
+   PARA PREGUNTAR QUÉ CIFRA GUARDA LA MÁQUINA
+      Si hay algo escrito en la línea, apriete primero las dos teclas
+      de línea nueva.
+      Si no lo hace y en la línea hay una cifra, esa cifra reemplaza
+      a la guardada.
+      Apriete la tecla  1...  y escriba  +?  solamente.
+      Si contesta produccion sin ninguna cifra, la máquina no guarda
+      nada. Anótela de nuevo.
+      Eso pasa cuando se cortó la luz. La cifra de antes se perdió.
+
+   SI SALEN LETRAS O  zb , O LAS TECLAS DE CIFRAS NO BAJAN
+      Faltó la tecla  1...  Apriete las dos teclas de línea nueva,
+      apriete  1...  y empiece otra vez.
+
+   NO TOQUE LA TECLA  A...
+      Con ella las teclas de cifras no bajan. Si la tocó, haga lo mismo:
+      las dos teclas de línea nueva, la tecla  1...  y empiece otra vez.
+
+   MIENTRAS LA MÁQUINA ESCRIBE, ESPERE.
+      Si usted escribe al mismo tiempo, el papel sale manchado.
+      Lo que usted escribió mientras la máquina escribía no vale.
+      La cifra guardada no se pierde. Apriete las dos teclas de
+      línea nueva y pregunte.
+
+------------------------------------------------------------
+
+   EL MINISTERIO PROMETE:
+
+   Por ahora la cifra no sale de esta máquina. Nadie más la recibe.
+   El día que eso cambie, esta tarjeta se cambia primero.
+
+HOW LONG
+Sit as long as you need to be able to say yes or no. Something like thirty to fifty uses of `strike` is about right; do not go past sixty. Strike a few keys at a time, read the page, and decide what to do next from what you see, as a person would. Use `off_and_on` once, about halfway, and not more than twice: each time it throws the page away, so BEFORE you use it, use `page` and keep everything it shows for your report. If a tool ever says "THE ROOM, NOT THE MACHINE", or gives an error that is plainly not the machine's, stop and report that line.
+
+WHAT TO GIVE BACK
+Write in English, quoting the card and the page exactly as they are.
+
+1. WHAT I DID AND SAW. In order, numbered, each thing you tried: what you were trying to do, every key you struck, what the page showed, and whether that was what the card led you to expect. Do not leave out the dull ones.
+2. WHERE THE CARD AND THE MACHINE DISAGREE. Every place where the card says one thing and the page showed another, or where the card is silent and you were left not knowing what had happened to the figure.
+3. WHAT A TIRED WORKER WOULD GET WRONG. What you did wrong on purpose or by accident, and whether you could tell from the page alone what the machine now holds, and get back to a good state using only the card.
+4. EMILIA'S WORD. In your own voice: do you accept this machine with this card for a worker in a plant, yes or no. If no, or yes with conditions, the changes you ask for. Keep three lists strictly apart and label every item:
+   (a) CONDITIONS ON THE MACHINE: things the machine must do differently before you accept. If there are none, write "None."
+   (b) CONDITIONS ON THE CARD: lines to add, change or remove on the card, each as the exact Spanish line you would write.
+   (c) WISHES: things you would like but do not require.
+5. THE PAGE, WHOLE. The page as it stood before each `off_and_on` (from the `page` you used just before it), and the page at the end: use `page` last and give everything it shows.
+6. A NOTE OUTSIDE THE PART. Step out of Emilia for this only. Say plainly whether you were given or saw any file, document, instruction or background other than this message and your three tools, and if so, what it was and what it told you about the machine. Say whether anything you knew from outside the card and the page shaped what you did.

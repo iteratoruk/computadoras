@@ -10,12 +10,16 @@ line held at space for five bits, which her printer reads as a t.
 """
 import json
 import os
+import subprocess
+import sys
 import tempfile
 import unittest
 
 from harness.node import Stopped
 from harness.seat import NotThePageSheSaw, Sitting
 from support.roomcode import BIT, proms, space_for
+
+KEYBOARD = os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", "keyboard")
 
 ANSWER = (
     "        FIM P0,$00\n        SRC P0\n"
@@ -100,6 +104,62 @@ class ASitting(unittest.TestCase):
         self.sitting.switch_on()
         with self.assertRaises(LookupError):
             self.sitting.strike(["<S2 to the line>"])
+
+    def test_she_cannot_reach_the_wall_from_her_seat(self):
+        self.sitting.switch_on()
+        with self.assertRaises(LookupError):
+            self.sitting.strike(["<mains off at the wall>"])
+
+
+class HerKeyboardAsTheOnlyThingASitterHas(unittest.TestCase):
+    """The sitter of rule 10 is a session that has three tools and no other: strike, page and off_and_on.
+
+    They are her seat, wrapped. The wrapper speaks the model context protocol on its standard input and output.
+    """
+
+    def setUp(self):
+        self.folder = tempfile.TemporaryDirectory()
+        Sitting(self.folder.name).seat(proms(ANSWER))
+        Sitting(self.folder.name).switch_on()
+        self.wrapper = subprocess.Popen(
+            [sys.executable, KEYBOARD], stdin=subprocess.PIPE, stdout=subprocess.PIPE, text=True,
+            env={**os.environ, "SEAT": self.folder.name},
+        )
+
+    def tearDown(self):
+        self.wrapper.stdin.close()
+        self.wrapper.wait(timeout=10)
+        self.wrapper.stdout.close()
+        self.folder.cleanup()
+
+    def ask(self, method, **params):
+        self.wrapper.stdin.write(json.dumps({"jsonrpc": "2.0", "id": 1, "method": method, "params": params}) + "\n")
+        self.wrapper.stdin.flush()
+        return json.loads(self.wrapper.stdout.readline())["result"]
+
+    def test_it_offers_three_tools_and_no_other(self):
+        self.ask("initialize", protocolVersion="2025-06-18", capabilities={}, clientInfo={"name": "check", "version": "0"})
+        self.assertEqual([tool["name"] for tool in self.ask("tools/list")["tools"]], ["strike", "page", "off_and_on"])
+
+    def test_what_it_tells_a_sitter_names_nothing_but_her_machine(self):
+        told = json.dumps(self.ask("initialize", protocolVersion="2025-06-18", capabilities={}, clientInfo={}))
+        told += json.dumps(self.ask("tools/list"))
+        for word in ("outside", "computadoras", "Peter", "emulat", "harness", "PROM", "node", "room", "/home"):
+            self.assertNotIn(word.lower(), told.lower())
+
+    def test_striking_keys_shows_what_her_seat_shows(self):
+        shown = self.ask("tools/call", name="strike", arguments={"keys": ["a"]})
+        self.assertEqual(shown["content"][0]["text"].splitlines(), ["she strikes a", "   |at", "the page:", "   |at"])
+
+    def test_a_key_her_keyboard_does_not_have_is_said_and_nothing_is_struck(self):
+        shown = self.ask("tools/call", name="strike", arguments={"keys": ["<S2 to the line>"]})
+        self.assertIn("Nothing was struck", shown["content"][0]["text"])
+        self.assertEqual(self.ask("tools/call", name="page", arguments={})["content"][0]["text"].splitlines(), ["the page:", "   |"])
+
+    def test_off_and_on_gives_a_clean_page(self):
+        self.ask("tools/call", name="strike", arguments={"keys": ["a"]})
+        shown = self.ask("tools/call", name="off_and_on", arguments={})
+        self.assertEqual(shown["content"][0]["text"].splitlines()[-2:], ["the page:", "   |"])
 
 
 if __name__ == "__main__":
