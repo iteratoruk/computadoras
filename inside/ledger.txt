@@ -850,3 +850,98 @@ OWED
 NEXT WEEK
    The minister has given three days for the first program accepted.
    They are taken from Monday 3 January.
+
+------------------------------------------------------------------------
+WEEK 8.  Monday 3 to Sunday 9 January 1972.  Closed.
+The bench was closed all week. The minister gave three days for the
+first program accepted, and the feast ran on to Friday. Nothing was
+built, written, burned or tried, and nothing is charged. On Monday he
+ruled on what I asked last week, and asked five things of me. They are
+owed, and they are first on Monday 10 January.
+
+THE CALENDAR
+   Forty hours, and the feast took all of them.
+
+DOLLARS
+   Paid to date                       2,658.03
+   Committed                          2,555.10
+      order 2                            2,482.80
+      the maker's books, seven lines        22.30
+      the 8/S maintenance manual            50.00   his ceiling. No
+                                                    price yet.
+   Left of the allowance                 86.87
+   Left under the ceiling           494,786.87
+   Nothing spent this week.
+   Accumulators are found in Santiago and paid for in escudos, by the
+   minister's word. They are not in this ledger's dollars.
+
+NODES BUILT
+   One. It runs the accepted program, the sixth writing, in two PROMs.
+
+HOURS
+   Charged this week                         0
+   Closed for the feast                     40 h
+   Charged to date                         212 h 16 min
+
+RULED BY THE MINISTER ON MONDAY
+   Item 0 keeps the one space, so plant and day run together: 0 41728.
+   The card says how to read it, three figures of the plant and two of
+   the day. Emilia says at her sitting whether a worker reads it.
+   Item 0 keyed when no day is held leaves what was keyed before it.
+   Three bytes.
+   The pilot carries spares at one in five.
+   I go on writing the pilot's program. If it passes 500 bytes on
+   paper I stop and tell him what I would take out.
+   Accumulators are found in Santiago.
+   Sheet 6 is taken for the pilot in principle. If it can be built now
+   from the spares on the bench and two accumulators found here, I
+   build it in week 8 or 9 and try it with the mains pulled many
+   times. If it cannot, what is missing goes on the pilot's order.
+   Marcela carries my question to the telephone company. The answer
+   is on my desk at the start of week 10.
+   The seventh card stands. Emilia corrects the half line about the
+   second line key on the pilot's card.
+
+ASKED OF ME BY THE MINISTER ON MONDAY, AND OWED
+   Which parts I would carry more of than one in five, and why.
+   Whether sheet 6 can be built now from the spares, and what is
+   missing if it cannot.
+   What Armando would ask about a battery in twenty plants: who looks
+   after it, and how a plant knows it has failed.
+   One page for the telephone company, saying exactly what I need to
+   know. He asked for it this week, and the week was closed. Marcela
+   has it on Monday 10 January.
+   To tell Emilia of the half line.
+
+WHAT HAS RUN
+   Nothing this week.
+   Nothing of the pilot's program has run. It is paper, and it stands
+   where it stood: 388 bytes in the listing, the end of her turn not
+   written.
+
+PARTS IN STOCK
+   As last week. No part has failed.
+   No blank 1702. Two are in order 2.
+
+ON LOAN
+   A meter and a bench supply, from Armando.
+   An oscilloscope from a university laboratory.
+
+ORDERS
+   Order 2 is with the courier. Due Monday 17 January, the start of
+   week 10.
+   The maker's books and the 8/S maintenance manual. On the shelf on
+   Monday 10 January.
+
+IN THE BAG
+   Quintana's answer is on my desk on Monday 10 January.
+
+ON PAPER THIS WEEK
+   Nothing.
+
+OWED
+   The five things above.
+   The rest of the pilot's program: the end of her turn, with item 0
+   as ruled.
+   The pilot's card, when the program is written. It is Emilia's.
+   The second node, when order 2 comes, in week 10.
