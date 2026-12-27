@@ -1,0 +1,149 @@
+THE ERRAND TO HAVANA. WHAT TO SEE, WHAT TO MEASURE, WHAT TO ASK TO COPY.
+P. Hillier, Santiago. Week 10, Tuesday 18 January 1972.
+For Armando's engineer, who leaves in week 11 and is back at the start
+of week 14, by the minister's word. Written from Quintana's letter of 4
+January and the maker's maintenance manual. Nothing here is drawn.
+
+WHY HE GOES
+
+   The minister has chosen. Santiago builds the logic of the maker's
+   serial machine from his maintenance manual, in TTL, with a memory of
+   cores on planes ordered through Havana. The book gives us the logic.
+   It does not give us a memory we can build: it says how the maker's
+   is adjusted, and prints no circuit of his sense cards or his stack.
+   Havana has a memory that has run since April 1970 on the very planes
+   we are to have. So the errand is the memory, and the drivers and the
+   amplifier first. Everything else comes after, if there is time.
+
+WHAT OUR MACHINE ASKS OF A MEMORY
+
+   Tell them this, so that they can say what of theirs will serve.
+   4,096 words of twelve bits. No parity.
+   The processor stops its own clock while the memory works, and starts
+   again when the memory says it has done (manual, page 1-1). So the
+   memory may be as slow as it likes. The maker's takes 6.3 to 8
+   microseconds. Theirs takes one and a half.
+   Twelve lines of address in, twelve of data each way, a line that
+   asks and a line that answers. All at TTL levels, on +5 volts.
+
+1. THE DRIVERS. FIRST.
+
+   Ask to copy, whole and with every value:
+      how one line of 64 is chosen from six bits, on X and on Y:
+      the switches, the diodes or transformers, for read and for write
+      the source of the current, and how the quarter of an ampere is
+      set and held as the room warms
+      the inhibit drivers, all twelve
+      the supplies they run from, volts and amperes
+   Write down the maker and the number of every transistor, diode and
+   transformer core in them. Beside each, ask what they would use if
+   they could not get it. We buy by 2N and 1N numbers from California.
+   Measure, at their bench, with their oscilloscope and their leave:
+      the current in one X line, on read and on write: how much, how
+      long, how fast it rises
+      the inhibit current the same
+      when each begins and ends, counted from the start of the cycle
+   Bring back a timing drawing with the figures measured on it, not the
+   figures intended.
+
+2. THE SENSE AMPLIFIER.
+
+   One man designed it. Find him.
+   Ask to copy the circuit, whole and with every value.
+   Measure:
+      the signal at its input for a one and for a nought. Quintana
+      says fifty millivolts
+      when the signal peaks after the read current begins
+      when the amplifier is asked, and for how long
+      the level above which it calls a one, and how that level is set
+      what the inhibit current does to its input, and how long it
+      takes to be quiet again
+   See, and sketch:
+      how the sense wire is ended, and how its leads run to the
+      amplifier. Twisted, screened, how long, how near the drivers
+      where the amplifier sits, and where its ground is taken
+   Ask for the setting-up as they do it, step by step, in writing.
+   The maker sets his by finding where it fails above and below and
+   taking the middle, with the machine hot. Ask whether they do so.
+
+3. THE PLANES.
+
+   Hold one. Write down the maker, the type and what is printed on it.
+   How many wires pass through a core: three or four. How the wires
+   come out, how many to a side, and on what.
+   Ask for the maker's sheet for the plane and copy it whole: the full
+   current, the half current and how close each must be held, the
+   signal for a one and for a disturbed nought, the time to switch, and
+   how all of it moves with heat.
+   Ask Quintana, in the room, as he said:
+      when the order goes
+      what Santiago's set costs, in what money, and to whom
+      whether a thirteenth plane can come with it. A plane broken in
+      stacking stops the whole machine
+      whether a dead plane or a piece of one can be carried home now,
+      to practise on.
+
+4. THE STACK.
+
+   See one stacked, from the first plane to the last, if one is being
+   made. If not, have it told with a finished one open on the bench.
+   Write down: how the planes are joined one to the next, in what
+   order, with what jig, how each is tested as it goes on, how many
+   joints there are, what breaks, and how long it takes how many
+   people.
+   Ask to photograph. If that is refused, draw.
+
+5. HOW THEY KNOW IT WORKS.
+
+   Which patterns they write to prove a memory, for how long, and how
+   warm. What has failed in service in the eighteen machines, and what
+   was done.
+
+6. AFTER THAT, IF THERE IS TIME.
+
+   The supply. Ours must run from Santiago's mains, which the maker's
+   book does not draw. What theirs gives, and how the memory's current
+   is kept from spoiling a word as the mains go on and off.
+   Their five-unit reader and punch: the maker, the type, and how the
+   machine is joined to them.
+   How they make a board, how they test one, and what the four
+   machines from Japan do.
+
+NOT WANTED
+
+   Their logic, their list of instructions, their language. We do not
+   copy the machine. Do not spend a day on them.
+
+WHAT HE CARRIES THERE
+
+   This page.
+   One sheet I shall copy out from the maker's manual, pages 3-20,
+   3-21, 4-2 and 4-3: the maker's own figures for his memory, to lay
+   beside theirs. About 200 milliamperes in a chosen wire. A gain of
+   90 in the sense amplifier. Two microseconds to read, and one and a
+   half each for inhibit and for write. The manual itself stays here.
+   I am counting from it.
+   A list of the transistors and diodes we have bought so far.
+   A notebook with squared paper.
+
+WHAT HE BRINGS BACK, IN THIS ORDER
+
+   1. The circuits of the drivers and of the sense amplifier, with
+      values, in his own hand if no copy may leave.
+   2. The timing drawing, with the figures he measured.
+   3. The maker's sheet for the plane.
+   4. Every part in the memory's electronics, by maker and number.
+   5. The stacking, in his own notes and drawings.
+   6. The setting-up, in writing.
+   7. The date of the order, and what Havana needs from us for it.
+   Armando's rule is the test of it: when he is back, could a third
+   person build the memory's electronics in Santiago from what is in
+   his notebook, without writing to Havana? If not, it is not yet
+   copied.
+
+ASKED OF THE MINISTER
+
+   A letter from him to Quintana, saying that our man may copy the
+   circuits of the memory and take the copies home. Quintana wrote
+   that the drawings do not leave the centre and may be read there.
+   Reading will not build an amplifier.

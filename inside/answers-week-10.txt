@@ -1,0 +1,59 @@
+WHAT THE MINISTER RULED ON MONDAY 17 JANUARY, AND WHAT I HAVE DONE.
+P. Hillier, Santiago. Wednesday 19 January 1972.
+
+THE SUITCASE
+   Order 2 came on Monday, whole: 108 pieces and two lots, counted
+   against the list. Nothing short and nothing broken. The four 4002s
+   are marked 4002-1. 2,482.80 is paid.
+   The node's parts, the board and sheets 1 to 5 went to Armando's
+   man the same morning. The four 1702s stay with me.
+
+THE PILOT'S PROGRAM
+   Burned on Monday into two of the four 1702s: 247 bytes in each, two
+   hours and fourteen minutes. I read the listing through once more
+   before I burned it and changed nothing.
+   It has not run. You ruled that the accepted program stays in the
+   first node, and the pilot's program stands at the same addresses.
+   So it is tried in the second node, when that node is built and its
+   clock is set.
+   Two 1702s are still blank.
+
+THE SECOND NODE
+   He builds from the sheets alone. He asked me thirteen things on
+   Tuesday. The answers are in node/second-node-answers.txt: three
+   hours and a quarter. Eight of the thirteen were things a sheet
+   should have said. I owe a page AS BUILT after each sheet, and I ask
+   below when.
+   He is short of two capacitors, a button, ten discs and the
+   transformers, all of them found here and none on the order. The
+   first three are my omissions.
+
+HAVANA
+   The page for Armando's engineer is errand-to-havana.txt. The memory's
+   drivers and amplifier first, as you said.
+   One thing asked: a letter from you to Quintana, that our man may
+   copy the circuits of the memory and carry the copies home. He wrote
+   that the drawings are read there and do not leave.
+
+FOCAL'S LISTING
+   Sent for on Monday: the maker's listing of FOCAL of 1969. I have no
+   price for it. I have told the office not above 25.00 with the post,
+   and 25.00 is committed.
+   The parallel machine's book is not sent for. You ask me to name the
+   job the serial machine cannot do. I have none to name today. If the
+   count of the twelve sheets shows one I bring it.
+
+THE COUNT, GATE BY GATE
+   Begun, from the twelve sheets. Not finished. It is paper, and
+   nothing is drawn in TTL.
+
+NOTED, AND NOTHING TO DO YET
+   Item 0 as five figures stands. The spares go into the pilot's bill.
+   The post was allowed once, and a ceiling holds the post from now.
+   The console's tape waits for the listing. The gate page is brought
+   up to date after the Telégrafo's answer.
+
+ASKED OF THE MINISTER
+   1. The letter to Quintana.
+   2. Whether the pages AS BUILT are written before the gate. I count
+      a day at the node with the meter, and I would do it in week 11.

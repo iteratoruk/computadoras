@@ -1061,3 +1061,119 @@ OWED
    The pilot's card. It is Emilia's.
    The second node, when order 2 comes, in week 10.
    The line. The answer is due at the start of week 11.
+
+------------------------------------------------------------------------
+WEEK 10.  Monday 17 to Sunday 23 January 1972.  Closed.
+Order 2 came whole. The second node went to Armando's man with the
+sheets, and he asked thirteen things. The pilot's program is burned and
+has not run. The minister chose the machine. The bench was closed from
+Thursday.
+
+THE CALENDAR
+   Twenty-four hours. The bench and the desk were closed on Thursday
+   20 and Friday 21 January: the march of Thursday, and the day after.
+
+DOLLARS
+   Paid to date                       5,215.43
+      order 1                            2,658.03
+      the maker's books, eight            74.60
+      order 2                            2,482.80   whole, on Monday
+   Committed                             25.00
+      FOCAL's listing                       25.00   the minister's
+                                                    ceiling, with the
+                                                    post. No price yet
+   Left of the allowance                 59.57
+   Left under the ceiling           494,759.57
+
+NODES BUILT
+   One. It runs the accepted program, the sixth writing.
+   A second is with Armando's man, from sheets 1 to 5. Not finished.
+   Its hours are his and not in this ledger.
+
+HOURS
+   Charged this week                         5 h 29 min
+      burning, the pilot's program           2 h 14     494 bytes, two
+                                                        PROMs
+      answers to the man who builds          3 h 15     thirteen, a
+                                                        quarter each
+   Not charged                              18 h 31 min
+      Reading and pages. The count of the maker's twelve sheets,
+      begun.
+   Charged to date                         233 h 53 min
+
+RULED BY THE MINISTER ON MONDAY
+   Santiago builds the logic of the maker's serial machine from his
+   maintenance manual, drawn again in TTL, with a core memory of planes
+   ordered through Havana. No parity. It runs the maker's tapes and
+   FOCAL of 1969.
+   One of Armando's engineers goes to Havana in week 11 and is back at
+   the start of week 14. I write what he must bring back.
+   FOCAL's listing is sent for, to 25.00 with the post. The parallel
+   machine's book is not.
+   The console's tape waits for the listing.
+   The 8/S is counted again, gate by gate, on paper. Nothing is drawn
+   in TTL yet.
+   Item 0 as five figures stands.
+   The spares I proposed go into the pilot's bill, ruled at the gate.
+   The post on the manual is allowed once. A ceiling holds the post.
+   The pilot's program is burned and tried when order 2 is on the
+   bench. The accepted program stays in the first node.
+   After the Telégrafo's answer I bring the gate page up to date and
+   propose a week for the gate.
+
+HEARD ON THURSDAY
+   From the paper, and the minister confirmed it the same day. CORFO
+   has telex machines in its central building joined directly to four
+   mills: Fabrilana, Progreso, Rayón Said and Algodones Hirmas, and one
+   to the textile committee. It is the minister's own act: a
+   teleprinter and a line in a plant before there is a node. The four
+   are the pilot's first plants, and the committee's machine at CORFO
+   is where the sector's end will sit.
+   All four are among my twenty. I have not seen the machines or the
+   lines.
+
+WHAT HAS RUN
+   Nothing this week.
+   The pilot's program is in two PROMs and in no node.
+
+FOUND THIS WEEK
+   The sheets do not build a node by themselves. Eight of his thirteen
+   questions were things a sheet should have said.
+   Sheet 1 draws seven micas of 100 pF and counts five. Order 1
+   brought six, and order 2 five. What stands at the seventh place in
+   my own node is not in this ledger. To be looked at.
+   Neither order has the button S1.
+
+PARTS IN STOCK
+   As last week, and from order 2: two 1702s burned with the pilot's
+   program, and two blank. No part has failed.
+   The rest of order 2 is with Armando's man.
+
+ON LOAN
+   A meter and a bench supply, from Armando.
+   An oscilloscope from a university laboratory.
+
+ORDERS
+   Order 2 is closed and paid.
+   FOCAL's listing is sent for.
+
+ON PAPER THIS WEEK
+   node/second-node-answers.txt    his thirteen questions, answered.
+   errand-to-havana.txt            what Armando's engineer is to see,
+                                   measure and ask to copy.
+   answers-week-10.txt             to the minister.
+
+ASKED OF THE MINISTER
+   A letter from him to Quintana, that our man may copy the circuits
+   of the memory and carry the copies home.
+   Whether the pages AS BUILT are written before the gate. A day at
+   the node, in week 11.
+
+OWED
+   The pilot's program tried, in the second node, when it is built
+   and its clock is set.
+   The count of the twelve sheets.
+   The pages AS BUILT, and the look at the seventh mica.
+   The pilot's card. It is Emilia's.
+   The line. The answer is due at the start of week 11.
+   The gate page brought up to date, and a week proposed.

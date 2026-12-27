@@ -1,0 +1,92 @@
+THE SECOND NODE. THIRTEEN QUESTIONS FROM THE MAN WHO BUILDS IT, ANSWERED.
+P. Hillier, Santiago. Week 10, Tuesday 18 January 1972.
+One of Armando's people has sheets 1 to 5 and the parts of order 2, and
+builds from the sheets alone. He brought these thirteen on Tuesday
+morning. I answer what he asked and nothing he did not. A quarter of an
+hour each: three hours and a quarter.
+
+ 1. HAVE I CHANGED ANYTHING THAT IS NOT ON THE SHEETS?
+    No connection. But the sheets still say "not built", and I have
+    not gone over them since I built from them. What the building
+    settled, and no sheet carries:
+       the 4002s that came are all the first kind. Any goes in any
+       seat.
+       RL is set with the meter, for 40 mA with her machine in the
+       loop.
+       the three widths of the clock, the +5 and the -10 are set as
+       the sheets say, and they were as the sheets say.
+       ten more discs went in.
+       the teleprinter's plug. See 7.
+    That is my debt, not his. See the end.
+
+ 2. SEVEN CAPACITORS OF 100 pF DRAWN ON SHEET 1, AND FIVE COUNTED.
+    Seven. The drawing is right and the count is wrong, and both
+    orders were written from the count. Fit all seven. Two more are a
+    radio part and are found here.
+
+ 3. DOES 150 OHM STAND FOR R14 AND R20?
+    Yes. 150 ohm, 1 watt.
+
+ 4. THE OSCILLOSCOPE, AND WHETHER THE 4004 IS IN ITS SOCKET.
+    There is one, on loan, and it does not leave my bench. He brings
+    the board. First with every MOS socket empty: each phase is to go
+    from +5 to about -9.7, and the widths are to be near. Then, with
+    the supplies off, the parts are seated, and the three widths are
+    set at pins 6 and 7 of the 4004 with everything in.
+
+ 5. THE BUTTON S1 IS ON NO ORDER.
+    My omission. Any button that closes while it is pressed. Found
+    here.
+
+ 6. S2: TWO POLES, BUT TWO WAYS?
+    Two ways. It is the same switch as in mine: six tags.
+
+ 7. WHICH TERMINALS OF THE TELEPRINTER ARE THE LOOP?
+    Nothing in her machine makes current. The 150 V of sheet 4 does.
+    Her machine has a plug of four pins. The keyboard is between pins
+    1 and 2 and the printer between 3 and 4. The wall socket joins 2
+    to 3, and the loop is pins 1 and 4. There is one machine and one
+    wall socket in the building, and both are at my node. He brings
+    the loop out to two terminals and marks which is LOOP+. When his
+    node is tried I move my socket to it.
+
+ 8. ONE TRANSFORMER OR THREE?
+    Three, as Armando found for mine. He asks Armando for the same
+    again: 9 V at 1.5 A, 15 V at 1 A, 110 V at 60 mA.
+
+ 9. THE FUSES.
+    One in each low winding: 2 A in the 9 V, 1 A in the 15 V, a tenth
+    of an ampere in the 110 V. One of half an ampere in the mains
+    lead. The sheet gave none of these figures.
+
+10. THE EARTH.
+    The box is earthed. GND is joined to the box at one point, at the
+    supplies. Then a fault from the 150 V to the box blows a fuse.
+
+11. THE TWO DISCS OF SHEET 5.
+    At U16 from pin 5 to pin 12. At CR18 from its anode to +5.
+
+12. THE TEN MORE DISCS.
+    Mine has them, from Armando. For his: from pin 5 to pin 12 at each
+    of the four 4002s, from pin 12 to pin 16 at each of the four PROM
+    sockets, and two from +5 to GND where the supply comes on to the
+    board. He asks Armando for ten, as I did.
+
+13. THE FOUR 1702s.
+    None is written. All four stay in their packing and come to my
+    bench. The sockets are left empty.
+
+WHAT THE QUESTIONS SHOW, AND IT IS MINE
+
+   He asked thirteen things. Eight of them a sheet should have told
+   him: the count of the micas, the button, the ways of the switch,
+   the plug, the transformers, the fuses, the earth, the ten discs.
+   The sheets were drawn in weeks 1 and 2 and I built from them in
+   week 4, and I wrote down nothing of what the building settled but
+   a few lines in the ledger. Twenty nodes are to be built by other
+   hands.
+   Owed: a page added after each sheet, AS BUILT, taken from the node
+   itself and not from memory. Among it, one thing I must look at
+   before I write it. Sheet 1 has seven places for a 100 pF mica.
+   Order 1 brought six. The ledger of week 4 does not say what I did
+   at the seventh place.
