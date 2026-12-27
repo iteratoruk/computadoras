@@ -1250,6 +1250,15 @@ The maker's books.
 - Air post to Chile, March 1971: printed matter 50 cents for the first two ounces and 20 cents for each two more. Federal Register, 4 March 1971. Whether it changed by December was not checked.
 - Not found: a price list naming the 8/S or its options, a count of its modules, and an instructions-a-second figure in print.
 
+### Week 7 opens
+
+- Christopher closed week 6 and opened week 7 on 27 December 2026. Flores had not ruled on Emilia's condition, so his word was not given in week 6 and week 7 has no milestone feast.
+- The draw. Request 0004, on Christopher's number 564232: the part rolled 73 of 100 and no chip dies. The street rolled 3 of 4 and is open. Which and more were not rolled. Week 7 has forty hours.
+- Finding. The draw was made out of order. The rule is that the room pushes the request and Christopher then gives his number. This time the number came first: the room had asked whether to push the request, and the answer carried the six throws. The room wrote the request knowing the number. The tool does not catch this. It proves the request was pushed before the draw was run, not before the number was given.
+- What limits the harm. The request's dice are the ones the rules fix for a marked week with no feast, the same four as week 6. A roll also hangs on the request's commit, which the room made once and pushed before working out any roll. That last is the room's word. Nothing proves it.
+- Whether the draw stands is Christopher's. A draw is not rolled again.
+- Peter's bench stays stopped for Flores. His ledger opens week 7 with no hours charged.
+
 ## 11. Spikes still needed
 
 A spike is a short experiment that proves one thing before anything is built on it. These are in order. Each ends in findings written into this document.
@@ -1344,6 +1353,7 @@ The entries for the poster, for the later notice, for the byte that takes and fo
 - Whether the first program is accepted. Emilia sat at the mended machine and says yes on one condition on the machine. Flores's word is not given. Peter has priced four ways (`inside/node/program-1-answer-after-letters.txt`).
 - Whether Emilia's sitting of Thursday counts, and how a sitter is started so that rule 10 holds. The tool that starts an agent gave her Flores's rulings (section 10).
 - Whether a day at the bench is eight hours (section 10).
+- Whether week 7's draw stands. The number was given before the request was written (section 10).
 
 ## 14. What was checked
 
