@@ -1,0 +1,112 @@
+THE SEVENTH CARD, CHECKED AT THE MACHINE. THE CARD OF THE ACCEPTED
+PROGRAM.
+P. Hillier, Santiago. Tuesday 28 December 1971.
+For the minister and for Emilia. The card is node/tarjeta-7.txt. The
+machine is the first program as accepted: the sixth writing,
+cifra-6.lst, not changed. The trials are 12 to 15 in
+node/trials-week-7.txt. Trial 15 was made for this card.
+
+WHAT IS ON IT
+
+   The sixth card, and Emilia's seven lines of Monday in her own
+   words. Five are added and two change a line that was there. I have
+   changed no word of hers and added none of mine.
+   She named a heading for each. For three she named no place under
+   the heading, and I put those last: the two under "Si se equivoca"
+   and the one under "Mientras la máquina escribe".
+   Where she changed "Faltó la tecla 1..." I kept the remedy that
+   followed it on the sixth card. She did not ask for it to go.
+
+HER SEVEN LINES, EACH AT THE MACHINE
+
+   b1  "Casi siempre es porque faltó la tecla 1... o faltó el +.
+       Mire la línea: si hay letras, es eso."
+          True. Trial 15: a 7 with no 1... printed u, and +? on that
+          line was not answered. 410? with no + was not answered. The
+          remedy on the card brought an answer both times.
+          There is a third silence her line does not name, and it need
+          not: a turn left without its ?, which the same remedy ends.
+
+   b2  "A veces las teclas de cifras bajan y escriben letras; a veces
+       no bajan. Es lo mismo."
+          True. At switching on, and after the A... key, the 4 would
+          not go down. After an answer the 7 went down and printed u.
+          It is the same in this: no figure is taken, and the remedy
+          is the same.
+
+   b3  "Apriete las dos teclas de línea nueva, apriete 1... y escriba
+       la cifra otra vez."
+          True. The 1... key is not needed after the line keys, and
+          it does nothing wrong there. Tried with it in trial 15 and
+          without it in trial 14.
+
+   b4  "No corrija con la tecla 1... sola: la máquina junta lo viejo
+       con lo nuevo."
+          True. 42, the 1... key, 420: produccion 42420.
+
+   b5  "Siempre las DOS teclas de línea nueva. Con una sola, lo nuevo
+       sale encima de lo viejo y no se puede leer."
+          The rule is right. The reason is true of the first line key
+          alone: 430 was printed over +?43 and cannot be read. With
+          the second alone the new figure comes on the next line,
+          pushed to the right, and can be read. Either one alone
+          clears the line in the machine, and the figure was taken
+          both times.
+          I have left her words as she wrote them. If she wants the
+          reason to be exact it is hers to write.
+
+   b6  "La respuesta puede salir cortada o en la misma línea. No la
+       crea: pregunte."
+          True. 450+? with two keys struck over the answer: the answer
+          came on the same line, after a spoiled sign. Asked after the
+          line keys: produccion 450.
+
+   b7  "Antes de irse, pregunte siempre. Lo que contesta la máquina es
+       lo que queda."
+          True. A figure typed with no 1... was not taken. Asked
+          before leaving, the machine answered the figure of before,
+          and that is what it held.
+          Her own line above it still governs: asked with a figure
+          left on the line, that figure replaces the one held.
+
+EVERY CASE WHERE IT ANSWERS
+
+   The twelve of the sixth card's check stand, each tried in trials
+   12 to 14 on these PROMs. Trial 15 adds four.
+
+                                   It answers        A false yes?
+  13. Corrected with the 1... key  old and new       no. The answer
+      alone                        joined: 42420     shows it. Her b4.
+  14. One line key, the first,     the new figure    no. The line she
+      then the figure                                typed cannot be
+                                                     read, the answer
+                                                     can.
+  15. One line key, the second,    the new figure    no
+      then the figure
+  16. A second + before the ?      the figure        no. Emilia's own
+                                                     sitting, her 21.
+                                                     Not tried by me.
+
+   Case 11 of the sixth check, the break that wakes a dead line, is
+   ruled: the break stands. A break is the loop changing hands, and
+   whoever comes after it starts clean. It is no longer a false yes
+   to be closed. No key of hers makes one.
+
+EVERY CASE WHERE IT IS SILENT
+
+   The ten of the sixth card's check stand. Trial 15 tried three of
+   them again: letters and then 1... and +?, a turn with no +, and
+   figures with no 1... after an answer. Silent each time, the figure
+   held was kept, and the remedy brought an answer.
+
+THE HEADINGS AND THE OLDER LINES
+
+   Not changed from the sixth card but where her lines change them,
+   and the machine is not changed. They were tried in trial 14.
+
+NOT TRIED
+
+   The mains off for less than a second.
+   Her machine on the same plug as the node.
+   A break in the loop shorter than a third of a second.
+   A second + before the ?, by me.
