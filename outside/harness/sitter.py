@@ -19,6 +19,11 @@ OF_THE_PROJECT = (
 )
 
 
+def message(brief, papers):
+    """The one message of a sitter who is given papers and no keyboard: the brief, then each paper whole under its name."""
+    return brief + "".join(f"\n\n===== {name} =====\n{text}" for name, text in papers)
+
+
 def requests(wire):
     """The bodies of the requests for the model's answer, in order, from what wire.py wrote."""
     with open(wire, "rb") as written:

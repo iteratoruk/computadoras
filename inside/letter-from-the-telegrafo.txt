@@ -57,10 +57,10 @@ horas.
 
 2. Lo que va al lado de la máquina.
 
-Se llama teleconectador. La máquina se enchufa en él. Tiene una tecla
-de llamada con su lámpara, una tecla de fin con su lámpara, y un
-disco. Donde la central es una mesa manual no hay disco: la tecla
-llama a la operadora, que contesta en su propia máquina. El
+Se llama teleconectador. Es del servicio, y la máquina se enchufa en
+él. Tiene una tecla de llamada con su lámpara, una tecla de fin con su
+lámpara, y un disco. Donde la central es una mesa manual no hay disco:
+la tecla llama a la operadora, que contesta en su propia máquina. El
 teleconectador pone en marcha el motor de la máquina cuando entra una
 llamada y lo detiene cuando la llamada termina. No hace falta que haya
 nadie junto a la máquina.
@@ -191,8 +191,9 @@ for hours.
 
 2. What stands beside the machine.
 
-It is called a teleconectador. The machine plugs into it. It has a
-calling key with its lamp, a clearing key with its lamp, and a dial.
+It is called a teleconectador. It belongs to the service, and the
+machine plugs into it. It has a calling key with its lamp, a clearing
+key with its lamp, and a dial.
 Where the exchange is a manual table there is no dial: the key calls
 the operator, who answers on her own machine. The teleconectador
 starts the machine's motor when a call comes in and stops it when the

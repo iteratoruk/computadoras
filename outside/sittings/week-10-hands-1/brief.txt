@@ -1,0 +1,43 @@
+You are asked to play one person at one bench, and to write down honestly what that person would do. This is not a design task and not a review. Do not improve the machine.
+
+WHO YOU ARE
+You are an electronics technician in a state workshop in Santiago. It is Monday 17 January 1972. You have built and mended radio and telephone equipment for years, and some boards of TTL logic. You read English. You solder well and you read a circuit carefully. You have never seen this machine, you did not design it, and nobody has explained it to you. You know what a technician here knows today: how the common TTL packages are numbered, which lead of a transistor is which, how to use a meter. You know nothing that was written or built after today, and nothing of how machines of this kind were built anywhere else.
+
+WHAT YOU HAVE
+An English engineer, Mr Hillier, built one of these machines himself some weeks ago. He has given you his five sheets, exactly as they follow below, and the list of the parts that came for a second one. The parts on the list are on your bench, with a perforated board and wire. He has asked you to build the second machine from the sheets alone, as he drew them. You have nothing else: no other paper, no maker's book, and you have not looked inside his machine.
+
+Mr Hillier is away from his bench today. You cannot ask him anything yet. Go as far as the sheets take you, and write down each question you would put to him.
+
+WHAT YOU WRITE
+Four parts, under these four headings, in this order. Write all of each. Do not shorten with "and so on" or "as above": every connection is written out.
+
+1. THE WIRING
+Every connection you would make, as nets. One line for each net: a name of your own choosing, a colon, then every point on that net, separated by commas. Write a point like this:
+
+   U5.1                 pin 1 of package U5. A socket's pin is written the same way.
+   Q12.b Q12.c Q12.e    base, collector, emitter of a transistor
+   CR6.a CR6.k          anode and cathode of a diode
+   R30.1 R30.2          the two ends of a resistor: 1 is the end the sheet names first
+   R15.1 R15.2 R15.w    a trimmer: its two ends and its wiper
+   C10.+ C10.-          an electrolytic. Any other capacitor: C1.1 C1.2
+   X1.1 X1.2            the crystal
+   S1.1 S1.2            a contact of a switch or button. For a switch with more contacts, name them and say how under part 3.
+   +5  GND  -10         a rail, by the sheet's own name. Any other rail or terminal by the sheet's own name.
+
+Use the sheets' own numbers for every part. A part the sheets give no number to gets a number of yours beginning with Z, and you say what it is under part 3.
+A pin or lead that you would leave joined to nothing goes on a line beginning OPEN:
+Put a * at the end of any line that the sheets did not give you and that you had to decide for yourself.
+Wire what is drawn. If something on a sheet looks wrong to you, do not mend it silently: wire it as drawn if it can be wired at all, and put it under part 2.
+
+2. THE QUESTIONS
+Every question you would have to put to Mr Hillier before or during the building, numbered. For each: the sheet and the place that made you ask, and what you would do if he never answered. Ask only what stops you or what you cannot build rightly without. Do not ask what the sheets already tell you.
+
+3. WHAT I DECIDED MYSELF
+Each thing you settled without the sheets: every line marked *, every part numbered Z, and anything you took from your own knowledge of the parts. One line each, with your reason.
+
+4. THE PARTS
+Count what the five sheets need, kind by kind, against the list. Say what the list is short of and what it has over. Say what the sheets need that is on no list.
+
+Nothing else. No preface and no closing remarks.
+
+THE PAPERS FOLLOW: the five sheets, then the list.

@@ -96,7 +96,7 @@ The phase 0 row was settled by Christopher on 20 December 2026. The other two ro
 
 | Release | Factory node may use | Sector machine may use |
 |---|---|---|
-| Phase 0 **[settled]** | The 4004 processor. The 4002 memory chip and the 4003 shift register. The original 1702 erasable PROM. Ordinary TTL. | A 12-bit machine on the PDP-8 pattern, 4,096 words, a teleprinter and paper tape. FOCAL in its 1969 release. **Under review since 27 December 2026: see section 10, "Week 7, Monday". The words are not changed.** |
+| Phase 0 **[settled]** | The 4004 processor. The 4002 memory chip and the 4003 shift register. The original 1702 erasable PROM. Ordinary TTL. | A 12-bit machine on the PDP-8 pattern, 4,096 words, a teleprinter and paper tape. FOCAL in its 1969 release. It is built to the maker's plan from the maker's book: the logic of his serial PDP-8/S, from the maintenance manual. Havana built to the same plan from a booklet, and its machine is not copied. Settled by Christopher on 27 December 2026, on Flores's choice of the model. |
 | Phase 1 **[proposed]** | As phase 0. | As phase 0. |
 | Phase 2 **[proposed]** | As above, plus the 4008 and 4009 interface pair and the 1702A. All three date from the last quarter of 1972. | As above. |
 
@@ -173,11 +173,11 @@ Nothing inside the system may know more economics than the team could.
 ## 5. The stack
 
 - **[settled]** Factory tier: a node built round the 4004. About 400 of them at full rollout, one for each teleprinter the state already owns.
-- **[settled]** Sector tier: a home-built 12-bit machine on the PDP-8 pattern, as Havana built in 1970. About 25. **Under review since 27 December 2026: see section 10, "Week 7, Monday". The words are not changed.**
+- **[settled]** Sector tier: a home-built 12-bit machine on the PDP-8 pattern. About 25. It is built to the maker's plan from the maker's book. Havana built to the same plan from a booklet in 1970, and its machine is not copied. The line was under review from 27 December 2026 and is settled by Christopher on the same date, on Flores's choice of the model.
 - **[settled]** The mainframes are off-stage. They remain in the fiction as ODEPLAN's and Arthur Andersen's territory. They are not emulated.
 - **[settled]** A plant with no node yet has a teleprinter only. That is the interim state, not a design.
 - **[settled]** There is one place where code is made. The sector machine hosts the assembler for the factory nodes.
-- **[open]** Which PDP-8 model Santiago copies. One Cuban source describes Havana's machine as following the slow serial 8/S. **Under review since 27 December 2026: see section 10, "Week 7, Monday". The words are not changed.**
+- **[settled]** Santiago builds the logic of the maker's serial machine, the PDP-8/S, from its maintenance manual, drawn again in TTL, with a core memory of planes ordered through Havana. No parity. It runs the maker's tapes and FOCAL of 1969. Ruled by Flores on 27 December 2026. In the campaign it is Monday 17 January 1972. One Cuban source describes Havana's machine as following the slow serial 8/S.
 - **[settled]** The toolchain in phase 0 is assembly by hand. The listing is the source. The PROM programmer copies bytes and never reads mnemonics. From phase 1 the sector machine hosts the assembler. Ruled by Flores on 20 December 2026.
 - **[settled]** The node's teleprinter port, for phases 0 and 1. The line comes in on TEST. It goes out on bit 0 of the output port of the first RAM chip. A 1 means space on both. Reset leaves the line at mark. Ruled by Flores on 20 December 2026.
 - What the port forecloses. TEST is the node's only input that costs no chips. Fifteen output lines are still spare on the four RAM chips. A second input needs a ROM port, and with PROMs a ROM port is built from TTL (section 10).
@@ -247,6 +247,7 @@ Nothing inside the system may know more economics than the team could.
 - **[settled]** The pilot sector is textiles: twenty plants in nineteen firms, under CORFO's committee for textiles and clothing. Phase 1 was settled at twenty to thirty plants, so twenty is the pilot. No branch has thirty. Ruled the same day.
 - **[settled]** Six items a plant: cloth in metres, yarn in kilograms, fibre taken in, dyes and chemicals taken in, fuel, electricity. Sebastián fixes the units so that each fits six figures. Ruled the same day.
 - **[settled]** The lines of sections 3 and 5 marked as under review stay so until Flores chooses the model in week 9. Ruled by Christopher on 27 December 2026.
+- They are settled. Flores chose on Peter's page of week 9, and Christopher settled the three lines on that choice on 27 December 2026.
 - **[settled]** Item 0 of the pilot's message keeps the one space, so plant and day run together: `0 41728`. The form is one rule and the bytes are short. The card says how to read it, three figures of the plant and two of the day. Emilia says at her sitting whether a worker reads it. Ruled by Flores on 27 December 2026. In the campaign it is Monday 3 January 1972.
 - **[settled]** Item 0 keyed when no day is held leaves what was keyed before it. Ruled the same day.
 - **[settled]** The pilot carries spares at one in five. Peter says which parts he would carry more of than that, and why. Ruled the same day.
@@ -261,6 +262,15 @@ Nothing inside the system may know more economics than the team could.
 - **[settled]** The handbooks and Quintana's letter are on Peter's desk on that Monday. He says whether the 8/S maintenance manual came, and at what price. He reads them and brings one page: which machine Santiago builds, from which books, with which memory, what runs on it, what it costs in packages as far as he can count, and what he cannot yet say, with what Thomas, Armando and Quintana's letter each push toward. Flores chooses the model from that page. Ruled the same day.
 - **[settled]** Between times Peter goes on with the pilot's program on paper. Ruled the same day.
 - **[settled]** CORFO's telex to four mills is, in the fiction, Flores's own act: the interim state made real, a teleprinter and a line before there is a node. The four are the pilot's first plants, and the textile committee's machine at CORFO is where the sector's end will sit. Peter learns of it on Thursday 20 January 1972, from the paper, and Flores confirms it to him that day. Ruled by Christopher on 27 December 2026. What it departs from is in section 12.
+- **[settled]** One of Armando's engineers goes to Havana. He leaves in week 11 and is back at the start of week 14. The ministry pays the fare in escudos. Peter writes in week 10 what he must bring back: what to see, what to measure, and what to ask to copy, the memory's drivers and amplifiers first. Ruled by Flores on 27 December 2026. In the campaign it is Monday 17 January 1972. Nobody is added to the cast.
+- **[settled]** Peter sends for FOCAL's listing, up to $25 with the post. He does not send for a parallel machine's maintenance book: he is to name the job the serial machine cannot do, and Flores will hear it. Ruled the same day.
+- **[settled]** The console's tape, five units or eight, waits for the listing. Ruled the same day.
+- **[settled]** Peter counts the 8/S again, gate by gate, from the twelve sheets, as paper. Nothing is drawn in TTL yet. Ruled the same day.
+- **[settled]** Item 0 as exactly five figures stands. Ruled the same day.
+- **[settled]** The spares Peter proposed, 20 PROMs and 24 RAM chips, go into the pilot's bill. Flores rules on the bill at the gate. Ruled the same day.
+- **[settled]** The post on the maintenance manual is allowed once. From now on a ceiling holds the post. Ruled the same day.
+- **[settled]** When order 2 is on the bench, Peter burns the pilot's program on the blank PROMs and tries it. The accepted program stays in the first node. Ruled the same day.
+- **[settled]** After the Telégrafo's answer in week 11, Peter brings the gate page up to date and proposes a week for the gate. Ruled the same day.
 - Held under the open format, from Peter's page of week 3, as Emilia's objections to PRODUCCION. It is the planner's noun and carries no unit. A fresh figure and an old one print alike. The word does not say that the figure is still in the plant.
 
 ## 6. Scope and phases
@@ -1519,6 +1529,72 @@ The shelf.
 - The thirty records that pointed at the archive now point at its mirror, in `outside/library/handbooks.toml`. With the data sheet's, thirty-one are there. Each answered with the size of the scan on hand. `outside/library/fetch` passes, 39 of 39.
 - `outside/spike0` was run again: 169 checks. `outside/faults` was not run: the wiring was not touched.
 
+### Week 10: the suitcase whole, the street closed from Thursday, the model chosen, and the second node on paper
+
+Ruled by Christopher on 27 December 2026, with his throws for request 0007. His message ended with its closing line, and the room saw it.
+
+- **[settled]** What was lost from the message before: the lookup for Ericsson's telex exchange stays owed, how a subscriber selects a number and what the exchange prints back. Nothing else was lost. It is in section 11.
+- **[settled]** Dialled stands, from Siemens' instructions. The keyed reading rests on a search excerpt and is left out until the page is read.
+- **[settled]** The Telégrafo's answer stands as fitted, with one clause added: the teleconectador belongs to the service. It is added, in both languages.
+- **[settled]** The second node is built to the sheets as they are. Peter learns of the line in week 11.
+- **[settled]** The lines of sections 3 and 5 under review are settled on Flores's choice: the sector machine is built to the maker's plan from the maker's book. Havana built to the same plan from a booklet, and its machine is not copied.
+- **[settled]** The engineer's report from Havana is drafted outside the seal before week 14, from the library and the witnesses, each line marked. Christopher settles it line by line.
+- **[proposed]** The second node. Armando's people are played by a separate session, started by way A, with only sheets 1 to 5 and order 2's list. It writes the wiring it would make and every question it had to ask. The room builds the second node's wiring from that paper alone, as a second wiring file, and runs the bench checks and the accepted program on it. Every question asked, and every check that fails, is entered as what the sheets lack. Peter answers a question only when asked, at a quarter of an hour an answer. The building is charged at the ruled rate to Armando's people, not to Peter's forty hours. Christopher asked the room to say what is wrong with it first. That is below.
+
+The draw and the week.
+
+- Week 10's draw, on Christopher's number: the suitcase of order 2 is whole, no part died, and the street closed the bench. Its die for more gave six. The log is `outside/draws.md`.
+- The closing starts on the event's own day, Thursday 20 January 1972, by the rule of section 8. The room read the six as five working days in a row from that day: Thursday 20 and Friday 21 January, and Monday 24 to Wednesday 26 January. The rule's words are "6 closes the week", and they were written for a closing that starts on a Monday. The reading is the room's and is not ruled. It is in section 13.
+- On that reading week 10 had twenty-four hours, Monday to Wednesday, and week 11 opens on Thursday 27 January with sixteen. Nothing done in week 10 depends on how far the closing runs into week 11.
+- Order 2 is paid: $2,482.80. Phase 0 has 59.57 left, with 25.00 committed for FOCAL's listing.
+- Peter charged 5 hours 29 minutes: 2 hours 14 minutes to burn 494 bytes into two PROMs, and 3 hours 15 minutes for thirteen answers.
+- Peter learnt of CORFO's telex on the Thursday, from the paper, and Flores confirmed it. His ledger has it.
+- Request 0008, for week 11, is pushed and waits for a number. Week 11 is not marked.
+
+The second node: the sitting.
+
+- `outside/sit --papers <the brief> <a folder for the record> <a paper> ...` is way A for a sitter with papers and no machine. Four checks were written first and failed for want of it. The session has no tool at all. Its one message is the brief and then each paper, whole, under its name. The record lists the papers by name and hash.
+- The sitting was made once, on 27 December 2026, with the session's own default model. The record is `outside/sittings/week-10-hands-1`: the brief, what the session was given, and its paper. It was given the brief, the five sheets and order 2's list, word for word, and beside them only the client's own lines: its billing header, one line naming the client, a note that carries the user's address, and a note of the empty folder it ran in. No word of the project stood outside the message. It used no tool.
+- Its paper is 172 nets and 826 points, thirteen questions, thirty-three lines it decided for itself, and a count of the parts against the list.
+- Verified by counting, with a script of the room's that is not kept: no point stands on two nets, every pin of the twenty-four packages stands on a net or on a line of open pins, and every transistor has three leads.
+- Finding. On every fact the room's wiring can say, the paper agrees with the sheets: the crystal and the divide by eight, which socket each line of U12 picks, which chips hang on CM-RAM0 and CM-RAM1, where each P0 is tied, O0 of U17 to the key, TEST from Q15, and the two poles of S2. The room read these nets and no others.
+
+What the questions and the count show. Each is entered as what the sheets lack.
+
+- Sheet 1 draws seven capacitors of 100 pF, C2 to C8, and its parts line counts five. Both orders were written from the count. Order 1 brought six and order 2 five.
+- Finding. So Peter's own node cannot have been built to sheet 1 as drawn from the parts order 1 brought: seven places and six capacitors. His ledger of week 4 says nothing of it. What stands at the seventh place is on no paper. Peter has written that he must look. What he finds is a fact of the fiction that nobody has settled. It is in section 13.
+- The button S1 of sheet 3 is on neither order.
+- The order's switch for S2 is "two poles", and the sheet needs two ways as well.
+- Sheet 3 still says that Peter has not seen the teleprinter. Which pins of her plug are the loop is in his ledger of week 3 and on no sheet.
+- Sheet 4 gives no rating for a fuse, draws nothing on the mains side, and does not say whether GND is joined to the box.
+- Sheet 5 says ten more discs are wanted and not where. Where the ten in Peter's node sit is on no paper.
+- Sheet 1 says the clock cannot be set without the oscilloscope. There is one, on loan, at Peter's bench.
+- Sheets 1 to 4 are headed "of 4". All five say "Not built".
+- The builder marked thirty-three lines as decided by himself, and gave numbers of his own to forty-eight parts that the sheets do not number. Among them: which end of a trimmer its wiper is tied to, which diodes of a bridge are the positive pair, which way round a zener goes, the mains wiring, an earth for the box, the leads of every transistor, and washers under the two power transistors. None is on a sheet.
+- Peter answered the thirteen in `inside/node/second-node-answers.txt`. He says eight of them were things a sheet should have told the builder, and that he owes a page after each sheet, as built.
+- Not done: a second sitting with Peter's answers. No answer changes a net that the room's wiring can say.
+
+What is wrong with the proposal. Christopher asked for this before the room did it.
+
+- The room's wiring cannot say most of what the builder wrote. `outside/wiring/banco.cpp` holds the clock's rate, the store's map, the four RAM seats, the loop with its key and TEST, and S2. By its own heading it leaves out "the clock drivers, the bus logic, the supplies and the reset as parts", and section 3 forbids modelling the board's parts electrically. That is seven facts out of 172 nets. A second wiring file made from the builder's paper is the first one under another name, and every bench check passes on it whatever he wired wrongly among the fifteen TTL packages and the twenty-one transistors. So "every check that fails" would be entered as nothing, and would look like a clean bill.
+- So the room has not made the second wiring file. It is not refused. It proves nothing as proposed, and what should stand in its place is Christopher's.
+- What could test the other 165 nets without a model of the parts: the room writes the sheets out as nets in the same form, before it reads the builder's nets, and a tool compares the two. A difference is then a place where two readers of the same sheets part, or a slip of one of them. It is a comparison of two papers, not a run. It costs a day of the room's work and a new tool, and the room has now read some of the builder's nets.
+- The sitter is the same model that drew the sheets. It fills a gap the way the author would and does not notice that it has. Its thirteen questions are a floor and not a count. A different model can be named in SITTER_MODEL. A person would be better, and rule 10 lets Christopher sit.
+- The sitter writes a list and builds nothing. It makes no cold joint and puts no wire on the wrong pin. The sitting tests whether the sheets can be read, not whether a hand can build from them.
+- "From that paper alone" cannot be kept by this room. The room wrote the first wiring from the same sheets and reads the builder's paper through it.
+- A quarter of an hour an answer does not price what two of the answers set going. The fourth has the builder's board on Peter's bench for the clock to be set on the oscilloscope. The first leaves Peter owing a page as built after each sheet.
+- The ruled rate is Peter's, for a man who drew what he builds. At that rate the node is 49 packages and stages and 24 hours and a half. Nothing rules how many of Armando's people build, whether the street closes their bench with Peter's, or what an hour of theirs costs. With one man and the bench closed from Thursday, the node is not finished in week 10 by half an hour, and on the room's reading of the closing it is finished on Thursday 27 January.
+- The proposal does not say what Peter is told. The room has told him the thirteen questions and nothing of the paper's nets.
+- The pilot's program is tried in the second node, by Flores's ruling that the accepted program stays in the first. So the trial waits on the node, and the node waits on these points.
+
+The answer on the line, and the lookups.
+
+- The clause is added to `inside/letter-from-the-telegrafo.txt`: "Es del servicio", "It belongs to the service".
+- A lookup for Ericsson's exchange was started on 27 December 2026.
+- A lookup is reading the twelve logic sheets of the 8/S for Peter's count. The count is his paper when he has it.
+- The price of FOCAL's listing was not found, on a document of the library or in the maker's index of July 1972. Peter has 25.00 committed. When the listing comes its price will be an invented one unless a source is found. It is in section 13.
+- `outside/spike0` was run again: 173 checks. `outside/faults` was not run: the wiring was not touched.
+
 ## 11. Spikes still needed
 
 A spike is a short experiment that proves one thing before anything is built on it. These are in order. Each ends in findings written into this document.
@@ -1555,6 +1631,8 @@ A spike is a short experiment that proves one thing before anything is built on 
 - A Spanish type chart for the Siemens T100, so that the harness can print the figures it now shows as unknown.
 - The Siemens service manual, Ba T App 100, for a sentence on whether a shift received from the line moves the keyboard's lock. The description of 1964 names only her own two keys.
 - What a T100 prints for a spoiled character.
+- Ericsson's telex exchange as sold for national networks in the 1960s: how a subscriber selects a number, by dial or from the keyboard, and what the exchange prints back. Owed by Christopher's word of 27 December 2026.
+- A price for the maker's listing of FOCAL, DEC-08-AJAE-LA.
 
 ## 12. Register of known departures
 
@@ -1618,6 +1696,9 @@ Every rule names the departure from the period that it answers. Compromises are 
 | CORFO's telex to four mills is Flores's own act | La Nación of 20 January 1972, page 4, has it as CORFO's, installed by ENTEL and Correos de Chile. | In the fiction it is the interim state made real, a teleprinter and a line before there is a node. Ruled by Christopher on 27 December 2026. |
 | The pilot sector was chosen before CORFO's telex was found | The notice is of 20 January 1972. Textiles and the twenty plants were ruled on 27 December 2026, before the room had read it. | So the fit between the pilot and the four mills was found, not designed. The four are now the pilot's first plants. |
 | The 8/S maintenance manual costs $50.00 | The only price found is in the maker's publications index of July 1972, a witness. | Peter is charged a price that no document of 1971 gives. The index is six months later than his order. |
+| The Telégrafo's answer: the teleconectador belongs to the service | The tender bought 741 for Correos y Telégrafos. No source says who owned the one at a subscriber's machine. | Invented. Ruled by Christopher on 27 December 2026, as one clause added to the answer. |
+| One of Armando's engineers goes to Havana for three weeks and reads the drawings of the memory | No source has anyone from Chile's project at the centre in Havana. | Ruled by Flores on 27 December 2026. He is not named and is not in the cast. What he brings back is drafted outside the seal and settled line by line. |
+| The man who builds the second node is a separate session of the model that drew the sheets | Armando's people were to be other hands. | Way A gives it a fresh memory and not another head. Its questions are a floor. Section 10, week 10. |
 
 The entries for the poster, for the later notice, for the byte that takes and for thinking were ruled by Christopher on 20 December 2026. The entries for the line and for the far teleprinter were accepted by him on the same day. The entry for the board was ruled by him on the same day, as one umbrella over the clock, the reset, the supplies and the bus logic.
 
@@ -1626,7 +1707,6 @@ The entries for the poster, for the later notice, for the byte that takes and fo
 - What the project is called inside the fiction.
 - The release tags, and the technical seal for phases 1 and 2 (section 3).
 - The delegate's rule (section 2).
-- Which PDP-8 model is copied. Peter's page is `inside/model-for-santiago.txt`, and Flores chooses from it. With it: whether someone goes to Havana before the gate, and whether Peter sends for FOCAL's listing and the maintenance book of one parallel machine.
 - How much Soviet work the team knows, and who carries it.
 - The two voices, apart from the settled lines (section 4).
 - Programmer hours in the ledger (section 7).
@@ -1636,11 +1716,12 @@ The entries for the poster, for the later notice, for the byte that takes and fo
 - The sector machine for thirty plants. `inside/sector-machine.txt`. The memory waits for Quintana.
 - Whether Jones's emulator stands beside Open SIMH as a second core. A copy is kept. Nothing runs it (section 10).
 - The family of goods for phase 2.
-- Spares beyond one in five. Peter's figures are 20 PROMs and 24 RAM chips: $2,040 more in hundreds, $2,800 in ones. Flores's (`inside/answers-week-9.txt`).
-- Whether Flores's ceiling of $50 for the maintenance manual held the post. Peter paid 2.30 over it (section 10).
-- Whether the number is dialled or keyed on the Telégrafo's network. The answer says dialled. Christopher's, before week 11 (section 10).
-- Whether the answer under `inside/` stands as the room fitted it. Christopher's, before week 11.
-- What the end of Christopher's message of week 9 said, after "Move the thirty shelf records to the" (section 10).
+- The second node, items 16 to 19 of Christopher's message of week 10: what stands in place of a second wiring file, who sits, how many of Armando's people build and at what rate, whether the street closes their bench, and what Peter is told (section 10).
+- How far a closing of the street runs when its die for more gives six and it starts on a Thursday. The room read five working days in a row (section 10).
+- What stands at the seventh place for a 100 pF capacitor in Peter's own node, and where its ten added discs sit (section 10).
+- Flores's letter to Quintana, that Santiago's engineer may copy the memory's circuits and carry the copies home. Peter has asked.
+- Whether Peter writes a page as built after each sheet before the gate. He has asked, and counts a day.
+- The price of FOCAL's listing when it comes (section 10).
 
 ## 14. What was checked
 

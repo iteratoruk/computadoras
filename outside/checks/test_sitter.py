@@ -15,11 +15,11 @@ from harness import sitter
 BRIEF = "You are Emilia. THE CARD: apriete la tecla 1..."
 
 
-def a_request(*more, system=("You sit at a machine.",), tools=("mcp__teleprinter__strike",)):
+def a_request(*more, system=("You sit at a machine.",), tools=("mcp__teleprinter__strike",), brief=BRIEF):
     return {
         "system": [{"type": "text", "text": text} for text in system],
         "tools": [{"name": name, "description": f"what {name} does", "input_schema": {}} for name in tools],
-        "messages": [{"role": "user", "content": [{"type": "text", "text": BRIEF}]}, *more],
+        "messages": [{"role": "user", "content": [{"type": "text", "text": brief}]}, *more],
     }
 
 
@@ -59,6 +59,34 @@ class WhatTheRoomLooksFor(unittest.TestCase):
 
     def test_the_brief_itself_is_not_searched(self):
         self.assertEqual(sitter.of_the_project(sitter.given([a_request()]), BRIEF), [])
+
+
+class WhatASitterWithPapersIsGiven(unittest.TestCase):
+    """A sitter who builds from papers has no keyboard. Her papers stand in her one message, whole."""
+
+    A_BRIEF = "You are a technician at a bench in Santiago. Build from the sheets below."
+    PAPERS = [("sheet-5.txt", "U16 4004\n     9  RESET  from sheet 3.\n"), ("order-2.txt", "    4  1702    200.00\n")]
+
+    def test_the_brief_comes_first_and_every_paper_stands_whole_under_its_name(self):
+        message = sitter.message(self.A_BRIEF, self.PAPERS)
+        self.assertTrue(message.startswith(self.A_BRIEF))
+        for name, text in self.PAPERS:
+            self.assertIn(f"===== {name} =====\n{text}", message)
+
+    def test_the_papers_she_was_meant_to_have_are_not_searched(self):
+        message = sitter.message(self.A_BRIEF, self.PAPERS)
+        given = sitter.given([a_request(brief=message, tools=())])
+        self.assertEqual(sitter.of_the_project(given, message), [])
+
+    def test_a_word_of_the_project_beside_her_papers_is_still_found(self):
+        message = sitter.message(self.A_BRIEF, self.PAPERS)
+        given = sitter.given([a_request(brief=message, tools=(), system=("You sit at a bench.", "See FOUNDING.md."))])
+        self.assertEqual(sitter.of_the_project(given, message), [("system", "FOUNDING")])
+
+    def test_a_paper_that_reached_her_changed_is_searched_and_found(self):
+        message = sitter.message(self.A_BRIEF, self.PAPERS)
+        given = sitter.given([a_request(brief=message + "\nThe room's wiring has P0 at VSS.", tools=())])
+        self.assertIn(("message 1, user", "the room"), sitter.of_the_project(given, message))
 
 
 if __name__ == "__main__":

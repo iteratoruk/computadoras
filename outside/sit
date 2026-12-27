@@ -21,7 +21,17 @@ non-zero if a word of the project was found outside the brief, or if she
 used anything but her keyboard.
 
 The model is the one named in SITTER_MODEL, or the session's own default.
+
+    outside/sit --papers <the brief> <a folder for the record> <a paper> ...
+
+A sitter who builds from papers, and has no machine. She is started the same
+way, in an empty folder, with no tool at all and no keyboard. Her one message
+is the brief and then each paper, whole, under its file's name. The record
+lists the papers by name and hash. Her report is what she wrote. It exits
+non-zero if a word of the project stands anywhere but in that message, or if
+she used any tool.
 """
+import hashlib
 import json
 import os
 import re
@@ -37,27 +47,45 @@ sys.path.insert(0, HERE)
 from harness import sitter  # noqa: E402
 
 TOOLS = ["mcp__teleprinter__strike", "mcp__teleprinter__page", "mcp__teleprinter__off_and_on"]
+A_PERSON = {
+    False: "You are asked to play one person at one machine. The message says how.",
+    True: "You are asked to play one person at one bench. The message says how.",
+}
 AN_ADDRESS = re.compile(r"[\w.+-]+@[\w-]+\.[\w.-]+")
 
 
 def main(arguments):
-    if len(arguments) != 3:
-        sys.exit(__doc__)
-    brief_path, card, record = (os.path.abspath(path) for path in arguments)
-    seat = os.path.abspath(os.environ.get("SEAT", os.path.join(HERE, ".seat")))
-    if not os.path.exists(os.path.join(seat, "keys.json")):
-        sys.exit("sit: the machine is off. Seat the PROMs and switch on first.")
+    with_papers = arguments[:1] == ["--papers"]
+    if with_papers:
+        if len(arguments) < 4:
+            sys.exit(__doc__)
+        brief_path, record, *paper_paths = (os.path.abspath(path) for path in arguments[1:])
+    else:
+        if len(arguments) != 3:
+            sys.exit(__doc__)
+        brief_path, card, record = (os.path.abspath(path) for path in arguments)
+        seat = os.path.abspath(os.environ.get("SEAT", os.path.join(HERE, ".seat")))
+        if not os.path.exists(os.path.join(seat, "keys.json")):
+            sys.exit("sit: the machine is off. Seat the PROMs and switch on first.")
     with open(brief_path, encoding="utf-8") as paper:
         brief = paper.read()
     os.makedirs(record, exist_ok=True)
     shutil.copyfile(brief_path, os.path.join(record, "brief.txt"))
     folder = tempfile.mkdtemp(prefix="asiento-")
-    shutil.copyfile(card, os.path.join(folder, "tarjeta.txt"))
     tools = os.path.join(record, "tools.json")
-    with open(tools, "w", encoding="utf-8") as paper:
-        json.dump({"mcpServers": {"teleprinter": {
+    if with_papers:
+        papers = []
+        for path in paper_paths:
+            with open(path, encoding="utf-8") as paper:
+                papers.append((os.path.basename(path), paper.read()))
+        her_message, her_tools, servers = sitter.message(brief, papers), [], {}
+    else:
+        shutil.copyfile(card, os.path.join(folder, "tarjeta.txt"))
+        her_message, her_tools, servers = brief, TOOLS, {"teleprinter": {
             "command": sys.executable, "args": [os.path.join(HERE, "keyboard")], "env": {"SEAT": seat},
-        }}}, paper)
+        }}
+    with open(tools, "w", encoding="utf-8") as paper:
+        json.dump({"mcpServers": servers}, paper)
     port_file, wire = os.path.join(record, "port"), os.path.join(record, "wire")
     for stale in (port_file, wire):
         if os.path.exists(stale):
@@ -73,9 +101,10 @@ def main(arguments):
         model = ["--model", os.environ["SITTER_MODEL"]] if os.environ.get("SITTER_MODEL") else []
         with open(os.path.join(record, "said.jsonl"), "w", encoding="utf-8") as said:
             subprocess.run(
-                ["claude", "-p", brief, "--system-prompt", "You are asked to play one person at one machine. The message says how.",
+                ["claude", "-p", her_message, "--system-prompt", A_PERSON[with_papers],
                  "--tools", "", "--mcp-config", tools, "--strict-mcp-config", "--setting-sources", "",
-                 "--disable-slash-commands", "--no-session-persistence", "--allowedTools", ",".join(TOOLS),
+                 "--disable-slash-commands", "--no-session-persistence",
+                 *(["--allowedTools", ",".join(her_tools)] if her_tools else []),
                  "--output-format", "stream-json", "--verbose", *model],
                 cwd=folder, stdin=subprocess.DEVNULL, stdout=said, stderr=subprocess.STDOUT,
                 env={**os.environ, "ANTHROPIC_BASE_URL": f"http://127.0.0.1:{port}"}, check=False,
@@ -105,8 +134,8 @@ def main(arguments):
 
     bodies = sitter.requests(wire)
     listed = sitter.given(bodies)
-    found = sitter.of_the_project(listed, brief)
-    other_tools = sorted({name for name, _ in used if name not in TOOLS})
+    found = sitter.of_the_project(listed, her_message)
+    other_tools = sorted({name for name, _ in used if name not in her_tools})
     with open(os.path.join(record, "given.txt"), "w", encoding="utf-8") as paper:
         paper.write(f"Everything the sitter was given, from {len(bodies)} requests written down whole.\n")
         paper.write("Her own turns and the machine's answers to her keys are left out. Nothing else is.\n")
@@ -114,8 +143,14 @@ def main(arguments):
         paper.write(f"The folder she was started in held: {', '.join(sorted(os.listdir(folder)))}\n")
         paper.write(f"Words of the project outside the brief: {found or 'none'}\n")
         paper.write(f"Tools she used that are not her keyboard: {other_tools or 'none'}\n")
+        if with_papers:
+            paper.write("She had no keyboard. Her one message was the brief and then these papers, each whole under its name:\n")
+            for name, text in papers:
+                paper.write(f"   {name}  sha256 {hashlib.sha256(text.encode('utf-8')).hexdigest()}\n")
+        whole = "(the brief and her papers, word for word: see brief.txt and the papers named above)" if with_papers \
+            else "(the brief, word for word: see brief.txt)"
         for where, text in listed:
-            shown = "(the brief, word for word: see brief.txt)" if text.strip() == brief.strip() else AN_ADDRESS.sub("[an address]", text)
+            shown = whole if text.strip() == her_message.strip() else AN_ADDRESS.sub("[an address]", text)
             paper.write(f"\n=== {where}\n{shown}\n")
     print(f"sit: {len(used)} uses of her keyboard, {len(bodies)} requests. The record is in {record}.")
     print(f"sit: words of the project outside the brief: {found or 'none'}")
