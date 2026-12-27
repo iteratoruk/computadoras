@@ -36,7 +36,7 @@ The tool cannot know when Christopher gave his number. It proves that the reques
 
 | Request | Applies | Note |
 |---|---|---|
-| `outside/draws/0005-week-8.toml` | The start of week 8, Monday 3 January 1972 | The part, the milestone feast's die for more, and the street. Pushed on 27 December 2026 with the report that closes week 7. Christopher is asked for a number in that report. |
+| None | | Request 0005 was drawn on 27 December 2026. The request for week 9 is pushed with the report that closes week 8. |
 
 ## Draws due later, with no request yet
 
@@ -90,4 +90,17 @@ The tool writes each draw below this line. A request named here has been drawn a
 - part: 73 of 100, lives
 - which: not rolled. It is rolled only if part is dies.
 - street: 3 of 4, open
+- more: not rolled. It is rolled only if street is closed.
+
+### Week 8: the part, the milestone feast and the street
+
+- Request: `outside/draws/0005-week-8.toml`
+- Commit of the request: `f764eef288f310162e224347d7176df53839f134`
+- Commit that recorded the asking: `abc0204b135dfdc7d5009f1bc61b37e05b5128b9`
+- Christopher's number: 531666
+- A roll is 1 + (SHA-256 of "commit:number:die", read as a whole number, modulo the die's sides).
+- part: 15 of 100, lives
+- which: not rolled. It is rolled only if part is dies.
+- feast: 6 of 6, the whole week
+- street: 4 of 4, open
 - more: not rolled. It is rolled only if street is closed.
