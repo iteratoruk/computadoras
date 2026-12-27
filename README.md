@@ -78,7 +78,7 @@ FOUNDING.md records what has actually run, and marks each finding as verified or
 It has been run on Linux only. It needs git, make, a C++ compiler, Python 3 and the SDL2 development headers.
 
 ```sh
-outside/emulators/build   # fetches MAME at a pinned release and builds it with the node's wiring beside it, and fetches the second emulator at its pin
+outside/emulators/build   # fetches MAME at a pinned release and builds it with the node's wiring beside it, fetches the second emulator at its pin, and fetches Open SIMH at its pin and builds its PDP-8
 outside/spike0            # runs every check with no screen, exits non-zero on failure
 outside/faults            # spoils the wiring ten ways in a copy, and shows that each bench check catches its fault
 outside/thirty            # boots one node and then thirty together, and prints what they cost in time and memory
@@ -88,6 +88,7 @@ outside/trial <week> <listing> -- <keys>   # burns a listing, seats it in the no
 outside/pin <week> <listing> -- <pin> -- <keys>   # the same trial with the oscilloscope on one pin: its levels and how long each held
 outside/second <week> <listing> -- <keys>  # makes the same trial on both emulators and says where they differ
 outside/seat on | <keys> | page            # her seat: a sitting at the machine over many visits, showing only her page
+outside/library/fetch                      # brings the scans of the maker's books named in the shelf record and checks each against its hash
 ```
 
 The first build fetches the whole of MAME and took about five minutes on a sixteen-core machine. MAME is never edited, and the build stops if it has been.

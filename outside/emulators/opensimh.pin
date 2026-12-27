@@ -1,0 +1,6 @@
+# The sector machine's stand-in: Open SIMH's PDP-8. Outside the seal.
+# Open SIMH, under the licence in its own LICENSE.txt, an MIT licence with a clause on the authors' names.
+# It is fetched at this commit by outside/emulators/build and never committed here. Nothing in it is edited.
+# Its PDP-8 is an 8/E, a parallel machine. What it stands for is in FOUNDING.md section 12.
+url=https://github.com/open-simh/simh
+commit=87eb7d5e96f9ce0ee6ac183e20160e5c486b0712

@@ -1,0 +1,57 @@
+# What the room's sector machine refuses. Outside the seal: this is the room's record.
+# FOUNDING.md sections 10 and 12 say the same in words.
+#
+# The stand-in is Open SIMH's PDP-8, which is a PDP-8/E. Each entry is something an 8/E
+# does that a PDP-8/S did not, taken from the maker's books. A program that executes a
+# word an entry matches is stopped before the word is obeyed, and the run is refused.
+#
+# what     the feature, in the maker's name for it.
+# matches  a word is matched when the word AND mask equals value. Octal.
+# on_8e    where the maker says the 8/E has it, and which shelf the document is on.
+# on_8s    where the maker says the 8/S has not, and which shelf.
+#
+# The refusal is made when the word is executed and not when the program is loaded,
+# because a word in core is an instruction only when the machine comes to it.
+
+[[refused]]
+what = "BSW, the byte swap: a group 1 operate with bit 10 alone of the three rotate bits"
+matches = [{ mask = 0o7416, value = 0o7002 }]
+on_8e = "Library. PDP-8/E Small Computer Handbook 1971, page 1-10, 'Differences between PDP-8/E and its predecessors': 'Byte Swap (BSW) 7002', previously 'Rotate 2, no direction (no operation)'."
+on_8s = "Library. PDP-8/S Users Handbook, F-85/S, 1966, page 11, figure 5: bit 10 only says how far a rotate goes."
+
+[[refused]]
+what = "An increment and a rotate in one group 1 operate"
+matches = [
+    { mask = 0o7411, value = 0o7011 },
+    { mask = 0o7405, value = 0o7005 },
+    { mask = 0o7403, value = 0o7003 },
+]
+on_8e = "Library. PDP-8/E Small Computer Handbook 1971, page 3-5, figure 3-4: the increment is the third step and the rotates the fourth."
+on_8s = "Library. PDP-8/S Users Handbook, F-85/S, 1966, page 11: 'a rotate operation (bits 8, 9, or 10) may not be combined with the increment AC operation (bit 11) since they are executed during the same bit times.'"
+
+[[refused]]
+what = "The MQ register and every group 3 operate"
+matches = [{ mask = 0o7401, value = 0o7401 }]
+on_8e = "Library. PDP-8/E Small Computer Handbook 1971, page 1-10: 'MQ instructions 74X1', 'Only available with EAE on previous machines; otherwise produced a NOP.' Page 3-10: the register is 'a standard feature'."
+on_8s = "Library. PDP-8/S Users Handbook, F-85/S, 1966, page 11: 'The operate instruction consists of two groups of microinstructions.' Page v: multiplication and division are done by subroutine."
+
+[[refused]]
+what = "The six processor instructions SKON, SRQ, GTF, RTF, SGT and CAF"
+matches = [
+    { mask = 0o7777, value = 0o6000 },
+    { mask = 0o7777, value = 0o6003 },
+    { mask = 0o7774, value = 0o6004 },
+]
+on_8e = "Library. PDP-8/E Small Computer Handbook 1971, pages 1-10 and 1-11: 6000 and 6003 to 6007 are new, and were no operation or the two interrupt instructions before."
+on_8s = "Library. PDP-8/S Users Handbook, F-85/S, 1966, page 27: 'The two instructions associated with the program interrupt synchronization element': ION, 6001, and IOF, 6002."
+
+[[refused]]
+what = "The teleprinter's four added instructions: 6030, 6035, 6040 and 6045"
+matches = [
+    { mask = 0o7777, value = 0o6030 },
+    { mask = 0o7777, value = 0o6035 },
+    { mask = 0o7777, value = 0o6040 },
+    { mask = 0o7777, value = 0o6045 },
+]
+on_8e = "Library. PDP-8/E Small Computer Handbook 1971, page 1-11: the console teleprinter 'also has added IOTs to enable or disable TTY flags onto the interrupt bus'. Its instruction list gives 6030 clear keyboard flag, 6035 set or clear interrupt enable, 6040 set teleprinter flag, 6045 skip on printer or keyboard flag."
+on_8s = "Library. PDP-8/S Users Handbook, F-85/S, 1966, pages 35 and 36, and the Small Computer Handbook of 1967, page 273: KSF 6031, KCC 6032, KRS 6034, KRB 6036, TSF 6041, TCF 6042, TPC 6044 and TLS 6046, and no others. The four printer codes were read from the scan's text and not on the page."

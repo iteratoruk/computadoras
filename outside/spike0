@@ -6,6 +6,9 @@
 #   2. The room's node is wired as Peter's sheets say: clock, sockets, loop and RAM seats.
 #   3. An unprogrammed PROM cell reads as the catalogue says.
 # It also runs the checks of the order check and the draw tool.
+# And on the pinned Open SIMH, the sector machine's stand-in:
+#   4. A run replays to the instruction, and a program that asks the clock is refused.
+#   5. What a PDP-8/S did not have is refused, as outside/catalogue/sector.toml says.
 # Every program run on a node here is the room's own. None is Peter's.
 # Exits non-zero if any check fails.
 set -eu
@@ -13,6 +16,10 @@ here=$(cd "$(dirname "$0")" && pwd)
 
 if [ ! -x "$here/emulators/mame/mamecomputadoras" ]; then
     echo "spike0: the pinned MAME is not built. Run outside/emulators/build first." >&2
+    exit 2
+fi
+if [ ! -x "$here/emulators/opensimh/BIN/pdp8" ]; then
+    echo "spike0: the pinned Open SIMH is not built. Run outside/emulators/build first." >&2
     exit 2
 fi
 (cd "$here/conformance/busicom" && sha1sum --check --quiet SHA1SUMS)

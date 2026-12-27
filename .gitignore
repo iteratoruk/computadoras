@@ -1,9 +1,12 @@
 # Outside the seal: fetched and built by outside/emulators/build, never committed.
 /outside/emulators/mame/
 /outside/emulators/inside4004/
+/outside/emulators/opensimh/
 __pycache__/
 # The editor's own files. Not part of the work.
 /.idea/
 /computadoras.iml
 # Her seat between visits: the PROMs seated and the keys struck. Outside the seal, never committed.
 /outside/.seat/
+# The maker's books, as scanned. Other people's, fetched by outside/library/fetch, never committed.
+/outside/library/scans/

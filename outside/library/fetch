@@ -1,0 +1,33 @@
+#!/bin/sh
+# Outside the seal.
+#
+# Brings each scan in outside/library/handbooks.toml from where it was read, into
+# outside/library/scans, and checks it against the hash in the record. A scan already
+# there is checked and not fetched again. Exits non-zero if one is missing or differs.
+# The scans are never committed.
+set -eu
+here=$(cd "$(dirname "$0")" && pwd)
+mkdir -p "$here/scans"
+python3 - "$here" <<'PY'
+import hashlib, os, subprocess, sys, tomllib
+
+here = sys.argv[1]
+with open(os.path.join(here, "handbooks.toml"), "rb") as record:
+    books = tomllib.load(record)["book"]
+wrong = 0
+for book in books:
+    kept = os.path.join(here, "scans", book["file"])
+    if not os.path.exists(kept):
+        subprocess.run(["curl", "--silent", "--show-error", "--location", "--fail", "--output", kept, book["url"]], check=False)
+    if not os.path.exists(kept):
+        print(f"fetch: not fetched: {book['file']}")
+        wrong += 1
+        continue
+    with open(kept, "rb") as scan:
+        found = hashlib.sha256(scan.read()).hexdigest()
+    if found != book["sha256"]:
+        print(f"fetch: {book['file']} is {found}, the record says {book['sha256']}")
+        wrong += 1
+print(f"fetch: {len(books) - wrong} of {len(books)} scans are on the shelf as the record says")
+sys.exit(1 if wrong else 0)
+PY

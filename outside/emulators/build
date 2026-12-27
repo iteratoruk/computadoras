@@ -3,6 +3,7 @@
 #
 # Fetches MAME at the pin, checks the commit, checks that no pinned file has been
 # edited, fetches the second emulator at its own pin and checks it the same way,
+# fetches Open SIMH at its own pin, checks it the same way and builds its PDP-8,
 # lays our wiring beside MAME, and builds one binary holding three machines:
 #   busicom  MAME's own Busicom 141-PF, the conformance rig
 #   banco    the factory node as Peter drew it, wired in outside/wiring
@@ -61,6 +62,36 @@ if [ -n "$edited" ]; then
     echo "$edited" >&2
     exit 1
 fi
+
+# The sector machine's stand-in. Fetched at its own pin, checked the same way, and built as it comes.
+# Its own make leaves two things in its tree, BIN and .git-commit-id, and its own .gitignore names both.
+simh_pin="$here/opensimh.pin"
+simh="$here/opensimh"
+simh_url=$(sed -n "s/^url=//p" "$simh_pin")
+simh_commit=$(sed -n "s/^commit=//p" "$simh_pin")
+if [ ! -d "$simh/.git" ]; then
+    git init --quiet "$simh"
+    git -C "$simh" fetch --quiet --depth 1 "$simh_url" "$simh_commit"
+    git -C "$simh" checkout --quiet --detach FETCH_HEAD
+fi
+found=$(git -C "$simh" rev-parse HEAD)
+if [ "$found" != "$simh_commit" ]; then
+    echo "build: Open SIMH is at $found, the pin says $simh_commit" >&2
+    exit 1
+fi
+edited=$(git -C "$simh" status --porcelain --untracked-files=no)
+if [ -n "$edited" ]; then
+    echo "build: files of Open SIMH have been edited:" >&2
+    echo "$edited" >&2
+    exit 1
+fi
+mkdir -p "$simh/BIN"
+make -C "$simh" pdp8 NOVIDEO=1 TESTS=0 > "$simh/BIN/make.log" 2>&1 || {
+    echo "build: Open SIMH's PDP-8 did not build. Its make's own words are in $simh/BIN/make.log" >&2
+    exit 1
+}
+test -x "$simh/BIN/pdp8"
+echo "build: $simh/BIN/pdp8"
 
 rm -rf "$tree/src/mame/computadoras"
 mkdir -p "$tree/src/mame/computadoras"

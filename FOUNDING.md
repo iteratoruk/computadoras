@@ -1187,13 +1187,76 @@ Quintana's answer.
 
 Still running when this was written: the lookups for the handbooks and for exact replay on Open SIMH. Nothing is pinned.
 
+### Spike 2 begun: the pin, exact replay, what an 8/S did not have, and the maker's books
+
+Done on 27 December 2026, on Christopher's word of 22 December. Flores has not chosen the model. What follows takes the 8/S as the serial machine to stand for, because Christopher named it. It settles nothing for Flores.
+
+The pin.
+
+- Open SIMH is pinned at commit `87eb7d5e96f9ce0ee6ac183e20160e5c486b0712`, in `outside/emulators/opensimh.pin`. `outside/emulators/build` fetches it at that commit, checks that nothing in it is edited, and builds its PDP-8 with its own make. It is never committed here. Its licence is in its own `LICENSE.txt`: an MIT licence with a clause on the authors' names.
+- Its make leaves a folder `BIN` and a file `.git-commit-id` in its tree. Its own `.gitignore` names both. The room's log of the make goes into `BIN`.
+- The harness is `outside/harness/sector.py`. It loads a program of the room's own at 200 and starts it. It does nothing else. The checks are `outside/checks/test_sector.py`. `outside/spike0` runs 119 checks.
+
+Exact replay.
+
+- Verified. The same program and the same keys give the same run to the instruction: the same printing, the same count of instructions at each key and at the end, the same registers and the same 4,096 words of core. Eight runs at once give what one alone gives.
+- A run replays because nothing in it comes from the host. No key is typed at the simulator. Each key is put into the keyboard's buffer and its flag raised while the machine is stopped at a count of instructions. The simulator is started with an empty environment, in an empty folder, with no terminal.
+- Finding. The simulator's own way of sending keys does not replay. A lookup sent the same keys five times and the first landed at 431,035, 471,699, 485,437, 72,887 and 27,732 instructions. Keys are delivered on a clock tick whose length the simulator measures from the host when it starts. The room does not use it.
+- Finding. The simulator measures the host's speed by running a small program in the simulated machine, and leaves it there: words at 100 to 106, a count at 112 that differs from start to start, and the program counter at 102. The harness clears core and the registers before it loads.
+- Finding. The simulator's clock cannot be switched off, and its flag rises by the host's time. A lookup saw it rise at between 744,016 and 816,960 instructions over twelve starts. A program sees it only if it executes 6130 to 6137. The harness stops the run before any of those is obeyed, and refuses it.
+- Finding. A key left unread is overrun after half a second of the host's time. The harness never offers a key while the keyboard's flag is up.
+- Finding. The simulator obeys a file `simh.ini` in the home folder or the folder it starts in, and takes defaults from the environment. Hence the empty folder and the empty environment.
+- Verified in scratch, not in the checks: FOCAL, 1969, tape DEC-08-AJAE-PB, on the room's build at the pin, twice. The printing, the counts at 49 keys, the end at 1,020,161 instructions and the whole of core were the same both times, and the same as the lookup's 28 runs under load. The session typed 2+2, a loop of three, and FSIN(1), and printed 4.0000, 1.0000 to 3.0000 and 0.8415.
+- Not established: replay on another host or another compiler. One machine was used. The tape is not fetched by the build and nothing in the checks runs it. It carries no licence.
+- Finding. This tape has no opening dialogue. Started at 200 it prints its `*` after 1,381 instructions. An earlier lookup said both cores printed "the same opening dialogue". The room's own two runs printed none. The manual describes one, with its questions on which functions to keep.
+
+What an 8/S did not have.
+
+- The record is `outside/catalogue/sector.toml`. Each entry gives the 8/E's feature, where the maker says the 8/E has it, and where the maker says the 8/S has not. All are from the library: the PDP-8/E Small Computer Handbook of 1971 and the PDP-8/S Users Handbook, F-85/S, of 1966.
+- Refused: the byte swap, 7002. An increment and a rotate in one operate. The MQ register and every group 3 operate. The six processor instructions 6000 and 6003 to 6007. The teleprinter's four added instructions 6030, 6035, 6040 and 6045. 274 words in all, with the clock's eight.
+- Verified by the room on the page: the 8/S handbook's page 11, "The operate instruction consists of two groups of microinstructions" and "a rotate operation (bits 8, 9, or 10) may not be combined with the increment AC operation (bit 11)". Its page 27: the two interrupt instructions, ION 6001 and IOF 6002. Its page 29: SMP 6101 and CMP 6104.
+- Verified by the room in the scan's text: the 8/E handbook's list "Differences between PDP-8/E and its predecessors", and its four teleprinter codes. The rest of what the lookup read, the room has not.
+- The refusal is made when the word is executed, and not when the machine is built. A word in core is an instruction only when the machine comes to it. The simulator stops before the word is obeyed. Nothing in the simulator is edited.
+- Verified. Each entry is refused, and what an 8/S had is obeyed. The record was written before its checks, which is the wrong order. The room then took two entries out of a copy of the record, and the checks failed on both.
+- Verified in scratch. FOCAL, 1969, in the session above, comes to none of the 274 words. Its printing and its count are unchanged with every one of them made a stop.
+- Not refused: more than 4,096 words. An 8/S could have them, by its option MC8S. The room's machine is given 4,096.
+- Not found in the maker's books: a sentence that the 8/S cannot take the extended arithmetic. Its handbook has no such chapter and no MQ.
+
+What the stand-in cannot be made to do. Each is a finding about the emulator, and nothing leans on it.
+
+- An 8/S has a thirteenth bit of parity in every word, and two instructions for it. SMP, 6101, skips when there is no error. The stand-in has no parity and does not skip. FOCAL executes 6101 once at each interrupt, with a no-operation after it. So on this tape the two machines come to the same place, and the 8/S executes one instruction fewer at each interrupt.
+- On the 8/E a skip on a device's flag "can no longer be microprogrammed with the other IOTs of the same device code". On an 8/S it could. A program that does so behaves otherwise on the stand-in. Nothing stops it.
+- With 4,096 words the stand-in still obeys the instructions that change the field. A read from a field that is not there gives 0 and a write is dropped. An 8/S without the option has no such instructions.
+- The stand-in's printer drops the top bit and raises small letters, by default. FOCAL sent 119 characters and 118 reached the page.
+
+How its speed will be held. Not built.
+
+- The stand-in counts instructions, one for each fetched. It has no times. It cannot be made to run at a serial machine's times without editing, and it is not edited. Its own brake uses the host's clock and would end replay.
+- So the speed is held by account and not by slowing. Two parts.
+- The price of a run. Every word executed is counted, and each count is multiplied by the 8/S handbook's time for that instruction and its addressing. In microseconds, direct, indirect and through an auto-index: AND and TAD 36, 54 and 72. ISZ 54, 72 and 90. DCA and JMS 46, 64 and 82. JMP 28, 46 and 64. An IOT 38. A group 1 operate 28 and a group 2 operate 38. An interrupt, which the stand-in does not count, 32.2 by the maintenance manual. The sum is the serial machine's seconds for that run. A lookup made the count on FOCAL with the simulator's own counted stops: the tally summed to the simulator's count exactly, the run replayed, and it took 2.3 times as long.
+- What the program can see of time. A program on this machine has no clock but its devices. The printer's and the line's delays are counts of instructions in the stand-in. They will be set from the serial machine's rate: a tenth of a second for a Teletype character, or 150 milliseconds for a character at 50 baud, divided by the mean time of an instruction in the program that is running, taken from its own tally.
+- What this does not give. A flat rate is not a model. Instructions run from 28 to 90 microseconds, so a stretch of pure arithmetic and a stretch of waiting pass at the wrong rate against the printer. The handbook and the maintenance manual disagree by about a tenth, and both say their times are "for reference only". Nothing here models the serial adder.
+- Finding. An addition on the 8/S takes 36 microseconds, and one on Havana's machine 40. Both from the library. No period document says which model Havana followed. Its speed says a serial one.
+
+The maker's books.
+
+- The record is `outside/library/handbooks.toml`: 38 scans, 35 on the library shelf and 3 witnesses, each with its date as the document prints it and where the date was read. `outside/library/fetch` brings each and checks it against its hash. The scans are 401 megabytes and other people's. They are not committed. They are on this machine, under `outside/library/scans`, which git does not see.
+- Peter may read them from week 9. Nothing of them is under `inside/`. His prices for ordering them rest on the maker's advertisements and on the prices printed on the manuals.
+- Verified by the lookup on the page, and three pages by the room: the 8/S is "a one-address, fixed word length, serial computer using a word length of 12-bits plus parity", with an 8-microsecond memory cycle. Users Handbook F-85/S, 1966.
+- Verified by the lookup on the page: "FOCAL operates on a 4K PDP-8/I, -8/L, -8/S, -8, -12, -5, or LINC-8 Computer with a 33 ASR Teletype." It leaves about 700 locations with every function kept, about 900 without the logarithm, exponential and arctangent, and about 1,100 without the sine and cosine as well. Its random function is "nonstatistical" and "uses the FOCAL program itself as a table of random numbers". FOCAL-8 Programming Manual, DEC-08-AJAD-D, printing of January 1970. Two of spike 2's questions are answered on paper. The room has measured neither.
+- Finding. Five-unit code. Every console teleprinter of the family is an eight-unit machine at device codes 03 and 04. The maker offered five units on line options only: PT08X, and the 680 system, with "5 bit, 50 baud: 1 start bit, 5 data bits, 1.42-unit stop element" and the Siemens 100 in its table of machines served. Communications catalogue, 1968. No five-channel tape reader or punch for any PDP-8 was found.
+- Finding. A binary tape of the maker's uses all eight channels: six of data and two that mark the frame. Binary Loader, DEC-08-LBAA-D, 1967. A five-unit reader cannot carry a frame of it. That last is the lookup's inference from the format.
+- Prices found on the documents: FOCAL-8 manual $2.00, Advanced FOCAL specification $5.00, PAL III $1.00, MACRO-8 $3.00, the paper tape guide $3.00. The Small Computer Handbook was free on request, by the maker's advertisements of October 1966 and November 1967. Witness: the maker's index of July 1972 prices the 8/S maintenance manual at $50.00 and the 8/S handbook at $1.00. No price list for the books dated 1971 or earlier was found.
+- Air post to Chile, March 1971: printed matter 50 cents for the first two ounces and 20 cents for each two more. Federal Register, 4 March 1971. Whether it changed by December was not checked.
+- Not found: a price list naming the 8/S or its options, a count of its modules, and an instructions-a-second figure in print.
+
 ## 11. Spikes still needed
 
 A spike is a short experiment that proves one thing before anything is built on it. These are in order. Each ends in findings written into this document.
 
 0. **The loop on a factory node.** Pin a third-party 4004 core. Wire a program store, RAM and one teleprinter port round it. Run headless. Have the harness type at the teleprinter and read what is printed. Run the Busicom ROM as conformance. Done on 20 December 2026. The findings are in section 10.
 1. **The phase 0 toolchain.** The mainframe is off-stage and no sector machine exists yet, so something must turn mnemonics into PROM contents in November 1971. Candidates: assembly by hand on paper; Intel's own assembler held in four PROMs, if an image survives; a stand-in for Intel's FORTRAN IV cross-assembler, treated as off-stage. Closed by ruling on 20 December 2026: assembly by hand. The ruling is in section 5 and the findings are in section 10.
-2. **The loop on a sector machine.** Pin SIMH. Boot its PDP-8 headless with FOCAL 1969. Measure the words left free. Check whether FOCAL has a random function. Check how a 110-baud teletype machine meets a 50-baud telex line. Begun on 22 December 2026 with a survey of cores, in section 10. Nothing is pinned.
+2. **The loop on a sector machine.** Pin SIMH. Boot its PDP-8 headless with FOCAL 1969. Measure the words left free. Check whether FOCAL has a random function. Check how a 110-baud teletype machine meets a 50-baud telex line. Begun on 22 December 2026 with a survey of cores, in section 10. Open SIMH was pinned on 27 December 2026, a run replays exactly, and what an 8/S did not have is refused. FOCAL is not yet run by any check, and the words free and the 50-baud line are not measured.
 3. **The line.** A harness that carries five-bit characters at 50 baud between emulators, and can cut a line.
 4. **The second emulator.** An independent 4004 implementation that runs the same PROM contents. Run on 21 December 2026 on every PROM burned to that day. The findings are in section 10. It is run again on each PROM Peter burns, with `outside/second`.
 5. **1,024 bytes.** Struck by Christopher on 20 December 2026. Whether the program fits is the first build's own risk. It is taken in the campaign and not rehearsed.
@@ -1237,6 +1300,7 @@ Every rule names the departure from the period that it answers. Compromises are 
 | Varsavsky visits | One study finds no contact between the historical project and his models. | The economist's seat needs an outside voice. |
 | The mainframes are off-stage | The historical software ran on an IBM 360/50. | Two emulated architectures, not three. The only runnable OS/360 is also a year too late. |
 | Stock SIMH stands for Santiago's copy | A home-built clone would differ in speed and detail. | No emulator of a clone exists. |
+| The room's sector machine is a parallel core standing for a serial one | A PDP-8/S works one bit at a time: an 8-microsecond memory cycle and 36 microseconds an addition. Its handbook, 1966. Havana's machine was serial too, at 40. | Every usable emulator is a PDP-8/E, a parallel machine with a 1.2-microsecond cycle, and none models an 8/S. What an 8/S did not have is refused, from `outside/catalogue/sector.toml`. Its speed is held by account and not by slowing: each run is priced from a count of its instructions at the handbook's times. Section 10. Ruled by Christopher on 22 December 2026. |
 | The factory node is wired by us | No such machine existed. | It is the thing being imagined. The three guards answer this. |
 | 400 processors reach Santiago | Supply in 1972 was small and the route is personal. | It is the core premise. The suitcase draw keeps it honest. |
 | The economy is synthetic | Real plants reported real figures. | There is no data. |
@@ -1274,6 +1338,8 @@ The entries for the poster, for the later notice, for the byte that takes and fo
 - The date of the phase 0 gate (section 5).
 - What is still open in the pilot's message as ruled. Peter owes the list (section 5).
 - The sector machine for thirty plants. `inside/sector-machine.txt`. The memory waits for Quintana.
+- Whether FOCAL's tape is fetched by the build, by its hash, as the second emulator is. It carries no licence. Until then no check runs FOCAL (section 10).
+- Whether the stand-in refuses the parity instructions 6101 and 6104, which an 8/S obeys and it cannot. FOCAL executes 6101 (section 10).
 - Whether Jones's emulator stands beside Open SIMH as a second core. A copy is kept. Nothing runs it (section 10).
 - Whether the first program is accepted. Emilia sat at the mended machine and says yes on one condition on the machine. Flores's word is not given. Peter has priced four ways (`inside/node/program-1-answer-after-letters.txt`).
 - Whether Emilia's sitting of Thursday counts, and how a sitter is started so that rule 10 holds. The tool that starts an agent gave her Flores's rulings (section 10).
