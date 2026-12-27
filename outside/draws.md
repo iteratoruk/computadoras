@@ -36,7 +36,7 @@ The tool cannot know when Christopher gave his number. It proves that the reques
 
 | Request | Applies | Note |
 |---|---|---|
-| None | | Request 0006 was drawn on 27 December 2026. The request for week 10 is pushed with the report that closes week 9. |
+| `outside/draws/0007-week-10.toml` | The start of week 10, Monday 17 January 1972 | The suitcase of order 2, the part and the street. The week is marked. Asked of Christopher on 27 December 2026. |
 
 ## Draws due later, with no request yet
 
