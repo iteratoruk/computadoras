@@ -1,0 +1,111 @@
+ORDER 2. FOR THE COURIER. ON THE MINISTRY'S FORM.
+P. Hillier, Santiago. Closed in week 7, Monday 27 December 1971.
+Approved by the minister to 2,500 dollars, the trip included.
+Due in Santiago on Monday 17 January 1972, the start of week 10.
+
+For a second node, built from sheets 1 to 5 by Armando's people and not
+by me, and for blank PROMs. It is one whole node. Nothing in it leans
+on the spares of order 1: they stay on the shelf for both nodes.
+
+One line a part, the part's catalogue name first.
+Prices are for one piece, in United States dollars, as in order 1.
+   EDN    EDN, 15 January 1972.
+   EL     Electronics, 25 October 1971.
+   AL     Allied Electronics, industrial catalogue for 1972, 1 to 24 pieces.
+   RE     dealers' advertisements, Radio-Electronics, November 1971.
+   est    no price found. My estimate.
+A line marked "lot" is bought and carried as one thing.
+
+  QTY  PART                         EACH    DOLLARS   PRICE
+
+MOS
+    1  4004                       100.00     100.00   EDN
+    4  4002                        50.00     200.00   EDN
+       The kind marked 4002-1, as came in order 1, if the seller has
+       both kinds.
+    4  1702                       200.00     800.00   EL
+       Two for the node. Two blank, for the bench, by the minister's
+       word. EL gives 160 to 200. Booked at 200.
+                                           --------
+                                           1,100.00
+
+TTL
+    1  7400                          .77        .77   AL
+    1  7402                          .77        .77   AL
+    2  7403                          .77       1.54   AL
+    2  7404                          .96       1.92   AL
+    2  7442                         3.39       6.78   AL
+    3  7475                         2.75       8.25   AL
+    2  7493                         3.07       6.14   AL
+    2  74123                        4.78       9.56   AL
+                                           --------
+                                              35.73
+
+TRANSISTORS AND DIODES
+    8  2N2907                        .43       3.44   AL
+    3  2N3014                       1.29       3.87   AL
+    7  2N2222                        .95       6.65   AL
+    1  2N3440                       1.35       1.35   AL
+    2  2N3055                       1.82       3.64   AL
+    7  1N914                         .21       1.47   AL
+   14  1N4004                        .20       2.80   RE
+    1  1N746A zener, 3.3 V           .60        .60   est
+    1  1N752A zener, 5.6 V           .60        .60   est
+                                           --------
+                                              24.42
+
+FOR THE CLOCK AND THE SUPPLIES
+    1  crystal, 5.000 MHz, series   6.00       6.00   est
+    3  trimmer, 5 k                 1.00       3.00   est
+    2  trimmer, 1 k                 1.00       2.00   est
+    5  mica capacitor, 100 pF        .25       1.25   est
+    2  heat sink for a TO-3 can     1.00       2.00   est
+                                           --------
+                                              14.25
+
+SOCKETS
+   12  socket, 16 pins              1.08      12.96   AL
+    4  socket, 24 pins              2.60      10.40   AL
+    8  socket, 14 pins               .95       7.60   est
+                                           --------
+                                              30.96
+
+OTHER
+    1  toggle switch, two poles     2.44       2.44   AL
+    1  lot: resistors               6.00       6.00   est
+       About ninety of 1/4 watt, and nine of 1, 2 and 5 watts.
+       Values on sheets 1 to 4.
+    1  lot: capacitors              8.00       8.00   est
+       Twenty discs of 0.01 uF, one of 0.1 uF, six electrolytics.
+       Values on sheets 1 to 4.
+    1  perforated board, 2 sq ft    8.00       8.00   est
+    1  hook-up wire, one reel       3.00       3.00   est
+                                           --------
+                                              27.44
+
+                                           ========
+PARTS                                      1,232.80
+   of which priced                         1,184.75
+   of which estimated                         48.05
+THE TRIP                                   1,250.00   est
+                                           ========
+ORDER                                      2,482.80
+
+Pieces: 108, and two lots.
+
+NOT ON THIS LIST
+   The programmer and its lamp. One of each is built and serves both.
+   Transformers for 220 V at 50 Hz, fuses, a mains switch, a box,
+   solder: found in Santiago, as for the first node.
+   A teleprinter from the store.
+   Spares. One of each kind is on the shelf from order 1. If a part
+   fails before the suitcase comes, the second node is short by it.
+
+WHAT THE TWO BLANK PROMS ARE FOR
+   Today every PROM on the bench is burned. Each new writing erases the
+   last copy of the one before. With two blank, a writing can be burned
+   and tried while the one that ran stays whole on the shelf.
+
+LINES UNDER 25 DOLLARS, DECIDED BY ME
+   Board and wire are two lines now, 8.00 and 3.00, where order 1 had
+   one lot of 11.00. The form asks one line a part.

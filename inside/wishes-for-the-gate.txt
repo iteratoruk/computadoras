@@ -1,0 +1,69 @@
+EMILIA'S FIVE WISHES OF THURSDAY, LISTED FOR THE GATE, EACH WITH A PRICE.
+P. Hillier, Santiago. Monday 27 December 1971.
+For the minister, who asked for the list. Her sitting is
+node/emilia-sat-2.txt. None is written. The bytes are my estimates from
+the sixth writing, 340 bytes, and I count again before I ask for hours.
+A wish that changes burned bytes costs an erase and a whole burning of
+that PROM as well.
+
+W1. THE ANSWER TO A NOTING AND THE ANSWER TO A QUESTION NOT WORD FOR
+    WORD THE SAME.
+       What it is: another word before the figure when she only asked.
+       Bytes: 16 to 24, most of them text. It was way 3 of last week.
+       At the bench: about five and a half to six and a half hours,
+       with its trials and a sitting.
+       On the pilot's message it falls away. There a noting answers
+       one item with its count, and a question prints the whole report.
+       The two cannot be taken for each other.
+       Who would object: Armando, to any word a worker must read to be
+       safe. Nobody to the pilot's form of it.
+
+W2. +? AFTER THE TWO LINE KEYS, SO THAT AN EMPTY LINE ALSO SAYS WAIT.
+       What it is: the node prints +? when a line has been ended.
+       Bytes: 12 to 16. The line end is in burned bytes of the second
+       PROM, so that PROM is erased and burned whole.
+       At the bench: about three and a half hours with a trial.
+       What it costs elsewhere: the node gives a letter shift after
+       every +? it prints, so she would need the 1... key after every
+       line end, where today she does not. And the sector's own turn
+       begins with the line keys: the node would answer them, on a
+       line where time is counted.
+       Who would object: Thomas, for the line. Emilia herself may not
+       want it once she sees the 1... key come back.
+
+W3. THE FIGURE KEPT THROUGH A POWER CUT.
+       Not in this machine at any price in bytes. The memory keeps
+       nothing without its supply. Trial 13: the figure is gone, and
+       the page says so.
+       What it would take: a battery that holds the memory's supply up
+       while the mains are off, and a way to keep the processor from
+       writing as the supply falls. Not drawn. My guess, and it is no
+       more: ten to twenty dollars a node and a sheet of drawing, two
+       or three days of mine, and a trial with the mains pulled many
+       times.
+       It is point 11 of my gate page, and it is the minister's.
+       Who would object: Armando, to a battery that must be found and
+       changed in thirty plants. Sebastián would want it: a day's
+       figures lost is a hole in his table.
+
+W4. A FIGURE TOO LONG REFUSED, NOT CUT AT FOURTEEN.
+       What it is: silence for a turn of more than fourteen characters.
+       Bytes: 8 to 12 in the first program.
+       On the pilot's message it is already ruled: a turn is taken
+       only when it is whole in form, one to six figures, and anything
+       else is silence. It costs nothing there beyond the check of
+       form, which is priced.
+       I would not write it into the first program, which goes to no
+       plant.
+
+W5. THE CARD SHORTER.
+       No bytes. It is paper, and it is hers.
+       Her own words: the first three headings are what a worker will
+       read. One way: a short card at the machine with those three,
+       and the long card with the delegate. Every card needs its check
+       at the machine: about an hour of trials for each.
+       What it costs elsewhere: every line taken off the short card is
+       a case the worker meets without it. The check would have to say
+       which.
+       Who would object: nobody to trying it. Emilia decides what a
+       worker reads.

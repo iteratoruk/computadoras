@@ -1,0 +1,120 @@
+TRIALS AT THE BENCH, WEEK 7.
+P. Hillier, Santiago. The node as built to sheets 1 to 5, the store's
+teleprinter in its loop. What I struck, and what the page showed.
+A key in brackets is one of her two shift keys or one of her two line
+keys. Where I write "600 with no (1...)" I struck the figure keys with
+her printer in letters, as she does when she forgets the key.
+
+TRIAL 12. Monday. The first program, sixth writing, cifra-6.lst, 340
+bytes. The mend the minister ruled: letters kill the line until a line
+key. The shelf PROM, the last copy of the fourth writing's first PROM,
+erased and burned whole, in the first socket. The second PROM patched
+with twenty-four bytes. The first PROM of the fifth writing is on the
+shelf now.
+
+   Switched on, then 3 6 0 + ? on the letter
+   keys, with no (1...)                          eypzb, and no answer
+   (cr) (lf) (1...) 3 6 0 + ?                    produccion 360
+   6 0 0 with no (1...), then (1...) + ?         ypp+?, and no answer
+      Emilia's first case. On Thursday the same keys gave
+      produccion and the figure held before.
+   (cr) (lf) 6 0 0 + ?                           produccion 600
+      No (1...) after the line keys: she had pressed it on the dead
+      line, and the node had followed it.
+   8 0 0 + ? with no (1...), then (1...) + ?     ippzb+?, and no answer
+      Her second case.
+   8 0 0 + ? on the same line                    800+? on the page, and
+                                                 no answer
+      A figure typed again after letters, without the line keys. On
+      Thursday it was taken. Now it is not.
+   (cr) (lf) + ?                                 produccion 600
+      The figure held is still held.
+   (1...) 3 2 (A...) z b (1...) + ?              32zb+?, and no answer
+      On Thursday: produccion 32.
+   (cr) (lf) (A...) space (1...) + ?             produccion 600
+      A space typed in letters kills nothing.
+   (1...) 4 space 5 0 + ?                        produccion 4 50
+      A space inside a figure is still kept.
+   7 with no (1...), then (1...) 0 0 + ?         u00+?, and no answer
+   (cr) (lf) 7 0 0 + ?                           produccion 700
+   9 with no (1...), the hand switch to the
+   line terminals and back, (1...) + ?           o+?, and
+                                                 produccion 700
+      A break in the loop wakes a dead line, as a line key does. See
+      below.
+
+   The page, whole:
+
+      +?eypzb
+      360+?
+      produccion 360
+      +?ypp+?
+      600+?
+      produccion 600
+      +?ippzb+?800+?
+      +?
+      produccion 600
+      +?32zb+?
+       +?
+      produccion 600
+      +?4 50+?
+      produccion 4 50
+      +?u00+?
+      700+?
+      produccion 700
+      +?o+?
+      produccion 700
+      +?
+
+   It ran at its first trial.
+
+   What I wrote first was wrong, and I found it on paper before I
+   burned. In my first draft a dead line put the node's count of her
+   case to letters and held it there. After the line key the node would
+   have counted her in letters though she was in figures, and her next
+   figure would have killed the line again. The listing as burned
+   follows her shift keys on a dead line and only drops what else she
+   types. The fourth line of the page above is the proof of it.
+
+   THE BREAK. The minister ruled: until a line key. As burned, a break
+   in the loop of a third of a second or more also wakes a dead line.
+   It always dropped what she had typed, and it still does, and it
+   clears the mark that the line is dead with the rest. So: letters, a
+   break, the 1... key, and +? is answered with the figure held. From
+   her seat there is no break without the hand switch or a fault in the
+   loop. On a telephone line there will be.
+   To hold a line dead across a break costs about eight bytes and an
+   erase of the second PROM: the two bytes to change are burned ones.
+   About an hour and three quarters with its trial. I have not written
+   it. It is the minister's to say.
+
+TRIAL 13. Monday. The same PROMs. The mains taken off at the wall with
+a figure held, and put on again. The same paper in the machine. Her
+machine is on another plug and stayed on.
+
+   (1...) 4 8 0 + ?                              produccion 480
+   The mains off at the wall                     nothing on the page
+   The mains on                                  a new line, and +?
+   (1...) + ?                                    produccion, and nothing
+                                                 after it
+   (1...) 5 1 0 + ?                              produccion 510
+
+   The page, whole:
+
+      +?480+?
+      produccion 480
+      +?
+      +?+?
+      produccion
+      +?510+?
+      produccion 510
+      +?
+
+   The figure is lost with the mains. The node says so in the only way
+   it has: a +? she did not ask for, and produccion with nothing after
+   it when she asks. The card's line for it is true as written.
+   Not noted: what her machine does while the loop has no current. The
+   loop's supply is the node's, so the loop is dead while the mains are
+   off. Nothing was on the page from it afterwards.
+   Not tried: the mains off for less than a second. Not tried: her
+   machine on the same plug.

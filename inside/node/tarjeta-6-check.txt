@@ -1,0 +1,109 @@
+THE SIXTH CARD, CHECKED AGAINST THE MACHINE AS MENDED.
+P. Hillier, Santiago. Monday 27 December 1971.
+For the minister and for Emilia. The card is node/tarjeta-6.txt. The
+machine is the sixth writing, cifra-6.lst, burned this morning. The
+trials are 12, 13 and 14 in node/trials-week-7.txt.
+
+WHAT IS ON IT
+
+   The fifth card, and Emilia's seven lines of Thursday in her own
+   words, each where she said. Her eighth, the line for the meantime,
+   is not on it: she wrote that it becomes false if the machine is
+   made silent, and it has been.
+   I have changed no word of hers and added none of mine.
+
+THE MINISTER'S RULE FOR A CHECK
+
+   Every case where the machine answers, as well as every case where
+   it is silent. Last week I tried only the silences, and the fault
+   was in an answer.
+
+EVERY CASE WHERE IT ANSWERS
+
+   For each: is the answer true, and can she take it for a yes to a
+   figure the machine did not take?
+
+                                   It answers        A false yes?
+   1. A figure noted               her figure        no
+   2. Noted again                  the last one      no
+   3. Line keys, then a figure     that figure       no. No 1... is
+      with no 1...                                   needed there.
+   4. Asked on a clean line        the figure held   no. She asked.
+   5. Asked with a figure left on  that figure, and  no. The answer
+      the line and no line keys    it is now held    shows the figure
+                                                     taken. Her line
+                                                     says so.
+   6. +? again after a turn left   what was left:    no. It does not
+      going, as +7?                produccion 7?     come out alone.
+                                                     Her line says so.
+   7. A space inside a figure      4 50              no. The same line.
+   8. A space brushed, and asked   the figure held   no. She asked.
+   9. Asked after the mains came   produccion alone  no. Her line names
+      back                                           the cut.
+  10. Typed over the answer, line  the figure held   no. Her line says
+      keys, and asked                                it does not count.
+  11. Letters, then the loop       the figure held   YES. See below.
+      broken, then 1... and +?
+  12. Switched on                  +? unasked        no. It is no answer
+                                                     to anything.
+
+   Tried in trials 12, 13 and 14, each on the machine as burned.
+
+   Case 11 is the one false yes left. Letters kill the line, and a
+   break in the loop wakes it as a line key does. Then +? is a question
+   and is answered. No key of hers breaks the loop: it takes the hand
+   switch on the box, or a fault. I have put it to the minister with
+   its price. No line of the card is made false by it.
+
+EVERY CASE WHERE IT IS SILENT
+
+                                     Took the      The remedy
+                                     figure?       brought an answer?
+   1. No 1... before the figure      no            yes
+   2. No 1... before the figure,     no            yes
+      then 1... and +?
+      Emilia's condition. Answered on Thursday. Silent now.
+   3. Letters, then the figure       no            yes
+      again on the same line
+   4. zb after the A... key          no            yes
+   5. A turn not ended               no            yes. The line keys
+                                                   drop what was left.
+   6. + and then a figure and ?      no            yes
+   7. +? twice on a line of letters  no            yes
+   8. Typed while the machine was    no            yes
+      writing
+   9. The mains off                  no            no, while they are
+                                                   off. Armando.
+  10. The loop broken while she      no            not needed. Asking
+      typed                                        gives the figure
+                                                   held.
+      Tried on the fifth writing, trial 11. That part of the program
+      is not changed. Tried again with letters before it, trial 12.
+
+   In every one the figure held before was still held, but in 9.
+
+HER SEVEN LINES
+
+   "Compárela con la suya, número por número."       Advice. True.
+   "La cifra debe salir sola."                       True. Answers 6, 7.
+   "No apriete +? otra vez sin las dos teclas."      True where figures
+      were left on the line: answer 6. Where letters were left the
+      machine now takes nothing, and the advice is still the right one.
+   "Si no lo hace y en la línea hay una cifra."      True. Answer 5.
+   "Eso pasa cuando se cortó la luz."                True. Trial 13, at
+      the wall, with a figure held.
+   "Después de las dos teclas no sale +?."           True. Trial 12.
+   "Lo que usted escribió mientras la máquina
+   escribía no vale."                                True. Answer 10.
+
+THE HEADINGS OF THE FIFTH CARD
+
+   Each was tried again in trial 14 and is true of this machine. "Si
+   salen letras" has the same remedy as before, and it is now the only
+   thing that brings an answer after letters.
+
+NOT TRIED
+
+   The mains off for less than a second.
+   Her machine on the same plug as the node.
+   A break in the loop shorter than a third of a second.

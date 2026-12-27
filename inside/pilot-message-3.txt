@@ -1,0 +1,124 @@
+THE MESSAGE FOR THE PILOT, AS RULED ON MONDAY. AND HOW HER PAGE SHOWS
+A REPORT EMPTIED.
+P. Hillier, Santiago. Monday 27 December 1971.
+For the minister. Paper. Nothing of it is written. The two papers
+before it, pilot-message.txt and pilot-message-2.txt, stand as written.
+
+AS RULED NOW
+
+   A turn is taken only when it is whole in form:
+         one item, one space, one to six figures, and +?
+      or +? alone.
+   Anything else is silence. Nothing held is changed. No word of
+   refusal. The card's remedy is the one she knows: the two line keys,
+   and again.
+   Keying a new day empties the report. A report is whole or absent.
+   Her page must show that it has been emptied.
+   The mark before the count is a sign from the figure case. The full
+   stop stands.
+   The day is the day of the month, two figures. A report held a month
+   is taken for a new one. Accepted as a risk, with the one report.
+   Any hand may key item 0, and the receipt can be typed at her own
+   keyboard. Accepted for the pilot. The node cannot tell one hand
+   from another. The card's copy at the sector is the check.
+   +? alone prints the whole report. It is what the sector reads, so
+   she reads the same.
+
+STILL OPEN, AND NOT MINE
+
+   How many items: it follows the sector, and Sebastián's page of
+   candidates is for that.
+   The hand switch, who puts the line on and when: Armando, in the
+   pilot.
+   The turn in figures: open until Armando has seen brushed keys tried
+   on the pilot's program and Thomas has the proof on paper.
+
+HOW HER PAGE SHOWS THAT THE REPORT HAS BEEN EMPTIED. FOUR WAYS.
+
+   She keys item 0 with a day that is not the day held. The node
+   empties the report. That is fifteen to twenty-five bytes whichever
+   way is chosen, priced before. What is priced here is the showing.
+   Keying item 0 with the same day empties nothing: it corrects the
+   plant's number.
+
+   a. The count alone.
+      The count of her turns starts again at 1 with a new report. The
+      answer to item 0 is then
+            0 417 28 . 1
+      and the 1 is the sign.
+         Bytes: none beyond the emptying.
+         On the line: nothing more.
+         It shows it only to someone who knows what the 1 means. A
+         slip at item 0 looks like any other answer.
+
+   b. The whole report, after it has been emptied.
+      The node answers a new day as it answers +? alone. The page
+      shows the report whole, and it is one line.
+         Bytes: 4 to 6.
+         On the line: nothing more than the answer itself.
+         She sees one line where yesterday there were eight. What was
+         there is not on the page unless she asked for it earlier.
+
+   c. The whole report, before it is emptied, and then the new day.
+      The node prints what it held, all of it, and under it the answer
+      to the new item 0.
+         Bytes: 8 to 12.
+         On the line: eight lines at six items, about 110 characters,
+         17 seconds. Once a day at the plant. The sector never keys a
+         day, so it costs the sector's three minutes nothing.
+         Nothing leaves the machine without first being on her paper.
+         After a slip at item 0 she has every figure in front of her
+         to key again.
+
+   d. A word.
+      The node prints a word, VACIO or another, under the answer.
+         Bytes: 10 to 12, six or more of them text.
+         It puts letters on a page that would otherwise have none, two
+         shifts each time, and it rests on reading.
+
+   Who would say what.
+      Emilia asked that the page say so when it happens. She would
+      take c, or b. She would not take a: it says it to nobody who
+      was not told.
+      Thomas needs none of them for the line. The sector reads the
+      count and the day.
+      Armando would take c for the slip: a worker who has emptied a
+      day by one wrong key can put it right from her own paper. He
+      would ask what the paper costs, and it is eight lines a day.
+      Sebastián would take whichever leaves fewest days with a hole,
+      and that is c.
+
+THE BYTES, COUNTED AGAIN
+
+   My sum of Thursday began from the fifth writing, 316 bytes. The
+   first program is 340 now.
+
+                                              Bytes
+   The sixth writing, as it stands            340
+   Items: find the register from the item,
+   keep six, print one item, print all        60 to 80
+   The count, kept and printed                15 to 20
+   The receipt, kept apart from her items     15 to 25
+   The plant and the day as item 0            0 to 10
+   The check of form                          25 to 35
+   A new day empties the report               15 to 25
+   Showing it, by a, b, c or d                0 to 12
+   The word PRODUCCION taken out              less 12
+   Added up as it stands                      about 460 to 535
+   Two PROMs hold                             512
+
+   That sum counts some things twice. The check of form does the work
+   of the first program's rules for letters, spaces and a line killed,
+   which are about fifty of the 340, and those rules go when it comes.
+   So I expect 410 to 485.
+   On Thursday I wrote seventy bytes or more over, and that I would
+   not promise less than fifty. I take that back. Today I promise
+   that it fits in two PROMs and no more than that, and I will not
+   promise even that until the items and the check of form are
+   written and counted. If it does not fit, it is a third PROM on
+   every node of the pilot, 160 dollars a node, and the minister
+   hears it from me before a byte is burned.
+
+ASKED OF THE MINISTER
+
+   Which of a, b, c or d shows her the report emptied.

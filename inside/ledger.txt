@@ -625,76 +625,136 @@ OWED, NOT BEGUN
 
 ------------------------------------------------------------------------
 
-WEEK 7.  Monday 27 December 1971 to Sunday 2 January 1972.  Open. The
-bench is stopped for the minister's word on Emilia's condition.
+WEEK 7.  Monday 27 December 1971 to Sunday 2 January 1972.  Open.
+On Monday the minister ruled, and I wrote the mend, burned it and
+tried it three times. Emilia sits next.
 
 THE CALENDAR
    Forty hours. Nothing on the calendar closes a day. New Year's Day
    is a Saturday.
 
 DOLLARS
+   The allowance for phase 0 is 5,300 now, raised by the minister on
+   Monday for a stated reason: a second node built by other hands, and
+   blank PROMs for the bench.
    Paid to date                       2,658.03
-   Committed                             22.30   the maker's books
-   Left of the allowance              1,319.67
-   Left under the ceiling           497,319.67
+   Committed                          2,555.10
+      order 2                            2,482.80
+      the maker's books, seven lines        22.30
+      the 8/S maintenance manual            50.00   his ceiling. No
+                                                    price yet.
+   Left of the allowance                 86.87
+   Left under the ceiling           494,786.87
 
 NODES BUILT
-   One. It runs the first program, fifth writing, in two PROMs.
+   One. It runs the first program, sixth writing, in two PROMs.
 
 HOURS
-   Charged so far this week                  0 h 00 min
-   Left in the week                         40 h 00 min
-   Charged to date                         173 h 17 min
+   Charged so far this week                  6 h 21 min
+      Monday                                 6 h 21
+         writing, the sixth                  3 h 23     27 bytes differ
+         at the programmer                   1 h 28
+            the shelf PROM erased and
+            burned whole                     1 h 17     246 bytes
+            the second PROM patched             11 min  24 bytes
+         trials 12, 13 and 14                1 h 30     30 min each
+   Left in the week                         33 h 39 min
+      Monday has 1 h 39 left of its eight.
+   Charged to date                         179 h 38 min
+
+RULED BY THE MINISTER ON MONDAY
+   Way 1: letters kill the line until a line key.
+   The sitting after it is the one that counts.
+   The sixth card is her seven lines, and a card's check tries every
+   case where the machine answers as well as every silence.
+   Her five wishes listed for the gate, with prices.
+   The mains taken off at the wall, this week.
+   The 8/S maintenance manual with the other books, to 50 dollars.
+   The pilot's node takes a turn only when it is whole in form.
+   Seven of my nine open points on the message.
+   A second node, to 2,500 dollars with the trip. Armando's people
+   build it.
+   The pilot sector: he chooses from Sebastián's page.
 
 WHAT HAS RUN
-   Nothing yet this week.
+   The sixth writing, cifra-6.lst, 340 bytes, at its first trial.
+   Trial 12. Emilia's three cases are silent now, and the line keys
+   bring the machine back. A space typed in letters kills nothing.
+   Trial 13. The mains off at the wall with a figure held. The figure
+   is lost. When the mains come back the page shows +? unasked, and
+   produccion alone when she asks. The card says so already.
+   Trial 14. Every heading of the sixth card, where the machine
+   answers and where it is silent.
+
+WHAT I HAD WRONG
+   My first draft of the mend held the node's count of her case at
+   letters on a dead line. After the line key it would have taken her
+   figures for letters and killed the line again. I found it on paper
+   and burned another.
+   I priced the pilot's message on Thursday with seventy bytes over.
+   Counted again from 340 it may not have fifty, and I no longer
+   promise more than that it fits. It is in pilot-message-3.txt.
+
+FOUND, AND PUT TO THE MINISTER
+   A break in the loop wakes a dead line, as a line key does. Letters,
+   a break, the 1... key and +? is answered with the figure held. No
+   key of hers makes a break. About eight bytes and an erase of the
+   second PROM to close, an hour and three quarters. Not written.
 
 WHAT HAS NOT RUN
-   Anything for Emilia's condition. It is priced and not written.
+   The mains off for less than a second, and her machine on the same
+   plug.
    A break shorter than a third of a second.
-   The mains cut at the wall, with a figure held and the same paper in
-   the machine.
    Anything on a line.
+   Anything of the pilot's message.
 
 PARTS IN STOCK
-   As week 6 closed. No part has failed.
+   Spares, as order 1 listed them. No part has failed.
    Three 1702s, all burned:
-      in the node, first socket      the fifth writing, 246 bytes
-      in the node, second socket     mend B, the line end and the mend
-                                     of Thursday, 70 bytes
-      on the shelf                   the fourth writing, first PROM,
-                                     246 bytes. The only copy.
-   No blank 1702.
+      in the node, first socket      the sixth writing, 246 bytes. Was
+                                     the shelf PROM. The last copy of
+                                     the fourth writing went with it.
+      in the node, second socket     mend B, the line end, the mend of
+                                     Thursday and the mend of Monday,
+                                     94 bytes
+      on the shelf                   the fifth writing, first PROM,
+                                     246 bytes. With the second PROM as
+                                     it now is, it runs as the fifth
+                                     writing did.
+   No blank 1702. Two are in order 2.
 
 ON LOAN
    A meter and a bench supply, from Armando.
    An oscilloscope from a university laboratory.
 
 ORDERS
-   No order of parts.
-   The maker's books, seven lines, 22.30. Sent for in week 6. On the
-   shelf at the start of week 9.
+   Order 2, closed on Monday, on the ministry's form: one whole node
+   for Armando's people to build, and two blank PROMs. 108 pieces and
+   two lots, 2,482.80 with the trip. Due Monday 17 January, the start
+   of week 10.
+   The maker's books, seven lines, 22.30, and the 8/S maintenance
+   manual to a ceiling of 50.00. On the shelf at the start of week 9.
 
 IN THE BAG
    My letter to Quintana went in week 6. His answer is on my desk at
    the start of week 9.
 
-ASKED OF THE MINISTER, AND STANDING
-   Emilia's condition on the machine. Which of four ways:
-      1. letters kill the line                 22 to 28 bytes
-      2. letters kill the question only        32 to 40 bytes
-      3. a question answered in other words    16 to 24 bytes
-      4. the card only                         no bytes
-   The page is node/program-1-answer-after-letters.txt. Ways 1 to 3
-   are six to eight and a half hours at the bench with her sitting,
-   and fit in this week if he says by Wednesday.
-   If the card only: whether his word is given on the machine as it
-   stands.
-   The maintenance manual of the PDP-8/S: no price. If it is
-   twenty-five dollars or more it is his line.
-   Whether the pilot's node refuses a turn that is not in form.
-   The order for a second node, asked on the gate page for this week.
-   Until he says on the first, I write nothing for the node.
+ON PAPER THIS WEEK
+   node/cifra-6.lst                the sixth writing. Burned.
+   node/trials-week-7.txt          trials 12, 13 and 14.
+   node/tarjeta-6.txt              the sixth card.
+   node/tarjeta-6-check.txt        its check, answers and silences.
+   order-2.txt                     the second node.
+   wishes-for-the-gate.txt         Emilia's five wishes, priced.
+   pilot-message-3.txt             the message as ruled, and four ways
+                                   to show a report emptied.
 
-OWED, NOT BEGUN
-   The sixth card. It waits on his ruling.
+ASKED OF THE MINISTER
+   Whether a break in the loop may wake a dead line, or the eight
+   bytes are written.
+   Which of four ways shows her that the report has been emptied.
+
+OWED
+   Emilia sits at the mended machine with the sixth card. It is the
+   sitting that counts.
+   Sebastián's page of candidates for the pilot sector.
