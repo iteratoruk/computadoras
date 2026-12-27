@@ -1,0 +1,183 @@
+NODE, SHEET 6. THE BATTERY. FOR THE GATE.
+P. Hillier, Santiago. Week 7, Tuesday 28 December 1971.
+Drawn on paper, on the minister's word. Not built. Not ordered. Nothing
+on this sheet has been tried. It changes sheet 4 in two places, which
+are named. Sheets 1 to 5 stand as drawn until he rules.
+
+Read with the MCS-4 data sheet of November 1971 and sheets 3 and 4.
+
+WHAT IT IS FOR
+
+   Trial 13: the mains off at the wall, and the figure is gone. In the
+   pilot that is a day's report.
+
+WHAT THE DATA SHEET LETS ME DO
+
+   It gives the 4002 one supply, 15 volts within 5 per cent, and its
+   two clock phases and SYNC, and nothing less. It has no figure for a
+   RAM that holds what it has on a lower supply, or with the clock
+   stopped, or with the processor stopped. And a 1 on RESET clears the
+   RAM, so the processor cannot be held in reset while the RAM waits.
+   So I do not draw a battery for the RAM alone. On what I can read,
+   the RAM keeps its figures only while the whole node runs: both
+   rails, the clock, the processor and the PROMs.
+
+WHAT I DRAW
+
+   The whole node runs on through a cut, from two accumulators floated
+   on the two raw supplies of sheet 4. The rails never fall, so the
+   processor never stops and nothing is cleared.
+   The loop supply, stage I of sheet 4, is not kept. It is 150 volts
+   and nine watts. With the mains off the loop has no current, her
+   machine has no mains either, and the node sees a break. The program
+   as accepted drops what she had typed of a turn, waits for current,
+   and keeps what it held.
+   If the cut outlasts the accumulators the node must not run on a
+   falling supply and hold a figure that has been spoiled. Before
+   either rail can fall out of its window, RESET is pulled and held.
+   The RAM is cleared. When the mains return the node wakes as it does
+   today, with a +? she did not ask for, and says it holds nothing.
+   So the rule the machine keeps today is kept: it never tells her a
+   figure it does not hold.
+
+THE LOAD, FROM SHEET 4
+
+   +5 rail about 0.8 A. -10 rail about 0.45 A. An eight-hour cut takes
+   6.4 ampere-hours from the first accumulator and 3.6 from the second.
+
+STAGES
+
+J   Accumulator for the +5 raw supply
+    BT1, lead-acid, 12 V, six cells. Negative to GND.
+    Positive through F3, 2 A, to node BA.
+    CR23 1N4004, anode to BA, cathode to the raw supply of stage A.
+    It carries the load when the raw supply falls below BT1.
+    R95 5.6 ohm 2 watt from the raw supply to BA. The charge.
+    Change to sheet 4, stage A: the winding is 12 V at 1.5 A, not 9 V.
+    The raw supply is then about 14.7 V, 13.9 at the foot of its
+    ripple, and BT1 floats at about 13.6.
+    Q16 then loses about 8 W, not 5. A larger heat sink.
+
+K   Accumulator for the -10 raw supply
+    BT2, lead-acid, 12 V, six cells. Negative to the -10 rail.
+    Positive through F4, 1 A, to node BB.
+    CR24 1N4004, anode to BB, cathode to the raw positive of stage E.
+    R96 100 ohm 1 watt from the raw positive to BB. The charge.
+    Stage E is not changed: 15 V winding, about 19 V raw.
+    On BT2 alone the rail has BT2 less the diode, and the pass stage
+    of sheet 4 needs about 1.7 V of that. The rail holds 10.0 V down
+    to about 12.4 V on BT2, and stays in the MOS window, 9.5, down to
+    about 11.9. A six-cell accumulator stands above 11.9 V for about
+    the first half of its charge. That half is what this sheet uses.
+
+L   BT1 is low
+    Z3 zener, 20 V, 1N968B. Cathode to node BA.
+    Anode through R97 10 k to the base of Q22.
+    Q22 2N2222. Emitter to the collector of Q23. Collector to node NR.
+    R98 47 k from the base of Q22 to its emitter.
+    Q22 is on while BA is more than about 10.6 V above GND: the zener's
+    20, less the 10 of the rail, and a base drop.
+
+M   BT2 is low
+    R99 4.7 k from node BB to the top of VR6, 1 k.
+    R100 4.7 k from the foot of VR6 to the -10 rail.
+    Z4 zener, 5.6 V, 1N752A. Cathode to the wiper of VR6.
+    Anode to the base of Q23.
+    Q23 2N2222. Emitter to the -10 rail. Collector to the emitter of
+    Q22. R103 47 k from the base of Q23 to the -10 rail.
+    Set with the meter, on the bench supply, so that Q23 goes off as
+    BB falls through 11.9 V above the -10 rail.
+
+N   Reset pulled and held
+    Q24 2N2222. Emitter to the -10 rail.
+    Base to node NR. R101 47 k from GND to NR.
+    Collector through R102 100 ohm to RESET, the node of sheet 3.
+    While Q22 and Q23 are both on they hold NR at the -10 rail and Q24
+    is off. RESET is then as sheet 3 leaves it.
+    If either goes off, R101 turns Q24 on. RESET goes to -10, a 1, and
+    stays there. C10 of sheet 3 is emptied through R102 in about ten
+    milliseconds.
+    When both supplies are back, Q24 goes off and RESET rises as at
+    switching on.
+
+HOW IT GOES
+
+   Mains on. The raw supplies stand above the accumulators. CR23 and
+   CR24 are shut. R95 and R96 pass a small charge.
+   Mains off. The raw supplies fall to the accumulators, less a diode.
+   The regulators do not know the difference. The node runs on.
+   Mains off for a long time. BT2 reaches 11.9 V first, by my sums,
+   after about forty hours on an accumulator of forty ampere-hours.
+   Q23 goes off, RESET is held, and the RAM is cleared while both
+   rails are still good. The node draws on until the mains return.
+   A node with no accumulators fitted, or with a fuse out, behaves as
+   the node does today: stage N holds RESET as the supplies fall.
+
+NOT SETTLED BY DRAWING
+
+   The charge. It is a resistor and not a regulator. It moves with the
+   mains: by my sums from nothing to about half an ampere into BT1 as
+   the mains go ten per cent either way. Lead-acid cells take that,
+   and lose water by it. To be measured over a week on Santiago's
+   mains. Somebody tops the cells with water.
+   How fast RESET must come. With no accumulator the +5 raw supply
+   falls from 14 V to the regulator's limit in about forty
+   milliseconds, and RESET is down in about twenty. To be looked at
+   on the oscilloscope, with the mains pulled many times.
+   Whether the node rides through the moment of change. Nothing
+   switches: the diodes take over as the raw supply falls. To be
+   tried with a figure held, a hundred times.
+   What a break of hours does at the program's end of the loop. The
+   program waits for current. It has waited a few seconds at the
+   bench, not a night.
+   Half an accumulator is not used on the second supply. Three of
+   them, 18 V there, would use all of it and want an 18 V winding.
+   The size of the accumulators. Any six-cell accumulator a garage
+   sells is far more than eight hours of this load.
+
+WHAT I DID NOT DRAW, AND WHY
+
+   A small battery for the RAM, the processor and the clock alone,
+   about a third of an ampere. It wants the RAM's reset cut from the
+   processor's, the kept parts fed apart from the rest, and three
+   things the data sheet does not tell me: what the processor puts on
+   its lines while it is held, what a RAM chip does when the bus logic
+   beside it has no supply, and whether either can be told from a
+   write. Each is a trial I cannot make on paper. About nine stages,
+   not five.
+
+PARTS, THIS SHEET
+
+   2N2222 3. 1N4004 2. Zeners 1N968B 1, 1N752A 1. Trimmer 1 k 1.
+   Resistors 9, one of them 2 watts and one 1 watt. Fuses and holders 2.
+   Accumulators, 12 V, 2. A larger heat sink. A 12 V winding for the
+   9 V one.
+
+THE PRICE
+
+   From the courier's list: three transistors 2.85, two diodes .40,
+   two zeners about 1.20, a trimmer 1.00, resistors and fuses about
+   1.00. Under seven dollars a node. The 20 V zener is on no order
+   yet and wants asking for.
+   Two accumulators a node. I have no dollar price for one. They are
+   made and sold in Santiago, and whether they are found here is the
+   minister's to say. Forty for a pilot of twenty plants.
+   At the bench: five stages. Five hours to draw, which are charged
+   this week. Two and a half hours a node to build.
+   In the plant: the weight of two car batteries beside the box, acid,
+   and water for the cells.
+
+WHO WOULD SAY WHAT
+
+   Sebastián would have it: a day lost is a hole in his table.
+   Armando would ask who tops forty accumulators with water from
+   Coquimbo to Punta Arenas, and what the node does when nobody has.
+   It does what it does today. That is stage N.
+   Emilia asked for it, as her third wish. She would ask what the
+   worker sees. Nothing, if the cut is shorter than the accumulators.
+   The +? of today, if it is longer.
+   Thomas would ask nothing of it. A report is whole or absent either
+   way.
+   The minister's rule: the cheapest machine that does the job. If the
+   job is a figure that survives a cut, this is the cheapest I can
+   draw from what I can read.

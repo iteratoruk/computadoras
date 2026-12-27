@@ -1,0 +1,533 @@
+; INFORME, first writing, IN PART. The pilot's program: a day's report
+; of six items, kept and printed back.
+; P. Hillier, Santiago. Week 7, 28 to 31 December 1971.
+;
+; 211 bytes differ from the sixth writing of CIFRA.
+;
+; On paper. Nothing of it is burned, and nothing can be before the
+; blank PROMs of order 2 are on the bench. The first program, cifra-6,
+; stays in the node as the minister accepted it.
+;
+; It is written from the sixth writing of CIFRA. What stands here where
+; it stood there is not written again: the start, the wait for a
+; character, the shifts and the line keys, the break, taking a
+; character in and sending one, the delays and the text routine. Those
+; lines carry no mark. Every byte that is new or changed is marked *.
+;
+; WHAT IS WRITTEN, AND WHAT IS NOT
+;   Written: the store emptied; the check of form, with the table of
+;   signs; a figure kept as she types; one line of the report printed;
+;   the count of her turns.
+;   Not written: what happens when her turn ends. TURN2, at 110: which
+;   of the two turns it is, item 0 and a new day, the copy into the
+;   report, the whole report printed, the turn given back. About 75 to
+;   95 bytes by my estimate. 388 are in this listing. So I expect 465
+;   to 485 in all, and two PROMs hold 512. I do not promise it until
+;   the rest is written and counted.
+;   Free for it in the two PROMs: 01E to 042, 076 to 086, 0D7 to 0E1,
+;   0EE to 0FF, 104 to 11D, 1E4 to 1F2. 124 cells, in six pieces.
+;
+; THE MESSAGE, AS THE MINISTER RULED IT
+;   A turn is taken only when it is whole in form:
+;         one item, one space, one to six figures, and +?
+;      or +? alone.
+;   Anything else is silence. Nothing held is changed. She begins again
+;   with a line key.
+;   A noting is answered with that item alone and the count of her
+;   turns:      2 340 . 7
+;   +? alone prints the whole report, one item a line.
+;   Item 0 is the plant and the day. Items 1 to 6 are the plant's six.
+;   Item 7 is the receipt, which the sector types.
+;   Keying a new day prints the old report whole, then empties it, then
+;   answers the new day.
+;
+; HOW THE FORM IS CHECKED
+;   R6 says how far a line has come.
+;      0   nothing taken on this line
+;      1   the item is in
+;      2   the space after it is in
+;      3   figures are going
+;      8   the line is killed. Nothing more is taken from it.
+;   Every character that is no shift and no line key comes to CHK.
+;   If the line is killed it is dropped. If she is in letters the line
+;   is killed. Otherwise the character is looked for in the table of
+;   signs at 1F3: ? + space and the ten figures. One that is not there
+;   kills the line. One that is there is taken only where the form has
+;   a place for it:
+;      a figure   at 0: it is the item, 0 to 7. An 8 or a 9 kills.
+;                 at 2 or 3: a figure of the count, six at the most.
+;                 at 1: kills.
+;      a space    at 1 only.
+;      +          anywhere, but only ? may follow it.
+;      ?          after + only. Then her turn has ended, and TURN2 asks
+;                 where the line had come to: 0 is +? alone, 3 is a
+;                 noting, and 1 or 2 is silence.
+;   A line key or a break puts R6 back to 0, as before. So does the
+;   end of her turn.
+;   A space brushed on an empty line now kills it. The first program
+;   dropped the space. The form has no place for it.
+;
+; WHAT THE WRITING HAS RAISED. NOT MINE TO SETTLE.
+;   1. Item 0. The form as ruled has one space, so the plant and the
+;      day are five figures run together: 0 41728. My paper of 23
+;      December wrote them 0 417 28, with a space between, and that is
+;      a second space. As ruled it costs nothing. With the space it is
+;      one more rule in the check, ten to fourteen bytes. This listing
+;      does not depend on which.
+;   2. Item 0 keyed when no day is held, as after the mains come back
+;      with items already keyed. It can empty them as a new day, or
+;      leave them. Three bytes to leave them.
+;   What I have settled, as within what was ruled, and say here:
+;   3. The receipt is item 7. It is not counted as a turn of hers. It
+;      is marked with the count as it stands, so the plant reads which
+;      state of its report the sector had.
+;   4. The count is two figures. After 99 it is 00.
+;   5. The program empties its own store at starting. It does not lean
+;      on reset to do it.
+;
+; The line, the alphabet and the time are those of cifra-6.lst and are
+; not said again. A character is kept the way the line carries it: a 1
+; is no current.
+;
+; Registers. All sixteen are in use.
+;   R0 R1     where the next byte of text or of the table is, for FIN.
+;   R2 R3     RAM address of an item in the report. Always in chip 0,
+;             because TX finds the line's port by it.
+;   R4 R5     RAM address in the line she is typing: chip 1, register 0.
+;             R4 is 4. R5 is the cell: 2 and the figures typed so far.
+;   R6        how far the line has come. See above.
+;   R7        1: the character before this one was +.
+;   R8 R9     the character in hand. R8 is its fifth bit.
+;   RA        a count of bits. Between characters, what R7 was.
+;   RB        the item of this turn, 0 to 7.
+;   RC        the case she is in: 0 letters, 4 figures.
+;   RD RE RF  delay counts. RE RF also take a byte of the table in CHK.
+;
+; RAM. Two chips of the four.
+;   A figure is kept in one cell, as its place in the table of signs:
+;   6 is the figure 0 and 15 is the figure 9. A cell of 0 is empty.
+;   Chip 0, the report. Eight items of eight cells. Item i is in
+;   register i/2, at cell 0 if i is even and cell 8 if it is odd.
+;      cells 0 and 1   the count of her turns when it was keyed, tens
+;                      and units, as numbers 0 to 9
+;      cells 2 to 7    its figures, and 0 after the last
+;   An item whose cell 2 is 0 has not been keyed.
+;   Chip 1, register 0: the line she is typing, laid out the same way.
+;      cells 0 and 1   the count of her turns now
+;      cells 2 to 7    the figures she has typed, and 0 after the last
+;      cell 8          takes the 0 after a sixth figure
+;   So a turn is taken by copying eight cells, and the count goes with
+;   it.
+;   Five of the node's sixteen registers are used: four in chip 0 and
+;   one in chip 1. A target for each item, in phase 2, has room.
+
+; Start. Reset has cleared the registers and the accumulator.
+
+000: 22 00 | START FIM P1,$00    ;    chip 0. TX finds the port by R2.
+002: 24 40 |       FIM P2,$40    ; *  the line she types: chip 1, register 0
+004: 25    |       SRC P2
+005: E0    |       WRM           ;    does no harm now
+006: 40 E8 |       JUN GIVE      ;    give the turn, and come back by INIT
+
+; Wait for a character, and take it in. As in CIFRA.
+
+008: 11 08 | MAIN  JCN TZ,MAIN   ; 2  stay here while the line is at mark
+00A: 50 92 |       JMS RX        ;    back in the middle of her stop
+00C: 19 5B |       JCN TN,CUT    ;    no stop: it was no character
+00E: F0    |       CLB
+00F: B7    |       XCH R7        ;    R7 = 0
+010: BA    |       XCH RA        ;    RA = what R7 was: 1 if a + came before this
+011: A8    |       LD R8
+012: 1C 4A |       JCN AN,HIGH
+014: A9    |       LD R9
+015: 14 43 |       JCN AZ,SHIFT  ;    00: letter shift
+017: DC    |       LDM 12
+018: F1    |       CLC
+019: 89    |       ADD R9
+01A: 14 43 |       JCN AZ,SHIFT  ;    04: figure shift
+01C: 41 46 |       JUN CHK       ;    everything that is no shift and no line key
+
+; 01E to 042 are free.
+
+; A shift. Follow it. 045 to 047 do nothing, as before.
+
+043: A9    | SHIFT LD R9
+044: BC    |       XCH RC        ;    0 letters, 4 figures
+045: A6    |       LD R6
+046: 1C 48 |       JCN AN,SH2    ;    the second byte only
+048: 40 08 | SH2   JUN MAIN
+
+; The fifth bit is 1. A line key begins the line again, by LEND2.
+; Anything else goes to CHK by way of 01C. 056 is not reached.
+
+04A: D9    | HIGH  LDM 9
+04B: F1    |       CLC
+04C: 89    |       ADD R9
+04D: 14 54 |       JCN AZ,LEND   ;    17: carriage return
+04F: D3    |       LDM 3
+050: F1    |       CLC
+051: 89    |       ADD R9
+052: 1C 1C |       JCN AN,01C    ;    not 1D, line feed, either: by way of CHK
+054: 41 2E | LEND  JUN LEND2     ;
+056: 40 08 |       JUN MAIN
+
+058: 67    | PLUS  INC R7        ;    remember the +
+059: 40 08 |       JUN MAIN
+
+; No stop where one should be: a spoiled character or a break. 05D is
+; not reached.
+
+05B: 41 1E | CUT   JUN BREAK     ;
+05D: 40 08 |       JUN MAIN
+
+; Her turn has ended. TURN2 is not written.
+
+05F: 41 10 | TURN  JUN TURN2     ;
+
+; Empty the store: every cell of the report, and the count of her
+; turns. Called from the main line: one level. It leaves R2 and R3 at
+; 0, R4 at 4 and R5 at 1.
+
+061: 22 30 | EMPTY FIM P1,$30    ; *  register 3, cell 0
+063: 23    | EM1   SRC P1        ; *
+064: D0    |       LDM 0         ; *
+065: E0    |       WRM           ; *
+066: 73 63 |       ISZ R3,EM1    ; *  sixteen cells
+068: A2    |       LD R2         ; *
+069: F8    |       DAC           ; *  the register before. No carry when it was 0
+06A: B2    |       XCH R2        ; *
+06B: 12 63 |       JCN C,EM1     ; *
+06D: 24 40 |       FIM P2,$40    ; *  the count of her turns. A is 0
+06F: 25    |       SRC P2        ; *
+070: E0    |       WRM           ; *  tens
+071: 65    |       INC R5        ; *
+072: 25    |       SRC P2        ; *
+073: E0    |       WRM           ; *  units
+074: B2    |       XCH R2        ; *  R2 was 15. Back to 0, for TX
+075: C0    |       BBL 0         ; *
+
+; 076 to 086 are free.
+
+; Print text from the table, up to and with the character whose top bit
+; is 1. As in CIFRA. WORDS calls TX and TX calls BIT, so WORDS is
+; called from the main line only.
+
+087: 38    | WORDS FIN P4        ;    R8 R9 = the byte at R0 R1, in this page
+088: 50 AA |       JMS TX
+08A: 71 8D |       ISZ R1,WD1    ;    the next byte
+08C: 60    |       INC R0
+08D: A8    | WD1   LD R8
+08E: F5    |       RAL           ;    the top bit into carry
+08F: 1A 87 |       JCN NC,WORDS
+091: C0    |       BBL 0
+
+; Take in one character. As in CIFRA.
+
+092: 50 C3 | RX    JMS HALF      ;    to the middle of the start bit
+094: DC    |       LDM 12        ; 1  four bits by the loop
+095: BA    |       XCH RA        ; 1
+096: 50 C9 | RXB   JMS BIT       ;    1,555 cycles, to the middle of the bit
+098: F1    |       CLC           ; 1  suppose mark
+099: 11 9C |       JCN TZ,RXM    ; 2  TEST is 0: it is mark
+09B: FA    |       STC           ; 1  no, space
+09C: A9    | RXM   LD R9         ; 1
+09D: F6    |       RAR           ; 1  the new bit in at the top. After four, the first is lowest.
+09E: B9    |       XCH R9        ; 1
+09F: 7A 96 |       ISZ RA,RXB    ; 2
+0A1: 50 C9 |       JMS BIT       ;    the fifth bit
+0A3: D1    |       LDM 1         ; 1  suppose space
+0A4: 19 A7 |       JCN TN,RXS    ; 2  TEST is 1: it is space
+0A6: D0    |       LDM 0         ; 1  no, mark
+0A7: B8    | RXS   XCH R8        ; 1
+0A8: 40 C9 |       JUN BIT       ;    to the middle of her stop. BIT goes back to the caller.
+
+; Send the character in R8 and R9. As in CIFRA. It finds the port by
+; R2 R3, which must be in chip 0.
+
+0AA: 23    | TX    SRC P1        ; 1  the chip with the line on it
+0AB: D1    |       LDM 1         ; 1
+0AC: E1    |       WMP           ; 1  line to space: the start bit
+0AD: DC    |       LDM 12        ; 1  four bits by the loop
+0AE: BA    |       XCH RA        ; 1
+0AF: 50 C9 | TXB   JMS BIT       ;    1,555 cycles
+0B1: A9    |       LD R9         ; 1
+0B2: E1    |       WMP           ; 1  the low bit onto the line
+0B3: F6    |       RAR           ; 1
+0B4: B9    |       XCH R9        ; 1  the next bit is now the low one
+0B5: 7A AF |       ISZ RA,TXB    ; 2
+0B7: 50 C9 |       JMS BIT       ;    let the fourth bit last
+0B9: A8    |       LD R8         ; 1
+0BA: E1    |       WMP           ; 1  the fifth bit
+0BB: 50 C9 |       JMS BIT
+0BD: D0    |       LDM 0         ; 1
+0BE: E1    |       WMP           ; 1  line to mark: the stop
+0BF: 50 C9 |       JMS BIT
+0C1: 40 C3 |       JUN HALF      ;    HALF goes back to the caller
+
+; Delays. As in CIFRA.
+
+0C3: 2E 98 | HALF  FIM P7,$98    ; 2  RE = 9, RF = 8
+0C5: DE    |       LDM 14        ; 1
+0C6: BD    |       XCH RD        ; 1
+0C7: 40 CD |       JUN DLY       ; 2
+0C9: 2E 2B | BIT   FIM P7,$2B    ; 2  RE = 2, RF = 11
+0CB: DD    |       LDM 13        ; 1
+0CC: BD    |       XCH RD        ; 1
+0CD: 7F CD | DLY   ISZ RF,DLY    ; 2
+0CF: 7E CD |       ISZ RE,DLY    ; 2
+0D1: 7D CD |       ISZ RD,DLY    ; 2
+0D3: C0    |       BBL 0         ; 1
+
+; The text. Two pieces. The first is what begins every line the node
+; prints: a new line and a figure shift. 0D7 to 0E1 held a word and are
+; free.
+
+0D4: 17    | TEXT  carriage return
+0D5: 1D    |       line feed
+0D6: 84    |       figure shift, and the end of the piece      *
+0E2: 17    |       carriage return
+0E3: 1D    |       line feed
+0E4: 04    |       figure shift
+0E5: 0E    |       +
+0E6: 06    |       ?
+0E7: 80    |       letter shift, and the end of the piece
+
+; Give the turn at starting. As in CIFRA.
+
+0E8: 20 E2 | GIVE  FIM P0,$E2    ;    the last piece of the text
+0EA: 50 87 |       JMS WORDS     ;
+0EC: 41 00 |       JUN INIT      ;    and on to MAIN
+
+; 0EE to 0FF are free.
+
+; THE SECOND PROM.
+
+; At starting, after the turn is given: empty the store, and begin a
+; line.
+
+100: 51 61 | INIT  JMS EMPTY     ; *
+102: 41 2E |       JUN LEND2     ; *
+
+; 104 to 11D are free. TURN2 will begin at 110.
+
+; No stop. A spoiled character or a break. As in CIFRA, but that the
+; line begins again with R5 at 2. The minister has ruled that the break
+; stands: whoever comes after it starts clean.
+
+11E: F0    | BREAK CLB           ;
+11F: BA    |       XCH RA        ;    sixteen passes
+120: 50 C9 | BRK1  JMS BIT       ;
+122: 11 2C |       JCN TZ,BRK3   ;    current: it was no break
+124: 7A 20 |       ISZ RA,BRK1   ;
+126: 26 00 |       FIM P3,$00    ;    R6 = 0, R7 = 0: nothing taken, no +
+128: D2    |       LDM 2         ; *
+129: B5    |       XCH R5        ; *  no figure typed
+12A: 19 2A | BRK2  JCN TN,BRK2   ;    wait for current
+12C: 40 08 | BRK3  JUN MAIN      ;
+
+; A line key. The line begins again.
+
+12E: 26 00 | LEND2 FIM P3,$00    ;    R6 = 0 and R7 = 0
+130: D2    |       LDM 2         ; *
+131: B5    |       XCH R5        ; *  no figure typed
+132: 40 08 |       JUN MAIN      ;
+
+; Print the figure whose place in the table is in the accumulator.
+; Called, and it goes on into TX, which goes back to the caller. So it
+; costs one level and TX's one.
+
+134: B1    | PDIG  XCH R1        ; *
+135: DF    |       LDM 15        ; *
+136: B0    |       XCH R0        ; *  the table is at 1F0 and after
+137: 38    |       FIN P4        ; *  R8 R9 = the figure as the line carries it
+138: 40 AA |       JUN TX        ; *
+
+; Print a space. The same way.
+
+13A: 28 1B | PSP   FIM P4,$1B    ; *
+13C: 40 AA |       JUN TX        ; *
+
+; Where item RB lies in the report: R2 is the register, R3 the cell.
+
+13E: F1    | ADDR  CLC           ; *
+13F: AB    |       LD RB         ; *
+140: F6    |       RAR           ; *  half of it, and its low bit in carry
+141: B2    |       XCH R2        ; *
+142: D0    |       LDM 0         ; *
+143: F6    |       RAR           ; *  8 if it was odd
+144: B3    |       XCH R3        ; *
+145: C0    |       BBL 0         ; *
+
+; The check of form. Every character that is no shift and no line key
+; comes here from 01C. R8 is its fifth bit and R9 the first four. RA is
+; 1 if a + came before it. Nothing is called from here.
+
+146: A6    | CHK   LD R6         ;
+147: F5    |       RAL           ;    the top bit of R6 into carry
+148: 12 2C |       JCN C,BRK3    ;    8: the line is killed. Drop it
+14A: AC    |       LD RC         ;
+14B: 14 5C |       JCN AZ,KILL   ; *  she is in letters
+14D: 20 F3 |       FIM P0,$F3    ; *  the table of signs, from ?
+14F: 3E    | FG1   FIN P7        ; *  RE RF = a sign of the table
+150: AE    |       LD RE         ; *
+151: F1    |       CLC           ; *
+152: 98    |       SUB R8        ; *
+153: 1C 5A |       JCN AN,FG2    ; *  not this one
+155: AF    |       LD RF         ; *
+156: F1    |       CLC           ; *
+157: 99    |       SUB R9        ; *
+158: 14 60 |       JCN AZ,FG3    ; *  found. R1 is its place: 3 to 15
+15A: 71 4F | FG2   ISZ R1,FG1    ; *  the next, to the end of the table
+15C: D8    | KILL  LDM 8         ; *  not in the table, or out of place
+15D: B6    |       XCH R6        ; *  nothing more from this line
+15E: 40 08 |       JUN MAIN      ; *
+
+160: AA    | FG3   LD RA         ; *  did a + come before it?
+161: 14 6A |       JCN AZ,NP     ; *
+163: DD    |       LDM 13        ; *  16 less 3
+164: F1    |       CLC           ; *
+165: 81    |       ADD R1        ; *
+166: 1C 5C |       JCN AN,KILL   ; *  after +, anything but ?
+168: 40 5F |       JUN TURN      ; *  +?: her turn has ended
+
+16A: DD    | NP    LDM 13        ; *
+16B: F1    |       CLC           ; *
+16C: 81    |       ADD R1        ; *  its place less 3
+16D: 14 5C |       JCN AZ,KILL   ; *  a ? with no + before it
+16F: F8    |       DAC           ; *
+170: 14 9C |       JCN AZ,PLS    ; *  place 4: +
+172: F8    |       DAC           ; *
+173: 14 95 |       JCN AZ,SPC    ; *  place 5: a space
+
+; A figure.
+
+175: A6    |       LD R6         ; *
+176: 14 8A |       JCN AZ,ITEM   ; *  nothing on the line yet: it is the item
+178: F8    |       DAC           ; *
+179: 14 5C |       JCN AZ,KILL   ; *  a figure where the space should be
+17B: A5    |       LD R5         ; *
+17C: F5    |       RAL           ; *  R5 is 8 when six are in
+17D: 12 5C |       JCN C,KILL    ; *  a seventh
+17F: 25    |       SRC P2        ; *
+180: A1    |       LD R1         ; *
+181: E0    |       WRM           ; *  the figure, as its place in the table
+182: 65    |       INC R5        ; *
+183: 25    |       SRC P2        ; *
+184: D0    |       LDM 0         ; *
+185: E0    |       WRM           ; *  and nothing after it
+186: D3    |       LDM 3         ; *
+187: B6    |       XCH R6        ; *  figures are going
+188: 40 08 |       JUN MAIN      ; *
+
+18A: DA    | ITEM  LDM 10        ; *  16 less 6
+18B: F1    |       CLC           ; *
+18C: 81    |       ADD R1        ; *  the figure itself, 0 to 9
+18D: BB    |       XCH RB        ; *
+18E: AB    |       LD RB         ; *
+18F: F5    |       RAL           ; *  its top bit: an 8 or a 9
+190: 12 5C |       JCN C,KILL    ; *  no such item
+192: 66    |       INC R6        ; *  the item is in
+193: 40 08 |       JUN MAIN      ; *
+
+195: A6    | SPC   LD R6         ; *
+196: F8    |       DAC           ; *
+197: 1C 5C |       JCN AN,KILL   ; *  a space anywhere but after the item
+199: 66    |       INC R6        ; *  the space is in
+19A: 40 08 |       JUN MAIN      ; *
+
+19C: 40 58 | PLS   JUN PLUS      ; *  TURN2 asks whether it was in place
+
+; Print one item of the report: the item, a space, its figures, a
+; space, a full stop, a space, and the count. R2 R3 are on the item,
+; from ADDR, and RB is the item. Called from the main line, after the
+; new line has been printed there: this calls PDIG, PSP and TX, and
+; they call BIT. Three levels.
+
+19E: D6    | PREC  LDM 6         ; *
+19F: F1    |       CLC           ; *
+1A0: 8B    |       ADD RB        ; *  the item's place in the table
+1A1: 51 34 |       JMS PDIG      ; *
+1A3: 51 3A |       JMS PSP       ; *
+1A5: 63    |       INC R3        ; *
+1A6: 63    |       INC R3        ; *  its first figure
+1A7: 23    | PR1   SRC P1        ; *
+1A8: E9    |       RDM           ; *
+1A9: 14 B3 |       JCN AZ,PR2    ; *  no more figures
+1AB: 51 34 |       JMS PDIG      ; *
+1AD: 63    |       INC R3        ; *
+1AE: A3    |       LD R3         ; *
+1AF: F1    |       CLC           ; *
+1B0: F5    |       RAL           ; *  0 when R3 has come to 0 or 8: six printed
+1B1: 1C A7 |       JCN AN,PR1    ; *
+1B3: 51 3A | PR2   JMS PSP       ; *
+1B5: 28 03 |       FIM P4,$03    ; *  the full stop: M in figures
+1B7: 50 AA |       JMS TX        ; *
+1B9: 51 3A |       JMS PSP       ; *
+1BB: AB    |       LD RB         ; *
+1BC: F6    |       RAR           ; *  its low bit into carry
+1BD: D0    |       LDM 0         ; *
+1BE: F6    |       RAR           ; *  8 or 0: the item's first cell again
+1BF: B3    |       XCH R3        ; *
+1C0: 23    |       SRC P1        ; *
+1C1: E9    |       RDM           ; *  the tens of the count
+1C2: 14 C9 |       JCN AZ,PR3    ; *  none: print no 0 before the units
+1C4: D6    |       LDM 6         ; *
+1C5: F1    |       CLC           ; *
+1C6: EB    |       ADM           ; *  its place in the table
+1C7: 51 34 |       JMS PDIG      ; *
+1C9: 63    | PR3   INC R3        ; *
+1CA: 23    |       SRC P1        ; *
+1CB: D6    |       LDM 6         ; *
+1CC: F1    |       CLC           ; *
+1CD: EB    |       ADM           ; *  the units
+1CE: 41 34 |       JUN PDIG      ; *  and back to the caller from TX
+
+; One more turn of hers. On the main line, and it runs on into the
+; copy, which is not written. The receipt, item 7, is not counted.
+
+1D0: D9    | COUNT LDM 9         ; *  16 less 7
+1D1: F1    |       CLC           ; *
+1D2: 8B    |       ADD RB        ; *
+1D3: 14 E4 |       JCN AZ,COPY   ; *  the receipt
+1D5: 24 41 |       FIM P2,$41    ; *  the units
+1D7: 25    |       SRC P2        ; *
+1D8: FA    |       STC           ; *  one more
+1D9: D0    |       LDM 0         ; *
+1DA: EB    |       ADM           ; *
+1DB: FB    |       DAA           ; *  ten becomes 0 and a carry
+1DC: E0    |       WRM           ; *
+1DD: 24 40 |       FIM P2,$40    ; *  the tens
+1DF: 25    |       SRC P2        ; *
+1E0: D0    |       LDM 0         ; *
+1E1: EB    |       ADM           ; *  and the carry
+1E2: FB    |       DAA           ; *
+1E3: E0    |       WRM           ; *
+
+; COPY, at 1E4, is not written.
+
+; The table of signs. One byte a sign, as the line carries it. CHK
+; looks a character up in it, and PDIG prints from it. It ends the PROM
+; so that R1 alone counts through it.
+
+1F3: 06    | SIGNS ?                                             *
+1F4: 0E    |       +                                             *
+1F5: 1B    |       space                                         *
+1F6: 09    |       0, which is P in figures                      *
+1F7: 08    |       1, Q                                          *
+1F8: 0C    |       2, W                                          *
+1F9: 1E    |       3, E                                          *
+1FA: 15    |       4, R                                          *
+1FB: 0F    |       5, T                                          *
+1FC: 0A    |       6, Y                                          *
+1FD: 18    |       7, U                                          *
+1FE: 19    |       8, I                                          *
+1FF: 07    |       9, O                                          *
+
+; How the new codes were worked. 1 for no current, the first impulse
+; lowest. P, R, O, U and I are worked in cifra-6.lst.
+;   Q is current on 1, 2, 3 and 5, so no current on 4:     01000 = 08
+;   W is current on 1, 2 and 5:                            01100 = 0C
+;   E on 1 only:                                           11110 = 1E
+;   T on 5 only:                                           01111 = 0F
+;   Y on 1, 3 and 5:                                       01010 = 0A
+;   M on 3, 4 and 5:                                       00011 = 03

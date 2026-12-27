@@ -67,3 +67,80 @@ W5. THE CARD SHORTER.
        which.
        Who would object: nobody to trying it. Emilia decides what a
        worker reads.
+
+------------------------------------------------------------------------
+
+AS RULED ON TUESDAY, AND HER FOUR WISHES OF MONDAY.
+P. Hillier, Santiago. Tuesday 28 December 1971.
+The page above stands as written on Monday. The first program is
+accepted and is not changed again, so nothing below is priced into it.
+Everything further goes to the pilot's program.
+
+THE FIVE OF THURSDAY, AS THE MINISTER RULED THEM
+
+   W1  Answered by the pilot's form. A noting answers one item with
+       its count. A question prints the whole report.
+   W2  Refused. Thomas is right about the line: the sector's own turn
+       begins with the line keys.
+   W3  The battery is drawn as a sheet and priced, on paper, for the
+       gate: node/sheet-6-battery.txt. Five stages, under seven dollars
+       a node from the courier and two accumulators a node found here.
+       Not ten to twenty dollars and a sheet, as I guessed on Monday.
+   W4  Answered by the pilot's form: a turn is taken only when it is
+       whole, one to six figures.
+   W5  Hers to try in the pilot.
+
+HER FOUR OF MONDAY, EACH WITH A PRICE
+
+   Her sitting is node/emilia-sat-3.txt. The numbers are hers.
+
+c1. THE MACHINE REFUSES A FIGURE WITH A SPACE OR ? IN IT, AND SAYS SO.
+       Two things. That it refuses: ruled for the pilot. A turn that is
+       not whole in form is silence and changes nothing. It is the
+       check of form, 25 to 35 bytes, priced in the message already.
+       That it says so: a word of refusal. The minister has ruled no
+       word of refusal. A word is 10 to 12 bytes, two shifts each
+       time, and letters on a page that otherwise has none.
+       Who would object to the word: Armando, to anything a worker
+       must read to be safe. Thomas, to a sign on the line that is no
+       report.
+
+c2. THE MACHINE PRINTS SOMETHING WHEN IT GETS +? AND CANNOT TAKE THE
+    LINE.
+       The same word, or a sign. A sign from the figure case is 6 to
+       10 bytes and no shift.
+       What it costs elsewhere: a false sign on the line, or a key
+       brushed, then draws an answer where today it draws nothing. The
+       proof Thomas owes for the form is that no single sign makes or
+       changes an entry. A sign of refusal changes no entry, so the
+       proof would stand. The sector would have to know the sign and
+       pass over it.
+       It is against the ruling as it stands: anything else is
+       silence. It is the minister's.
+       Her reason is the strongest I have heard for it: a worker at
+       the end of a shift reads silence as done.
+
+c3. FORGETTING 1... ALWAYS BEHAVES ONE WAY.
+       The lock is her keyboard's and not the node's. After switching
+       on and after the A... key her figure keys are locked. After an
+       answer they go down and print letters, because the node ends
+       its answer with a letter shift, which moves her printer and not
+       her keys.
+       What the node can do: not give the letter shift. That is the
+       turn in figures. On the pilot's message a report has no letter
+       in it, and the page, the node and her keys would stay in
+       figures from the first 1... to the end of the day. Then the
+       1... key is forgotten once a day and not once a turn.
+       Bytes: none added. One byte of text changes.
+       It is open for the pilot, by the minister's ruling, until
+       Armando has seen brushed keys tried on the pilot's program and
+       Thomas has the proof on paper.
+
+c4. THE ANSWER ALWAYS STARTS ON ITS OWN LINE, EVEN IF SHE TYPED OVER
+    IT.
+       Not in this machine. The node begins its answer with a new line
+       already. What she types while it answers goes onto the same
+       paper in the same moment, from her own machine, and the node
+       cannot hold her keys.
+       What exists for it: the card's line, and hers of Monday on it.
+       Ask again after the line keys.

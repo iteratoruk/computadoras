@@ -1,0 +1,159 @@
+WHAT STANDS BETWEEN TODAY AND TWENTY PLANTS. AND THE BILL.
+P. Hillier, Santiago. Week 7, Tuesday 28 December 1971.
+For the minister, who ruled the pilot sector on Tuesday: textiles,
+twenty plants in nineteen firms. My page for thirty plants,
+thirty-plants.txt, stands as written in week 6. This is the same page
+brought down to twenty, with what has changed since, the line drawn
+against the places, and the bill. Nothing here is built or ordered but
+order 2.
+
+WHAT HAS CHANGED SINCE THE PAGE FOR THIRTY
+
+   The first program is accepted. The second node is ordered, for other
+   hands than mine. The message is ruled in form: six items, a figure
+   of six, the plant and the day, the count, the receipt, one report.
+   The pilot's program is being written on paper. The battery is drawn
+   on paper, sheet 6. The sector is named.
+
+THE SAME NINE, FOR TWENTY
+
+1. THE SECTOR MACHINE.  Still the longest, and still not begun.
+   The model waits on the books and on Havana's letter, both on my
+   desk in week 9. Twenty plants ask no less of it than thirty: one
+   port, one teleprinter, the day kept. An hour of line a day where
+   thirty were an hour and a half.
+
+2. THE MESSAGE.  Ruled in form. The program is on paper in part.
+   It cannot be burned before week 10, when the blank PROMs come. Two
+   PROMs or three is not known until it is written to the end.
+
+3. BUILDING TWENTY NODES.  About twelve bench weeks, not nineteen.
+   49 packages and stages a node, 24 1/2 hours. Twenty are 490 hours.
+   With the battery of sheet 6 it is 54 and 27 hours, 540 in all. The
+   second node, built by Armando's people in weeks 10 and 11, is the
+   first measure of other hands. Until it is built I have only mine.
+
+4. THE LINE.  Not drawn. See below, against the places.
+
+5. PARTS BY SUITCASE.  Six weeks at the least. The bill is below.
+
+6. THE MAINS.  Drawn on paper as sheet 6. His to rule at the gate.
+
+7. BURNING.  About one bench week.
+   Forty PROMs, or sixty. At 500 bytes a node it is two hours and a
+   quarter a node on the one programmer, 45 hours.
+
+8. PEOPLE IN THE PLANTS.  Not mine to count. Twenty plants now have
+   names. Each needs someone who keys, the pilot's card passed by
+   Emilia with the plant's own six items on it, and a copy of that
+   card at the sector.
+
+9. TEST GEAR.  One oscilloscope, on loan. As before.
+
+THE LINE, AGAINST THE PLACES
+
+   From Sebastián's page. Where a mill's name carries its place I take
+   it from the name. Where it does not, I have asked him.
+
+      Tomé                 three mills: Bellavista, FIAP, Oveja
+      Chiguayante          Caupolicán
+      Punta Arenas         Lanera Austral
+      Coquimbo             Lanera Austral
+      Quillota             Rayón Said
+      Llo-Lleo             Rayonhil
+      Santiago, named      Caupolicán Renca, Rayón Said Maipú
+      The other ten        Yarur, Hirmas 1 and 2, the three of Sumar,
+                           Fabrilana, Rudoff, Progreso, Banvarte. In
+                           or near Santiago so far as I know. Not on
+                           his page.
+
+   So twelve mills are in or near the capital, four are round
+   Concepción, two are within a day's road, and two are at the ends of
+   the country. Punta Arenas has no road to Santiago at all.
+
+   The node speaks five units at 50 baud on a current loop. So does
+   every machine of the telex service. Three ways to carry it.
+
+   a. A line of its own from each plant to the sector machine.
+      The node needs nothing more than the hand switch gives it. The
+      sector machine needs twenty lines brought to one port, one at a
+      time. For twelve mills in the capital it is the telephone
+      company's to give. For Tomé and Chiguayante it is a trunk of
+      five hundred kilometres rented by the month. For Punta Arenas I
+      do not believe it can be had.
+      Not known: what the company charges, and in what money.
+
+   b. The telex service, dialled.
+      The national network was opened in January 1970. Each plant is a
+      subscriber, or is made one. The sector machine calls each in
+      turn, an hour a day in all.
+      The node cannot do it as it stands. A subscriber's machine
+      answers the exchange without a hand: it is called, it gives its
+      answer-back, it is cleared. The node has none of that. Between
+      the node and a telex line stands the remote control unit that
+      was not in our crate, or something I draw in its place. The
+      break rule in the node was written with the service's clearing
+      signal in mind, 300 to 1,000 milliseconds, and that is all of it
+      that exists.
+      Not known: which of the eight places have telex. Whether the
+      service reaches Punta Arenas. What the company's unit is, and
+      whether it may be had. The line current in Chile.
+
+   c. Both. Lines of their own in the capital, telex beyond it.
+      Two things to draw in place of one, and the sector machine
+      speaks to both.
+
+   What the message as ruled already gives, whichever is chosen. The
+   node holds one report and keeps it until a new day is keyed. A
+   plant that cannot be reached today is read tomorrow, with its day
+   and its counts, and the sector knows it for late. A report is
+   whole or absent. Nothing in the node needs the line to be there
+   when she keys.
+
+   What I would ask first: of the telephone company, which of these
+   plants has telex today, and what a subscriber's set consists of.
+   Armando would know whom to ask. Thomas wants his fourth condition
+   tried on a live line before the gate, and one telex line to the
+   bench would do it.
+
+   Who would say what.
+      Thomas would take b: one way for every plant, and the same at
+      four hundred. Armando would take whatever the plant already has
+      on its wall, and would not have a worker dial. Emilia would ask
+      who can read the plant's figures on the way: on b, the telex
+      exchange carries them. The minister's rule asks for the cheaper,
+      and I cannot price either until the company answers.
+
+THE BILL FOR TWENTY, WITH SPARES
+
+   Prices as the ledger carries them: in hundreds where a notice gives
+   it, in ones from order 2. Twenty processors and forty PROMs fall
+   between the two.
+
+                                        In hundreds      In ones
+   Twenty nodes, two PROMs each         10,200           16,656
+   A third PROM on each, if the
+   program does not fit in two           3,200            4,000
+   Spares, one in five of each MOS
+   part: 4 processors, 16 RAM chips,
+   8 PROMs                               1,640            2,800
+   The battery's small parts, sheet 6      140              140
+   One sector machine                    about 2,000, an estimate that
+                                         rests on nothing drawn
+   Trips                                 1,250 each. Two at the least.
+   In all, two PROMs, two trips          about 16,500     about 24,100
+   In all, three PROMs, two trips        about 19,700     about 28,100
+
+   Not in dollars, if the minister says they are found here: forty
+   accumulators, twenty transformers, boxes, teleprinters from the
+   store.
+   Not priced at all: the line, the telex unit, an etched board, more
+   hands.
+   The spares are my figure. How many the pilot carries is not ruled.
+   One in ten would be 820 to 1,400.
+   The allowance for the pilot is set at the gate.
+
+WHAT DECIDES IT NOW
+
+   The sector machine first, as before. Then the line: it is the one
+   thing on this page of which nothing is drawn and nothing is known.

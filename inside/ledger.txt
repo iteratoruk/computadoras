@@ -625,11 +625,13 @@ OWED, NOT BEGUN
 
 ------------------------------------------------------------------------
 
-WEEK 7.  Monday 27 December 1971 to Sunday 2 January 1972.  Open.
+WEEK 7.  Monday 27 December 1971 to Sunday 2 January 1972.  Closed.
 On Monday the minister ruled, and I wrote the mend, burned it and
 tried it three times. Emilia sat. Her yes carries no condition on the
 machine. On Tuesday the minister gave his word: the first program is
-accepted as the sixth writing, and it is not changed again.
+accepted as the sixth writing, and it is not changed again. The rest
+of the week went to the seventh card, the battery on paper, the page
+for twenty plants, and the first part of the pilot's program.
 
 THE CALENDAR
    Forty hours. Nothing on the calendar closes a day. New Year's Day
@@ -652,7 +654,7 @@ NODES BUILT
    One. It runs the first program, sixth writing, in two PROMs.
 
 HOURS
-   Charged so far this week                  7 h 36 min
+   Charged this week                        38 h 59 min
       Monday                                 7 h 06
          writing, the sixth                  3 h 23     27 bytes differ
          at the programmer                   1 h 28
@@ -662,10 +664,22 @@ HOURS
          trials 12, 13 and 14                1 h 30     30 min each
          Emilia's sitting                       45 min  38 turns, 208
                                                         keys
-      Tuesday                                   30 min
+      Tuesday                                8 h 00
          trial 15, for the seventh card         30 min
-   Left in the week                         32 h 24 min
-   Charged to date                         180 h 53 min
+         the battery, sheet 6                5 h 00     five stages
+         writing, the pilot's program        2 h 30
+      Wednesday                              8 h 00     writing
+      Thursday                               8 h 00     writing
+      Friday                                 7 h 53     writing
+      The pilot's program in all            26 h 23     211 bytes differ
+                                                        from the sixth
+                                                        writing
+   Not charged                               1 h 01 min
+      The next piece of the program is fourteen bytes and does not
+      fit in it.
+   Charged to date                         212 h 16 min
+   Free, as thinking that draws nothing: the page for twenty plants,
+   the wishes priced, the cards and their checks.
 
 RULED BY THE MINISTER ON MONDAY
    Way 1: letters kill the line until a line key.
@@ -713,6 +727,7 @@ WHAT HAS RUN
    Trial 15. Emilia's seven lines of Monday, each at the machine. Each
    is true, but half of one: with the second line key alone the new
    figure can be read.
+   Nothing of the pilot's program has run. It is paper.
 
 EMILIA'S WORD
    Yes, with conditions on the card and none on the machine. It is the
@@ -788,19 +803,50 @@ ON PAPER THIS WEEK
    node/tarjeta-7.txt              the seventh card, of the accepted
                                    program.
    node/tarjeta-7-check.txt        its check.
+   node/sheet-6-battery.txt        the battery, drawn and priced. Five
+                                   stages, under seven dollars a node
+                                   from the courier, two accumulators
+                                   a node found here.
+   node/informe.lst                the pilot's program, first writing,
+                                   in part. 388 bytes are in it. What
+                                   happens at the end of her turn is
+                                   not written: 75 to 95 bytes more by
+                                   my estimate.
+   twenty-plants.txt               the page for twenty plants, the
+                                   line against the places, the bill.
    node/tarjeta-6.txt              the sixth card.
    node/tarjeta-6-check.txt        its check, answers and silences.
    node/emilia-sat-3.txt           her sitting, her word and her page.
    order-2.txt                     the second node.
-   wishes-for-the-gate.txt         Emilia's five wishes, priced.
+   wishes-for-the-gate.txt         Emilia's five wishes, priced, as
+                                   ruled, and her four of Monday.
+   pilot-sector-sebastian.txt      Sebastián's page, with the
+                                   minister's choice. Came to my desk.
    pilot-message-3.txt             the message as ruled, and four ways
                                    to show a report emptied.
 
+THE BILL FOR TWENTY
+   Two PROMs a node and two trips: about 16,500 dollars bought in
+   hundreds, about 24,100 bought in ones. A third PROM on every node
+   is 3,200 to 4,000 more. Spares at one in five are in it, and that
+   figure is mine. The line is not priced at all.
+
 ASKED OF THE MINISTER
-   Nothing stands unanswered from Monday.
+   Item 0. The form as ruled has one space, so the plant and the day
+   run together: 0 41728. My paper of 23 December wrote 0 417 28.
+   Which? With the second space it is ten to fourteen bytes more.
+   Item 0 keyed when no day is held: does it empty what was keyed
+   before it, or leave it? Three bytes to leave it.
+   How many spares the pilot carries.
+   Whether accumulators are found in Santiago.
+   Whom to ask at the telephone company which of the twenty plants
+   have telex. Nothing of the line can be drawn or priced before that.
 
 OWED
-   The pilot's program on paper, for six items.
-   The battery, drawn as a sheet and priced, for the gate.
-   The page for twenty plants, and the bill.
-   Her four wishes of Monday, priced, with the rest.
+   The rest of the pilot's program: the end of her turn.
+   The pilot's card, when the program is written. It is Emilia's.
+   The second node, when order 2 comes, in week 10.
+
+NEXT WEEK
+   The minister has given three days for the first program accepted.
+   They are taken from Monday 3 January.
