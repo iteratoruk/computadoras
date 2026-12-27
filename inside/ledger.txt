@@ -414,7 +414,7 @@ ASKED OF THE MINISTER
 
 ------------------------------------------------------------------------
 
-WEEK 6.  Monday 20 to Sunday 26 December 1971.  Open. I stopped on
+WEEK 6.  Monday 20 to Sunday 26 December 1971.  Closed. I stopped on
 Tuesday for the minister's word, and twice on Wednesday: first because
 the price of dropping letters changed the mend, and then because I
 found something wrong with giving the turn in figures. On Thursday I
@@ -474,8 +474,8 @@ HOURS
                                                         minutes and a
                                                         half
    Left in the week                         21 h 01 min
-      Thursday has two hours left of its eight, and the bench is
-      closed on Friday.
+      Not used. Thursday had two hours left of its eight, and the
+      bench was closed on Friday.
    Charged to date                         173 h 17 min
 
 WHAT HAS RUN
@@ -619,6 +619,82 @@ ASKED OF THE MINISTER
    The maintenance manual of the PDP-8/S. I have no price. If it is
    twenty-five dollars or more it is his line.
    Until he says, I write nothing.
+
+OWED, NOT BEGUN
+   The sixth card. It waits on his ruling.
+
+------------------------------------------------------------------------
+
+WEEK 7.  Monday 27 December 1971 to Sunday 2 January 1972.  Open. The
+bench is stopped for the minister's word on Emilia's condition.
+
+THE CALENDAR
+   Forty hours. Nothing on the calendar closes a day. New Year's Day
+   is a Saturday.
+
+DOLLARS
+   Paid to date                       2,658.03
+   Committed                             22.30   the maker's books
+   Left of the allowance              1,319.67
+   Left under the ceiling           497,319.67
+
+NODES BUILT
+   One. It runs the first program, fifth writing, in two PROMs.
+
+HOURS
+   Charged so far this week                  0 h 00 min
+   Left in the week                         40 h 00 min
+   Charged to date                         173 h 17 min
+
+WHAT HAS RUN
+   Nothing yet this week.
+
+WHAT HAS NOT RUN
+   Anything for Emilia's condition. It is priced and not written.
+   A break shorter than a third of a second.
+   The mains cut at the wall, with a figure held and the same paper in
+   the machine.
+   Anything on a line.
+
+PARTS IN STOCK
+   As week 6 closed. No part has failed.
+   Three 1702s, all burned:
+      in the node, first socket      the fifth writing, 246 bytes
+      in the node, second socket     mend B, the line end and the mend
+                                     of Thursday, 70 bytes
+      on the shelf                   the fourth writing, first PROM,
+                                     246 bytes. The only copy.
+   No blank 1702.
+
+ON LOAN
+   A meter and a bench supply, from Armando.
+   An oscilloscope from a university laboratory.
+
+ORDERS
+   No order of parts.
+   The maker's books, seven lines, 22.30. Sent for in week 6. On the
+   shelf at the start of week 9.
+
+IN THE BAG
+   My letter to Quintana went in week 6. His answer is on my desk at
+   the start of week 9.
+
+ASKED OF THE MINISTER, AND STANDING
+   Emilia's condition on the machine. Which of four ways:
+      1. letters kill the line                 22 to 28 bytes
+      2. letters kill the question only        32 to 40 bytes
+      3. a question answered in other words    16 to 24 bytes
+      4. the card only                         no bytes
+   The page is node/program-1-answer-after-letters.txt. Ways 1 to 3
+   are six to eight and a half hours at the bench with her sitting,
+   and fit in this week if he says by Wednesday.
+   If the card only: whether his word is given on the machine as it
+   stands.
+   The maintenance manual of the PDP-8/S: no price. If it is
+   twenty-five dollars or more it is his line.
+   Whether the pilot's node refuses a turn that is not in form.
+   The order for a second node, asked on the gate page for this week.
+   Until he says on the first, I write nothing for the node.
 
 OWED, NOT BEGUN
    The sixth card. It waits on his ruling.
