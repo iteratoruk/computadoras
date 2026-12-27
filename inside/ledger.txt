@@ -430,9 +430,9 @@ THE CALENDAR
 
 DOLLARS
    Paid to date                       2,658.03
-   Committed                              0.00
-   Left of the allowance              1,341.97
-   Left under the ceiling           497,341.97
+   Committed                             22.30   the maker's books
+   Left of the allowance              1,319.67
+   Left under the ceiling           497,319.67
 
 NODES BUILT
    One. It runs the first program, fifth writing, in two PROMs.
@@ -534,8 +534,12 @@ FOUND HERE, PAID IN ESCUDOS, NOT IN THIS LEDGER'S DOLLARS
    As week 4.
 
 ORDERS
-   No new order. The page on the gate asks for a second node's parts
-   in week 7. That is asked there and not ordered.
+   No new order of parts. The page on the gate asks for a second
+   node's parts in week 7. That is asked there and not ordered.
+   The maker's books, seven lines, 22.30 with the air post. Each line
+   is under twenty-five dollars, so I decided them and report it.
+   Sent for on Thursday. On the shelf at the start of week 9, and not
+   read before. handbooks-priced.txt.
 
 IN THE BAG
    My letter to Quintana, four questions, on Thursday. His answer is
@@ -568,6 +572,8 @@ ON PAPER
    gate.txt                        what must be true for the gate, and
                                    the earliest week for each.
    letter-to-quintana.txt          the letter.
+   handbooks-priced.txt            the maker's books, priced. Seven
+                                   lines decided, one not.
    Earlier this week, and standing:
    node/tarjeta-3.txt, node/tarjeta-3-check.txt, node/emilia-sat.txt,
    thirty-plants.txt, node/program-1-mend-c.txt, node/tarjeta-4.txt,
@@ -610,8 +616,9 @@ ASKED OF THE MINISTER
    From the pilot's message: whether the node refuses a turn that is
    not in form. Its program cannot be written without that.
    From the gate page: the order for a second node, in week 7.
+   The maintenance manual of the PDP-8/S. I have no price. If it is
+   twenty-five dollars or more it is his line.
    Until he says, I write nothing.
 
 OWED, NOT BEGUN
    The sixth card. It waits on his ruling.
-   The handbooks priced. I am still asking what they cost.
