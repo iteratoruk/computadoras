@@ -36,7 +36,7 @@ The tool cannot know when Christopher gave his number. It proves that the reques
 
 | Request | Applies | Note |
 |---|---|---|
-| None | | Request 0004 was drawn on 27 December 2026. The request for week 8 is written when week 7 closes. |
+| `outside/draws/0005-week-8.toml` | The start of week 8, Monday 3 January 1972 | The part, the milestone feast's die for more, and the street. Pushed on 27 December 2026 with the report that closes week 7. Christopher is asked for a number in that report. |
 
 ## Draws due later, with no request yet
 
