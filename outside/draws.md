@@ -39,7 +39,6 @@ The tool cannot know when Christopher gave his number. It proves that the reques
 | `outside/draws/0009-week-12.toml` | The start of week 12, Monday 31 January 1972 | The part in two nodes and the street, for a week that is not marked. One of four for the turn of weeks 12 to 15. Asked of Christopher on 28 December 2026. It is drawn when its week opens and not before. |
 | `outside/draws/0010-week-13.toml` | The start of week 13, Monday 7 February 1972 | The part in two nodes and the street, for a week that is not marked. One of four for the turn of weeks 12 to 15. Asked of Christopher on 28 December 2026. It is drawn when its week opens and not before. |
 | `outside/draws/0011-week-14.toml` | The start of week 14, Monday 14 February 1972 | The part in two nodes and the street, for a week that is not marked. One of four for the turn of weeks 12 to 15. Asked of Christopher on 28 December 2026. It is drawn when its week opens and not before. |
-| `outside/draws/0012-week-15.toml` | The start of week 15, Monday 21 February 1972 | The part in two nodes and the street, for a week that is not marked. One of four for the turn of weeks 12 to 15. Asked of Christopher on 28 December 2026. It is drawn when its week opens and not before. Void if the gate is taken at the end of week 14. |
 
 ## Draws due later, with no request yet
 
