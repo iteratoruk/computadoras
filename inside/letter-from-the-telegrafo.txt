@@ -2,8 +2,8 @@ CARTA DEL TELEGRAFO DEL ESTADO A P. HILLIER.
 Brought by Marcela. Dated Monday 24 January 1972. The desk was closed
 until Thursday 27 January, and it was not read before that day. It
 answers the page of 10 January, line-questions.txt, which she took to
-the telephone company and was sent on with. The letter first, as it was written. A
-translation for the English staff is under it.
+the telephone company and was sent on with. The letter first, as it
+was written. A translation for the English staff is under it.
 
 ------------------------------------------------------------------------
 
@@ -84,21 +84,35 @@ internacional número 2.
 
 En la línea de un abonado la corriente la da la central, no el
 abonado. Mientras nadie llama hay unos cinco miliamperes en la línea.
-En una llamada, cuarenta. Cuando contesta el otro extremo, la central
-invierte la corriente. Una interrupción de uno o dos segundos corta la
-llamada. Así se construyeron las máquinas para trabajar. Traiga su
-instrumento a la central de Santiago y mídalo usted mismo.
+En una llamada, cuarenta. Unas cuatro décimas de segundo después de la
+tecla de llamada la central invierte la corriente, y con eso parte el
+motor de la máquina del que llama. Una interrupción de la línea de 400
+a 600 milisegundos es para la central el fin de la llamada. Así se
+construyeron las máquinas para trabajar. Traiga su instrumento a la
+central de Santiago y mídalo usted mismo.
 
 4. Una llamada, paso por paso.
 
-El abonado aprieta la tecla de llamada. La central escribe GA en su
-máquina, y él escribe el número en el teclado. Establecida la
-comunicación se enciende la lámpara de la tecla de fin. Para terminar
+El abonado aprieta la tecla de llamada. La central invierte la
+corriente, parte el motor de su máquina, y luego la central escribe GA
+en ella. El abonado escribe el número en el teclado.
+
+Una llamada establecida se avisa por escrito: la hora, y en seguida el
+indicativo de la máquina llamada. La central escribe la hora en las
+dos máquinas. Después le pregunta a la máquina llamada quién es, y la
+máquina contesta con su indicativo sin que nadie la toque. Una llamada
+se puede recibir sin nadie en la pieza. Para terminar, el abonado
 aprieta la tecla de fin.
 
-La central le pregunta a la máquina quién es, y la máquina contesta
-sin que nadie la toque. Una llamada se puede recibir sin nadie en la
-pieza.
+Si la llamada no resulta, la central escribe la hora, por ejemplo
+09.11, y debajo una de estas señales:
+
+   OCC   abonado ocupado
+   NC    no hay circuitos, por ejemplo todas las troncales ocupadas
+   NA    comunicación no admitida
+   ABS   abonado ausente u oficina cerrada
+   DER   fuera de servicio
+   NP    no es una línea en servicio
 
 5. Un aparato suyo en la línea.
 
@@ -217,20 +231,34 @@ number 2.
 
 On a subscriber's line the exchange gives the current, not the
 subscriber. While nobody calls, about five milliamperes stand on the
-line. In a call, forty. When the far end answers, the exchange turns
-the current round. A break of one or two seconds clears the call. That
-is how the machines were built to work. Bring your meter to the
-Santiago exchange and measure it yourself.
+line. In a call, forty. About four tenths of a second after the
+calling key the exchange turns the current round, and that starts the
+motor of the caller's machine. A break in the line of 400 to 600
+milliseconds is, to the exchange, the end of the call. That is how the
+machines were built to work. Bring your meter to the Santiago exchange
+and measure it yourself.
 
 4. A call, step by step.
 
-The subscriber presses the calling key. The exchange prints GA on his
-machine, and he types the number on the keyboard. When the connection
-is made the lamp in the clearing key lights. To end, he presses the
-clearing key.
+The subscriber presses the calling key. The exchange turns the current
+round, the motor of his machine starts, and then the exchange prints
+GA on it. He types the number on the keyboard.
 
-The exchange asks the machine who it is, and the machine answers
-without a hand. A call can be taken with nobody in the room.
+A call that is through is told in print: the time, and then the called
+machine's answer-back. The exchange prints the time on both machines.
+Then it asks the called machine who it is, and the machine answers
+with its answer-back without a hand. A call can be taken with nobody
+in the room. To end, the subscriber presses the clearing key.
+
+If the call fails, the exchange prints the time, for example 09.11,
+and under it one of these signals:
+
+   OCC   subscriber engaged
+   NC    no circuits, for example all trunks busy
+   NA    connection not admitted
+   ABS   subscriber absent or office closed
+   DER   out of order
+   NP    not a working line
 
 5. A box of yours on the line.
 
