@@ -36,17 +36,20 @@ The tool cannot know when Christopher gave his number. It proves that the reques
 
 | Request | Applies | Note |
 |---|---|---|
-| None | | Request 0008 was drawn on 28 December 2026. The request for week 12 is pushed with the report that closes week 11. |
+| `outside/draws/0009-week-12.toml` | The start of week 12, Monday 31 January 1972 | The part in two nodes and the street, for a week that is not marked. One of four for the turn of weeks 12 to 15. Asked of Christopher on 28 December 2026. It is drawn when its week opens and not before. |
+| `outside/draws/0010-week-13.toml` | The start of week 13, Monday 7 February 1972 | The part in two nodes and the street, for a week that is not marked. One of four for the turn of weeks 12 to 15. Asked of Christopher on 28 December 2026. It is drawn when its week opens and not before. |
+| `outside/draws/0011-week-14.toml` | The start of week 14, Monday 14 February 1972 | The part in two nodes and the street, for a week that is not marked. One of four for the turn of weeks 12 to 15. Asked of Christopher on 28 December 2026. It is drawn when its week opens and not before. |
+| `outside/draws/0012-week-15.toml` | The start of week 15, Monday 21 February 1972 | The part in two nodes and the street, for a week that is not marked. One of four for the turn of weeks 12 to 15. Asked of Christopher on 28 December 2026. It is drawn when its week opens and not before. Void if the gate is taken at the end of week 14. |
 
 ## Draws due later, with no request yet
 
 | Draw | When it applies | Note |
 |---|---|---|
 | The line | Each plant, each day | Not before the pilot. The bench node is not a plant. Ruled by Christopher on 21 December 2026. |
-| The part | Each node, each week | One node is built. Each week's request names the packages seated when the week opens. |
+| The part | Each node, each week | Two nodes are built, from week 12. Each week's request names the packages seated when the week opens. |
 | The street | Each week, from week 6 | The marking of the weeks is in `outside/calendar.md`. |
 | A milestone feast | The week after Flores says the first program is accepted, and after the gate is accepted | It follows his word, not the trial. He has not given it. |
-| The purse | The gate out of phase 0, the end of week 19 | |
+| The purse | The gate out of phase 0 | Flores means to take the gate at the end of week 14. The purse and the gate's feast have no request: they wait on his word. |
 
 ## Draws made
 
