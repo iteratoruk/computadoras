@@ -212,3 +212,14 @@ PARTS, THIS SHEET
    I told Flores. SYNC wanted a stage of its own.
    1N914 5.
    Resistors 46. Disc capacitors 0.01 uF, eleven for the supply pins.
+
+AS BUILT. Friday 28 January 1972.
+Taken from my own node with the lid off, and from the second node on
+my bench today. The sheet above stands as drawn. Nothing drawn on it
+was changed in the building, and the man who built the second asked
+nothing of this sheet.
+
+   The four PROM sockets are left empty in the building. No 1702 is
+   seated or taken out with the supplies on.
+   Four of the ten added discs are at the PROM sockets, from pin 12 to
+   pin 16 of each. See sheet 5.

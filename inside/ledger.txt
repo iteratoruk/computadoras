@@ -1263,3 +1263,95 @@ OWED
    The gate page brought up to date, and a week proposed.
    Sheet 3 drawn again, when the minister has chosen.
    The pilot's card. It is Emilia's.
+
+WEEK 11, CLOSED.  Written on Friday evening, 28 January 1972.
+
+THE CALENDAR
+   Sixteen hours, Thursday and Friday. Nothing lost on either day.
+
+DOLLARS
+   As on Thursday. Nothing paid, nothing ordered.
+   Paid to date                       5,215.43
+   Committed                             25.00   FOCAL's listing
+   Left of the allowance                 59.57
+   Left under the ceiling           494,759.57
+
+NODES BUILT
+   Two. The second was built by one of Armando's people from sheets 1
+   to 5 and eighteen answers, and came to my bench on Friday
+   afternoon. Its four 4002s are marked 4002-1.
+
+PARTS IN STOCK
+   1702: four from order 2, unwritten. Two with the first program, in
+   the first node. Two with the pilot's program, in the second node.
+   The shelf PROM.
+   The rest as at the end of week 10, less what the second node took.
+
+HOURS, FRIDAY
+   Charged                                   3 h 00 min
+      the second node's clock, two
+      sittings at the oscilloscope           1 h 30
+      trials 1 to 3 of the pilot's program   1 h 30
+   Not charged
+      The pages as built, after sheets 1 to 5.
+   Charged in the week                       4 h 15 min of 16
+   Charged to date                         238 h 08 min
+
+RULED BY THE MINISTER, HEARD ON FRIDAY
+   From Monday 7 February the four mills joined to CORFO send their
+   six items each day by teleprinter, by hand, in the pilot's form,
+   from a card. A clerk of the textile committee makes the sheet. No
+   node is needed for it. Emilia writes the card. I check its form
+   against my program.
+   He means to take the gate at the end of week 14, and asks what
+   cannot be true by then. And what the node gives him that a
+   teleprinter and a card do not.
+   The line. The four mills on their lines to CORFO first, with no
+   byte changed. The Telégrafo's own relay if they give one, two reed
+   relays if not. The node is not floated on their pair. No word from
+   the caller and no third PROM: the Telégrafo is asked whether a
+   plant's line can be closed to every caller but one.
+   I go to the Santiago exchange with the meter in week 12. A
+   teleconectador is on my bench that week. Sheet 3 waits for it.
+   My claim that the line costs no byte is tried at the second node.
+
+WHAT HAS RUN
+   The pilot's program, INFORME, second writing, 494 bytes, in the
+   second node, on the store's teleprinter. It ran the first time. It
+   had run nowhere before.
+   Three trials. It takes the plant and the day, takes and counts an
+   item, and prints the report whole. It took nothing of the time, the
+   question or three answer-backs as a call would bring them.
+   It has not run on a line. Items 2 to 7, a new day, the mains and
+   the hand switch are not tried.
+
+FOUND ON FRIDAY
+   A node built by other hands from the sheets and the answers works.
+   An answer-back with letters in it cannot be taken as a turn,
+   whatever its figures. Letters kill its line. I had it worse than it
+   is on Thursday.
+   One case is not tried and by the listing goes wrong: an answer-back
+   of figures only, a figure, a space and figures, and a sector that
+   forgets its line keys. First on Monday.
+
+ON PAPER ON FRIDAY
+   node/trials-week-11.txt          the three trials.
+   node/sheet-1-clock.txt to
+   node/sheet-5-processor-and-
+   memory.txt                       AS BUILT, at the foot of each.
+   minister-week-11.txt             his two questions, answered.
+
+ASKED OF THE MINISTER
+   Nothing new. minister-week-11.txt says what cannot be true at the
+   end of week 14.
+
+OWED
+   The worst answer-back, tried. Monday.
+   The rest of the pilot's program, tried: items 2 to 7, a new day,
+   the mains off and on, the hand switch.
+   Emilia's card for the four mills, checked against the program,
+   before Monday 7 February.
+   The Santiago exchange, with the meter, in week 12.
+   The gate page, for the end of week 14.
+   The count of the twelve sheets.
+   Sheet 3 drawn again, after the exchange.

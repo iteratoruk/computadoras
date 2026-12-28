@@ -117,3 +117,37 @@ PARTS, THIS SHEET
    Trimmers 1 k 2. Heat sinks 2.
    Resistors 11, and three of 5 watts. Electrolytics 5. Disc 0.01 uF 2.
    Transformer or transformers, fuses, mains switch: from Santiago.
+
+AS BUILT. Friday 28 January 1972.
+Taken from my own node with the lid off, and from what I told the man
+who built the second. The sheet above stands as drawn. Nothing drawn
+on it was changed in the building. What follows is what the building
+settled and the sheet does not say.
+
+   Three transformers, found here. 9 V at 1.5 A, 15 V at 1 A, 110 V at
+   60 mA. Three primaries in parallel behind one mains switch.
+   Fuses. 2 A in the 9 V winding, 1 A in the 15 V, 0.1 A in the 110 V,
+   and 0.5 A in the live lead of the mains.
+   The box is earthed. GND is joined to the box at one point, at the
+   supplies. A fault from the 150 V to the box then blows a fuse.
+
+   The arms of the three bridges, as mine stand. Any diode serves in
+   any arm. They are named so that two nodes can be compared part for
+   part.
+      9 V      CR10 and CR11, cathodes to the positive end of C20.
+               CR12 and CR13, anodes to GND.
+               One end of the winding to the anode of CR10 and the
+               cathode of CR12. The other to CR11 and CR13.
+      15 V     CR14 and CR15, cathodes to the positive end of C23.
+               CR16 and CR17, anodes to the -10 rail.
+               The winding to CR14 with CR16, and to CR15 with CR17.
+      110 V    CR19 and CR20, cathodes to the positive end of C26.
+               CR21 and CR22, anodes to GND.
+               The winding to CR19 with CR21, and to CR20 with CR22.
+
+   The two rails are set with VR4 and VR5 and the meter before any
+   MOS part is seated, to +5 and -10 within the 5 per cent at the head
+   of the sheet.
+   RL is set with the meter for 40 mA with her machine in the loop.
+   Two of the ten added discs are here, from +5 to GND where the
+   supply comes on to the board. See sheet 5.

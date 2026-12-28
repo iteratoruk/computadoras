@@ -1,0 +1,95 @@
+TRIALS AT THE BENCH, WEEK 11. THE SECOND NODE.
+P. Hillier, Santiago. Friday 28 January 1972.
+The second node, built by one of Armando's people from sheets 1 to 5
+and my eighteen answers, from the parts of order 2. He brought it to
+my bench in the afternoon. The store's teleprinter in its loop. What I
+struck, and what the page showed. The full stop of the report prints
+on this machine as the figure of M, and I write it as a stop.
+
+THE CLOCK, SET. Two sittings at the oscilloscope, three quarters of an
+hour each: a quarter to seat and a quarter for each phase looked at.
+
+   With every MOS socket empty: both phases swing from +5 to about
+   -9.7, and the widths are near.
+   With the supplies off, the 4004 and the four 4002s seated. All four
+   are marked 4002-1, so any goes in any seat and the listing is mine
+   unchanged. The three widths set at pins 6 and 7 of the 4004 with
+   his trimmers.
+   The two PROMs burned on Monday 17 January with the pilot's program
+   seated in U21 and U22. The first program stays in the first node.
+
+TRIAL 1. The pilot's program, INFORME, second writing, informe-2.lst,
+494 bytes. It had not run anywhere before.
+
+   Switched on                                   +?
+   (1...) 0 space 4 1 7 2 8 + ?                  0 41728 . 1
+                                                 +?
+   (1...) 1 space 3 4 0 + ?                      1 340 . 2
+                                                 +?
+   (1...) + ?                                    0 41728 . 1
+                                                 1 340 . 2
+                                                 +?
+   It ran the first time. The plant and the day are taken, an item is
+   taken and counted, and +? alone prints the report whole.
+   A node built by other hands from the sheets and the answers runs a
+   program it was not built to try.
+
+TRIAL 2. What a call would bring, by the Telégrafo's letter, struck at
+her keyboard in the order the line would bring it. The report of trial
+1 keyed again first.
+
+   The time: (1...) 0 9 . 1 1                    09.11 on the page, and
+                                                 no answer
+   Who are you: the figure of D                  no answer
+   An answer-back: (cr) (lf) 4 0 4 1 7 space
+   (A...) y a r u r space c l                    40417 yarur cl, and no
+                                                 answer
+   The sector, with its two line keys:
+   (cr) (lf) (1...) + ?                          0 41728 . 1
+                                                 1 340 . 2
+                                                 +?
+   The node took none of it. The report is as it was.
+
+TRIAL 3. Worse answer-backs. The report of trial 1 keyed again first.
+
+   The time and who are you, as before           no answer
+   An answer-back that ends as a figure, a
+   space and figures:
+   (cr) (lf) (A...) t o m e space (1...) 4
+   space 1 7                                     tome 4 17, no answer
+   The sector, forgetting its line keys: + ?     no answer
+   The sector again, still no line key:
+   (1...) + ?                                    no answer
+      The letters of TOME had killed the line. The 4 17 after them
+      was not taken, and nor was +? on that line. The sector gets
+      silence until it strikes a line key. That is the card's remedy.
+   A second call. The time and who are you       no answer
+   An answer-back that ends in a plus sign:
+   (cr) (lf) (A...) t o m e space (1...) 4 1 7
+   +, and the sector's + ? with no line key      no answer
+   The sector, with its line keys:
+   (cr) (lf) + ?                                 0 41728 . 1
+                                                 1 340 . 2
+                                                 +?
+   Nothing was taken that was not keyed as a turn, and nothing held
+   was changed.
+
+WHAT THE THREE SHOW, AND WHAT THEY DO NOT
+
+   What I claimed on Thursday held for everything struck: the time,
+   the question and three answer-backs cost no byte.
+   I was wrong in one thing on Thursday, on the safe side. An
+   answer-back that ends as a figure, a space and figures is not taken
+   when letters stand before it on its line. Letters kill the line.
+   The worst I can think of is not tried. An answer-back that is
+   nothing but a figure, a space and figures straight after its own
+   line keys, and then a sector that forgets its line keys. By the
+   listing that is taken as a turn: 4 17 would go in as item 4. The
+   day ended before I could strike it. It is first on Monday.
+   None of this was on a line. The characters came from her keyboard
+   on our own loop.
+
+CHARGED
+
+   The clock, two sittings                       1 h 30
+   Trials 1, 2 and 3, half an hour each          1 h 30

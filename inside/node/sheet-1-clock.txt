@@ -155,3 +155,25 @@ On the minister's word. The sheet above stands as drawn.
 
    In my own node C2 to C7 are mica and C8 is a ceramic disc, found
    here in week 4. It was looked at today.
+
+AS BUILT. Friday 28 January 1972.
+Taken from my own node with the lid off, and from the second node on
+my bench today. The sheet above stands as drawn. Nothing drawn on it
+was changed in the building.
+
+   The capacitors of 100 pF are seven, as drawn and as the note above
+   says.
+   The crystal has no first end. Either lead goes to either point.
+   R5, R6 and R7 are 6.8 k in both nodes, and all three trimmers
+   reached.
+   The order of setting. Every MOS socket empty: each phase goes from
+   +5 to about -9.7 and the widths are near. Supplies off, the parts
+   seated. Then the three widths are set at pins 6 and 7 of the 4004
+   with everything in.
+   Where the trimmers stand. I told the builder I would measure the
+   three with the meter for this page. I have not, and I give no
+   figure. In the board the meter reads a trimmer with the rest of
+   the stage across it, and where it stands is each board's own: it
+   takes up that board's wiring. A figure copied from my node would
+   set his wrong. The rule is the width on the oscilloscope, and a
+   node is not set without one.

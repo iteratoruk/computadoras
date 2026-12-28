@@ -100,3 +100,24 @@ PARTS, THIS SHEET
    2N2222 2, 2N3440 1, 2N2907 1.
    1N914 2, 1N4004 1.
    Resistors 10. One 100 uF, one 0.1 uF. A push button. The hand switch.
+
+AS BUILT. Friday 28 January 1972.
+Taken from my own node with the lid off, and from the second node on
+my bench today. This is how the two nodes stand. It is not how the
+line will be met: the Telégrafo's letter of 24 January undoes the
+switch and the keying stage of this sheet, and the sheet is drawn
+again after I have been to the exchange. See line.txt.
+
+   S1 is any button that closes while it is pressed. It is on no order
+   and was found here.
+   S2 has two poles and two ways: six tags. The middle tag of each
+   pole is the loop, LOOP+ on one pole and LOOP- on the other. One
+   way, the pair of tags to her machine. The other way, the pair to
+   the two line terminals.
+   Her machine. Nothing in it makes current. It has a plug of four
+   pins: the keyboard between pins 1 and 2, the printer between 3 and
+   4. The wall socket joins 2 to 3, and the loop is pins 1 and 4.
+   The loop is brought out of the box to two terminals, and LOOP+ is
+   marked.
+   RL, on sheet 4, is set with the meter for 40 mA with her machine in
+   the loop.

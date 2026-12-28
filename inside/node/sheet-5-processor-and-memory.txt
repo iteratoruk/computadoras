@@ -114,3 +114,38 @@ PARTS, THIS SHEET
    4004 1, 4002 4.
    Sockets of 16 pins 5, of 24 pins 4.
    Disc capacitors 0.01 uF, 2.
+
+AS BUILT. Friday 28 January 1972.
+Taken from my own node with the lid off, and from what I told the man
+who built the second. The sheet above stands as drawn. Nothing drawn
+on it was changed in the building. What follows is what the building
+settled and the sheet does not say, or says where it can be missed.
+
+   The two command lines, as two connections by themselves.
+      Pin 16 of U16 to pin 11 of U17 and to pin 11 of U18.
+      Pin 15 of U16 to pin 11 of U19 and to pin 11 of U20.
+   Pins 13 and 14 of U16 go to nothing. Without the two wires the
+   processor never finds its memory and nothing on the page says why.
+
+   The 4002s. All that came, in both orders, are marked 4002-1. Any
+   goes in any seat. The node has chips 0 and 1 on each of two lines,
+   and the listings are written for that. A chip marked 4002-2 is not
+   seated: it answers as chip 2 or 3 and the listings do not find it.
+   The marking is read on each before it is seated.
+
+   The discs of 0.01 uF.
+      At U16            from pin 5 to pin 12.
+      At CR18           from its anode to +5.
+      Ten more, from Armando:
+      four              from pin 5 to pin 12 at each 4002, U17 to U20.
+      four              from pin 12 to pin 16 at each PROM socket, U21
+                        to U24.
+      two               from +5 to GND where the supply comes on to
+                        the board.
+   The parts line of the sheet counts two. It is twelve.
+
+   The PROMs. A program goes in U21 and then U22. U23 and U24 are
+   empty. No 1702 is seated or taken out with the supplies on.
+   No MOS part is seated until both rails are set, the PROMs' supply
+   is measured at the sockets, and both phases have been seen on the
+   oscilloscope with the sockets empty.
