@@ -479,6 +479,8 @@ The project is played under fragile political and economic conditions. Part of t
 - No peeking. Peter learns what is in the suitcase when it is opened, not before he plans.
 - The draw is made in the room. These are events in the world, not in the machine, so the harness draws.
 - There is no draw for people.
+- **[settled]** The rule against draws for people covers the cast. The plants are the country: what a mill sends, shades, forgets, sends late or does not send may be drawn. Ruled by Christopher on 28 December 2026.
+- **[settled]** From week 12 a turn is four weeks long. When a turn closes, the requests for the next four weeks are pushed together and Christopher gives four numbers, one for each. The room runs on, and stops only for a decision that is his. A die that depends on something not yet known goes into the next batch. Ruled by Christopher on 28 December 2026. What the room said is wrong with it is in section 10.
 - **[settled]** The campaign began on Christopher's word on 20 December 2026. Its first event will be the first suitcase. No draw has been made, and none is made until Flores approves an order.
 - **[settled]** A purse cut falls on the next phase's allowance. Ruled by Flores on 20 December 2026.
 - **[settled]** In a short suitcase each unit is drawn separately, and arrives or does not at even odds. A unit that does not arrive is not paid for: the seller could not fill it. The trip is paid in full. A unit is one piece and a lot is one unit. Ruled by Christopher on 20 December 2026.
@@ -1745,6 +1747,103 @@ Week 11, Thursday 27 January, on Peter's desk. The room stopped when his page on
 - Finding. His page is longer than the one page Flores asked for, and says so.
 - Not begun: the pages as built, the count of the twelve sheets, the gate page, and the trial of the pilot's program in the second node. Week 11 is open, with fourteen and three quarter hours left of sixteen.
 
+### Week 11 closed: the turn of the game, the second node tried, and the room's work on the question
+
+The turn. Christopher's message of 28 December 2026 was seen whole.
+
+- **[settled]** Eleven weeks have gone on one worker at one machine. That work stands. It has not touched the question the project was founded on: whether cheap machines can see and then balance an economy. From here the weight goes on that question. Christopher's words, of 28 December 2026.
+- **[settled]** From Monday 7 February 1972 the four mills joined to CORFO send their six items each day by teleprinter, by hand, in the pilot's form, from a card. A clerk of the textile committee makes the sheet. No node is needed for it. Emilia writes the card, and Peter checks that its form is the form his program takes. Ruled by Flores on the same day.
+- **[settled]** Flores means to take the phase 0 gate at the end of week 14, Sunday 20 February 1972.
+- **[settled]** The line. The four mills on their lines to CORFO first, with no byte changed. The Telégrafo's own relay if it gives one, two reed relays if not. The node is not floated on the pair. No word from the caller and no third PROM: the Telégrafo is asked whether a plant's line can be closed to every caller but one. Peter goes to the Santiago exchange with the meter in week 12, a teleconectador is on his bench that week, and sheet 3 waits for the visit.
+- **[settled]** "The exchange prints the time on both machines" stands in the Telégrafo's answer. The 4002s of order 2 are all 4002-1. The mirror stands. Ruled by Christopher on the same day.
+
+Week 11, Friday 28 January, on Peter's desk and bench.
+
+- Armando's man finished on Friday, as the room had reckoned, and brought the node to Peter's bench. That he finished, that his four 4002s are marked 4002-1, and that its clock was set in two sittings at the oscilloscope rest on Christopher's ruling and on Peter's word. The room has one model of the node and no model of a hand or a clock driver: section 12.
+- Verified. The pilot's program, `inside/node/informe-2.lst`, 494 bytes, ran for the first time anywhere, by `outside/trial 11`. The rule held: he had built his node and burned those PROMs in week 10, and the second node is the first under another name.
+- Verified, trial 1. Switched on, it gave the turn. `0 41728+?` was answered `0 41728 . 1`. `1 340+?` was answered `1 340 . 2`. `+?` alone printed both lines. The full stop prints on her machine as the figure of M: the harness shows it as unknown.
+- Verified, trial 2. With that report held, the room struck what a call would bring by the Telégrafo's letter: `09.11`, the figure of D, then a line `40417 yarur cl`. Nothing was answered. After the two line keys, `+?` printed the report as it was.
+- Verified, trial 3. An answer-back `tome 4 17` and then `+?` with no line key: no answer, and no answer to a second `+?`. A second answer-back `tome 417+` and `+?`: no answer. After the two line keys the report was as it was.
+- Verified. `outside/second 11` on trial 1's keys: the second emulator printed the same page as the first, key for key. Trials 2 and 3 were not run on the second emulator.
+- So Peter's claim of Thursday held for every case struck. He had one thing wrong on the safe side: letters before the figures on a line kill it, so an answer-back with letters in it is never a turn.
+- Not tried, and he says so: an answer-back of figures alone after its own line keys, followed by a sector that forgets its line keys. By his listing it is taken as a turn. It is first on Monday of week 12.
+- Not tried: items 2 to 7, a new day, the mains off and on, the hand switch, and anything on a line.
+- He is charged three hours on Friday: an hour and a half for the clock, and half an hour for each trial. Week 11 is closed at 4 h 15 of 16. Charged to date: 238 h 08. No dollar moved.
+- His papers of Friday: `inside/node/trials-week-11.txt`, a page AS BUILT at the foot of each of sheets 1 to 5, `inside/minister-week-11.txt`, and the ledger closed.
+- Finding. The pages as built give no figure for where the three trimmers of the clock stand. Peter had told the builder he would measure them. Nothing in the room holds such a figure, and the room would not invent one in his hand. His page says why a copied figure would be wrong for another board. If Christopher wants a figure, it is an invented one and goes in section 12.
+- Finding. To Flores's question, what the node gives that a teleprinter and a card do not, Peter answered: for four mills, little. His four things are the form refused at the keyboard, the day held, the count of keyings, and the receipt.
+- Finding. He told Flores what cannot be true at the end of week 14: no node at a mill, nothing of his on a line of the Telégrafo's, no sector machine, no sum done by any machine, no norm held at a plant, no report kept through a mains failure. The gate can judge the node and the form. It cannot judge the line, the sector or the plan.
+
+What Peter and the exchange are to be told. `outside/letters/exchange-visit-draft.md`.
+
+- The room drafted what Peter measures and is told at the Santiago exchange in week 12, each line marked. Five lines are found for the maker. For eight nothing is found, and choices are offered with what each does to his work.
+- Finding. Three of his unknowns are one choice: whether the teleconectador has a local key. If it has, the node's place is between the unit and her machine and not on the Telégrafo's pair, and sheet 4 loses its 150 volts.
+- Whether the box is passed is a person's choice and has no source. It is Christopher's alone.
+
+Spike 6, the smallest version. `outside/harness/mills.py`, `outside/mills`, `outside/economy/`.
+
+- Built on 28 December 2026, failing checks first. Four mills send six items a working day in the pilot's form. Behind each sending is a truth. A mill may shade its cloth, forget an item, send a day late or send nothing, and its hand may slip in four ways.
+- Three things are kept apart: the truth, the sending, and the account that sets one beside the other. A sending carries the day it is about and the day it came. The account is read at a gate and at no other time.
+- Verified. Thirty checks. The same seed and day give the same paper. What a mill does to its paper moves no figure of the truth. The command that prints the paper prints nothing of what is behind it.
+- Finding. The truth has no memory: no stock is carried and no recipe ties yarn to cloth. No arithmetic on the sendings can catch a shaded figure. That waits for the March exam to be settled.
+- The design is `outside/economy/design.md`, for Christopher to settle: who holds the seed, who makes the sheet, whether the line die falls on the four lines, the ranges, the mill's week and the plants' numbers.
+
+The two exams. `outside/exams/`.
+
+- Drafted on 28 December 2026 for Christopher to settle. October 1972 examines seeing under the strike, with nine pass marks. March 1973 examines one balance of cloth, with ten. Each pass mark is a count.
+- A lookup read the sources in machine text. The room has checked none of its lines on a page image. Each line is marked as a period paper, a later one, or the room's own.
+- Finding, by the lookup. No paper read says that telex, telegraph or telephone service was cut anywhere in October 1972. Two ENTEL towers near San Carlos were mined on 24 October and stood. Section 6 has "half the lines down". The exam offers both, and Christopher takes one.
+- Finding, by the lookup. The mills ran through the strike. What the record shows a minister deciding is where requisitioned trucks go, which mill has stopped, and where cloth goes when its buyers have closed.
+- Finding. The pilot's six items carry what was taken in. They carry no stock and nothing of cloth sent out. Two of the three decisions cannot be made from them as they stand.
+- Finding, by the lookup. A mill's plan for 1973 was printed for Sumar: tonnes of each fibre in, with dollars for what is imported, metres of cloth out, and where it goes. One mill's output is another's input. No national output in metres, no material balance and no table of inputs for textiles was found.
+- Finding. The record's own trouble with cloth in March 1973 is where it went after it was made. Distribution is out of scope at every phase. The March exam keeps to that and says so against itself.
+- Not read: Beer's Brain of the Firm and Platform for Change, and Winn's Weavers of Revolution. The Internet Archive refused the search inside two of them.
+
+A rehearsal of one balance in FOCAL. `outside/harness/balance.py`, `outside/balance`.
+
+- A rehearsal of the room's own, on Christopher's word. Nothing in it is Peter's and nothing run in it exists in the fiction.
+- The round. The sector holds a target for cloth and a supply of yarn. It offers each of twenty mills a quota. Each mill answers on the line with two figures: the cloth it takes, which its capacity bounds, and the yarn that needs by its own norm. What was not placed is offered again in equal parts, until it is under a hundredth of the target, or no mill takes more, or the yarn does not reach. The sector holds no mill's capacity and no mill's norm.
+- The program is thirteen lines of FOCAL, 427 characters. The mills are the room's and the room types their answers.
+- Verified. FOCAL, from the maker's tape, offered each mill in each round what the room's own working said, to the metre, and ended on the same word after the same rounds. Nine checks.
+- Memory. With the program and its thirty variables in, FOCAL takes 72 variables more before it answers ?06.54. A variable is five words. So 360 words are left, and a mill costs one variable. If the sector also held each mill's capacity and norm, a mill would cost three, and about thirty mills would fill it for one good.
+- Time. One round over twenty mills is about 60 seconds of the serial machine by the maker's times, with the stand-in's waiting between keys taken out: three seconds a mill. That is 1.6 million instructions, most of them FOCAL reading and printing figures.
+- The line. 31.6 characters pass for a mill in a round, both ways. At 50 baud that is under five seconds. Twenty mills are a minute and a half of line in a round.
+- Rounds to settle, to a hundredth of the target: 2 at half the mills' capacity, 4 at 80 in a hundred, 8 at 95, 11 at 99. Each round is a fresh exchange with every mill.
+- The arithmetic. FOCAL holds whole numbers exactly to at least 8,388,608 and not to 16,777,216. It prints six figures: 123456.78 prints as 123457.00, and 1234567 as 0.123457E+07. A day's cloth for twenty mills fits. A month's for the sector does not print exactly in metres.
+- Finding. What refuses first is the line, and not by its characters. The sector machine has one teleprinter port, and a round is twenty exchanges. On the switched network that is twenty calls a round and 80 to 220 calls to settle. On the four lines to CORFO it is four machines and a person between them and the sector machine. Memory refuses second, when the sector is made to hold what the mills know. The time refuses third: eleven rounds are eleven minutes of the machine. The arithmetic refuses last.
+- Finding. That memory lasts only while the mills hold their own norms is section 1's settled claim, and here it has a number.
+- Finding. A line of more than 72 characters is refused by FOCAL with ?10.:5, and the rest of it is obeyed as a new line. The room met it in its own check.
+- Not measured: a second good, a mill that changes its answer between rounds, and anything on a real line.
+
+Three rules for phase 1. `outside/phase-1-rules-draft.md`. Drafted, with what is wrong with each. None is settled.
+
+A reed relay, priced. A lookup of 28 December 2026.
+
+- Verified by the lookup on the page image, not repeated by the room. Allied Electronics' Industrial Catalog 710 for 1971, in the copy at alliedcatalogs.com. Its cover has "After Jan. 15, 1971", so it was printed before that day. It is on the library shelf by its date.
+- To key a loop: Magnecraft 101MPCX1, a dry reed with a 6 volt coil of 70 ohms, "10 VA max at ½ A or 200 VDC max", marked "non-inductive", 1 ms to close and 0.5 to open, 5 million operations: $3.60 each for 1 to 24. Page 241.
+- To feel the current: Magnecraft W102MX-1, a coil of 100 ohms rated at 40 mA: $2.40 each for 1 to 9. Page 239. No current at which it must not close is printed. That it stays open at 5 mA is inferred.
+- Finding, by the lookup. No dry reed in the catalogue is rated for an inductive load, and her printer's magnet is one. The catalogue's own remedy is a selenium protector at $1.35. Five million operations are about 55 hours of steady keying at 50 baud. A mercury-wetted reed, Magnecraft 132MPCX2, is $6.41, has 25 million, and must stand upright.
+- Finding, by the lookup. The same catalogue has a polar telegraph relay to buy: Sigma 72AOZ-160-TG, "telegraphy to 500 pulses/sec", contacts "rated .06 A, ind. load", $37.40. It is the only relay found with an inductive rating at telegraph current.
+- The catalogue's prices "apply only to the United States, Puerto Rico and Canada", with a least bill of $10.00. So they are a suitcase's prices.
+- A lapse to enter. The lookup asked bitsavers.org for its robots file and was refused, 403, under the honest name. It fetched nothing from that host or its mirrors.
+
+The requests for weeks 12 to 15, and what is wrong with a turn of four weeks.
+
+- Requests 0009 to 0012 were pushed together in one commit. Each names the part in two nodes and the street.
+- Wrong, first. The gate falls inside the turn. If Flores takes it at the end of week 14, week 15's odds are the next phase's, which the room does not hold, and a feast for the gate and the purse are due at once. By the rule those dice go to the next batch, which begins at week 16. So week 15 would open with no draw that can be made. Request 0012 is written at the odds of phase 0 and says it is void if the gate is taken.
+- Wrong, second. The die for which package depends on what is seated when the week opens, and that is not known three weeks ahead. If a part dies in a node whose packages have changed, Peter would know that a part is dead and not which for up to three weeks. The requests list the packages as they are today and say the die is void if they differ.
+- Wrong, third. Four numbers are in the room's hand for up to three weeks before their weeks. A roll is a sum the room could do on any day. Nothing but the room's word keeps it from doing so, as before, but for three weeks and not for a night.
+- Wrong, fourth. The four requests share one commit, so two requests given the same number would roll alike die for die. The four numbers must differ.
+- Wrong, fifth. An order approved inside the turn needs a suitcase draw, and that is a stop for a number. With relays to buy, one is likely.
+- Not wrong: a street closing in an ordinary week begins on Monday and cannot run into the next.
+
+What ran in the room on 28 December 2026, and what did not.
+
+- Verified. `outside/spike0`: 245 checks, all passed, with the mills' thirty and the rehearsal's nine among them.
+- Not run: `outside/faults` and `outside/thirty`. The wiring was not touched.
+- Still running when this was written: the lookup for the calendar of February to September 1972. Nothing of it is entered.
+- Still owed from before: the engineer's report from Havana in draft before week 14, the rest of the Ericsson lookup, Peter's count of the twelve sheets, and his gate page.
+
 ## 11. Spikes still needed
 
 A spike is a short experiment that proves one thing before anything is built on it. These are in order. Each ends in findings written into this document.
@@ -1755,7 +1854,8 @@ A spike is a short experiment that proves one thing before anything is built on 
 3. **The line.** A harness that carries five-bit characters at 50 baud between emulators, and can cut a line.
 4. **The second emulator.** An independent 4004 implementation that runs the same PROM contents. Run on 21 December 2026 on every PROM burned to that day. The findings are in section 10. It is run again on each PROM Peter burns, with `outside/second`.
 5. **1,024 bytes.** Struck by Christopher on 20 December 2026. Whether the program fits is the first build's own risk. It is taken in the campaign and not rehearsed.
-6. **The synthetic economy.** There is no plant data. Something outside the seal has to play the plants. Its design is **[open]**.
+6. **The synthetic economy.** There is no plant data. Something outside the seal has to play the plants. Its design is **[open]**. The smallest version was built on 28 December 2026: four mills that send by hand. The design is proposed in `outside/economy/design.md` and waits for Christopher. The findings are in section 10.
+7. **One round of balance on the sector machine.** A rehearsal of the room's own, asked for by Christopher on 28 December 2026: one settling of cloth across twenty mills, in FOCAL of 1969 on the stand-in, priced in words, serial seconds, characters on the line and rounds. Run on the same day. The findings are in section 10. Not yet rehearsed: two goods, and a mill that shades its norm.
 
 ### Lookups still owed
 
@@ -1765,7 +1865,7 @@ A spike is a short experiment that proves one thing before anything is built on 
 - Whether integrated circuits needed a US export licence for Chile in 1972.
 - A better source for 4004 shipments. One weak source says roughly 10,000 by the end of 1972, which would make 400 processors about 4 per cent of world output.
 - Whether Eastern bloc credit could have bought Hungarian PDP-8 clones.
-- What it takes to put a logic level onto a Chilean telex line and take one off: the parts, their price, and the line current in Chile. Intel's SIM4-01 does it for a Teletype with one transistor each way.
+- What it takes to put a logic level onto a Chilean telex line and take one off: the parts, their price, and the line current in Chile. Intel's SIM4-01 does it for a Teletype with one transistor each way. A reed relay was priced on 28 December 2026 (section 10). The voltage of the exchange's battery is still not found.
 - Prices for Intel's 3205 and 3404. None was found in the trade press of 1971 and 1972.
 - The price of a crystal, of a supply for -10 volts, and of an etched board.
 - The prices of the hand programmer's parts and of an ultraviolet lamp to erase a 1702.
@@ -1860,6 +1960,12 @@ Every rule names the departure from the period that it answers. Compromises are 
 | The Telégrafo's answer: a break of 400 to 600 milliseconds is the end of the call | Found for the maker: the same volume 45, page 10, as the time in which the exchange knows a clearing. | Inferred for Chile. Ruled by Christopher on the same day. It replaces one or two seconds, which was the German network's. |
 | The Telégrafo's answer has no lamp | Siemens' instructions of 1965 have a lamp in each key. The maker's pages read have none. | Struck by Christopher on the same day. One maker throughout. |
 | The shelf's scans come from the archive's mirror | The archive at bitsavers.org refuses an automated reader, and refused its own front page on 28 December 2026. | Another holder's copy, on the footing of the Internet Archive's. The archive names the mirror on its front page, read in the Archive's capture of 2 January 2025. Ruled by Christopher on 28 December 2026. |
+| The 4002s of order 2 are all 4002-1 | The maker made two kinds, and the kind decides which chip number a RAM answers to. No invoice exists. | Christopher's word of 28 December 2026. Nothing in the room holds a marking. |
+| The second node was finished on Friday 28 January and its clock set in two sittings | A hand builds a node, and a clock is set on an oscilloscope. | The room has one model of the node and none of a hand or a clock driver. It rests on the building rate ruled for Armando's man and on Peter's word, under the board taken as given. |
+| The pages as built give no figure for the clock's trimmers | A builder would measure them and write the figure down. | Nothing in the room holds one, and the room would not invent it in Peter's hand. Open in section 13. |
+| What Peter struck as "what a call would bring" came from her keyboard | A call brings the time and the question from the exchange, and the answer-back from her machine's own drum, on the Telégrafo's current. | There is no exchange and no teleconectador in the room. The characters are those of the Telégrafo's letter, which are themselves found for the maker and inferred for Chile. |
+| The mills that send by hand are the room's | Four real mills had lines to CORFO. Their output is not found. | Spike 6. Levels, habits and numbers are the room's own, drawn from a seed. No figure is any mill's. Six working days are assumed. |
+| The twenty mills of the balance rehearsal are the room's | Twenty real plants are named in the pilot's sector. Their capacities and norms are not found. | A rehearsal. Capacities and yarn for a metre are drawn from a seed. |
 
 The entries for the poster, for the later notice, for the byte that takes and for thinking were ruled by Christopher on 20 December 2026. The entries for the line and for the far teleprinter were accepted by him on the same day. The entry for the board was ruled by him on the same day, as one umbrella over the clock, the reset, the supplies and the bus logic.
 
@@ -1877,9 +1983,13 @@ The entries for the poster, for the later notice, for the byte that takes and fo
 - The sector machine for thirty plants. `inside/sector-machine.txt`. The memory waits for Quintana.
 - Whether Jones's emulator stands beside Open SIMH as a second core. A copy is kept. Nothing runs it (section 10).
 - The family of goods for phase 2.
-- Which kind of 4002 came in order 2. It is Christopher's to say when a suitcase opens, by the settled line of section 8, and it was not said for order 2. Peter's answer to the builder hangs on it.
-- Whether "The exchange prints the time on both machines" stands in the Telégrafo's answer. It is the room's sentence, from the maker's page 12, beyond the words of the ruling (section 10, week 11).
-- Whether the answer says what the party who did not clear sees: a break of at most 150 ms, then the current turned back and fallen to its free value. Found for the maker, page 10, and not in the answer (section 10, week 11).
+- What Peter measures and is told at the Santiago exchange in week 12. `outside/letters/exchange-visit-draft.md`: two measures and eight lines with choices. Whether the box is passed is among them. Peter does not go until it is settled.
+- The design of spike 6. `outside/economy/design.md`: who holds the seed, who makes the sheet, whether the line die falls on the four lines to CORFO, the ranges, the mill's week, and the plants' numbers.
+- The two exams. `outside/exams/`. In October: by the record, with no line cut, or by section 6, with half the lines down. In March: three kinds of cloth or more, and the quarter.
+- Three rules for phase 1. `outside/phase-1-rules-draft.md`.
+- Who writes Emilia's card for the four mills. Peter's check of it is owed before Monday 7 February 1972.
+- Week 15 of the turn, if the gate is taken at the end of week 14 (section 10).
+- Whether the pages as built are to carry a figure for the clock's three trimmers. It would be invented.
 
 ## 14. What was checked
 
