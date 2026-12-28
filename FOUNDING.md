@@ -1841,7 +1841,20 @@ What ran in the room on 28 December 2026, and what did not.
 
 - Verified. `outside/spike0`: 245 checks, all passed, with the mills' thirty and the rehearsal's nine among them.
 - Not run: `outside/faults` and `outside/thirty`. The wiring was not touched.
-- Still running when this was written: the lookup for the calendar of February to September 1972. Nothing of it is entered.
+- Still running when this was written: the lookup for the calendar of February to September 1972. It came back afterwards, and is entered below.
+
+The calendar for February to September 1972. `outside/calendar-1972.md`, with the lookup's report whole beside it.
+
+- Built on 28 December 2026 from La Nación, weeks 12 to 46. The room read none of the paper for it: a lookup read 243 issues in machine text and about 85 page images, under the honest name, with no refusal. Every row is a lookup's finding and none is verified by the room.
+- Finding. Four feasts on the calendar close a bench day in the window, on five days: Good Friday 31 March, 1 May, 15 August, and 18 and 19 September. Good Friday rests on an advertiser's notice. Thursday 29 June was a working day in 1972.
+- Finding. By the settled words, twenty-six of the thirty-five weeks are marked, and all but four from April to September. The marking no longer tells one week from another. The odds for phase 1 are Christopher's.
+- Corrected. Week 15 is marked, on a gathering before the Senate on Tuesday 22 February that the first calendar had not found. Week 17 is marked, on the building workers' march of Wednesday 8 March. The line in section 8 that lists the marked weeks to the gate was written before this and before the gate moved.
+- Request 0012 was written for week 15 as an ordinary week. It was withdrawn before any number was given, by a commit that says why, and request 0013 replaces it with a die of four sides. Requests 0009, 0010, 0011 and 0013 now wait.
+- Weeks 12 and 14 are weak: bakers cut their baking on 2 and 3 February, and one plant stopped at Padre Hurtado on 17 February. The room read both as not marked, as the first calendar read one attack on one lorry. It is in section 13.
+- Finding, by the lookup, read on the image. A price for telex at last: at the state telegraph's public booths in May 1972, "Un minuto tiene un valor de E° 87,75". The paper does not say to where.
+- Finding, by the lookup, read on the image. The textile committee in June 1972: the social area's mills made 14,005,113 metres of cloth in 1971. Ex-Yarur's looms are given at about fifteen million metres for January to June 1972. The two do not sit together, and what each counts is not known. Neither is in the exams or in spike 6 yet.
+- Finding, by the lookup. ENTEL's circuits north were cut by rain on 27 and 28 August 1972 and La Serena was cut off. It is the one cut of a trunk found in the paper for 1972.
+- Nothing was found in any month about CORFO's telex to the mills.
 - Still owed from before: the engineer's report from Havana in draft before week 14, the rest of the Ericsson lookup, Peter's count of the twelve sheets, and his gate page.
 
 ## 11. Spikes still needed
@@ -1989,6 +2002,8 @@ The entries for the poster, for the later notice, for the byte that takes and fo
 - Three rules for phase 1. `outside/phase-1-rules-draft.md`.
 - Who writes Emilia's card for the four mills. Peter's check of it is owed before Monday 7 February 1972.
 - Week 15 of the turn, if the gate is taken at the end of week 14 (section 10).
+- Whether weeks 12 and 14 are marked. The room read them as not marked: one trade and one plant stopped (`outside/calendar-1972.md`). Their requests wait for numbers as ordinary weeks.
+- What a marked week is in phase 1, when twenty-six weeks of thirty-five are marked by the present words.
 - Whether the pages as built are to carry a figure for the clock's three trimmers. It would be invented.
 
 ## 14. What was checked
