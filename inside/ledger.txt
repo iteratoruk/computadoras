@@ -1355,3 +1355,105 @@ OWED
    The gate page, for the end of week 14.
    The count of the twelve sheets.
    Sheet 3 drawn again, after the exchange.
+
+
+WEEK 12, CLOSED.  Written on Friday evening, 4 February 1972.
+
+THE CALENDAR
+   Forty hours, Monday to Friday. Nothing lost.
+
+DOLLARS
+   As at the end of week 11. Nothing paid, nothing ordered.
+   Paid to date                       5,215.43
+   Committed                             25.00   FOCAL's listing
+   Left of the allowance                 59.57
+   Left under the ceiling           494,759.57
+   Not priced: the rent of the Telégrafo's relay. Asked.
+
+NODES BUILT
+   Two. Neither stands on a line, and neither will before the gate.
+
+PARTS IN STOCK
+   As at the end of week 11. Four 1702s unwritten.
+   On the bench and not mine: a teleconectador of the Telégrafo's.
+
+HOURS
+   Monday     the morning at the exchange         4 h 00
+              trial 4                               30 min
+   Tuesday    Emilia's card checked against the
+              program, one answer                   15 min
+   Thursday   trials 5 and 6                      1 h 00
+              Emilia at the bare machine, first
+              card                                  45 min
+   Friday     Emilia again, second card             45 min
+   Not charged
+      The page from the exchange. The nine items priced. The rule
+      for the sheet, twice. The page on the two desks.
+   Charged in the week                        7 h 15 min of 40
+   Charged to date                          245 h 23 min
+
+RULED BY THE MINISTER, HEARD THIS WEEK
+   Nine items at most, with fibre in stock, fuel in stock and cloth
+   sent out among them. Sebastián revises the list. I say what it
+   costs the node, and Emilia what it costs a worker.
+   From Monday 7 February the same sheet is on his desk and on
+   Sebastián's at ODEPLAN.
+   He takes my answer on the node: little for four mills, until the
+   reader is a machine and a plant keeps a norm. I bring to the gate
+   what a node that keeps a norm costs.
+   The gate stands at the end of week 14.
+
+WHAT HAS RUN
+   INFORME, second writing, in the second node, trials 4, 5 and 6.
+   Every item of the pilot's form, the receipt, an item keyed again,
+   an item not on the list, a new day, the same day again, the mains
+   off and on, the hand switch.
+   It has not run on a line.
+   Nothing new was written or burned this week.
+
+FOUND THIS WEEK
+   At the exchange. The unit has a local key. The node's place is
+   between the unit and her machine, and not on the Telégrafo's
+   pair. The hand switch of sheet 3 goes.
+   An answer-back of figures alone, with the line keys forgotten, is
+   taken as a turn. The Telégrafo sets none: the name is in letters.
+   My claim that the line costs no byte rests on their form.
+   The report does not outlive a mains cut.
+   The card's form is the program's form for items 0 to 6 only.
+   The line of 0 is the weak place of the form by hand. A wrong day
+   moves nine figures onto nine good ones. INFORME would do the
+   same. Only a reader that knows the date catches it.
+   Emilia refused the first card and passed the second with one line
+   more. The third card carries it.
+
+ON PAPER THIS WEEK
+   exchange-visit.txt               Monday at the exchange.
+   node/trials-week-12.txt          trial 4.
+   node/trials-week-12-thursday.txt trials 5 and 6.
+   mills/nine-items.txt             the nine, and their cost.
+   mills/tarjeta-a-mano-1.txt to 3  Emilia's card for the mills.
+   mills/tarjeta-a-mano-1-check.txt the first, against the program.
+   mills/emilia-sat-a-mano.txt and
+   mills/emilia-sat-a-mano-2.txt    her two sittings.
+   mills/regla-de-la-hoja.txt and
+   mills/regla-de-la-hoja-2.txt     the rule for the sheet.
+   minister-week-12.txt             the same sheet on two desks.
+
+ASKED OF THE MINISTER
+   The units of items 3 to 9.
+   Whether a stock not counted that day is sent as a sum, sent as
+   not counted, or not sent.
+   Whether each mill's row of the sheet goes back to it each
+   morning.
+   Whether the card may name the two offices that read.
+   CORFO's number, and each plant's, for the four cards.
+   The receipt's place when ten figures are items. For the gate.
+
+OWED
+   The unit's own loop measured on my bench.
+   A drawing for the Telégrafo's engineer. Then sheet 3 again, and
+   sheet 4 after it.
+   The relay's label read, when the relay comes.
+   What a node that keeps a norm costs. For the gate.
+   The gate page, for the end of week 14.
+   The count of the twelve sheets.

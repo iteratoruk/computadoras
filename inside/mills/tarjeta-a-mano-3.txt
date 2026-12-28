@@ -1,0 +1,115 @@
+TARJETA PARA EL TELETIPO, SIN MÁQUINA. TERCERA.
+De Emilia Soto, para las cuatro plantas que informan a CORFO a mano
+desde el lunes 7 de febrero de 1972.
+Semana 12, febrero de 1972.
+Es la segunda con una línea más, que ella escribió después de
+sentarse otra vez el viernes 4. La segunda era la primera con seis
+líneas más, del jueves 3. Todas están con sus palabras y en el lugar
+que ella dijo.
+Es la tarjeta que ella aprobó para el lunes 7, con el número de la
+planta y el número de CORFO escritos.
+Ninguna va a una planta sin el nombre y el número de esa planta, y
+sin el número de CORFO.
+
+------------------------------------------------------------
+
+   COMPAÑERA:
+
+   LAS CIFRAS SON DE QUIENES TRABAJAN EN ESTA PLANTA.
+   Desde hoy salen de la planta. Las leen el comité textil de CORFO
+   y ODEPLAN.
+   Su hoja de papel es la copia de la planta. Al terminar, córtela y
+   déjela a la vista de todos.
+
+   ESTA PLANTA ES LA  _ _ _
+
+   ANTES DE LLAMAR
+      Tenga las nueve cifras del día escritas, en este orden:
+         1  tela hecha, metros
+         2  hilado hecho, kilos
+         3  fibra recibida, kilos
+         4  tinturas y productos químicos recibidos, kilos
+         5  combustible gastado, litros
+         6  electricidad, kilovatios hora
+         7  fibra en bodega al terminar el día, kilos
+         8  combustible en bodega al terminar el día, litros
+         9  tela despachada, metros
+      Números enteros, sin puntos ni comas. Seis cifras a lo más.
+      Si no hubo nada, la cifra es 0. Mándela igual.
+      Si una cifra no se sabe, no la invente y no la mande. Mande
+      las otras.
+      Guarde los papeles con las cifras de toda la semana. Puede
+      tener que mandar un día otra vez.
+
+   PARA LLAMAR A CORFO
+      1. Apriete la tecla de llamada.
+      2. Espere. El teletipo escribe  GA
+      3. Escriba el número de CORFO:  _ _ _ _ _
+      4. El teletipo escribe la hora y el nombre de CORFO.
+         Si sale otro nombre, apriete la tecla de fin y llame otra
+         vez.
+
+   PARA MANDAR LAS CIFRAS
+      1. Apriete las dos teclas de línea nueva. Apriete la tecla  1...
+      2. Primero la planta y el día: un 0, un espacio, el número de
+         la planta, el día del mes con dos cifras, y  +?
+         La planta 101, el día 7:      0 10107+?
+         El día cambia cada día. Mire el calendario: el día 8 es
+         0 10108+?
+      3. Apriete las dos teclas de línea nueva.
+      4. Ahora cada cifra en su línea: su número en la lista, un
+         espacio, la cifra, y  +?
+         Tela hecha, 18348 metros:     1 18348+?
+      5. Después de cada  +?  las dos teclas de línea nueva.
+      Son diez líneas: la del 0 y las nueve. Serán menos sólo si
+      una cifra no se sabe.
+      Siempre las DOS teclas. Si una línea sale encima de otra o
+      corrida, apriete las dos y escriba otra vez cada línea dañada.
+
+   NADIE CONTESTA.
+      Aquí no hay máquina que revise la línea. La revisa usted.
+      Lea cada línea en el papel antes de pasar a la otra: el número
+      de la lista, UN espacio, la cifra, y  +?  al final.
+
+   SI SE EQUIVOCA
+      Apriete las dos teclas de línea nueva y escriba la línea
+      entera otra vez. Vale la última.
+      Sirve también después de  +?  y también al final, antes de
+      cortar.
+      Si se equivocó en la línea del 0, escriba el 0 bueno y TODAS
+      las cifras de ese día otra vez. Si las mandó con el número de
+      otro día, mande también ese otro día entero otra vez.
+
+   SI SALEN LETRAS O  zb
+      Faltó la tecla  1...  Apriete las dos teclas de línea nueva,
+      apriete  1...  y escriba la línea otra vez.
+
+   NO TOQUE LA TECLA  A...
+      Si la tocó, haga lo mismo: las dos teclas de línea nueva, la
+      tecla  1...  y la línea otra vez.
+      Si una tecla de número no baja, usted tocó la tecla  A... :
+      las dos teclas de línea nueva, la tecla  1...  y la línea otra
+      vez.
+
+   ANTES DE TERMINAR
+      Compare la hoja con sus cifras, número por número. Si falta
+      una línea o una cifra está mala, escríbala ahora, aunque quede
+      fuera de orden.
+
+   PARA TERMINAR
+      Apriete la tecla de fin.
+      Corte la hoja y déjela a la vista.
+
+   SI NO SALE  GA , O CORFO NO CONTESTA
+      La línea está cortada. Guarde el papel con las cifras.
+      Llame más tarde, o mañana antes de las cifras de mañana.
+
+   SI MANDA UN DÍA ATRASADO
+      Mándelo completo, empezando por el 0, con el día de las cifras
+      y no el día de hoy.
+      Después mande el día de hoy, empezando otra vez por el 0.
+
+------------------------------------------------------------
+
+   El día que cambie quién lee estas cifras, esta tarjeta se cambia
+   primero.
