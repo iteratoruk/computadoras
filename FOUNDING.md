@@ -1735,6 +1735,16 @@ Ruled by Christopher later on 28 December 2026, on the room's stop. His message 
 - Verified, read by the room in the text of the Internet Archive's capture of 2 January 2025 of www.bitsavers.org. Under "Active Mirrors", "Web": "bitsavers.computerhistory.org bitsavers.informatik.uni-stuttgart.de bitsavers.trailing-edge.com". And: "It was designed to be cloned as-is to be an exact copy of bitsavers.org". So the first archive names the mirror, as of January 2025. The room has not read the page as it stands today.
 - The README names `outside/nets` in one line.
 
+Week 11, Thursday 27 January, on Peter's desk. The room stopped when his page on the line was written, as Christopher asked.
+
+- Nothing ran. No tool of the room's was used for him. He is charged an hour and a quarter, for five answers at a quarter each. Charged to date: 235 h 08.
+- His papers: `inside/node/second-node-answers-2.txt`, a note at the foot of `inside/node/sheet-1-clock.txt`, `inside/line.txt`, and the ledger opened for the week.
+- On his word, under the departure of section 12: C8 of his node is a ceramic disc of 100 pF found in Santiago in week 4, and the ten added discs stand where he told the builder on 18 January.
+- He put off two readings to the pages as built: where the three trimmers stand, and which diode is in which arm of each bridge.
+- Finding. His page says the pilot's program needs no byte for the line. It rests on his reading of his own listing, which has not run: the first character of the time is taken for an item and the second kills the line. Nothing has tried it.
+- Finding. His page is longer than the one page Flores asked for, and says so.
+- Not begun: the pages as built, the count of the twelve sheets, the gate page, and the trial of the pilot's program in the second node. Week 11 is open, with fourteen and three quarter hours left of sixteen.
+
 ## 11. Spikes still needed
 
 A spike is a short experiment that proves one thing before anything is built on it. These are in order. Each ends in findings written into this document.
@@ -1867,6 +1877,7 @@ The entries for the poster, for the later notice, for the byte that takes and fo
 - The sector machine for thirty plants. `inside/sector-machine.txt`. The memory waits for Quintana.
 - Whether Jones's emulator stands beside Open SIMH as a second core. A copy is kept. Nothing runs it (section 10).
 - The family of goods for phase 2.
+- Which kind of 4002 came in order 2. It is Christopher's to say when a suitcase opens, by the settled line of section 8, and it was not said for order 2. Peter's answer to the builder hangs on it.
 - Whether "The exchange prints the time on both machines" stands in the Telégrafo's answer. It is the room's sentence, from the maker's page 12, beyond the words of the ruling (section 10, week 11).
 - Whether the answer says what the party who did not clear sees: a break of at most 150 ms, then the current turned back and fallen to its free value. Found for the maker, page 10, and not in the answer (section 10, week 11).
 
