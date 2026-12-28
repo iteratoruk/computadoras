@@ -1717,6 +1717,24 @@ What the page does not bear out. This is where the room stopped.
 - And the answer says a break of one or two seconds clears the call. The maker's page 10, in the scan's text only, has the exchange take a clearing in 400 to 600 ms.
 - None of these sentences was changed. Christopher ruled on the dial and the keys, and not on these. Whether they change before Peter reads the answer is his. It is in section 13. Peter's week 11 is not begun.
 
+Ruled by Christopher later on 28 December 2026, on the room's stop. His message was seen whole. Nothing had followed item 28 of the one before.
+
+- **[settled]** One maker throughout. The answer has the reversal as the maker has it: the exchange turns the current round about 0.4 seconds after the calling key, which starts the caller's motor, and then prints GA. A call that is through is told in print: the time, and then the called machine's answer-back.
+- **[settled]** The answer gives what is printed when a call fails, as the maker has it: OCC, NC, NA, ABS, DER or NP, each after the time, with the page's meaning for each.
+- **[settled]** The sentence about the lamp in the clearing key is struck. The answer has no lamp now.
+- **[settled]** Each of these is found for the maker and inferred for Chile: section 12. The engineer's invitation to bring a meter to the Santiago exchange stays.
+- Verified, read by the room on the page image. Volume 45, page 10: "The breaking of the subscriber's loop, which indicates clearing, is allowed to last for max. 150 ms, after which the idle circuit condition is restored. After the recognition time for the clearing signal, 400–600 ms, the polarity of the subscriber's line is reversed and the current returns to the free line value."
+- So the page gives 400 to 600 ms, as the time the exchange takes to know a clearing. The answer now says: "A break in the line of 400 to 600 milliseconds is, to the exchange, the end of the call." The page does not say how long the clearing key itself holds the loop open.
+- The same paragraph says more, and the answer does not have it. It is about the line of the party who did not clear. There the exchange breaks the loop for at most 150 ms, and after the 400 to 600 ms it turns the polarity back and the current falls to the free value. Christopher has not ruled on it. It is in section 13.
+- One sentence the room put in beyond the words of the ruling, from page 12: "The exchange prints the time on both machines." The page has, of an incoming call: "The B subscriber receives a time signal, after which his answer-back is tripped." Flores asks Peter what the node hears when a call arrives, and this is part of it. If Christopher strikes it, Peter's page changes. It is in section 13.
+- `inside/letter-from-the-telegrafo.txt` is changed in its third and fourth heads, in both languages. Peter reads it on Thursday 27 January.
+- **[settled]** Sonnet 5.6 stands as the second builder. Neither builder drew the sheets.
+- **[settled]** The two missing RAM lines are the builder's slip and not the sheets'. The bridges of sheet 4 are a place the sheets can be read two ways, harmless as they stand. Peter names the diodes' arms on his page as built.
+- **[settled]** The mirror stands as another holder's copy, on the Archive's footing.
+- The page on which the first archive names it. The room asked bitsavers.org for its front page once, under "research-reader/1.0 (automated; curl)". It was refused, 403. That is recorded here as refused, and it was not asked again. The Internet Archive's newest capture of that page, of 20 December 2026, is itself a 403: the archive had refused the Archive's reader too.
+- Verified, read by the room in the text of the Internet Archive's capture of 2 January 2025 of www.bitsavers.org. Under "Active Mirrors", "Web": "bitsavers.computerhistory.org bitsavers.informatik.uni-stuttgart.de bitsavers.trailing-edge.com". And: "It was designed to be cloned as-is to be an exact copy of bitsavers.org". So the first archive names the mirror, as of January 2025. The room has not read the page as it stands today.
+- The README names `outside/nets` in one line.
+
 ## 11. Spikes still needed
 
 A spike is a short experiment that proves one thing before anything is built on it. These are in order. Each ends in findings written into this document.
@@ -1754,7 +1772,6 @@ A spike is a short experiment that proves one thing before anything is built on 
 - The Siemens service manual, Ba T App 100, for a sentence on whether a shift received from the line moves the keyboard's lock. The description of 1964 names only her own two keys.
 - What a T100 prints for a spoiled character.
 - Which of Ericsson's two ways of selecting a number Chile's telex subscribers had in 1971, the dial or the keyboard. The exchange allowed both. The lookup of 27 December 2026 found the system and not Chile's use of it (section 10). Still owed, by Christopher's word of 28 December 2026. Unread from the first lookup: Ericsson Review of 1962, 1973 and 1974, the White Book's Recommendation U.1, and the rest of the article on Spain's network.
-- Whether the archive at bitsavers.org itself names the mirror at bitsavers.trailing-edge.com. The shelf's thirty-one records rest on it.
 - A price for the maker's listing of FOCAL, DEC-08-AJAE-LA. It is booked at $25 until one is found.
 
 ## 12. Register of known departures
@@ -1828,6 +1845,11 @@ Every rule names the departure from the period that it answers. Compromises are 
 | Havana answers Flores: Santiago's man may copy the memory's circuits by hand, the drivers and the amplifier, and carry his notebook home, and the drawings of the machine's logic stay at the centre | No source has any such letter, or anyone from Chile's project at the centre. | Invented. Ruled by Flores on 28 December 2026. |
 | The Telégrafo's answer: the subscriber presses the calling key, the exchange prints GA, and the number is typed on the keyboard. The teleconectador has a calling key and a clearing key, and a dial on some lines only | Found for the exchange's maker: Ericsson Review, volume 45, 1968, number 1, pages 6, 7 and 12, and volume 44, 1967, number 2, pages 70 and 76, read by the room on the Internet Archive's captures of 25 March 2016. No source says how a Chilean subscriber selected. Siemens' instructions of 1965 show a dial. | Inferred for Chile from the maker of its exchanges. Ruled by Christopher on 28 December 2026. It replaces the dial. The clearing key is not named on the maker's pages read. |
 | The Telégrafo's answer: five milliamperes at rest and forty in a call | Found for a German network, and now for the maker: the same volume 45, page 12. | Still not Chile's. The maker's page does not have the reversal where the answer has it: section 10, week 11, and section 13. |
+| The Telégrafo's answer: the exchange turns the current round about 0.4 seconds after the calling key, which starts the caller's motor, and then prints GA. A call that is through is told in print: the time, and then the called machine's answer-back. The time is printed on both machines | Found for the maker: the same volume 45, page 12. The German book has the reversal when the far end answers. | Inferred for Chile. One maker throughout. Ruled by Christopher on 28 December 2026. "On both machines" is the room's sentence from the same page, and waits for his word. |
+| The Telégrafo's answer: a call that fails prints the time and one of OCC, NC, NA, ABS, DER and NP | Found for the maker: the same volume 45, page 7, with a meaning for each. | Inferred for Chile. Ruled by Christopher on the same day. |
+| The Telégrafo's answer: a break of 400 to 600 milliseconds is the end of the call | Found for the maker: the same volume 45, page 10, as the time in which the exchange knows a clearing. | Inferred for Chile. Ruled by Christopher on the same day. It replaces one or two seconds, which was the German network's. |
+| The Telégrafo's answer has no lamp | Siemens' instructions of 1965 have a lamp in each key. The maker's pages read have none. | Struck by Christopher on the same day. One maker throughout. |
+| The shelf's scans come from the archive's mirror | The archive at bitsavers.org refuses an automated reader, and refused its own front page on 28 December 2026. | Another holder's copy, on the footing of the Internet Archive's. The archive names the mirror on its front page, read in the Archive's capture of 2 January 2025. Ruled by Christopher on 28 December 2026. |
 
 The entries for the poster, for the later notice, for the byte that takes and for thinking were ruled by Christopher on 20 December 2026. The entries for the line and for the far teleprinter were accepted by him on the same day. The entry for the board was ruled by him on the same day, as one umbrella over the clock, the reset, the supplies and the bus logic.
 
@@ -1845,10 +1867,8 @@ The entries for the poster, for the later notice, for the byte that takes and fo
 - The sector machine for thirty plants. `inside/sector-machine.txt`. The memory waits for Quintana.
 - Whether Jones's emulator stands beside Open SIMH as a second core. A copy is kept. Nothing runs it (section 10).
 - The family of goods for phase 2.
-- Whether the Telégrafo's answer keeps "When the far end answers, the exchange turns the current round". The maker's page reverses the polarity at the start of the call, to start the caller's motor, and prints the time and the far machine's answer-back when the call is through. Christopher's, before Peter reads the answer (section 10, week 11).
-- Whether the answer keeps the lamp in the clearing key and the break of one or two seconds, which are Siemens' and the German network's. And whether it says what the exchange prints when a call fails: OCC, NC, NA, ABS, DER and NP, each after the time. Found for the maker. Christopher's, with the line above.
-- Whether Sonnet 5.6 stands as the second builder, now that the first is known to have been Opus 5.6 and not the model that drew the sheets (section 10, week 11).
-- Whether the shelf's mirror stands if the archive does not itself name it (section 10, week 11).
+- Whether "The exchange prints the time on both machines" stands in the Telégrafo's answer. It is the room's sentence, from the maker's page 12, beyond the words of the ruling (section 10, week 11).
+- Whether the answer says what the party who did not clear sees: a break of at most 150 ms, then the current turned back and fallen to its free value. Found for the maker, page 10, and not in the answer (section 10, week 11).
 
 ## 14. What was checked
 
