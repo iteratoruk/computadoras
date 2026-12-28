@@ -1,0 +1,223 @@
+# A request for a draw. Outside the seal. Peter never reads this.
+#
+# The line, for week 13. Christopher ruled on 28 December 2026 that the line die falls on the four
+# lines to CORFO from 7 February 1972, at phase 0's odds: each plant, each day, down one day in
+# twenty. The week's own request, 0010, was pushed before that ruling and has its number. It is
+# not changed: a request changed after its number is given is a request the room could steer.
+# So the line has a request of its own, and needs a number of its own.
+#
+# When week 13 opens, and not before, the room runs
+#
+#     outside/draw outside/draws/0014-week-13-lines.toml <the number for this request>
+#
+# commits and pushes the log on its own, and then writes the days that fell into
+# outside/economy/lines.toml. A line that is down brings nothing to CORFO that day. What it held
+# comes on the next day it is up. outside/mills --open and outside/score both read that file.
+#
+# A roll of a die is
+#
+#     1 + (SHA-256 of "commit:number:die", read as a whole number, modulo the die's sides)
+#
+# commit   the full hash of the commit that last changed this file
+# number   Christopher's number for this request: six figures from 1 to 6, with no spaces
+# die      the name of the die
+#
+# Twenty-four dice of twenty sides: four lines, six working days. The mills work Monday to Saturday.
+# A die is named by the plant's number and the day.
+
+draw = "Week 13: the four lines to CORFO, each day"
+applies = "The start of week 13, Monday 7 February 1972"
+node = "No node. Four subscribers' lines of the Telégrafo, from plants 101 to 104 to CORFO, each with a teleprinter and a worker."
+odds = "Phase 0. Each plant's line is down one day in twenty."
+
+# Fabrilana, Monday 7 February.
+[[die]]
+name = "line-101-1972-02-07"
+sides = 20
+[die.faces]
+down = [1]
+up = [2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20]
+
+# Fabrilana, Tuesday 8 February.
+[[die]]
+name = "line-101-1972-02-08"
+sides = 20
+[die.faces]
+down = [1]
+up = [2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20]
+
+# Fabrilana, Wednesday 9 February.
+[[die]]
+name = "line-101-1972-02-09"
+sides = 20
+[die.faces]
+down = [1]
+up = [2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20]
+
+# Fabrilana, Thursday 10 February.
+[[die]]
+name = "line-101-1972-02-10"
+sides = 20
+[die.faces]
+down = [1]
+up = [2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20]
+
+# Fabrilana, Friday 11 February.
+[[die]]
+name = "line-101-1972-02-11"
+sides = 20
+[die.faces]
+down = [1]
+up = [2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20]
+
+# Fabrilana, Saturday 12 February.
+[[die]]
+name = "line-101-1972-02-12"
+sides = 20
+[die.faces]
+down = [1]
+up = [2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20]
+
+# Textil Progreso, Monday 7 February.
+[[die]]
+name = "line-102-1972-02-07"
+sides = 20
+[die.faces]
+down = [1]
+up = [2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20]
+
+# Textil Progreso, Tuesday 8 February.
+[[die]]
+name = "line-102-1972-02-08"
+sides = 20
+[die.faces]
+down = [1]
+up = [2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20]
+
+# Textil Progreso, Wednesday 9 February.
+[[die]]
+name = "line-102-1972-02-09"
+sides = 20
+[die.faces]
+down = [1]
+up = [2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20]
+
+# Textil Progreso, Thursday 10 February.
+[[die]]
+name = "line-102-1972-02-10"
+sides = 20
+[die.faces]
+down = [1]
+up = [2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20]
+
+# Textil Progreso, Friday 11 February.
+[[die]]
+name = "line-102-1972-02-11"
+sides = 20
+[die.faces]
+down = [1]
+up = [2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20]
+
+# Textil Progreso, Saturday 12 February.
+[[die]]
+name = "line-102-1972-02-12"
+sides = 20
+[die.faces]
+down = [1]
+up = [2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20]
+
+# Rayón Said, Maipú, Monday 7 February.
+[[die]]
+name = "line-103-1972-02-07"
+sides = 20
+[die.faces]
+down = [1]
+up = [2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20]
+
+# Rayón Said, Maipú, Tuesday 8 February.
+[[die]]
+name = "line-103-1972-02-08"
+sides = 20
+[die.faces]
+down = [1]
+up = [2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20]
+
+# Rayón Said, Maipú, Wednesday 9 February.
+[[die]]
+name = "line-103-1972-02-09"
+sides = 20
+[die.faces]
+down = [1]
+up = [2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20]
+
+# Rayón Said, Maipú, Thursday 10 February.
+[[die]]
+name = "line-103-1972-02-10"
+sides = 20
+[die.faces]
+down = [1]
+up = [2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20]
+
+# Rayón Said, Maipú, Friday 11 February.
+[[die]]
+name = "line-103-1972-02-11"
+sides = 20
+[die.faces]
+down = [1]
+up = [2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20]
+
+# Rayón Said, Maipú, Saturday 12 February.
+[[die]]
+name = "line-103-1972-02-12"
+sides = 20
+[die.faces]
+down = [1]
+up = [2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20]
+
+# Algodones Hirmas, first plant, Monday 7 February.
+[[die]]
+name = "line-104-1972-02-07"
+sides = 20
+[die.faces]
+down = [1]
+up = [2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20]
+
+# Algodones Hirmas, first plant, Tuesday 8 February.
+[[die]]
+name = "line-104-1972-02-08"
+sides = 20
+[die.faces]
+down = [1]
+up = [2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20]
+
+# Algodones Hirmas, first plant, Wednesday 9 February.
+[[die]]
+name = "line-104-1972-02-09"
+sides = 20
+[die.faces]
+down = [1]
+up = [2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20]
+
+# Algodones Hirmas, first plant, Thursday 10 February.
+[[die]]
+name = "line-104-1972-02-10"
+sides = 20
+[die.faces]
+down = [1]
+up = [2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20]
+
+# Algodones Hirmas, first plant, Friday 11 February.
+[[die]]
+name = "line-104-1972-02-11"
+sides = 20
+[die.faces]
+down = [1]
+up = [2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20]
+
+# Algodones Hirmas, first plant, Saturday 12 February.
+[[die]]
+name = "line-104-1972-02-12"
+sides = 20
+[die.faces]
+down = [1]
+up = [2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20]
