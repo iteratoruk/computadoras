@@ -1,0 +1,55 @@
+#!/usr/bin/env python3
+"""Compare two builders' papers net by net. Outside the seal.
+
+    outside/nets <the first paper> <the second paper> <a sheet> ...
+
+Each paper is what a builder wrote from Peter's sheets: the wiring he would
+make, as nets. A net is known by its points and never by its name. Prints each
+place where the two join different points, with the nets of both that meet in
+it. Exits non-zero if they differ.
+
+The sheets are read for the numbers of their parts and for nothing else. A
+part numbered with a Z that stands on no sheet is the builder's own. It is
+never matched with the other builder's, and is printed apart, with any part
+that only one of them has.
+
+It says nothing of which builder is right, and nothing of the sheets. The room
+writes no nets of its own.
+"""
+import os
+import sys
+
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+
+from harness import nets  # noqa: E402
+
+if len(sys.argv) < 3:
+    sys.exit("usage: outside/nets <the first paper> <the second paper> <a sheet> ...")
+papers, sheets = [], ""
+for path in sys.argv[1:3]:
+    with open(path, encoding="utf-8") as written:
+        papers.append(nets.read(written.read()))
+for path in sys.argv[3:]:
+    with open(path, encoding="utf-8") as sheet:
+        sheets += sheet.read() + "\n"
+for which, paper in zip(("first", "second"), papers):
+    points = sum(len(points) for points in paper.nets.values())
+    print(f"the {which} paper: {len(paper.nets)} nets, {points} points on them, {len(paper.open)} left open, "
+          f"{len(paper.decided)} lines marked as his own")
+    for point in sorted(paper.twice):
+        print(f"   written twice: {point}")
+    for line in paper.unread:
+        print(f"   not read as a net: {line[:100]}")
+places = nets.differences(*papers, sheets)
+for number, place in enumerate(places, 1):
+    print(f"\nplace {number}")
+    for which, side in (("first", place.first), ("second", place.second)):
+        for name, points in side:
+            print(f"   {which:6}  {name}: {', '.join(points)}")
+for which, parts in zip(("first", "second"), nets.told_apart(*papers, sheets)):
+    if parts:
+        print(f"\nparts of the {which} paper that are not compared, his own or his alone: {len(parts)}")
+        for part in sorted(parts, key=lambda name: (len(name), name)):
+            print(f"   {part}: " + ", ".join(f"{point} on {net}" for point, net in sorted(parts[part].items())))
+print(f"\n{len(places)} places where the two papers join different points.")
+sys.exit(1 if places else 0)

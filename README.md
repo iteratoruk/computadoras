@@ -89,6 +89,7 @@ outside/pin <week> <listing> -- <pin> -- <keys>   # the same trial with the osci
 outside/second <week> <listing> -- <keys>  # makes the same trial on both emulators and says where they differ
 outside/seat on | <keys> | page            # her seat: a sitting at the machine over many visits, showing only her page
 outside/sit <brief> <card> <record folder>  # starts whoever plays Emilia as a separate session with her keyboard as its only tools, and lists everything she was given
+outside/sit --papers <brief> <record folder> <paper> ...   # starts a sitter who has papers and no machine: no tool at all, one message that is the brief and then each paper whole, and the same list of what was given
 outside/library/fetch                      # brings the scans of the maker's books named in the shelf record and checks each against its hash
 ```
 

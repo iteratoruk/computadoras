@@ -1,0 +1,359 @@
+# 1. THE WIRING
+
+```
+--- Clock, sheet 1 ---
+OSC1: U1.1, R1.2, X1.2
+OSC2: U1.2, R1.1, C1.1
+OSC3: U1.3, C1.2, R2.2
+OSC4: U1.4, U1.5, R2.1, X1.1
+F5: U1.6, U2.14
+QA2: U2.12, U2.1
+T: U2.8, U3.1
+HI: R3.2, U1.9, U1.11, U1.13, U3.2, U3.3, U3.10, U3.11, U4.2, U4.3, U4.9, U4.11, U5.11, U5.13
+C2A: U3.14, C2.1
+C2B: U3.15, C2.2, R5.1
+RV1: R5.2, VR1.1 *
+P1: U3.13, U3.9
+NP1: U3.4, R8.1, R10.1, C5.1, U6.14
+C3A: U3.6, C3.1
+C3B: U3.7, C3.2, R6.1
+RV2: R6.2, VR2.1 *
+DLY: U3.5, U4.1
+C4A: U4.14, C4.1
+C4B: U4.15, C4.2, R7.1
+RV3: R7.2, VR3.1 *
+NP2: U4.4, R9.1, R16.1, C7.1, U8.3, U8.6, U8.9 *
+Q1B: Q1.b, R10.2, C5.2, R11.1
+Q1C: Q1.c, R12.1, C6.1
+Q2B: Q2.b, R12.2, C6.2, R13.1
+N1: Q2.c, R14.1, R15.1
+PH1: R15.2, U16.6, U17.6, U18.6, U19.6, U20.6
+Q3B: Q3.b, R16.2, C7.2, R17.1 *
+Q3C: Q3.c, R18.1, C8.1 *
+Q4B: Q4.b, R18.2, C8.2, R19.1 *
+N2: Q4.c, R20.1, R21.1 *
+PH2: R21.2, U16.7, U17.7, U18.7, U19.7, U20.7
+
+--- Bus, sheet 2 ---
+D0: U16.1, U17.1, U18.1, U19.1, U20.1, R22.1, Q6.c, CR1.a
+D1: U16.2, U17.2, U18.2, U19.2, U20.2, R23.1, Q7.c, CR2.a
+D2: U16.3, U17.3, U18.3, U19.3, U20.3, R24.1, Q8.c, CR3.a
+D3: U16.4, U17.4, U18.4, U19.4, U20.4, R25.1, Q9.c, CR4.a
+IN0: R22.2, U5.1, R26.1
+IN1: R23.2, U5.3, R27.1
+IN2: R24.2, U5.5, R28.1
+IN3: R25.2, U5.9, R29.1
+B0: U5.2, U9.2, U10.2, U11.2
+B1: U5.4, U9.3, U10.3, U11.3
+B2: U5.6, U9.6, U10.6, U11.6
+B3: U5.8, U9.7, U10.7, U11.7
+SYNC: U16.8, U17.8, U18.8, U19.8, U20.8, R65.1
+Q5B: R65.2, Q5.b, CR5.k
+S: Q5.c, R66.1, U6.2, U6.3
+QA6: U6.12, U6.1, U7.15
+QB6: U6.9, U7.14
+QC6: U6.8, U7.13
+NA1: U7.2, U8.2
+NA2: U7.3, U8.5
+NA3: U7.4, U8.8
+NM1: U7.5, U13.1, U13.2, U13.9
+NM2: U7.6, U13.4, U13.5, U13.10
+G1: U8.1, U9.13, U9.4
+G2: U8.4, U10.13, U10.4
+G3: U8.10, U11.13, U11.4
+AD0: U9.16, R40.1, U21.3, U22.3, U23.3, U24.3
+AD1: U9.15, R41.1, U21.2, U22.2, U23.2, U24.2
+AD2: U9.10, R42.1, U21.1, U22.1, U23.1, U24.1
+AD3: U9.9, R43.1, U21.21, U22.21, U23.21, U24.21
+AD4: U10.16, R44.1, U21.20, U22.20, U23.20, U24.20
+AD5: U10.15, R45.1, U21.19, U22.19, U23.19, U24.19
+AD6: U10.10, R46.1, U21.18, U22.18, U23.18, U24.18
+AD7: U10.9, R47.1, U21.17, U22.17, U23.17, U24.17
+CN0: U11.16, U12.15
+CN1: U11.15, U12.14
+CN2: U11.10, U12.13
+CN3: U11.9, U12.12
+CS0: U12.1, R48.1, U21.14
+CS1: U12.2, R49.1, U22.14
+CS2: U12.3, R50.1, U23.14
+CS3: U12.4, R51.1, U24.14
+PD0: U21.4, U22.4, U23.4, U24.4, R52.1, U15.1
+PD1: U21.5, U22.5, U23.5, U24.5, R53.1, U15.4
+PD2: U21.6, U22.6, U23.6, U24.6, R54.1, U15.9
+PD3: U21.7, U22.7, U23.7, U24.7, R55.1, U15.12
+PD4: U21.8, U22.8, U23.8, U24.8, R56.1, U14.1
+PD5: U21.9, U22.9, U23.9, U24.9, R57.1, U14.4
+PD6: U21.10, U22.10, U23.10, U24.10, R58.1, U14.9
+PD7: U21.11, U22.11, U23.11, U24.11, R59.1, U14.12
+M1: U13.3, U14.2, U14.5, U14.10, U14.13
+M2: U13.6, U15.2, U15.5, U15.10, U15.13
+M12: U13.8, U13.12, U13.13
+NM12: U13.11, R60.1, R71.1
+X0: U14.3, U15.3, R61.1, R67.1
+X1L: U14.6, U15.6, R62.1, R68.1
+X2: U14.8, U15.8, R63.1, R69.1
+X3: U14.11, U15.11, R64.1, R70.1
+Q6B: R67.2, Q6.b
+Q7B: R68.2, Q7.b
+Q8B: R69.2, Q8.b
+Q9B: R70.2, Q9.b
+Q10B: R71.2, Q10.b
+Q10C: Q10.c, R72.1
+Q11B: R72.2, Q11.b, R73.1
+CR1K: CR1.k, R74.1
+CR2K: CR2.k, R75.1
+CR3K: CR3.k, R76.1
+CR4K: CR4.k, R77.1
+PDN: Q11.c, R74.2, R75.2, R76.2, R77.2
+
+--- Reset and line, sheet 3 ---
+RESET: U16.9, U17.9, U18.9, U19.9, U20.9, R30.1, C10.+, CR6.a, S1.1
+BUT: S1.2, R31.1
+O0: U17.16, R32.1
+Q12B: R32.2, Q12.b, CR7.k
+Q12C: Q12.c, R33.1
+Q13B: Q12.e, Q13.b, R34.1
+E: Q13.e, R34.2, R35.1, R36.1
+Q14B: R36.2, Q14.b, C11.1
+Q14C: Q14.c, R37.1
+Q15B: R37.2, Q15.b, R38.1
+TEST: U16.10, Q15.c, R39.1
+LOOP-: Q13.c, CR8.a, S2.B
+RL1: Z101.2, Z102.1 *
+RL2: Z102.2, Z103.1 *
+LOOP+: Z103.w, Z103.2, S2.A *
+TTYA: S2.A1, Z110.1 *
+TTYB: S2.B1, Z110.2 *
+LINEA: S2.A2, Z111.1 *
+LINEB: S2.B2, Z111.2 *
+
+--- Supplies, sheet 4 ---
+MAINSL: Z127.1, Z129.1 *
+MAINSF: Z129.2, Z126.1 *
+MAINSSW: Z126.2, Z120.1, Z121.1, Z122.1 *
+MAINSN: Z127.2, Z120.2, Z121.2, Z122.2 *
+EARTH: Z127.3, Z128.1 *
+SEC9: Z120.3, Z123.1 *
+AC9A: Z123.2, CR10.a, CR12.k *
+AC9B: Z120.4, CR11.a, CR13.k *
+RAW5: CR10.k, CR11.k, C20.+, Q16.c, R80.1, R81.1 *
+Q17C: R80.2, Q17.c
+Q16B: Q17.e, Q16.b
+NA: R81.2, Q17.b, Q18.c
+Z1K: Q18.e, Z1.k, R82.2 *
+VR4W: VR4.w, Q18.b
+VR4T: R83.2, VR4.1
+VR4F: VR4.2, R84.1
+SEC15: Z121.3, Z124.1 *
+AC15A: Z124.2, CR14.a, CR16.k *
+AC15B: Z121.4, CR15.a, CR17.k *
+RAW10: CR14.k, CR15.k, C23.+, Q19.c, R85.1, R86.1 *
+Q20C: R85.2, Q20.c
+Q19B: Q20.e, Q19.b
+NB: R86.2, Q20.b, Q21.c
+Z2K: Q21.e, Z2.k, R87.2 *
+VR5W: VR5.w, Q21.b
+VR5T: R88.2, VR5.1
+VR5F: VR5.2, R89.1
+PROMV: CR18.a, U21.16, U21.24, U22.16, U22.24, U23.16, U23.24, U24.16, U24.24, Z217.1 *
+SEC110: Z122.3, Z125.1 *
+AC110A: Z125.2, CR19.a, CR21.k *
+AC110B: Z122.4, CR20.a, CR22.k *
++150: CR19.k, CR20.k, C26.+, R90.1, Z101.1, CR8.k *
+
+--- Posts, sheet 5 ---
+P01: U17.15, Z301.1 *
+P02: U17.14, Z302.1 *
+P03: U17.13, Z303.1 *
+P04: U18.16, Z304.1 *
+P05: U18.15, Z305.1 *
+P06: U18.14, Z306.1 *
+P07: U18.13, Z307.1 *
+P08: U19.16, Z308.1 *
+P09: U19.15, Z309.1 *
+P10: U19.14, Z310.1 *
+P11: U19.13, Z311.1 *
+P12: U20.16, Z312.1 *
+P13: U20.15, Z313.1 *
+P14: U20.14, Z314.1 *
+P15: U20.13, Z315.1 *
+
+--- Rails ---
++5: U1.14, U2.5, U3.16, U4.16, U5.14, U6.5, U7.16, U8.14, U9.5, U10.5, U11.5, U12.16, U13.14, U14.14, U15.14, R3.1, VR1.2, VR1.w, VR2.2, VR2.w, VR3.2, VR3.w, R8.2, R9.2, Q1.e, R11.2, R14.2, Q3.e, R17.2, R20.2, R40.2, R41.2, R42.2, R43.2, R44.2, R45.2, R46.2, R47.2, R48.2, R49.2, R50.2, R51.2, R52.2, R53.2, R54.2, R55.2, R56.2, R57.2, R58.2, R59.2, R60.2, R61.2, R62.2, R63.2, R64.2, R66.2, Q6.e, Q7.e, Q8.e, Q9.e, Q10.e, R30.2, CR6.k, R33.2, Q15.e, R38.2, Q16.e, R82.1, R83.1, C21.+, C22.1, U16.5, U17.5, U18.5, U19.5, U20.5, U17.10, U19.10, U21.12, U21.13, U21.15, U21.22, U21.23, U22.12, U22.13, U22.15, U22.22, U22.23, U23.12, U23.13, U23.15, U23.22, U23.23, U24.12, U24.13, U24.15, U24.22, U24.23, Z201.1, Z202.1, Z203.1, Z204.1, Z205.1, Z206.1, Z207.1, Z208.1, Z209.1, Z210.1, Z211.1, Z212.1, Z213.1, Z214.1, Z215.1, Z216.1 *
+GND: U1.7, U2.10, U2.2, U2.3, U3.8, U4.8, U4.10, U5.7, U6.10, U7.8, U7.12, U8.7, U8.11, U8.12, U9.12, U10.12, U11.12, U12.8, U13.7, U14.7, U15.7, Q5.e, CR5.a, CR7.a, R35.2, C11.2, Q14.e, C20.-, CR12.a, CR13.a, Z1.a, R84.2, C21.-, C22.2, Q19.e, R87.1, R88.1, C24.+, C25.1, C26.-, R90.2, CR21.a, CR22.a, Z201.2, Z202.2, Z203.2, Z204.2, Z205.2, Z206.2, Z207.2, Z208.2, Z209.2, Z210.2, Z211.2, Z212.2, Z213.2, Z214.2, Z215.2, Z217.2 *
+-10: Q2.e, R13.2, Q4.e, R19.2, R26.2, R27.2, R28.2, R29.2, Q11.e, R73.2, C10.-, R31.2, R39.2, C23.-, CR16.a, CR17.a, Z2.a, R89.2, C24.-, C25.2, CR18.k, U16.12, U17.12, U18.12, U19.12, U20.12, U18.10, U20.10, Z216.2 *
+
+--- Joined to nothing ---
+OPEN: U1.8, U1.10, U1.12
+OPEN: U2.4, U2.6, U2.7, U2.9, U2.11, U2.13
+OPEN: U3.12
+OPEN: U4.5, U4.6, U4.7, U4.12, U4.13
+OPEN: U5.10, U5.12
+OPEN: U6.4, U6.6, U6.7, U6.11, U6.13
+OPEN: U7.1, U7.7, U7.9, U7.10, U7.11
+OPEN: U8.13
+OPEN: U9.1, U9.8, U9.11, U9.14
+OPEN: U10.1, U10.8, U10.11, U10.14
+OPEN: U11.1, U11.8, U11.11, U11.14
+OPEN: U12.5, U12.6, U12.7, U12.9, U12.10, U12.11
+OPEN: U16.11, U16.13, U16.14
+```
+
+# 2. THE QUESTIONS
+
+1. **All sheets, the heading "Not built. Nothing on this sheet has been tried."** You have built yours since. What did you change, in wiring or in values? *If no answer:* I build as drawn and test one section at a time.
+
+2. **Sheet 1, C2 to C8, and "Mica 100 pF 5".** I count seven capacitors of 100 pF: C2, C3, C4 as mica, and C5, C6, C7, C8. You list five, and five came. Is the count wrong, or the drawing? *If no answer:* the drawing stands. The five micas go to C2, C3, C4, C5 and C7, and I find two more 100 pF in Santiago for C6 and C8.
+
+3. **Sheet 1, "Not settled by drawing", the widths.** What values did you finish with for R5, R6, R7, and can the trimmers reach 440, 480 and 440 ns? *If no answer:* I fit 6.8 k, measure, and change a resistor if a trimmer runs to its end.
+
+4. **Sheet 1, "The clock cannot be set up without the oscilloscope."** Which oscilloscope do I use, and is it fast enough to show edges of 10 to 50 ns? *If no answer:* I borrow one. Until I have it, no MOS part goes into its socket.
+
+5. **Sheet 1, "How it goes", R14 and the page 11 table.** Did R14 and R20 stay at 150 ohm? I do not have that page. *If no answer:* I fit 150 ohm and measure the rise at the 4004.
+
+6. **Sheet 3, S1, against the list.** No push button came. What did you fit? *If no answer:* any push button from Santiago that closes when pressed.
+
+7. **Sheet 3, "I have not seen the teleprinter."** Have you seen it now? Which terminals are the loop, does it have its own supply, and does it matter which way round it goes? What did RL come to? *If no answer:* I leave the machine off Z110 until I have traced its terminals with the meter. I start with the slider at most resistance.
+
+8. **Sheet 5, "Ten more discs are wanted."** Where do they go, and between which rails? They are not on the list. *If no answer:* I get them in Santiago and put them from +5 to -10 at the four 4002s and four PROM sockets, and two along the board. They are not in the wiring above.
+
+9. **Sheet 5, "The two left go at U16 and at CR18."** From what to what at CR18? *If no answer:* from the anode of CR18 to GND.
+
+10. **Sheet 4, "A fuse in each winding."** What ratings, and is the mains side fused too? *If no answer:* 2 A on the 9 V, 1 A on the 15 V, 100 mA on the 110 V, and 0.5 A in the live lead.
+
+11. **Sheet 4, the box and the 150 V; sheet 3, the loop.** Is any rail joined to mains earth? The teleprinter will be connected to this. *If no answer:* a metal box goes to earth and no rail is joined to it.
+
+12. **Sheet 5, "The first program goes in U21 and U22"; the list, "two blank".** Who burns the PROMs for this machine, and with what program? The two blank ones are for the bench, so which go in it? *If no answer:* I build and test with the sockets empty, which should read as 00, and wait for programmed PROMs.
+
+13. **Sheet 5, "The numbers go into the listing."** The program names the RAM chips by number, and the numbers depend on the kind of 4002 in this box. Will my machine need its own listing? *If no answer:* I read the marking on each 4002, seat them as sheet 5 allows, and write the chip numbers inside the lid for you.
+
+# 3. WHAT I DECIDED MYSELF
+
+**The starred lines**
+- RV1: R5 next to pin 15 and VR1 next to +5; the sheet says only "in series".
+- RV2: the same for R6 and VR2.
+- RV3: the same for R7 and VR3.
+- NP2: R16 and C7 take the place that R10 and C5 have at Q1, by the order of the numbers.
+- Q3B: R17 takes the place of R11.
+- Q3C: R18 and C8 take the place of R12 and C6.
+- Q4B: R19 takes the place of R13.
+- N2: R20 takes the place of R14, and R21 of R15.
+- RL1: I put the three parts of RL in the order 1.5 k, 1.5 k, slider.
+- RL2: the same.
+- LOOP+: the slider is used as a variable resistor, with its free end tied to the sliding contact.
+- TTYA: terminal for one side of the teleprinter.
+- TTYB: terminal for the other side.
+- LINEA: terminal for one side of the line, with nothing beyond it.
+- LINEB: the other line terminal.
+- MAINSL: the live lead goes to a fuse first.
+- MAINSF: the switch follows the fuse.
+- MAINSSW: the three primaries are in parallel, taken as three transformers for 220 V.
+- MAINSN: neutral to the other end of each primary.
+- EARTH: earth to the box, for safety.
+- SEC9: fuse in the secondary.
+- AC9A: my arrangement of the bridge and its CR numbers.
+- AC9B: the same.
+- RAW5: the positive corner of that bridge.
+- Z1K: a zener works reversed, so its cathode goes to the transistor.
+- SEC15: fuse in the secondary.
+- AC15A: bridge arrangement and CR numbers.
+- AC15B: the same.
+- RAW10: the positive corner of that bridge.
+- Z2K: cathode to the emitter and anode to -10, as for Z1.
+- PROMV: holds the disc "at CR18", whose other end I put to GND.
+- SEC110: fuse in the secondary.
+- AC110A: bridge arrangement and CR numbers.
+- AC110B: the same.
+- +150: the positive corner of the loop bridge.
+- P01 to P15: each of these fifteen lines is one post for one spare output, because the sheet says "a row of posts" and gives no numbers (P01, P02, P03, P04, P05, P06, P07, P08, P09, P10, P11, P12, P13, P14, P15).
+- +5: contains the supply discs, the tied trimmer contacts, and the positive end of C21.
+- GND: contains the supply discs, the bridge and zener ends, and the positive end of C24, since GND is above -10.
+- -10: contains the negative end of C24, the zener and bridge ends, and the disc at U16.
+
+**The Z parts** (I start at Z101 because Z1 and Z2 are already the zeners)
+- Z101: 1.5 k 5 W, part of RL.
+- Z102: 1.5 k 5 W, part of RL.
+- Z103: 1 k 5 W slider, part of RL; .1 and .2 are its ends and .w the slider.
+- Z110: the two teleprinter terminals.
+- Z111: the two line terminals.
+- Z120: 9 V transformer; .1 and .2 primary, .3 and .4 secondary.
+- Z121: 15 V transformer, numbered the same way.
+- Z122: 110 V transformer, numbered the same way.
+- Z123: fuse, 9 V, 2 A.
+- Z124: fuse, 15 V, 1 A.
+- Z125: fuse, 110 V, 100 mA.
+- Z126: mains switch, one pole.
+- Z127: mains lead; .1 live, .2 neutral, .3 earth.
+- Z128: the box.
+- Z129: mains fuse, 0.5 A.
+- Z201 to Z215: one 0.01 uF disc at each of U1 to U15, from its supply pin to ground, placed close to the package.
+- Z216: the disc at U16, from +5 to -10, which are its two supply pins.
+- Z217: the disc at CR18.
+- Z301 to Z315: the fifteen posts.
+
+**Other things**
+- Where a sheet gives a range of numbers (R22 to R29, R40 to R64, R67 to R70, R74 to R77, CR1 to CR4), I pair them in order.
+- I read the oscillator lines as R1 across pins 2 and 1, R2 across pins 4 and 3, and X1 from pin 4 to pin 1.
+- S2 has poles A and B; A1 and B1 are the teleprinter side, A2 and B2 the line side.
+- S1.1 and S1.2 are the two sides of the button.
+- I check with the meter that the toggle switch changes over, because the list says only "two poles".
+- Unused outputs and the pins with no connection inside are left open, as usual with TTL.
+- From my own knowledge: on the small transistors the tab marks the emitter; on the 2N3055 the case is the collector; the band on a diode is the cathode.
+- The 2N3055 cases are insulated from their heat sinks, so the sinks are not live at the raw voltage.
+- I read the voltage marked on each electrolytic and want at least 16 V for C10, C21 and C24.
+- CR6 to CR8 and the other diode types are used as the sheets number them.
+- TTL goes in the 14 and 16 pin sockets that came.
+- No MOS part goes in until both rails are set, the PROM supply is measured and both clock phases are seen on the oscilloscope.
+- The 150 V is wired apart from the rest and covered.
+
+# 4. THE PARTS
+
+| Kind | Sheets need | List | Result |
+|---|---|---|---|
+| 4004 | 1 | 1 | right |
+| 4002 | 4 | 4 | right |
+| 1702 | 2 programmed for U21 and U22 | 4 | 2 over, meant as blanks for the bench |
+| 7400, 7402 | 1 each | 1 each | right |
+| 7403, 7404, 7442, 7493, 74123 | 2 each | 2 each | right |
+| 7475 | 3 | 3 | right |
+| 2N2907 | 8 | 8 | right |
+| 2N3014 | 3 | 3 | right |
+| 2N2222 | 7 | 7 | right |
+| 2N3440 | 1 | 1 | right |
+| 2N3055 | 2 | 2 | right |
+| 1N914 | 7 | 7 | right |
+| 1N4004 | 14 | 14 | right |
+| 1N746A, 1N752A | 1 each | 1 each | right |
+| Crystal 5 MHz | 1 | 1 | right |
+| Trimmer 5 k | 3 | 3 | right |
+| Trimmer 1 k | 2 | 2 | right |
+| 100 pF | 7 | 5 mica | **short 2** |
+| Disc 0.01 uF | 20 drawn, and 10 more "wanted" | 20 | **short 10** |
+| 0.1 uF | 1 | 1 | right |
+| Electrolytics | 6 (C10, C20, C21, C23, C24, C26) | 6 | right |
+| Heat sinks | 2 | 2 | right |
+| Sockets, 14 pin | 8 | 8 | right |
+| Sockets, 16 pin | 12 | 12 | right |
+| Sockets, 24 pin | 4 | 4 | right |
+| Toggle switch, two poles | 1, must change over | 1 | right if it changes over |
+| Push button | 1 | 0 | **short 1** |
+| Resistors, 1/4 W | 83 | about 90 | about 7 over |
+| Resistors, 1/2 W | 1 (R35) | not named | to be found in the lot |
+| Resistors, 1 W and 5 W | 6 | 9 of 1, 2 and 5 W | 3 over |
+
+**Resistors by value, to check the lot against**
+- 1/4 W: 22 ohm, 2; 47 ohm, 2; 100 ohm, 1; 220 ohm, 1; 470 ohm, 9; 680 ohm, 2; 1 k, 17; 1.5 k, 1; 2.2 k, 25; 4.7 k, 11; 5.6 k, 4; 6.8 k, 3; 10 k, 4; 22 k, 1.
+- Larger: 47 ohm 1/2 W, 1; 150 ohm 1 W, 2; 220 k 1 W, 1; 1.5 k 5 W, 2; 1 k 5 W slider, 1.
+
+Board and wire: one each on the list.
+
+**Needed and on no list**
+- The push button.
+- Two 100 pF capacitors and ten discs.
+- Three transformers, or one with three windings.
+- Four fuses with holders, the mains switch, mains lead and plug, box, and solder.
+- Insulating washers and bushes for the two 2N3055, and hardware for mounting.
+- Fifteen posts, two teleprinter terminals and two line terminals.
+- The teleprinter, from the store.
+- Programmed contents for U21 and U22.
+- On the bench: a meter and an oscilloscope.

@@ -262,6 +262,7 @@ Nothing inside the system may know more economics than the team could.
 - **[settled]** The handbooks and Quintana's letter are on Peter's desk on that Monday. He says whether the 8/S maintenance manual came, and at what price. He reads them and brings one page: which machine Santiago builds, from which books, with which memory, what runs on it, what it costs in packages as far as he can count, and what he cannot yet say, with what Thomas, Armando and Quintana's letter each push toward. Flores chooses the model from that page. Ruled the same day.
 - **[settled]** Between times Peter goes on with the pilot's program on paper. Ruled the same day.
 - **[settled]** CORFO's telex to four mills is, in the fiction, Flores's own act: the interim state made real, a teleprinter and a line before there is a node. The four are the pilot's first plants, and the textile committee's machine at CORFO is where the sector's end will sit. Peter learns of it on Thursday 20 January 1972, from the paper, and Flores confirms it to him that day. Ruled by Christopher on 27 December 2026. What it departs from is in section 12.
+  - Correction. The bench and the desk were closed on Thursday 20 January. Flores confirms it to Peter on Thursday 27 January, when the desk opens. Ruled by Christopher on 28 December 2026. The line above stands as written.
 - **[settled]** One of Armando's engineers goes to Havana. He leaves in week 11 and is back at the start of week 14. The ministry pays the fare in escudos. Peter writes in week 10 what he must bring back: what to see, what to measure, and what to ask to copy, the memory's drivers and amplifiers first. Ruled by Flores on 27 December 2026. In the campaign it is Monday 17 January 1972. Nobody is added to the cast.
 - **[settled]** Peter sends for FOCAL's listing, up to $25 with the post. He does not send for a parallel machine's maintenance book: he is to name the job the serial machine cannot do, and Flores will hear it. Ruled the same day.
 - **[settled]** The console's tape, five units or eight, waits for the listing. Ruled the same day.
@@ -441,6 +442,8 @@ Offered by Christopher on 21 December 2026 and used for week 5 at a flat quarter
 
 - **[settled]** A trial costs a quarter of an hour to seat and switch on, then the time at the machine, rounded up to the quarter. Moving the switch is inside the trial. Swapping PROMs starts a new one. Each pin looked at with the oscilloscope in a trial is a quarter of an hour more. Meter readings are inside the trial. Finding a fault at the desk is free, and its mend is charged as writing and burning.
 - **[settled]** A sitting costs a quarter of an hour to seat, half a minute a turn, a second a key, and the printing at the machine's speed, rounded up to the quarter. Ruled by Christopher on 22 December 2026.
+- **[settled]** One of Armando's men builds a node from the sheets at one and a half times Peter's building rate, since he did not draw it: three quarters of an hour a package or stage. The street closes his bench as it closes Peter's. His hours are not in Peter's ledger. Ruled by Christopher on 28 December 2026.
+- **[settled]** An answer from Peter to the man who builds is charged at the time it takes: a quarter of an hour for a word, and the trial rate where it puts the board on his oscilloscope. Ruled by Christopher on the same day. The thirteen answers of week 10 stand as charged.
 
 ### The two books
 
@@ -496,6 +499,7 @@ Feasts. Proposed by Christopher on 21 December 2026, and settled by him with ame
 - **[settled]** Feast days that overlap are counted once. Ruled by Christopher on 22 December 2026.
 - **[settled]** The team keeps Christmas. The bench is closed on Friday 24 December 1971, on Christopher's word and with no draw. Ruled on 22 December 2026. Week 6 has thirty-two hours.
 - **[settled]** The die for more: 1 to 3 is three days, 4 or 5 is four, 6 closes the week.
+  - A six for more is five working days in a row from the feast's first day. So a closing that begins on a Thursday runs to the Wednesday after. Ruled by Christopher on 28 December 2026, on the room's reading of week 10.
 - **[settled]** Phase 0 odds for the street: 1 in 20 in an ordinary week, 1 in 4 in a marked week. Peter does not know them.
 - **[settled]** No draw decides what a person chooses or whether a person succeeds. The feast is a draw on the country.
 - **[settled]** The calendar is built from La Nación for the weeks to the gate: the public holidays, and each dated political event with the date of the paper that announced it. The room marks the weeks. Peter knows a holiday in advance, and an event only from the day the paper announced it. It is `outside/calendar.md`.
@@ -1615,6 +1619,104 @@ The answer on the line, and the lookups.
 - The price of FOCAL's listing was not found, on a document of the library or in the maker's index of July 1972. Peter has 25.00 committed. When the listing comes its price will be an invented one unless a source is found. It is in section 13.
 - `outside/spike0` was run again: 173 checks. `outside/faults` was not run: the wiring was not touched.
 
+### Week 11: the closing ruled, the second builder's paper, the lookups' rule, and the Telégrafo's answer changed
+
+Ruled by Christopher on 28 December 2026, with his throws for request 0008. His message came in two parts and both were seen whole. The room stopped before Peter's week 11, at a decision that is Christopher's: it is the last entry of this section.
+
+The draw and the calendar.
+
+- The draw was made once, on Christopher's number 222324. No part died: 19 of 100. The street's own die left the week open: 5 of 20. The log was committed and pushed alone.
+- **[settled]** The room's reading of week 10's closing stands, and its words are in section 8. The street closed the bench and the desk from Thursday 20 to Wednesday 26 January. Week 11 opens on Thursday 27 January with sixteen hours.
+- **[settled]** Flores confirms CORFO's telex to Peter on Thursday 27 January, when the desk opens. The Telégrafo's answer is read that day.
+
+The second node. Christopher's rulings on the proposal of week 10.
+
+- **[settled]** The second wiring file is not made. The room's second node is the first under another name, and the room cannot test a hand. Section 12.
+- **[settled]** In its place a second sitter is started by `outside/sit --papers`, on another model, with the same brief, sheets and list. The room writes no nets. A tool compares the two papers net by net. Each difference is entered as a place where the sheets can be read two ways.
+- **[settled]** One of Armando's men builds it, at one and a half times Peter's building rate. The street closes his bench as it closes Peter's. The words are in section 8.
+- **[settled]** An answer from Peter is charged at the time it takes. The words are in section 8.
+- **[settled]** Peter was rightly told the questions and none of the nets. He is told the differences as questions too.
+- **[settled]** The seventh capacitor and the ten discs are Peter's to read off his own node. It rests on his word, under the departure that the board is taken as given.
+- **[settled]** FOCAL's listing is booked at $25 until a price is found.
+- Flores, on the same day. Peter writes a page as built after each sheet, in week 11. Armando's rule is met by those pages and not by the sheets. The count of capacitors on sheet 1 is corrected by a note. Flores has written to Havana, and the answer is that Santiago's man may copy the memory's circuits by hand, the drivers and the amplifier, and carry his notebook home. The drawings of the machine's logic stay at the centre. He leaves in week 11 and is back at the start of week 14. The answer is invented: section 12.
+
+A mistake of the room's about the first builder.
+
+- Finding. The room wrote in week 10 that the first builder "is the same model that drew the sheets", and put it to Christopher as a fault in his proposal. It was wrong. The room had not read its own record. `outside/sittings/week-10-hands-1/given.txt` has the session's own line: Opus 5.6, the client's default when no model is named. The sheets were drawn by Fable 5.2, by the lines the commits of the sheets carry.
+- So the first builder was already another model than the author's. Christopher ruled for "another model" on what the room had told him. The room named Sonnet 5.6 for the second, which is other than both. Whether that is what he wants is his to say.
+- The lines of week 10 and the row in section 12 stand as written, with this correction after them. Two models that did not draw the sheets have now read them. Neither is a hand at a bench.
+
+The second sitting.
+
+- It was made once, on 28 December 2026, with `SITTER_MODEL=claude-sonnet-5-6`. The record is `outside/sittings/week-11-hands-2`. The brief is the first builder's, byte for byte. The six papers are the same by their hashes. Sheet 1 had not yet had its note.
+- Verified from the read-back. One request. Words of the project outside the brief: none. Tools used: none. Beside the brief and the papers it was given what the first was given: the client's billing header, one line naming the client, a reminder that carries the user's address, struck out in the record, and a note of the empty folder.
+- Its paper has 170 nets, 773 points on them and 49 leads left open. It marked 53 lines as its own, against the first builder's 25.
+- It asked thirteen questions, as the first did. Eleven are the first builder's. Two are new: what values R5, R6 and R7 ended at and whether the trimmers reach the three widths, and whether a node with another kind of 4002 needs a listing of its own. The first builder asked two that the second did not: S2's tags, and the transformers. So the two readers asked fifteen things between them.
+- Both count the same shortage: two 100 pF capacitors, ten discs and one push button.
+
+The tool, `outside/nets`.
+
+- Verified. It reads the first part of each paper: a name, a colon, the points. A net is known by its points and never by its name. Two builders agree on a net when each has one net there and the two hold the same points. A place where they do not is printed once, with the nets of both that meet in it.
+- Verified. The sheets are given to it for the numbers of their parts and for nothing else. A part numbered with a Z that stands on no sheet is the builder's own, and is never matched with the other builder's. Both builders began their own parts at Z101, and without this the tool printed fifteen places, most of them a collision of numbers.
+- 23 checks, on papers the room made up. They were seen to fail first: there was no code. Two more were added and seen to fail when the first run on the real papers showed a rail named `-10` read as `10`, and the collision of numbers.
+- Finding. The room's count of the first paper in week 10 was 172 nets and 33 lines marked. The tool counts 171 nets, two lines of open leads and 25 nets marked. The points agree at 826. The counter of week 10 was not kept, so the room cannot say where it differed.
+
+Where the two papers differ. Eleven places.
+
+- Finding. Five are the three bridges of sheet 4. The sheet names four diodes for each bridge, "CR10 to CR13", "CR14 to CR17", "CR19 to CR22", and does not say which arm each stands in. Both builders made a bridge each time. They put different numbers in the arms. The sheet can be read two ways here, and either works: the four diodes are alike.
+- Finding. Three are S2. The sheet gives its contacts no names. Each builder named them and said how. Read by their own keys the two agree: the pair that moves to the loop, one throw to the teleprinter, the other to the line. The first builder asked about S2's tags, and Peter answered on 18 January.
+- Finding. One is the crystal. The room's brief gave no first end for a crystal. Both wired it between the same two points. It is the brief's and not the sheets'.
+- Finding. Two are the command lines to the RAM. The first builder joined pin 16 of U16 to pin 11 of U17 and U18, and pin 15 to pin 11 of U19 and U20. The second wrote none of those six points, on a net or as open. Sheet 5 says both joins plainly, at U16 and again at each 4002. So this is one reader's slip and not two readings. A node wired so never finds its RAM.
+- Not compared by the tool: each builder's own parts. The room read them. Both put a disc at each of U1 to U16 and one at CR18. At CR18 the first went from the PROMs' supply to +5 and the second to ground. Sheet 5 says only "at CR18". The second asked, and Peter had answered the first on 18 January: to +5. That is a twelfth place, and a real one.
+- So of what the tool found, the sheets can be read two ways at the bridges, harmlessly. S2 and the disc at CR18 were already questions. The crystal is the room's. The command lines are a slip.
+- What goes to Peter as questions, in week 11: which diode stands in which arm of each bridge; whether the crystal has a first end; and whether the command lines of sheet 5 are wired as written, since one reader left them out. With the two new questions of the second builder that is five.
+- What this does not show. Neither sitter built anything. A slip in a list of nets is not a slip of the iron, and a paper with no slip is not a node that works. The room cannot test a hand.
+
+When the second node is finished.
+
+- A node is 49 packages and stages. At three quarters of an hour each that is 36¾ hours. Armando's man began on Monday 17 January. Week 10 gave him three days, 24 hours. The street closed his bench from Thursday 20 to Wednesday 26. He finishes on Friday 28 January, in week 11, 4¾ hours into the day.
+- That holds only if he lost no hour waiting for an answer or for a part found in Santiago. Nothing ruled says he does.
+- Its clock is then set on Peter's bench with Peter's oscilloscope, by Peter's answer of 18 January. That is Peter's time, at the trial rate. The pilot's program is tried in it after that.
+
+The lookups' rule.
+
+- **[settled]** A lookup names itself honestly. A request that is refused under an honest name is recorded as refused, and is not sent again under another name. Ruled by Christopher on 28 December 2026.
+- A lapse. On 27 December 2026 the lookup for Ericsson's exchange sent one request to ericsson.com under the name "Mozilla/5.0 (compatible; research-reader)". It was refused with 403. The room's brief had not said what name to give. Every later request of that lookup went under "research-reader/1.0". Nothing was read from ericsson.com. The request is recorded here as refused.
+- Verified. `outside/library/fetch` now asks under one name, `library-fetch/1 (automated; curl)`. The name carries nothing of the project or of anyone in it. A host's answer of 401, 403, 429 or 451 is printed as a refusal, with the answer and the name given, and written into `outside/library/refusals.md`. The request is not sent again. 10 checks, against a server of the room's own on this machine that writes down every request. They were seen to fail first. No refusal has been written yet: all 39 scans were already on the shelf, so the tool asked nobody.
+- `outside/library/lookups.md` holds the words that open every lookup's brief from now on. A line in CLAUDE.md points to it.
+- **[settled]** The Internet Archive's copy is another source, a library's own copy, and stands. It is cited as the Archive's, with the date of its capture. Nothing fetched from it is committed. Ruled by Christopher on the same day.
+
+The mirror of the shelf, which Christopher asked about.
+
+- What name the tool gave. On 27 December 2026 `outside/library/fetch` set no name, so curl gave its own: `curl/` and its version, which is 8.18.0 on this machine today. The room did not write the name down at the time. Under that name the archive at bitsavers.org answered 403 for two scans.
+- The tool then asked bitsavers.trailing-edge.com under the same name and was answered. No name was changed and no second tool was used. In that it is not the lapse.
+- In the other half it is the same kind of case as the Archive's copy: a first host refused, and the same scans were taken from another holder. The room believes the archive itself names this mirror, and has not read a page that says so. The room did not ask the archive again and does not know why it refused.
+- So by the ruling on the Archive's copy the mirror stands, if the archive does name it. If it does not, the thirty records rest on a copy whose holder the room cannot name. That is Christopher's to weigh.
+
+Ericsson Review, read by the room.
+
+- The room fetched three issues from the Internet Archive's captures of 25 March 2016 of ericssonhistory.com, under the name "research-reader/1.0 (automated; curl)". All three answered 200. The files are in the session's scratch folder and are not kept.
+- Verified, read by the room on the page image. Volume 45, 1968, number 1, "Signalling in L M Ericsson Telex System". Page 6: the signalling "may be characterised as CCITT Type B with keyboard selection and printed service signals". Page 7: the proceed-to-select signal is "a teleprinter signal GA (go ahead), as the subscriber's attention is directed to the teleprinter after the motor has started, not to the control unit". Page 7: "The possibility both of keyboard and dial selection was achieved through the fact that the register can be equipped with a special decadic receiver and through the use of classification". Page 7: the codes OCC, NC, NA, ABS, DER and NP, each after the time.
+- Verified, the same way. Page 12: "In the free line condition a current of about 5 mA flows through the subscriber's loop. On initiation of a call (depression of a button on subscriber's control unit which reduces the impedance on the subscriber's loop) the current rises to about 40 mA." Then the exchange is through-connected in about 400 ms, and "at the same time the polarity of the subscriber's line is reversed for starting of the teleprinter motor. A printed proceed-to-select signal GA is sent". Then: "The subscriber then sends the B subscriber's number preceeded by figure-shift (keyboard selection). A call-connected signal from the B subscriber is received in the form of his answer-back preceded by a time signal indicating hours and minutes." On an incoming call "the polarity of the subscriber's line is reversed and the current is raised to 40 mA".
+- Verified, the same way. Volume 44, 1967, number 2. Page 70: "Keyboard selection is the normal procedure". Page 76: the control units "are made in four types", for single or double current and for keyboard or dial selection. Its figure 11 shows two units, each with keys, one with a dial. The text does not name the keys.
+- Verified, the same way. Volume 42, 1965, number 4, "Telex Contract with Chile": signed on 28 October with the Dirección de Aprovisionamiento del Estado, for "El Servicio de Correos y Telégrafos de Chile": "13 automatic terminal exchanges for altogether 660 subscribers, 2 manual exchanges and 4 trunk exchanges with a total capacity of 500 lines". The page number, 140, was read in the scan's text. It names no type of exchange and no way of selecting.
+- So the page bears the keyboard out for the maker. Nothing read says which way Chile's subscribers selected.
+
+The Telégrafo's answer, changed before Peter reads it.
+
+- **[settled]** On these exchanges the subscriber presses the calling key, the exchange prints GA, and the number is typed on the keyboard. The teleconectador has a calling key and a clearing key. A dial is fitted on some lines only. Found for the exchange's maker, inferred for Chile: section 12. Ruled by Christopher on 28 December 2026, if the room's reading of the page bore it out. It did.
+- `inside/letter-from-the-telegrafo.txt` is changed in its second and fourth heads, in both languages, and in nothing else of the letter. The lamp of the calling key went with the dial, since the ruled line has no lamp. Its heading now says it is dated Monday 24 January and was read on Thursday 27, when the desk opened.
+- The draft outside the seal is not changed. A note at its head says where the answer now departs from it.
+
+What the page does not bear out. This is where the room stopped.
+
+- Finding. The room wrote on 27 December that the answer's line on the current "is also Ericsson's own". That was too much, and Christopher ruled on it. Five milliamperes at rest and forty in a call are the maker's. The reversal is not where the answer has it.
+- The answer says: "When the far end answers, the exchange turns the current round." That is the German network's way, from the book the line was first drawn from. The maker's page has the polarity reversed as soon as the exchange is through, about four tenths of a second after the key, to start the caller's own motor, and before GA is printed. What tells the caller that the far end has answered is printed: the time, and then the called machine's answer-back.
+- It matters to Peter's page. How the node knows that a call is through decides what stands on sheet 3 and what the program must read. By the answer as it stands, a reversal tells it. By the maker's page, only characters do.
+- The answer also keeps two sentences from Siemens' instructions: the lamp in the clearing key lights when the connection is made, and the clearing key ends the call. Nothing on the maker's pages read has a lamp, and none names a clearing key on the control unit. The lookup's line that the Siemens machine in Australia "itself incorporates calling and clearing keys" was read in the scan's text only, on page 30, and puts the keys on the machine.
+- And the answer says a break of one or two seconds clears the call. The maker's page 10, in the scan's text only, has the exchange take a clearing in 400 to 600 ms.
+- None of these sentences was changed. Christopher ruled on the dial and the keys, and not on these. Whether they change before Peter reads the answer is his. It is in section 13. Peter's week 11 is not begun.
+
 ## 11. Spikes still needed
 
 A spike is a short experiment that proves one thing before anything is built on it. These are in order. Each ends in findings written into this document.
@@ -1651,8 +1753,9 @@ A spike is a short experiment that proves one thing before anything is built on 
 - A Spanish type chart for the Siemens T100, so that the harness can print the figures it now shows as unknown.
 - The Siemens service manual, Ba T App 100, for a sentence on whether a shift received from the line moves the keyboard's lock. The description of 1964 names only her own two keys.
 - What a T100 prints for a spoiled character.
-- Which of Ericsson's two ways of selecting a number Chile's telex subscribers had in 1971, the dial or the keyboard. The exchange allowed both. The lookup of 27 December 2026 found the system and not Chile's use of it (section 10).
-- A price for the maker's listing of FOCAL, DEC-08-AJAE-LA.
+- Which of Ericsson's two ways of selecting a number Chile's telex subscribers had in 1971, the dial or the keyboard. The exchange allowed both. The lookup of 27 December 2026 found the system and not Chile's use of it (section 10). Still owed, by Christopher's word of 28 December 2026. Unread from the first lookup: Ericsson Review of 1962, 1973 and 1974, the White Book's Recommendation U.1, and the rest of the article on Spain's network.
+- Whether the archive at bitsavers.org itself names the mirror at bitsavers.trailing-edge.com. The shelf's thirty-one records rest on it.
+- A price for the maker's listing of FOCAL, DEC-08-AJAE-LA. It is booked at $25 until one is found.
 
 ## 12. Register of known departures
 
@@ -1719,6 +1822,12 @@ Every rule names the departure from the period that it answers. Compromises are 
 | The Telégrafo's answer: the teleconectador belongs to the service | The tender bought 741 for Correos y Telégrafos. No source says who owned the one at a subscriber's machine. | Invented. Ruled by Christopher on 27 December 2026, as one clause added to the answer. |
 | One of Armando's engineers goes to Havana for three weeks and reads the drawings of the memory | No source has anyone from Chile's project at the centre in Havana. | Ruled by Flores on 27 December 2026. He is not named and is not in the cast. What he brings back is drafted outside the seal and settled line by line. |
 | The man who builds the second node is a separate session of the model that drew the sheets | Armando's people were to be other hands. | Way A gives it a fresh memory and not another head. Its questions are a floor. Section 10, week 10. |
+| Correction to the row above: the first builder was a session of another model than the one that drew the sheets | The record of the sitting names its model, and the commits of the sheets name theirs. | The room had not read its record. The row stands as written. The second builder is a third model. Neither is a hand at a bench. Section 10, week 11. |
+| The room's second node is the first under another name | Armando's rule asks that other hands build a node from the sheets, and that it run. | The room's wiring holds seven facts and takes the board as given, so a second wiring file would be the first again. The room cannot test a hand. Two sitters' papers are compared net by net in its place. Ruled by Christopher on 28 December 2026. |
+| The seventh 100 pF capacitor and the ten added discs of Peter's own node are what Peter says they are | Sheet 1 draws seven and counts five, order 1 brought six, and no paper places the ten discs. Nothing in the room holds them. | The board is taken as given, so it rests on his word. Ruled by Christopher on 28 December 2026. |
+| Havana answers Flores: Santiago's man may copy the memory's circuits by hand, the drivers and the amplifier, and carry his notebook home, and the drawings of the machine's logic stay at the centre | No source has any such letter, or anyone from Chile's project at the centre. | Invented. Ruled by Flores on 28 December 2026. |
+| The Telégrafo's answer: the subscriber presses the calling key, the exchange prints GA, and the number is typed on the keyboard. The teleconectador has a calling key and a clearing key, and a dial on some lines only | Found for the exchange's maker: Ericsson Review, volume 45, 1968, number 1, pages 6, 7 and 12, and volume 44, 1967, number 2, pages 70 and 76, read by the room on the Internet Archive's captures of 25 March 2016. No source says how a Chilean subscriber selected. Siemens' instructions of 1965 show a dial. | Inferred for Chile from the maker of its exchanges. Ruled by Christopher on 28 December 2026. It replaces the dial. The clearing key is not named on the maker's pages read. |
+| The Telégrafo's answer: five milliamperes at rest and forty in a call | Found for a German network, and now for the maker: the same volume 45, page 12. | Still not Chile's. The maker's page does not have the reversal where the answer has it: section 10, week 11, and section 13. |
 
 The entries for the poster, for the later notice, for the byte that takes and for thinking were ruled by Christopher on 20 December 2026. The entries for the line and for the far teleprinter were accepted by him on the same day. The entry for the board was ruled by him on the same day, as one umbrella over the clock, the reset, the supplies and the bus logic.
 
@@ -1736,13 +1845,10 @@ The entries for the poster, for the later notice, for the byte that takes and fo
 - The sector machine for thirty plants. `inside/sector-machine.txt`. The memory waits for Quintana.
 - Whether Jones's emulator stands beside Open SIMH as a second core. A copy is kept. Nothing runs it (section 10).
 - The family of goods for phase 2.
-- The second node, items 16 to 19 of Christopher's message of week 10: what stands in place of a second wiring file, who sits, how many of Armando's people build and at what rate, whether the street closes their bench, and what Peter is told (section 10).
-- How far a closing of the street runs when its die for more gives six and it starts on a Thursday. The room read five working days in a row (section 10).
-- What stands at the seventh place for a 100 pF capacitor in Peter's own node, and where its ten added discs sit (section 10).
-- Flores's letter to Quintana, that Santiago's engineer may copy the memory's circuits and carry the copies home. Peter has asked.
-- Whether Peter writes a page as built after each sheet before the gate. He has asked, and counts a day.
-- The price of FOCAL's listing when it comes (section 10).
-- Whether reading Ericsson Review from the Internet Archive's copy, after Ericsson's own site refused, is allowed. And, if it is, whether the Telégrafo's answer keeps the dial now that the article has been read. Christopher's, before week 11 (section 10).
+- Whether the Telégrafo's answer keeps "When the far end answers, the exchange turns the current round". The maker's page reverses the polarity at the start of the call, to start the caller's motor, and prints the time and the far machine's answer-back when the call is through. Christopher's, before Peter reads the answer (section 10, week 11).
+- Whether the answer keeps the lamp in the clearing key and the break of one or two seconds, which are Siemens' and the German network's. And whether it says what the exchange prints when a call fails: OCC, NC, NA, ABS, DER and NP, each after the time. Found for the maker. Christopher's, with the line above.
+- Whether Sonnet 5.6 stands as the second builder, now that the first is known to have been Opus 5.6 and not the model that drew the sheets (section 10, week 11).
+- Whether the shelf's mirror stands if the archive does not itself name it (section 10, week 11).
 
 ## 14. What was checked
 
@@ -1805,6 +1911,9 @@ Checked by search on 20 December 2026. Where sources disagree, both are given.
 | The PDP-8/S from its maintenance manual | Library: F-87S, fifth edition, October 1970. Serial throughout, separate clocks for processor and memory, six panels of forty cards, drawings "complete for the standard computer". Read by the room on pages 1-1, 1-2 and 3-1. The count of 197 cards is a lookup's, from the slot chart. |
 | Five units on the maker's teleprinter card | Library: the same manual, drawing A-59, card W707: a link marked "REMOVE FOR 5 BIT". Read by the room on the image. |
 | The price of the 8/S maintenance manual | Witness: the maker's publications index of July 1972, $50.00. No price of 1971 was found. |
+| How a subscriber selects on Ericsson's telex exchange | Library: Ericsson Review, volume 45, 1968, number 1, pages 6, 7 and 12, and volume 44, 1967, number 2, pages 70 and 76. Keyboard selection is "the normal procedure", GA is printed, and a dial is possible line by line. Read by the room on the image, from the Internet Archive's captures of 25 March 2016 of ericssonhistory.com. Nothing says which Chile had. |
+| The currents on Ericsson's subscriber line | Library: the same volume 45, page 12. About 5 mA free and 40 mA in a call. The polarity is reversed at the start of the call to start the motor, and on an incoming call. Read by the room on the image. |
+| Ericsson's telex contract with Chile | Library: Ericsson Review, volume 42, 1965, number 4, page 140. 28 October 1965: 13 automatic terminal exchanges for 660 subscribers, 2 manual exchanges and 4 trunk exchanges of 500 lines. The tender of 1963 asked for 3 manual tables. Read by the room on the image, the page number in the text. |
 
 ### Main sources
 
@@ -1837,4 +1946,5 @@ Checked by search on 20 December 2026. Where sources disagree, both are given.
 - La Nación, Santiago, January 1970 to June 1972, at the Internet Archive. Found by a search.
 - RCA Transistor Manual, Technical Series SC-12, 1966, at worldradiohistory.com.
 - Siemens, Fernschreiber 100 Beschreibung, December 1964, and Teleprinter 100 Operating Instructions, March 1965, both at the Crypto Museum.
+- Ericsson Review, volume 42, 1965, number 4, volume 44, 1967, number 2, and volume 45, 1968, number 1, in the Internet Archive's captures of 25 March 2016 of ericssonhistory.com. Ericsson's own site refused the room's lookup.
 - La Nación, Santiago, 1964 to 1970, and El Cronista, 16 May 1980, in the press archive of the Universidad Diego Portales. Found by a search, and only the Siemens chart was read here.

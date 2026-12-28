@@ -1,33 +1,36 @@
-#!/bin/sh
-# Outside the seal.
-#
-# Brings each scan in outside/library/handbooks.toml from where it was read, into
-# outside/library/scans, and checks it against the hash in the record. A scan already
-# there is checked and not fetched again. Exits non-zero if one is missing or differs.
-# The scans are never committed.
-set -eu
-here=$(cd "$(dirname "$0")" && pwd)
-mkdir -p "$here/scans"
-python3 - "$here" <<'PY'
-import hashlib, os, subprocess, sys, tomllib
+#!/usr/bin/env python3
+"""Bring the maker's books to the shelf and check them. Outside the seal.
 
-here = sys.argv[1]
-with open(os.path.join(here, "handbooks.toml"), "rb") as record:
+    outside/library/fetch
+
+Brings each scan in outside/library/handbooks.toml from where it was read,
+into outside/library/scans, and checks it against the hash in the record. A
+scan already there is checked and not fetched again. Exits non-zero if one is
+missing, differs or was refused. The scans are never committed.
+
+It names itself honestly in every request: the one name in
+outside/harness/shelf.py, which says it is automated and is curl. A host that
+answers 401, 403, 429 or 451 has refused it. The refusal is printed with the
+answer and the name given, and written into outside/library/refusals.md. The
+request is not sent again under another name. Ruled by Christopher on
+28 December 2026.
+"""
+import os
+import sys
+import tomllib
+
+HERE = os.path.dirname(os.path.abspath(__file__))
+sys.path.insert(0, os.path.dirname(HERE))
+
+from harness import shelf  # noqa: E402
+
+with open(os.path.join(HERE, "handbooks.toml"), "rb") as record:
     books = tomllib.load(record)["book"]
-wrong = 0
-for book in books:
-    kept = os.path.join(here, "scans", book["file"])
-    if not os.path.exists(kept):
-        subprocess.run(["curl", "--silent", "--show-error", "--location", "--fail", "--output", kept, book["url"]], check=False)
-    if not os.path.exists(kept):
-        print(f"fetch: not fetched: {book['file']}")
-        wrong += 1
-        continue
-    with open(kept, "rb") as scan:
-        found = hashlib.sha256(scan.read()).hexdigest()
-    if found != book["sha256"]:
-        print(f"fetch: {book['file']} is {found}, the record says {book['sha256']}")
-        wrong += 1
-print(f"fetch: {len(books) - wrong} of {len(books)} scans are on the shelf as the record says")
-sys.exit(1 if wrong else 0)
-PY
+os.makedirs(os.path.join(HERE, "scans"), exist_ok=True)
+told = shelf.fetch(books, os.path.join(HERE, "scans"), os.path.join(HERE, "refusals.md"))
+for url, answer, name in told.refused:
+    print(f"fetch: refused: {answer} to {name!r}: {url}")
+for line in told.wrong:
+    print(f"fetch: {line}")
+print(f"fetch: {len(told.on_the_shelf)} of {len(books)} scans are on the shelf as the record says")
+sys.exit(1 if told.refused or told.wrong else 0)

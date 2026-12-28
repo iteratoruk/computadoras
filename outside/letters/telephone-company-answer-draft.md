@@ -2,6 +2,8 @@
 
 Settled. Christopher ruled on it line by line on 27 December 2026: FOUNDING.md, section 10, week 9, and section 12. The answer fitted from it is `inside/letter-from-the-telegrafo.txt`. What follows is the draft as it stood, unchanged.
 
+Changed since, in the answer and not here. On 28 December 2026 Christopher ruled that the subscriber presses the calling key, the exchange prints GA, and the number is typed on the keyboard, with a dial on some lines only. It is found for the exchange's maker and inferred for Chile, and it replaces the dial and the dialling lamp of section 4 below. The line on the currents is now found for the maker as well, except where the reversal falls. FOUNDING.md, section 10, week 11, and section 12.
+
 Outside the seal. This is the room's draft, made on Christopher's word of 27 December 2026. Nothing in it reaches Peter. Christopher settles it line by line before week 10, and only what he settles goes under `inside/`.
 
 Flores ruled that Marcela carries Peter's question to the telephone company, and that the answer is on Peter's desk at the start of week 10, Monday 17 January 1972. Peter's own page of questions is not written: week 8 was closed by the feast. The draft covers what Christopher named: which of the twenty plants had telex at the end of 1971, what the machines in store were for, the line current, and what sits between a subscriber's machine and the exchange.
