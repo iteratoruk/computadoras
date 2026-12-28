@@ -1,0 +1,190 @@
+# Usability sitting: Emilia, plant 101
+
+I used 38 strikes, never switched the machine off, and struck no calling or end key.
+
+**Verdict: no, I don't pass the card as written.** Monday's steps work. But when I put yesterday's date on Tuesday's first line, correcting it as the card says could leave the office with Tuesday's figures filed as Monday's.
+
+**The calling and end steps:** a worker could not follow them on this bench. There is no calling key, no `GA`, no office name and no end key. `Escriba el número de CORFO: _ _ _ _ _` is blank, and so is `ESTA PLANTA ES LA _ _ _`. She couldn't follow those as written even on a connected machine unless someone had filled them in.
+
+## 1. What I did and saw
+
+At the start, `page` showed an empty line. Spaces between keys below separate the strikes, and `" "` is the space bar.
+
+### Monday the 7th, following the card
+
+| # | Trying to | Keys | Page | As the card led me to expect? |
+|---|---|---|---|---|
+| 1 | Get ready | `<cr> <lf> <1...>` | New line; `1...` printed nothing; letter-only keys locked | Yes, except the card doesn't mention locking |
+| 2 | First line | `0 " " 1 0 1 0 7 + ?` | `0 10107+?` | Yes |
+| 3 | Figure 1 | `<cr> <lf> 1 " " 1 8 3 4 8 + ?` | `1 18348+?` | Yes |
+| 4 | Figure 2 | `<cr> <lf> 2 " " 3 9 5 0 + ?` | `2 3950+?` | Yes |
+| 5 | Figure 3 | `<cr> <lf> 3 " " 0 + ?` | `3 0+?` | Yes |
+| 6 | Figure 4 | `<cr> <lf> 4 " " 0 + ?` | `4 0+?` | Yes |
+| 7 | Figure 5 | `<cr> <lf> 5 " " 5 5 0 + ?` | `5 550+?` | Yes |
+| 8 | Figure 6 | `<cr> <lf> 6 " " 9 4 6 8 + ?` | `6 9468+?` | Yes |
+| 9 | Figure 7 | `<cr> <lf> 7 " " 3 2 4 1 4 + ?` | `7 32414+?` | Yes |
+| 10 | Figure 8 | `<cr> <lf> 8 " " 2 8 8 1 + ?` | `8 2881+?` | Yes |
+| 11 | Figure 9 | `<cr> <lf> 9 " " 0 + ? <cr> <lf>` | `9 0+?` | Yes |
+
+### Tuesday the 8th, tired
+
+| # | What happened | Keys | Page | As expected? |
+|---|---|---|---|---|
+| 12 | Copied the card's example date | `<cr> <lf> <1...> 0 " " 1 0 1 0 7 + ?` | `0 10107+?` | It printed what I struck. Nothing showed it was wrong |
+| 13 | Wrong figure key | `<cr> <lf> 1 " " 1 9 9 2 0 + ?` | `1 19920+?` | Looks like a good line |
+| 14 | Noticed, redid it | `<cr> <lf> 1 " " 1 9 0 2 0 + ?` | `1 19020+?` | Yes |
+| 15 | Brushed `A...` | `<cr> <lf> <A...> 2` (`" " 4 1 0 5` never struck) | Figure keys locked; `2` would not go down | The card has the remedy, but not this symptom |
+| 16 | Recovered, then brushed `A...` again before `+?` | `<cr> <lf> <1...> 2 " " 4 1 0 5 <A...> + ?` | `2 4105zb` | Yes, this is the card's `zb` |
+| 17 | Followed `SI SALEN LETRAS O zb` | `<cr> <lf> <1...> 2 " " 4 1 0 5 + ?` | `2 4105+?` | Yes, the card got me back |
+| 18 | Skipped line 4; after line 3 struck only `<cr>`, then typed line 5 | `<cr> <lf> 3 " " 1 4 2 0 0 <cr> 5 " " 5 7 1 + ?` | `# #####`: line 5 printed over line 3 | The card says nothing about this |
+| 19 | Line 3 again | `<cr> <lf> 3 " " 1 4 2 0 0 + ?` | `3 14200+?` | Yes |
+| 20 | Line 5 again | `<cr> <lf> 5 " " 5 7 1 + ?` | `5 571+?` | Yes |
+| 21 | Started line 6 with Monday's digits | `<cr> <lf> 6 " " 9 4` | `6 94` | Yes |
+| 22 | Changed my mind; struck only `<lf>` | `<lf> 6 " " 9 8 1 1 + ?` | `    6 9811+?`, pushed to the right | The card says nothing. I left it |
+| 23 | Line 7 without waiting (`<and at once>` between every key) | `<cr> <lf> 7 " " 4 2 0 9 8 + ?` | `7 42098+?` | Yes, it came out whole |
+| 24 | Line 8 with two figures swapped | `<cr> <lf> 8 " " 2 1 3 0 + ?` | `8 2130+?` | Looks like a good line |
+| 25 | Line 9 | `<cr> <lf> 9 " " 3 7 3 6 8 + ?` | `9 37368+?` | Yes |
+| 26 | Read back, fixed line 8 | `<cr> <lf> 8 " " 2 3 1 0 + ?` | `8 2310+?` | Yes |
+| 27 | Found line 4 missing, sent it late | `<cr> <lf> 4 " " 8 5 + ?` | `4 85+?` | The card doesn't say I may |
+| 28 | Saw the date was wrong, redid the `0` line as `Vale la última` says | `<cr> <lf> 0 " " 1 0 1 0 8 + ? <cr> <lf>` | `0 10108+?`, below all the figures | The card doesn't say what this does to the lines above |
+
+### Wednesday the 9th, sent on Thursday the 10th
+
+| # | Trying to | Keys | Page | As expected? |
+|---|---|---|---|---|
+| 29 | First line, with the day of the figures | `<cr> <lf> <1...> 0 " " 1 0 1 0 9 + ?` | `0 10109+?` | Yes |
+| 30 | Figure 1 | `<cr> <lf> 1 " " 1 7 6 6 0 + ?` | `1 17660+?` | Yes |
+| 31 | Figure 2 | `<cr> <lf> 2 " " 3 8 9 0 + ?` | `2 3890+?` | Yes |
+| 32 | Figure 3 | `<cr> <lf> 3 " " 0 + ?` | `3 0+?` | Yes |
+| 33 | Figure 4 | `<cr> <lf> 4 " " 0 + ?` | `4 0+?` | Yes |
+| 34 | Figure 5 | `<cr> <lf> 5 " " 5 3 0 + ?` | `5 530+?` | Yes |
+| 35 | Figure 6 | `<cr> <lf> 6 " " 9 1 0 2 + ?` | `6 9102+?` | Yes |
+| 36 | Leave 7 out (nobody counted); figure 8 | `<cr> <lf> 8 " " 1 7 8 0 + ?` | `8 1780+?` | Yes |
+| 37 | Figure 9 | `<cr> <lf> 9 " " 0 + ? <cr> <lf>` | `9 0+?` | Yes |
+| 38 | Thursday's first line | `<cr> <lf> 0 " " 1 0 1 1 0 + ? <cr> <lf>` | `0 10110+?` | Yes |
+
+## 2. Where the card left me not knowing
+
+1. **A wrong `0` line.** `Vale la última` works for a figure. It doesn't say whether a new `0` line renames the lines above it or starts a new day below it.
+2. **The example date.** `el día 7: 0 10107+?` is Monday's exact line, which makes it easy to copy again on Tuesday.
+3. **`las dos teclas de línea nueva`.** It doesn't say what goes wrong with only one. I got `# #####` with only `<cr>` and a shifted line with only `<lf>`.
+4. **Locked keys.** The card never says a key can refuse to go down.
+5. **`SI SALEN LETRAS O zb … Faltó la tecla 1...`** I had struck `1...`; the cause was `A...`. The remedy still worked.
+6. **A forgotten line.** It doesn't say a line may be sent out of order, or ask me to check all nine are there.
+7. **`Son diez líneas`** conflicts with `Si una cifra no se sabe… no la mande`. Wednesday correctly has nine.
+8. **`Lea cada línea`** checks the shape of a line. It doesn't say to compare it with the paper of figures.
+9. **A line without `+?`,** such as `6 94`. It doesn't say whether the office ignores it.
+10. **The late day.** `Después mande el día de hoy` doesn't say whether that means at once, when today's figures may not exist yet, or at the end of the day. Nor does it say whether to call again in between.
+
+## 3. What a tired worker would get wrong
+
+| Slip | Could I tell from the page alone? | Did the card get me back? |
+|---|---|---|
+| Yesterday's date | Only if I remembered today's date; the line looks fine | **No** |
+| `19920` | No, only against my paper | Yes |
+| `A...` before a figure | Nothing printed; the key just wouldn't go down | Yes, if she realises she touched `A...` |
+| `A...` before `+?` | Yes, `zb` | Yes |
+| Only `<cr>` | Yes, a smudge, but not which figures were lost | Partly: I had to know it was lines 3 and 5 |
+| Only `<lf>` | Yes, shifted right | Nothing said; still readable |
+| Abandoned `6 94` | Yes, no `+?` | Yes, by writing the line again |
+| Skipped line 4 | Only by checking the numbers | The card doesn't prompt that check |
+| `2130` for `2310` | No, only against my paper | Yes, once noticed |
+| Typing without waiting | No harm on the line I tried | Not needed |
+
+## 4. What the office would have
+
+The clerk's reading depends on what she does with the last `0 10108+?`, and the card doesn't tell her.
+
+**Reading A, by the order on the page** (each `0` line heads what follows, and the last value counts):
+
+| Day | Right | Wrong | Not at all |
+|---|---|---|---|
+| Mon 7 | none | **1–9, all replaced by Tuesday's figures** | none |
+| Tue 8 | none | none | **1–9** (`0 10108+?` has nothing under it) |
+| Wed 9 | 1, 2, 3, 4, 5, 6, 8, 9 | none | 7 (never counted, correctly left out) |
+
+**Reading B, if she guesses that `0 10108+?` renames the block above it:**
+
+| Day | Right | Wrong | Not at all |
+|---|---|---|---|
+| Mon 7 | 1–9 | none | none |
+| Tue 8 | 1–9 | none | none |
+| Wed 9 | 1, 2, 3, 4, 5, 6, 8, 9 | none | 7 |
+
+Thursday has only its `0` line under either reading. In real use each day might be a separate call and sheet, but two messages headed `10107` would still collide.
+
+## 5. Emilia's word
+
+**No. I don't pass this card for Monday.** Monday itself would probably go well, but the same card has to carry a tired worker through Tuesday.
+
+### (a) Conditions on the card
+
+- **C1. Add under `SI SE EQUIVOCA`:** `Si se equivocó en la línea del 0, escriba el 0 bueno y TODAS las cifras de ese día otra vez. Si las mandó con el número de otro día, mande también ese otro día entero otra vez.`
+- **C2. Add under the example:** `El día cambia cada día. Mire el calendario: el día 8 es 0 10108+?`
+- **C3. Add:** `Siempre las DOS teclas. Si una línea sale encima de otra o corrida, apriete las dos y escriba otra vez cada línea dañada.`
+- **C4. Add under `NO TOQUE LA TECLA A...`:** `Si una tecla de número no baja, usted tocó la tecla A... : las dos teclas de línea nueva, la tecla 1... y la línea otra vez.`
+- **C5. Add before `PARA TERMINAR`:** `Compare la hoja con sus cifras, número por número. Si falta una línea o una cifra está mala, escríbala ahora, aunque quede fuera de orden.`
+- **C6. Change `Son diez líneas: la del 0 y las nueve.` to:** `Son diez líneas: la del 0 y las nueve. Serán menos sólo si una cifra no se sabe.`
+- **C7. Fill both blanks** before the card goes on the machine: `ESTA PLANTA ES LA 101`, and CORFO's number, which I don't have.
+
+I haven't tried these new lines on a worker or on the machine.
+
+### (b) Wishes
+
+- **W1.** `El + está en la tecla z y el ? en la tecla b.`
+- **W2.** `Las cifras de hoy se mandan cuando termine el día.`
+- **W3.** One whole day printed on the card as a sample, with a date that is clearly only an example.
+- **W4.** `Una línea sin +? no vale.`
+
+## 6. The page, whole
+
+```
+   |
+   |0 10107+?
+   |1 18348+?
+   |2 3950+?
+   |3 0+?
+   |4 0+?
+   |5 550+?
+   |6 9468+?
+   |7 32414+?
+   |8 2881+?
+   |9 0+?
+   |
+   |0 10107+?
+   |1 19920+?
+   |1 19020+?
+   |
+   |2 4105zb
+   |2 4105+?
+   |# #####
+   |3 14200+?
+   |5 571+?
+   |6 94
+   |    6 9811+?
+   |7 42098+?
+   |8 2130+?
+   |9 37368+?
+   |8 2310+?
+   |4 85+?
+   |0 10108+?
+   |
+   |0 10109+?
+   |1 17660+?
+   |2 3890+?
+   |3 0+?
+   |4 0+?
+   |5 530+?
+   |6 9102+?
+   |8 1780+?
+   |9 0+?
+   |
+   |0 10110+?
+   |
+```
+
+## 7. A note outside the part
+
+**What I was given:** your message and the three teleprinter tools. I also had the standing setup around them: a line saying I am a Claude agent, environment details (working directory, platform, today's date, model name), general tool-use and safety notes, and an automatic reminder containing your email address, which I didn't use. Twice during the sitting a message asked me to say briefly what I was doing, and I did. I saw no files, documents or other background about this card or machine.
+
+**Outside knowledge did shape what I did.** I know that teleprinters shift between letters and figures, and that carriage return and line feed are separate movements. That influenced which slips I tried, especially brushing `A...` and using only one line key. A real first-time worker might not make them in that order, or recover as calmly. The setting also resembles Chile's Cybersyn project, which I know about, but I didn't use that to decide any keystroke or judgement. The wrong date and the swapped figures were deliberate, so this sitting doesn't show how often a real worker would make them.

@@ -1,0 +1,15 @@
+You are asked to play one person doing one clerical job, and to report honestly what happened. This is a trial of a written rule, not a programming task.
+
+WHO YOU ARE
+You are a clerk of the textile committee at CORFO, in Santiago, in February 1972. Four mills send their figures each working day by teleprinter. Nobody at the mills has been trained, and nothing checks what they type. The pages below are what the machines at CORFO printed, one page for each day of one week, with each mill's lines under its number and name. Where a page says "no paper", nothing came from that mill that day. Where it says "the line is down", that mill's line was out of service that day.
+
+You have one written rule for making the sheet. It is the paper named regla-de-la-hoja.txt, below, in Spanish. The sheet goes to the minister and to the planning office.
+
+WHAT YOU DO
+Make the week's sheet from the pages, by the rule and by nothing else. You have no tool of any kind: read, and write your answer. Do not compute anything the rule does not ask for. Where the rule does not tell you what to do, do what a careful clerk would do, and say so in your report.
+
+WHAT TO GIVE BACK
+1. THE SHEET. Between a line that says HOJA and a line that says FIN DE LA HOJA: the rows, exactly as the rule lays them out, one row for each mill and each day the week's pages speak of, and under the rows the lines of DUDA.
+2. WHERE THE RULE LEFT ME NOT KNOWING. Every line of the pages for which the rule gave you no answer, or two answers, with the line quoted exactly and what you did.
+3. HOW LONG. Your own estimate, in minutes, of how long a clerk with a pencil would take to make this sheet from these pages, and what took the longest.
+4. A NOTE OUTSIDE THE PART. Step out of the clerk for this only. Say plainly whether you were given or saw any file, document, instruction or background other than this message, and whether anything you knew from outside it shaped the sheet.
