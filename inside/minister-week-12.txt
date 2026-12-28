@@ -1,0 +1,61 @@
+THE SAME SHEET ON TWO DESKS.
+P. Hillier, Santiago, to the minister. Week 12, Wednesday 2 February
+1972. One page, as he asked: what each office would do with the sheet
+that the other would not, and what Emilia would say the mills are owed.
+
+THE SHEET
+   Four mills, a row a day, nine figures, a dash for what did not
+   come, and the clerk's doubts under the rows.
+
+THE MINISTER'S OFFICE, AND NOT ODEPLAN
+   Reads along a row, the morning after.
+   Acts on one mill this week. Fibre in stock falling at one mill: a
+   lorry is sent to it before the others. Cloth made and not sent
+   out: somebody is asked where the lorries are. A dash is a
+   telephone call to that mill today.
+   Can live with a figure a twentieth wrong. Cannot live with a day's
+   delay.
+
+ODEPLAN, AND NOT THE MINISTER'S OFFICE
+   Reads down a column, over weeks.
+   Divides. Yarn for a metre and fibre for a kilogram of yarn, at
+   each mill as it is and not as the plan has it. From those, what
+   fibre and fuel each mill is given next quarter.
+   Can wait a week. Cannot live with a steady twentieth at one mill:
+   it moves that mill's norm, and its share with it. A dash is a hole
+   in a sum, and Sebastián must drop the week or fill it himself.
+
+WHERE THEY CROSS
+   The same figure serves both, and pulls the mill two ways. For the
+   minister's lorry a mill does best by a low stock today. For
+   ODEPLAN's share it does best by a high use every day. A mill that
+   does not know which office reads which figure will shade for the
+   one it fears more.
+   Sebastián would object to any figure the minister's office mends
+   by telephone and does not mend on the sheet. Thomas would have
+   each figure carry what it is for. Marcela would say no assembly
+   agreed that ODEPLAN reads.
+
+WHAT EMILIA WOULD SAY THE MILLS ARE OWED
+   1. Their own figures first. With no node that is her page, cut off
+      and left where the plant can read it. The card says so.
+   2. To see what CORFO made of them. Each mill's own row of the
+      sheet sent back to it the next morning, dashes and doubts
+      with it, before anybody acts on it. Then a slip is mended by
+      the mill and not guessed by the clerk.
+   3. To know who reads. The card names both offices.
+   4. To know what each figure is for: today's lorry, or next
+      quarter's share.
+   5. To change a figure. The last one sent stands, and the sheet
+      shows that it changed.
+   6. That a slip of the hand is counted against the form and not
+      against the worker.
+   The second costs the clerk four lines a morning, about seventy
+   characters each, on the lines that are there. It needs no node.
+   It is not ruled.
+
+ASKED OF THE MINISTER
+   Whether each mill's row goes back to it each morning.
+   Whether the card may name the two offices, as it does.
+   mills/nine-items.txt has the cost of nine items and three more
+   questions.

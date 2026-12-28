@@ -1,0 +1,36 @@
+EMILIA'S CARD FOR THE TELEPRINTER WITH NO NODE, CHECKED.
+P. Hillier, Santiago. Week 12, Tuesday 1 February 1972.
+The minister asked that the form on the card be the form my program
+takes. I read mills/tarjeta-a-mano-1.txt against INFORME, second
+writing. Charged as one answer, a quarter of an hour.
+
+THE SAME ON BOTH
+
+   The key 1... first. The item, one space, the figures, + and ?.
+   Item 0 is the plant's three figures and the day's two.
+   The two line keys kill a line. Letters spoil one.
+   The last keying of an item stands.
+   Six figures at the most.
+
+NOT THE SAME
+
+   Items 7, 8 and 9. On the card they are fibre in stock, fuel in
+   stock and cloth sent out. INFORME takes a 7 as the sector's
+   receipt, and an 8 or a 9 kills the line. So the card's form is
+   the pilot's form for items 0 to 6 and no further. What it costs to
+   make them one is on mills/nine-items.txt.
+   A nought. The card has her send 0 for nothing. INFORME takes
+   "3 0" as a figure, the same.
+   A day sent late. The card has her begin again with item 0. With
+   INFORME a new day in item 0 prints the old report and empties the
+   store. By hand nothing is emptied: the clerk has both days.
+   Nothing answers. That is the whole difference, and the card says
+   it.
+
+NOT CHECKED BY ME
+
+   The calling key, GA, the number, CORFO's name, the clearing key. I
+   have them from the Telégrafo's letter and from Monday at the
+   exchange, where I saw a call come in and none made by hand.
+   The card names the two offices that read. That is the minister's
+   to pass, not mine.

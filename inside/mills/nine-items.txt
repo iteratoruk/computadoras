@@ -1,0 +1,106 @@
+THE NINE ITEMS. WHAT THEY COST THE NODE AND THE WORKER.
+P. Hillier, Santiago. Week 12, Tuesday 1 February 1972.
+Thought out on paper. Nothing here is written, burned or tried.
+
+THE LIST, AS SEBASTIAN REVISES IT AT THE MINISTER'S WORD
+
+   0   the plant and the day, as before
+   1   cloth made                              metres
+   2   yarn made                               kilograms
+   3   fibre taken in                          kilograms
+   4   dyes and chemicals taken in             kilograms
+   5   fuel burned                             litres
+   6   electricity                             kilowatt-hours
+   7   fibre in stock when the day ends        kilograms
+   8   fuel in stock when the day ends         litres
+   9   cloth sent out                          metres
+
+   Items 1 to 6 are the pilot's six, in their order. 7, 8 and 9 are
+   the three the minister named. Whole numbers, six figures at most.
+   The units of 3 to 9 were never written down. They are written here
+   for the first time and they are asked of the minister below.
+
+WHO WOULD OBJECT, AND WHY
+
+   Sebastián would have a tenth: yarn in stock. Without it he cannot
+   tell a mill short of fibre from a mill whose spinning is behind.
+   He gives it up for the minister's nine.
+   Emilia: two of the three new items are a count of the store, every
+   day. That is somebody's walk, and it is not the worker at the
+   keyboard who makes it. Her cost is below.
+   Thomas: item 7 is the sector's receipt in the program. A figure
+   cannot mean one thing by hand and another to the node. He would
+   have the hand form and the node's form be one form before any node
+   stands on a line.
+
+BY HAND
+
+   It costs the node nothing. There is no node on these lines.
+
+IN THE NODE
+
+   The form on Emilia's card is not the form INFORME takes, in three
+   items. INFORME takes 7 as the receipt and does not count it as a
+   turn of hers. An 8 or a 9 kills her line. Items 0 to 6 are the
+   same on both.
+
+   From the listing, what nine items cost:
+   Program    ITEM no longer refuses 8 and 9         4 bytes out
+              ALL runs to ten items and not eight    1 byte in
+              EMPTY clears five registers, not four  1 or 2 in
+              her line moves from register 0 of
+              the second 4002 to register 1          5 bytes changed
+              So about 494 bytes still, and the 18 cells free
+              stay free, less what the receipt takes.
+   Data       ten items of eight cells               80 cells
+              her line                               16 cells
+              Six registers of the sixteen. A target for each of ten
+              items, in phase 2, is five more: eleven of sixteen. It
+              fits in the four 4002s on the board.
+   The receipt has no figure left. Three ways.
+      A. No receipt until a machine reads at the sector. COUNT's test
+         for it comes out, 5 bytes. Simplest, and nothing new to try.
+         The plant then sees what went up only on her own page.
+      B. The receipt is a turn of another form, begun with + . A new
+         branch in the check of form: 12 to 16 bytes by my guess, of
+         18 free. It can be tried at the bench. It is the one way
+         that keeps ten figures and a receipt, and it leaves the
+         PROMs full.
+      C. Eight items of the plant's and the receipt on 9. Two bytes
+         changed. Sebastián loses one item, and the hand form and the
+         node's form are one only if the card loses it too.
+   Hours      writing, 12 to 30 bytes                1½ to 4 hours
+              burning two 1702s whole                2 h 15
+              Two of the four unwritten 1702s go.
+              Trials after, at half an hour each.
+   I do not ask for it now. No node stands on these lines before the
+   gate.
+
+AT THE KEYBOARD
+
+   Ten lines a day: item 0 and nine figures. A line is the item, a
+   space, six figures at the most, + and ?, and the two line keys:
+   twelve keys at the most. A hundred keys a day, more or less.
+   By the rate her sittings have gone at, half a minute a turn and a
+   second a key: seven minutes at the machine when nothing slips.
+   The call is open all that time, with the minute before it for the
+   calling key, GA, the number and CORFO's name.
+   Nothing answers her. With the node a wrong line was refused at the
+   keyboard. By hand it goes to CORFO as it is, and the clerk reads
+   it or does not.
+
+WHAT EMILIA WOULD SAY THE NINE COST
+
+   The seven minutes are the least of it. Items 7 and 8 are a count
+   of the store at the end of every day. Item 9 is the dispatch book.
+   Three people's books come to one keyboard, and the worker who
+   types them answers for none of them. If the store is counted once
+   a week, items 7 and 8 are sums on six days, and the sheet does not
+   show which.
+
+ASKED OF THE MINISTER
+
+   The units of items 3 to 9, as above or as he has them.
+   Whether a stock that was not counted that day is sent as a sum or
+   not sent.
+   The receipt's way, A, B or C. It can wait for the gate.
