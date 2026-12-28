@@ -1,0 +1,143 @@
+# A request for a draw. Outside the seal. Peter never reads this.
+#
+# One of four, for the turn of weeks 12 to 15. It replaces request 0012, which was written for an
+# ordinary week and was withdrawn on 28 December 2026 before any number was given.
+# Christopher ruled on 28 December 2026 that turns are
+# four weeks long from week 12, and that the four requests are pushed together with the report that
+# closes week 11. He gives four numbers, one for each request: six throws of a die, in order.
+#
+# The room commits and pushes the four on their own, and makes no draw. In a second commit of its
+# own it lists them in outside/draws.md under "Requests waiting for a number", and pushes that.
+# Only then is Christopher asked. When week 15 opens, and not before, the room runs
+#
+#     outside/draw outside/draws/0013-week-15.toml <the number for this request>
+#
+# and commits and pushes the log on its own before Peter is told. A number in the room's hand is
+# not a draw made: the room does not work a roll out before its week.
+#
+# A roll of a die is
+#
+#     1 + (SHA-256 of "commit:number:die", read as a whole number, modulo the die's sides)
+#
+# commit   the full hash of the commit that last changed this file
+# number   Christopher's number for this request: six figures from 1 to 6, with no spaces
+# die      the name of the die
+#
+# The three are joined by colons and hashed as UTF-8.
+#
+# This is week 15's one request. It names every draw of the week.
+#   The part      Two nodes. Peter's, with twenty-two packages. The second, built by Armando's man and
+#                 on Peter's bench since Friday 28 January, with twenty-two: the same parts, and the two
+#                 1702s of the pilot's program.
+#   Written three weeks ahead or less, on 28 December 2026. What is seated when week 15 opens is not
+#                 yet known. If either node then holds other packages than the twenty-two listed, that
+#                 node's die for which package is void, and goes into the next batch with a new list.
+#   The street    The room has marked the week: two hundred Mapuche leaders gather before the Senate on
+#                 Tuesday 22 February. La Nación of 18 and 23 February, by a lookup's reading. See
+#                 outside/calendar-1972.md. A closing would begin on that Tuesday and run three working
+#                 days, or more by its die, into week 16 if it must.
+#   The gate    Flores means to take the phase 0 gate at the end of week 14. If he does, this week is the
+#                 first after it. Its odds are then the next phase's, which the room does not hold, and a
+#                 feast for the gate and the purse are due. None of the three is known. This request is
+#                 written at the odds of phase 0. If the gate is taken, every die here is void and goes
+#                 into the next batch. That is the rule of 28 December 2026 applied to its own turn.
+#   No feast on the calendar closes a day. The line is not drawn in phase 0. No order is with the
+#   courier: if Flores approves one in the turn, its suitcase has a request of its own.
+#   What the mills send by hand from 7 February is not in this request. Its seed is not settled.
+
+draw = "Week 15: the part in two nodes, and the street in a marked week"
+applies = "The start of week 15, Monday 21 February 1972"
+node = "Two nodes, each as built to sheets 1 to 5, each with twenty-two packages seated: fifteen TTL, the 4004, four 4002-1 and two 1702s."
+odds = "Phase 0. One chip dies in one node-week in a hundred, and each package is as likely as another. The street closes the bench one week in four when the week is marked. A closing is three days from the event's own day, and the die for more may make it four, or five working days in a row."
+
+# The part, Peter's node. One roll of a die of a hundred sides for the node's week.
+[[die]]
+name = "part-first"
+sides = 100
+[die.faces]
+dies = [1]
+lives = [2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24, 25, 26, 27, 28, 29, 30, 31, 32, 33, 34, 35, 36, 37, 38, 39, 40, 41, 42, 43, 44, 45, 46, 47, 48, 49, 50, 51, 52, 53, 54, 55, 56, 57, 58, 59, 60, 61, 62, 63, 64, 65, 66, 67, 68, 69, 70, 71, 72, 73, 74, 75, 76, 77, 78, 79, 80, 81, 82, 83, 84, 85, 86, 87, 88, 89, 90, 91, 92, 93, 94, 95, 96, 97, 98, 99, 100]
+
+# Which package, Peter's node. Rolled only if a part dies there: one roll of a die of twenty-two sides.
+[[die]]
+name = "which-first"
+sides = 22
+only_if = { die = "part-first", face = "dies" }
+[die.faces]
+"U1, 7404, the oscillator" = [1]
+"U2, 7493, divide by eight" = [2]
+"U3, 74123, two one-shots" = [3]
+"U4, 74123, two one-shots" = [4]
+"U5, 7404, the bus brought to TTL" = [5]
+"U6, 7493, counts the steps" = [6]
+"U7, 7442, tells the steps apart" = [7]
+"U8, 7402, the latch strobes" = [8]
+"U9, 7475, address bits 0 to 3" = [9]
+"U10, 7475, address bits 4 to 7" = [10]
+"U11, 7475, the chip number" = [11]
+"U12, 7442, picks the PROM" = [12]
+"U13, 7400, M1 and M2" = [13]
+"U14, 7403, the high four bits" = [14]
+"U15, 7403, the low four bits" = [15]
+"U16, 4004" = [16]
+"U17, 4002-1, with the line on it" = [17]
+"U18, 4002-1" = [18]
+"U19, 4002-1" = [19]
+"U20, 4002-1" = [20]
+"the first socket, 1702, the sixth writing" = [21]
+"the second socket, 1702, mend B, the line end and the two mends" = [22]
+
+# The part, the second node. One roll of a die of a hundred sides for the node's week.
+[[die]]
+name = "part-second"
+sides = 100
+[die.faces]
+dies = [1]
+lives = [2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24, 25, 26, 27, 28, 29, 30, 31, 32, 33, 34, 35, 36, 37, 38, 39, 40, 41, 42, 43, 44, 45, 46, 47, 48, 49, 50, 51, 52, 53, 54, 55, 56, 57, 58, 59, 60, 61, 62, 63, 64, 65, 66, 67, 68, 69, 70, 71, 72, 73, 74, 75, 76, 77, 78, 79, 80, 81, 82, 83, 84, 85, 86, 87, 88, 89, 90, 91, 92, 93, 94, 95, 96, 97, 98, 99, 100]
+
+# Which package, the second node. Rolled only if a part dies there: one roll of a die of twenty-two sides.
+[[die]]
+name = "which-second"
+sides = 22
+only_if = { die = "part-second", face = "dies" }
+[die.faces]
+"U1, 7404, the oscillator" = [1]
+"U2, 7493, divide by eight" = [2]
+"U3, 74123, two one-shots" = [3]
+"U4, 74123, two one-shots" = [4]
+"U5, 7404, the bus brought to TTL" = [5]
+"U6, 7493, counts the steps" = [6]
+"U7, 7442, tells the steps apart" = [7]
+"U8, 7402, the latch strobes" = [8]
+"U9, 7475, address bits 0 to 3" = [9]
+"U10, 7475, address bits 4 to 7" = [10]
+"U11, 7475, the chip number" = [11]
+"U12, 7442, picks the PROM" = [12]
+"U13, 7400, M1 and M2" = [13]
+"U14, 7403, the high four bits" = [14]
+"U15, 7403, the low four bits" = [15]
+"U16, 4004" = [16]
+"U17, 4002-1, with the line on it" = [17]
+"U18, 4002-1" = [18]
+"U19, 4002-1" = [19]
+"U20, 4002-1" = [20]
+"the first socket, 1702, the pilot's program" = [21]
+"the second socket, 1702, the pilot's program" = [22]
+
+# The street. A marked week: one roll of a die of four sides.
+[[die]]
+name = "street"
+sides = 4
+[die.faces]
+closed = [1]
+open = [2, 3, 4]
+
+# The die for more. Rolled only if the street closes the bench: one roll of a die of six sides.
+[[die]]
+name = "more"
+sides = 6
+only_if = { die = "street", face = "closed" }
+[die.faces]
+"three days" = [1, 2, 3]
+"four days" = [4, 5]
+"five working days in a row" = [6]
