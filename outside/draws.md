@@ -36,10 +36,9 @@ The tool cannot know when Christopher gave his number. It proves that the reques
 
 | Request | Applies | Note |
 |---|---|---|
-| `outside/draws/0009-week-12.toml` | The start of week 12, Monday 31 January 1972 | The part in two nodes and the street, for a week that is not marked. One of four for the turn of weeks 12 to 15. Asked of Christopher on 28 December 2026. It is drawn when its week opens and not before. |
-| `outside/draws/0010-week-13.toml` | The start of week 13, Monday 7 February 1972 | The part in two nodes and the street, for a week that is not marked. One of four for the turn of weeks 12 to 15. Asked of Christopher on 28 December 2026. It is drawn when its week opens and not before. |
-| `outside/draws/0011-week-14.toml` | The start of week 14, Monday 14 February 1972 | The part in two nodes and the street, for a week that is not marked. One of four for the turn of weeks 12 to 15. Asked of Christopher on 28 December 2026. It is drawn when its week opens and not before. |
-| `outside/draws/0013-week-15.toml` | The start of week 15, Monday 21 February 1972 | The part in two nodes and the street, for a marked week. It replaces request 0012, withdrawn on 28 December 2026 when the calendar for 1972 marked the week. Asked of Christopher on 28 December 2026. It is drawn when its week opens and not before. Void if the gate is taken at the end of week 14. |
+| `outside/draws/0010-week-13.toml` | The start of week 13, Monday 7 February 1972 | The part in two nodes and the street, for a week that is not marked. One of four for the turn of weeks 12 to 15. Asked of Christopher on 28 December 2026. It is drawn when its week opens and not before. Christopher's number, given on 28 December 2026: 141155. It is not worked out until the week opens. |
+| `outside/draws/0011-week-14.toml` | The start of week 14, Monday 14 February 1972 | The part in two nodes and the street, for a week that is not marked. One of four for the turn of weeks 12 to 15. Asked of Christopher on 28 December 2026. It is drawn when its week opens and not before. Christopher's number, given on 28 December 2026: 322645. It is not worked out until the week opens. |
+| `outside/draws/0013-week-15.toml` | The start of week 15, Monday 21 February 1972 | The part in two nodes and the street, for a marked week. It replaces request 0012, withdrawn on 28 December 2026 when the calendar for 1972 marked the week. Asked of Christopher on 28 December 2026. It is drawn when its week opens and not before. Void if the gate is taken at the end of week 14. No number is given: Christopher gives it at the gate. |
 
 ## Draws due later, with no request yet
 
@@ -144,4 +143,18 @@ The tool writes each draw below this line. A request named here has been drawn a
 - part: 19 of 100, lives
 - which: not rolled. It is rolled only if part is dies.
 - street: 5 of 20, open
+- more: not rolled. It is rolled only if street is closed.
+
+### Week 12: the part in two nodes, and the street
+
+- Request: `outside/draws/0009-week-12.toml`
+- Commit of the request: `5ec8476c3bd0363d1002302e0ee06dc5cbca591b`
+- Commit that recorded the asking: `1100eee82c6adf09a437dfca8ba37e672bceb20b`
+- Christopher's number: 453432
+- A roll is 1 + (SHA-256 of "commit:number:die", read as a whole number, modulo the die's sides).
+- part-first: 36 of 100, lives
+- which-first: not rolled. It is rolled only if part-first is dies.
+- part-second: 40 of 100, lives
+- which-second: not rolled. It is rolled only if part-second is dies.
+- street: 14 of 20, open
 - more: not rolled. It is rolled only if street is closed.
