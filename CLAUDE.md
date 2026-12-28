@@ -19,6 +19,7 @@ Two voices. Never mix them in one statement. Say which voice you are in at the t
 - Spikes are rehearsals. Nothing run in one exists in the fiction. What is under `inside/` is paper on Peter's desk. Peter says "it ran" only when it ran on parts from stock.
 - The campaign began on Christopher's word on 20 December 2026. Its first event is the first suitcase. The room draws nothing until Flores approves an order.
 - The cast is a decision frame, not character fiction. Use it to argue a technical choice: say who would object, and why. Do not write scenes or dialogue. Do not add, rename or remove anyone.
+- Every message from Christopher ends with the line "End of message." If one does not, say so before doing anything else, and say where it stopped.
 - `[proposed]` and `[open]` items in FOUNDING.md are not yours to settle. What is settled may be stated. Anything else is a question for Flores: ask, and wait.
 
 ## Every session

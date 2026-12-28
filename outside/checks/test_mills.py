@@ -231,11 +231,11 @@ class MillsDrawnFromTheSeed(unittest.TestCase):
                 for chance in (habits.forgets, habits.late, habits.nothing, habits.slips):
                     self.assertTrue(0 <= chance <= 0.5)
 
-    def test_no_mill_is_larger_than_the_one_mill_whose_quarter_was_printed(self):
-        # Sumar's cotton plant wove 3,400,000 metres in the first quarter of 1972: La Nación, 19 January 1973.
+    def test_no_mill_is_larger_than_the_one_mill_whose_plan_was_printed(self):
+        # Sumar's cotton plant, planned for 1973: 21,600,000 metres in the year, and a year is 305 working days.
         for seed in range(50):
             for one_mill in drawn(f"seed {seed}", NAMES):
-                self.assertTrue(10000 <= one_mill.capacity <= 43600)
+                self.assertTrue(10000 <= one_mill.capacity <= 70800)
 
 
 class ThePaperOnFile(unittest.TestCase):

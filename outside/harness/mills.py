@@ -20,7 +20,9 @@ Everything hidden is a function of the seed: one roll for each question, taken a
 from a hash of the seed and the question's own name. Christopher holds the seed.
 
 The figures are the room's own. One printed figure bounds them: no mill is larger than Sumar's
-cotton plant, which wove 3,400,000 metres in the first quarter of 1972.
+cotton plant was planned to be in 1973, at 21,600,000 metres of cloth in the year. That is one
+plant, one year, three kinds of cloth together, and a plan and not an output: La Nación, January
+1973, in outside/exams/march-1973.md. A year of six-day weeks less its holidays is 305 days.
 """
 import hashlib
 import os
@@ -36,7 +38,7 @@ LETTERS = str.maketrans("1234567890+?", "qwertyuiopzb")  # the letters on her fi
 SLIPS = ("in letters", "no space", "no end", "twice")
 WORKS = (0, 1, 2, 3, 4, 5)
 MOST = 999999
-LARGEST = 43600  # metres a working day: 3,400,000 in a quarter of 78 working days
+LARGEST = 70800  # metres a working day: 21,600,000 in a year of 305 working days
 
 
 @dataclass(frozen=True)

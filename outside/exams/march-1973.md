@@ -1,6 +1,6 @@
 # The exam of March 1973: balancing one family of goods
 
-Outside the seal. Drafted by the room on 28 December 2026, on Christopher's word of that day. Peter never reads it. It is not settled: Christopher settles it, and after that it is not changed, only added to by a commit that says why.
+Outside the seal. Drafted by the room on 28 December 2026, on Christopher's word of that day. Peter never reads it. **Settled by Christopher on 28 December 2026.** It is settled as drafted, with the room's words against it kept in it. It is fixed. It is not changed, only added to by a commit that says why. What Beer and Winn say is owed, as additions.
 
 It examines rung 2 for cloth. FOUNDING.md section 6 has phase 2 deliver this: "Given a target for final output, the network returns what each plant must make and where the shortfalls are, overnight."
 

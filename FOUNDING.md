@@ -290,7 +290,7 @@ Nothing inside the system may know more economics than the team could.
 
 ### October [settled]
 
-The truckers' strike of October 1972 is kept as a named scenario, not as narrative. Phase 1 is due in September, so October is the stress test of rung 1 and the argument for rung 2: half the lines down, plants reporting late, the sector machine working from what it has. It is written as scenarios in Emilia's seat. Any fiction about what it meant lives in its own marked section and is Christopher's to write.
+The truckers' strike of October 1972 is kept as a named scenario, not as narrative. Phase 1 is due in September, so October is the stress test of rung 1 and the argument for rung 2: plants reporting late, the sector machine working from what it has. "Half the lines down" stood here and is struck, by Christopher on 28 December 2026. No source has a telex or telephone line cut in October 1972: the roads were closed, and the lines carried the answer to it. The exam is `outside/exams/october-1972.md`, scenario R, by the record. It is written as scenarios in Emilia's seat. Any fiction about what it meant lives in its own marked section and is Christopher's to write.
 
 ## 7. The ledger
 
@@ -481,6 +481,10 @@ The project is played under fragile political and economic conditions. Part of t
 - There is no draw for people.
 - **[settled]** The rule against draws for people covers the cast. The plants are the country: what a mill sends, shades, forgets, sends late or does not send may be drawn. Ruled by Christopher on 28 December 2026.
 - **[settled]** From week 12 a turn is four weeks long. When a turn closes, the requests for the next four weeks are pushed together and Christopher gives four numbers, one for each. The room runs on, and stops only for a decision that is his. A die that depends on something not yet known goes into the next batch. Ruled by Christopher on 28 December 2026. What the room said is wrong with it is in section 10.
+- **[settled]** A turn runs to the next gate or for four weeks, whichever is sooner. A number is worked out only when its week opens. A roll names a place in the list of what is seated, and the list is read when that week opens. An order inside a turn is a stop. Ruled by Christopher on 28 December 2026, on what the room said was wrong with four-week turns.
+- **[settled]** Institutions outside the cast are the country, as the plants are. The Telégrafo, Havana, Sweden, ODEPLAN's office, the mills' managers and the parties may answer late, in part, or ask for something first. When an answer arrives may be drawn. What it says is settled by Christopher. Ruled by him on 28 December 2026.
+- **[proposed]** The die for when an answer arrives, in phase 0. One die of six sides in each week's request, named for the letters and questions sent to an institution in the week before. On 1 to 4 each is answered in that week. On 5 the answers come a week later. On 6 they come two weeks later. With nothing sent the die is void. It is one die for a week and not one for a letter, so that a letter sent inside a turn is not a stop. What is wrong with it: the room says what counts as a question sent, a week's letters to Sweden and to the Telégrafo arrive together, and an answer that comes "in part" is not on the die at all. That last is what an answer says, and is Christopher's.
+- **[settled]** The line die falls on the four lines to CORFO from Monday 7 February 1972, at phase 0's odds: each plant, each day, down one day in twenty. Ruled by Christopher on 28 December 2026. The line that reads "no line draw before the pilot" below is overtaken by it: sending by hand is the pilot's beginning.
 - **[settled]** The campaign began on Christopher's word on 20 December 2026. Its first event will be the first suitcase. No draw has been made, and none is made until Flores approves an order.
 - **[settled]** A purse cut falls on the next phase's allowance. Ruled by Flores on 20 December 2026.
 - **[settled]** In a short suitcase each unit is drawn separately, and arrives or does not at even odds. A unit that does not arrive is not paid for: the seller could not fill it. The trip is paid in full. A unit is one piece and a lot is one unit. Ruled by Christopher on 20 December 2026.
@@ -1996,15 +2000,16 @@ The entries for the poster, for the later notice, for the byte that takes and fo
 - The sector machine for thirty plants. `inside/sector-machine.txt`. The memory waits for Quintana.
 - Whether Jones's emulator stands beside Open SIMH as a second core. A copy is kept. Nothing runs it (section 10).
 - The family of goods for phase 2.
-- What Peter measures and is told at the Santiago exchange in week 12. `outside/letters/exchange-visit-draft.md`: two measures and eight lines with choices. Whether the box is passed is among them. Peter does not go until it is settled.
-- The design of spike 6. `outside/economy/design.md`: who holds the seed, who makes the sheet, whether the line die falls on the four lines to CORFO, the ranges, the mill's week, and the plants' numbers.
-- The two exams. `outside/exams/`. In October: by the record, with no line cut, or by section 6, with half the lines down. In March: three kinds of cloth or more, and the quarter.
-- Three rules for phase 1. `outside/phase-1-rules-draft.md`.
-- Who writes Emilia's card for the four mills. Peter's check of it is owed before Monday 7 February 1972.
+- Four rules for phase 1, and two narrower rules for a marked week. `outside/phase-1-rules-draft.md`. For the gate.
 - Week 15 of the turn, if the gate is taken at the end of week 14 (section 10).
-- Whether weeks 12 and 14 are marked. The room read them as not marked: one trade and one plant stopped (`outside/calendar-1972.md`). Their requests wait for numbers as ordinary weeks.
-- What a marked week is in phase 1, when twenty-six weeks of thirty-five are marked by the present words.
-- Whether the pages as built are to carry a figure for the clock's three trimmers. It would be invented.
+- The die for when an institution's answer arrives (section 8, proposed).
+- What Peter's meter shows in the loop of the teleconectador on his bench, with its local key down: the volts and the milliamperes. No source is on the shelf. Sheets 3 and 4 wait for it.
+- When the Telégrafo's relay comes, and when Sweden answers on a line closed to every caller but one.
+- The units of items 3 to 9, and whether a stock not counted that day is sent as a sum. `inside/mills/nine-items.txt`.
+- Whether each mill's row of the sheet goes back to it each morning, and whether the card may name the two offices. `inside/minister-week-12.txt`.
+- The receipt's place once ten figures are items: none, a turn begun with +, or eight items and the receipt on 9. `inside/mills/nine-items.txt`. For the gate.
+- Numbers for requests 0014 and 0015, the line dice of weeks 13 and 14.
+- FOUNDING put in order: the rules in one place and the history in a log. `outside/founding-in-order-proposal.md`. Nothing is changed until Christopher says.
 
 ## 14. What was checked
 

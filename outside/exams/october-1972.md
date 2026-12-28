@@ -1,6 +1,6 @@
 # The exam of October 1972: seeing under the strike
 
-Outside the seal. Drafted by the room on 28 December 2026, on Christopher's word of that day. Peter never reads it. It is not settled: Christopher settles it, and after that it is not changed, only added to by a commit that says why.
+Outside the seal. Drafted by the room on 28 December 2026, on Christopher's word of that day. Peter never reads it. **Settled by Christopher on 28 December 2026.** Scenario R, by the record: no line was cut. Scenario F stays on the page as what was not chosen. It is fixed. It is not changed, only added to by a commit that says why. What Beer and Winn say is owed, as additions.
 
 It examines rung 1. Phase 1 is due in September 1972 with twenty mills reporting each day. October is the month in which that is tried by the country.
 
