@@ -36,7 +36,7 @@ The tool cannot know when Christopher gave his number. It proves that the reques
 
 | Request | Applies | Note |
 |---|---|---|
-| `outside/draws/0008-week-11.toml` | The start of week 11, Monday 24 January 1972 | The part and the street, for a week that is not marked. Asked of Christopher on 27 December 2026. |
+| None | | Request 0008 was drawn on 28 December 2026. The request for week 12 is pushed with the report that closes week 11. |
 
 ## Draws due later, with no request yet
 
@@ -130,3 +130,15 @@ The tool writes each draw below this line. A request named here has been drawn a
 - which: not rolled. It is rolled only if part is dies.
 - street: 1 of 4, closed
 - more: 6 of 6, the whole week
+
+### Week 11: the part and the street
+
+- Request: `outside/draws/0008-week-11.toml`
+- Commit of the request: `c7381e5b59b448ec45bd4449d9baf175de8ecd61`
+- Commit that recorded the asking: `24dc1226ec5c96bc15469fd45c3c62e2de0d02a3`
+- Christopher's number: 222324
+- A roll is 1 + (SHA-256 of "commit:number:die", read as a whole number, modulo the die's sides).
+- part: 19 of 100, lives
+- which: not rolled. It is rolled only if part is dies.
+- street: 5 of 20, open
+- more: not rolled. It is rolled only if street is closed.
