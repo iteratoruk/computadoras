@@ -1,0 +1,63 @@
+REGLA PARA LA HOJA. SEGUNDA.
+P. Hillier, Santiago. Semana 12, jueves 3 de febrero de 1972.
+Es la primera con la regla 10, que es nueva.
+Para quien hace la hoja en el comité textil, desde el lunes 7 de
+febrero. La hoja va al ministro y a ODEPLAN.
+
+LO QUE LLEGA
+   Cada planta manda diez líneas por día. La primera es la planta y
+   el día:   0 10107+?   es la planta 101, el día 7.
+   Las otras nueve son:  número de la lista, espacio, cifra,  +?
+      1 tela hecha            4 tinturas recibidas    7 fibra en bodega
+      2 hilado hecho          5 combustible gastado   8 combustible en bodega
+      3 fibra recibida        6 electricidad          9 tela despachada
+
+LA HOJA
+   Una fila por planta y por día. Trece columnas, separadas por
+   espacios: la planta, el día del mes, y las nueve cifras en el
+   orden de la lista.
+      101 07 18348 3950 0 0 550 9468 32414 2881 0
+   Lo que no llegó es una raya:  -
+      102 07 21050 - 0 0 610 11200 - 3100 21050
+   Una planta de la que no llegó nada tiene su fila con nueve rayas.
+
+REGLAS
+ 1. Copie. No calcule. Ninguna cifra de la hoja es suya.
+ 2. Nunca ponga una cifra que no llegó. Ni la de ayer, ni un
+    promedio, ni un cero. Un cero es una cifra: se pone sólo si la
+    planta mandó 0.
+ 3. El día de la fila es el día que dice la línea del 0, no el día
+    en que llegó. Un día atrasado va en su propia fila.
+ 4. Si una cifra llega dos veces para la misma planta y el mismo
+    día, vale la última.
+ 5. Una línea con letras donde van cifras se escribió sin la tecla de
+    cifras. Las letras están en las mismas teclas:
+       q w e r t y u i o p   son   1 2 3 4 5 6 7 8 9 0
+       z es +    b es ?
+    Si TODA la línea se lee así, léala y anótela en DUDAS.
+    Si queda una sola letra que no es de ésas, es una raya.
+ 6. Una línea sin espacio: la primera cifra es el número de la
+    lista y el resto es la cifra. Anótela en DUDAS.
+ 7. Una línea sin  +?  al final: si la línea siguiente empieza
+    bien, tómela. Anótela en DUDAS.
+ 8. Lo que no se pueda leer con estas reglas es una raya. No adivine.
+ 9. Una fila que cambió después de entregada se escribe otra vez,
+    entera, en la hoja siguiente. Vale la última.
+10. Usted sabe en qué día llegó cada página. La planta puede
+    equivocarse en el día de la línea del 0.
+    Si llega un día entero para una planta y ese día ya tiene cifras
+    en la hoja, vale lo último, como en la regla 4. Pero anote:
+       DUDA 101 07 - día repetido
+    Si además no llegó nada de esa planta con el día de la página,
+    anote otra:
+       DUDA 101 08 - no llegó. Puede estar en el día 07.
+    No mueva cifras de un día a otro. El ministerio pregunta a la
+    planta.
+
+DUDAS
+   Debajo de las filas, una línea por cada duda: la planta, el día,
+   el número de la lista, y qué pasó. Empiece cada una con la
+   palabra DUDA. Ejemplos:
+      DUDA 103 08 4 llegó en letras
+      DUDA 101 09 - no llegó nada. Línea cortada o planta callada.
+   La cuenta de las dudas es parte de la hoja. El ministro la lee.

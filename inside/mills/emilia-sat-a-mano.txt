@@ -1,0 +1,74 @@
+EMILIA AT A TELEPRINTER WITH NO NODE, WITH HER OWN CARD.
+P. Hillier, Santiago. Week 12, Thursday 3 February 1972.
+She sat at the store's teleprinter with nothing in its loop that
+answers, the first card fixed to it, and a paper of three days'
+figures for plant 101. No line: the calling key, GA, the number and
+the clearing key were not tried. Three quarters of an hour, 38 turns,
+369 keys. What follows is hers, set down by me.
+
+WHAT SHE DID
+
+   Monday's ten lines, by the card. All ten whole and right.
+   Tuesday as a tired worker. She copied the card's example for the
+   line of 0, and so sent Tuesday under the 7. She sent 19920 for
+   19020 and mended it. She touched A... twice, used one line key in
+   place of two, left a line unfinished, missed item 4 and put it in
+   at the end, sent 2130 for 2310 and mended it. Then she saw the
+   day, and sent 0 10108 after the figures.
+   Wednesday, a day late, with fibre in stock not counted and not
+   sent: nine lines, right. Then Thursday's line of 0.
+
+WHAT THE OFFICE WOULD HAVE
+
+   Monday and Wednesday right. Tuesday depends on the clerk. If each
+   line of 0 heads what follows it and the last figure stands,
+   Monday's nine figures are replaced by Tuesday's and Tuesday has
+   none. If the clerk guesses that the last line of 0 names the block
+   above it, all three days are right. The card did not tell her
+   which, and my rule for the sheet gives the first.
+
+HER WORD
+
+   No. She does not pass the first card for Monday. Monday would go
+   well. The card has to carry a tired worker through Tuesday.
+
+HER CONDITIONS ON THE CARD, six lines and the blanks
+   1. A wrong line of 0: the right 0 and all that day's figures
+      again, and the other day again whole if it was spoiled.
+   2. Under the example: the day changes each day.
+   3. Always the two line keys, and what to do with a line printed
+      over another.
+   4. A figure key that will not go down: she touched A...
+   5. Before the clearing key: compare the page with her figures,
+      number by number.
+   6. Ten lines, fewer only if a figure is not known.
+   7. The plant's number and CORFO's number written in before a card
+      goes on a machine.
+   They are in mills/tarjeta-a-mano-2.txt, in her words and where she
+   said.
+
+HER WISHES, not on the card
+   That the card say + is on the key z and ? on the key b.
+   That today's figures are sent when the day ends.
+   One whole day printed on the card as a sample, with a date that
+   is plainly only an example.
+   That a line with no +? does not count.
+
+WHAT I TAKE FROM IT
+
+   The line of 0 is the weak place of the form by hand. Every other
+   slip spoils one figure. A wrong 0 moves nine, and puts them on top
+   of nine good ones.
+   The node as it is does no better. INFORME takes yesterday's day
+   keyed again as the same day: it is counted, nothing is emptied,
+   and today's figures go over yesterday's in the store. Trial 6
+   showed it this morning and I did not see what it meant until she
+   sat. Only something that knows the date can catch it. The clerk
+   does: she knows on which day a page came.
+   So the rule for the sheet has a tenth rule from today.
+   mills/regla-de-la-hoja-2.txt.
+   The second card is not tried. She sits again on Friday.
+
+CHARGED
+   Her sitting                                   three quarters of
+                                                 an hour
