@@ -1,0 +1,42 @@
+TRIALS AT THE BENCH, WEEK 12. THE SECOND NODE.
+P. Hillier, Santiago. The pilot's program, INFORME, second writing,
+494 bytes, as burned in week 10. The store's teleprinter in its loop.
+The full stop of the report prints on this machine as the figure of M,
+and I write it as a stop.
+
+TRIAL 4. Monday 31 January, afternoon. The case I did not strike on
+Friday, and the case their engineer gave me this morning.
+
+   The report keyed first:
+   (1...) 0 space 4 1 7 2 8 + ?                  0 41728 . 1
+   (1...) 1 space 3 4 0 + ?                      1 340 . 2
+   A call. The time and who are you              no answer
+   An answer-back of figures alone, after
+   its own line keys:
+   (cr) (lf) (1...) 4 space 1 7                  4 17 on the page
+   The sector, forgetting its line keys: + ?     4 17 . 3
+      Taken. Item 4 is now 17, and counted as a turn of hers. This is
+      the case I named on Friday, and the listing had it right.
+   (1...) + ?                                    0 41728 . 1
+                                                 1 340 . 2
+                                                 4 17 . 3
+   A second call. (cr) (lf), the time and who
+   are you                                       no answer
+   An answer-back as the Telégrafo sets it, the
+   number and then the name in letters:
+   (cr) (lf) (1...) 4 0 4 1 7 space (A...)
+   y a r u r                                     40417 yarur
+   The sector, forgetting its line keys:
+   (1...) + ?                                    no answer
+   (cr) (lf) + ?                                 the report, as it was
+
+   So the one way to a false turn is an answer-back of figures alone,
+   and the Telégrafo sets none: the name is in letters and stands
+   last. With their form the node takes nothing, line keys or none.
+   The claim stands: no byte for what a call brings. It rests on the
+   answer-back's form, which is theirs to keep and not mine.
+   Not on a line. The characters came from her keyboard.
+
+CHARGED
+
+   Trial 4                                       half an hour

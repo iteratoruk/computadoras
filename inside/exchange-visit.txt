@@ -1,0 +1,86 @@
+AT THE SANTIAGO EXCHANGE. WHAT THE METER SHOWED AND WHAT I WAS TOLD.
+P. Hillier, Santiago. Week 12, Monday 31 January 1972.
+The morning, at the Telégrafo's exchange, with their engineer, at a
+subscriber's test line with a teleconectador and a machine on it and
+my meter in the pair. Four hours with the going and coming. What I
+measured I write as measured. What he said I write as said.
+
+MEASURED
+
+   The pair open, nothing on it                 120 volts
+   One wire of the pair                         at earth
+   At rest, the unit on the line                about 5 mA
+   After the calling key                        about 40 mA, and
+                                                about four tenths of a
+                                                second later the
+                                                needle goes the other
+                                                way round
+   A call coming in                             the needle the other
+                                                way round, and 40 mA
+   The far end clears                           5 mA, the first way
+                                                round. The gap before
+                                                it is too short for a
+                                                meter
+   All as their letter had it. The 120 volts and the earthed wire are
+   new to me.
+
+SAID BY THEIR ENGINEER
+
+ 1. The unit has a local key. With it down her machine works by
+    itself on current from the unit. The pair stays at rest, and a
+    call can still come: the unit starts the motor.
+ 2. At rest the unit has the machine off the pair. Nothing the
+    machine does then reaches the pair.
+ 3. On a line to CORFO the unit holds the line while the mill works
+    by itself. CORFO's machine sees nothing and is quiet.
+ 4. The time is printed as 09.11.
+ 5. An answer-back is set by the Telégrafo in the machine when it is
+    installed. The subscriber cannot change it. Twenty characters at
+    the most: the number first, then the name in letters.
+ 6. A line closed to every caller but one: not at this exchange
+    today. He will ask Sweden.
+ 7. A relay: yes. The Telégrafo gives one of its own on rent, and its
+    man fits it. What it wants to drive it is on its label. I read it
+    when it comes.
+ 8. The box: not this month. He wants a drawing first, and a second
+    visit, no sooner than week 14.
+
+WHAT IT DOES TO MY PAPERS
+
+   The node's place is between the unit and her machine, in the
+   unit's own loop. It is not on the Telégrafo's pair at all. The
+   unit meets the exchange, and the node meets only the unit.
+   So nothing of ours stands at 120 volts with one side earthed. The
+   two ways I priced on line.txt for getting into their pair, and the
+   one the minister refused, were all for the wrong place.
+   The hand switch of sheet 3 goes. The unit's local key does what it
+   did, and Emilia's rule is kept by a key the Telégrafo made.
+   The 150 volts of sheet 4 stay or go by one thing I did not
+   measure: what the unit gives her machine with the local key down,
+   in volts and in milliamperes, and whether a second thing in that
+   loop takes too much of it. Their test line had no place to put the
+   meter there. The unit that came to my bench today will tell me.
+   Not measured yet.
+   What the node hears when a call comes is as I had it on line.txt,
+   with the time and the answer-back now in a known form.
+   An answer-back of figures alone cannot be: the name is in letters.
+   That is tried today, trial 4.
+   The caller who is not the sector stays. Any subscriber with the
+   number can key a turn. It stands as a risk until Sweden answers.
+
+WHAT CANNOT BE BEFORE THE GATE, MORE SURELY THAN ON FRIDAY
+
+   No node on any line. The second visit is no sooner than week 14,
+   and he passes nothing before it.
+
+OWED BY ME
+
+   The unit's own loop measured on my bench.
+   A drawing for their engineer: where the node stands, and what
+   stands between it and his relay. It cannot be finished before the
+   relay's label is read.
+   Sheet 3 drawn again from that. Sheet 4 after it.
+
+ASKED OF THE MINISTER
+
+   Nothing. This is for his knowledge before the gate.
