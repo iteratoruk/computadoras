@@ -1,17 +1,19 @@
 #!/usr/bin/env python3
-"""What the mills send by hand on one day. Outside the seal.
+"""What the mills send by hand. Outside the seal.
 
-    outside/mills <the seed> <a day, as 1972-02-07>
-    outside/mills --account <the seed> <a day>
+    outside/mills <the seed> <the first day> <the last day>      Christopher runs this, once a turn
+    outside/mills --open <a day>                                 the room runs this, when the day comes
 
-The first prints what comes over the four lines to CORFO on that day, mill by mill, as the
-teleprinters there print it: the day's own sending, and before it any that is a day late. It
-shows nothing else. That paper is all that the clerk, the sheet and the bench may have.
+The first writes each working day's paper, from the first day to the last, to its own file under
+outside/economy/paper/, as the teleprinters at CORFO print it. It prints the days it wrote and
+nothing of what is in them. A day already on file is not written again. The stock of each mill
+runs on from the first day of all, which is in outside/economy/mills.toml, so a later turn needs
+the same seed. Christopher holds the seed, and commits the files. Days are written as 1972-02-07.
 
-The second prints the truth for that day and what each mill did to its paper. It is for a gate,
-when a sheet is scored, and for nothing before one.
+The second prints one day's paper as CORFO has it. A mill whose line is down that day, by
+outside/economy/lines.toml, shows no paper, and what its line held comes on the next day it is up.
 
-The mills are in outside/economy/mills.toml. Their levels and habits come from the seed.
+Nothing here shows the truth or what a mill did to its paper. outside/score counts that, at a gate.
 """
 import os
 import sys
@@ -21,44 +23,41 @@ from datetime import date
 HERE = os.path.dirname(os.path.abspath(__file__))
 sys.path.insert(0, HERE)
 
-from harness.mills import ITEMS, Economy, drawn  # noqa: E402
+from harness import mills  # noqa: E402
+
+PAPER = os.path.join(HERE, "economy", "paper")
+LINES = os.path.join(HERE, "economy", "lines.toml")
+
+
+def record():
+    with open(os.path.join(HERE, "economy", "mills.toml"), "rb") as paper:
+        told = tomllib.load(paper)
+    return told["first"], [(mill["number"], mill["name"]) for mill in told["mill"]]
 
 
 def main(words):
-    account = words[:1] == ["--account"]
-    words = words[1:] if account else words
-    if len(words) != 2:
+    folder = PAPER
+    if "--to" in words:
+        folder, words = words[words.index("--to") + 1], words[:words.index("--to")]
+    try:
+        if words[:1] == ["--open"] and len(words) == 2:
+            print(mills.opened(folder, date.fromisoformat(words[1]), mills.lines_down(LINES)), end="")
+            return
+        seed, first, last = words[0], date.fromisoformat(words[1]), date.fromisoformat(words[2])
+    except (IndexError, ValueError):
         sys.exit(__doc__)
-    seed, day = words[0], date.fromisoformat(words[1])
-    with open(os.path.join(HERE, "economy", "mills.toml"), "rb") as paper:
-        record = tomllib.load(paper)
-    first = record["first"]
-    if day < first:
-        sys.exit(f"mills: the mills send from {first.day} {first:%B %Y}. Nothing is on the lines before it.")
-    names = {mill["number"]: mill["name"] for mill in record["mill"]}
-    economy = Economy(seed, drawn(seed, list(names.items())), first=first)
-    if account:
-        print(f"The account of {day:%A} {day.day} {day:%B %Y}: for a gate, and for nothing before one.")
-        for number, name in names.items():
-            told = economy.account(number, day)
-            print(f"{number} {name}")
-            if told.truth is None:
-                print("   the mill did not work")
-                continue
-            print("   truth    " + "  ".join(f"{item}: {told.truth[item]}" for item in ITEMS))
-            print("   it       " + (", ".join(told.did) or "sent it as it was"))
-        return
-    came = economy.sendings(day)
-    print(f"On the lines to CORFO, {day:%A} {day.day} {day:%B %Y}.")
-    for number, name in names.items():
-        print(f"{number} {name}")
-        pages = [sending for sending in came if sending.mill == number]
-        if not pages:
-            print("   no paper")
-        for sending in pages:
-            for line in sending.lines:
-                print(f"   |{line}")
+    if len(words) != 3:
+        sys.exit(__doc__)
+    first_of_all, names = record()
+    if first < first_of_all:
+        sys.exit(f"mills: the mills send from {first_of_all.day} {first_of_all:%B %Y}. Nothing is on the lines before it.")
+    os.makedirs(folder, exist_ok=True)
+    for path in mills.write_paper(seed, names, first_of_all, first, last, folder):
+        print(f"written: {os.path.relpath(path)}")
 
 
 if __name__ == "__main__":
-    main(sys.argv[1:])
+    try:
+        main(sys.argv[1:])
+    except (FileExistsError, FileNotFoundError) as refused:
+        sys.exit(f"mills: {refused}")

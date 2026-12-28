@@ -2,6 +2,8 @@
 
 Outside the seal. Proposed by the room on 28 December 2026, on Christopher's word of that day. The smallest version is built and is described first. Nothing below is settled.
 
+Settled since, by Christopher on 28 December 2026, and built: he holds the seed and runs the paper to files once a turn; the clerk is a sitter with Peter's rule; the line die falls on the four lines from 7 February; the truth has stock and a recipe; the six-day week and plants 101 to 104 stand. FOUNDING.md section 10 has the words. What follows is the proposal as it stood, with six items and no stock.
+
 ## What it models
 
 Three things are kept apart, because the project's question lives in the gap between them. The truth is what a mill made and took in on a day: the thing itself, which nothing inside the seal ever sees. A sending is what the mill's worker typed to CORFO about that day, in the pilot's form, as the teleprinter at CORFO prints it. It is a record of the thing, made by a hand with a reason to shade and a habit of forgetting, and it carries two dates: the day it is about and the day it came. The account is the truth beside what the mill did to its paper. The room reads the account at a gate, to score a sheet, and at no other time.

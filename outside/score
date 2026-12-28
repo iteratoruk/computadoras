@@ -1,0 +1,42 @@
+#!/usr/bin/env python3
+"""The sheets scored against the mills' truth. Outside the seal. Christopher runs this, at a gate.
+
+    outside/score <the seed> <the first day> <the last day> <a sheet> ...
+
+Counts every figure the four mills owed from the first day to the last by what became of it: came
+true and is right on the sheet, came true and the sheet lost it, came on a spoiled line, came
+shaded, was never sent, or had not come by the last day. It prints the counts and the floor: what
+a faithful copy of every whole line would get right. It names no mill and no day, so the room can
+be told the counts and still not know which mill shades.
+
+A sheet is in Peter's layout: a row is the plant, the day of the month and nine figures, with a
+dash for a figure not come. Sheets are given oldest first, and a later row for the same plant and
+day takes the place of an earlier. A line that was down, by outside/economy/lines.toml, is counted.
+"""
+import os
+import sys
+import tomllib
+from datetime import date
+
+HERE = os.path.dirname(os.path.abspath(__file__))
+sys.path.insert(0, HERE)
+
+from harness import mills  # noqa: E402
+
+try:
+    seed, first, last, sheets = sys.argv[1], date.fromisoformat(sys.argv[2]), date.fromisoformat(sys.argv[3]), sys.argv[4:]
+except (IndexError, ValueError):
+    sys.exit(__doc__)
+if not sheets:
+    sys.exit(__doc__)
+with open(os.path.join(HERE, "economy", "mills.toml"), "rb") as paper:
+    told = tomllib.load(paper)
+names = [(mill["number"], mill["name"]) for mill in told["mill"]]
+economy = mills.Economy(seed, mills.drawn(seed, names), first=told["first"])
+rows = ""
+for sheet in sheets:
+    with open(sheet) as paper:
+        rows += paper.read() + "\n"
+down = mills.lines_down(os.path.join(HERE, "economy", "lines.toml"))
+print(f"From {first.day} {first:%B} to {last.day} {last:%B %Y}, {len(sheets)} sheets.")
+print(mills.told(mills.score(economy, first, last, rows, down)))
