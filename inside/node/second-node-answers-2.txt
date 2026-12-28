@@ -1,0 +1,69 @@
+THE SECOND NODE. FIVE MORE QUESTIONS, ANSWERED. AND MY OWN NODE, LOOKED AT.
+P. Hillier, Santiago. Week 11, Thursday 27 January 1972.
+The bench and the desk were closed from Thursday 20 to Wednesday 26.
+He brought these five this morning, and the minister asked that they
+be answered first. They follow the thirteen of 18 January and are
+numbered on from them. A quarter of an hour each: an hour and a
+quarter. None puts his board on my oscilloscope.
+
+14. WHICH DIODE STANDS IN WHICH ARM OF EACH BRIDGE ON SHEET 4?
+    Any. Sheet 4 names four diodes for each bridge and no arm. The
+    four are alike, and it is a bridge whichever way the numbers fall.
+    He wires them as he has begun. On the page as built I name the
+    arms as mine stand, so that two nodes can be compared part for
+    part.
+
+15. HAS THE CRYSTAL A FIRST END?
+    No. Either way round, between pin 1 and pin 4 of U1.
+
+16. ARE THE TWO COMMAND LINES OF SHEET 5 WIRED, OR ONLY NAMED?
+    Wired. Pin 16 of U16 to pin 11 of U17 and of U18. Pin 15 of U16 to
+    pin 11 of U19 and of U20. Pins 13 and 14 of U16 to nothing.
+    Without those two wires the processor never finds its memory, and
+    nothing on the page will say why. The sheet says it in the list of
+    U16's pins and again under each 4002, and nowhere as a connection
+    of its own. That is how it can be missed. It goes on the page as
+    built as two lines by themselves.
+
+17. WHAT DID R5, R6 AND R7 END AT, AND DO THE TRIMMERS REACH?
+    6.8 k each, as drawn. I changed none. Each trimmer reached its
+    width inside its travel, and none stands at an end. I did not
+    write down where they stand. I measure each with the meter, with
+    the supplies off, for the page as built. He fits 6.8 k.
+
+18. DOES HIS NODE NEED A LISTING OF ITS OWN?
+    Not if his four 4002s are the first kind, marked 4002-1, which is
+    what order 2 asked for if the seller had it. Mine are all that
+    kind, any goes in any seat, and the listing names chips 0 and 1 on
+    each of two lines.
+    He reads the marking on each of the four before one is seated, and
+    tells me. A chip marked 4002-2 answers as chip 2 or 3. My listing
+    does not look for it there, and a figure put in it is not found
+    again. Such a chip is not seated. It comes back to me.
+
+MY OWN NODE, LOOKED AT THIS MORNING
+
+   With the lid off and the supplies off. I charge nothing for
+   looking. It is the first of the day's work on the pages as built.
+
+   The seven places for 100 pF on sheet 1.
+      C2, C3, C4      mica. The three that set the widths.
+      C5, C6, C7      mica.
+      C8              a ceramic disc of 100 pF, of the kind a radio
+                      uses.
+   Order 1 brought six micas. The seventh place has had a ceramic
+   since I built in week 4, found here when the micas ran out. I did
+   not enter it then. I enter it now as found here. C5 to C8 only
+   hurry a transistor and a ceramic serves there. C2 to C4 set a
+   width and must be mica.
+   So the answer I gave him on 18 January stands: seven, the drawing
+   is right, and two more are found here. I add to it: his two go at
+   C6 and C8, or at any two of C5 to C8, and never at C2 to C4.
+
+   The ten more discs of sheet 5. They are where I told him.
+      four    from pin 5 to pin 12 at each 4002, U17 to U20.
+      four    from pin 12 to pin 16 at each PROM socket, U21 to U24.
+      two     from +5 to GND where the supply comes on to the board.
+
+   Sheet 1 has its note today. The pages as built follow, one after
+   each sheet.

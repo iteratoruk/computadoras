@@ -1177,3 +1177,89 @@ OWED
    The pilot's card. It is Emilia's.
    The line. The answer is due at the start of week 11.
    The gate page brought up to date, and a week proposed.
+
+WEEK 11.  Monday 24 to Sunday 30 January 1972.  Open. Written on
+Thursday evening.
+
+THE CALENDAR
+   Sixteen hours. The bench and the desk were closed from Monday 24 to
+   Wednesday 26 January: the street, running on from Thursday 20.
+
+DOLLARS
+   As last week. Nothing paid, nothing ordered.
+   Paid to date                       5,215.43
+   Committed                             25.00   FOCAL's listing. The
+                                                 minister has it booked
+                                                 at 25.00 until a price
+                                                 is found
+   Left of the allowance                 59.57
+   Left under the ceiling           494,759.57
+
+NODES BUILT
+   One. A second is with Armando's man, who expects to finish
+   tomorrow. Its hours are his.
+
+HOURS, THURSDAY
+   Charged                                   1 h 15 min
+      answers to the man who builds          1 h 15     five, a quarter
+                                                        each
+   Not charged
+      My own node looked at, lid off. The Telégrafo's answer read.
+      The page on the line.
+   Charged to date                         235 h 08 min
+
+RULED BY THE MINISTER, HEARD ON THURSDAY
+   CORFO's telex to the four mills: he confirmed it to me today. Last
+   week's ledger has him confirm it on Thursday 20. The desk was
+   closed that day. I had it from the paper then and from him today.
+   A page as built after each sheet, this week. Armando's rule is met
+   by those pages and not by the sheets. The count of capacitors on
+   sheet 1 is corrected by a note.
+   He has written to Havana. Our man may copy the memory's circuits by
+   hand, the drivers and the amplifier, and carry his notebook home.
+   The drawings of the machine's logic stay at the centre. He leaves
+   this week and is back at the start of week 14.
+   The man who builds is answered first, and my own capacitors are
+   read off my own node.
+   A page on the line, with what he asked of it.
+   Then the gate page with a week proposed, the count of the twelve
+   sheets, and the pilot's program tried in the second node when
+   Armando's man has finished.
+
+WHAT HAS RUN
+   Nothing yet this week.
+
+FOUND ON THURSDAY
+   C8 in my own node is a ceramic disc of 100 pF, found here in week
+   4 and not entered then. C2 to C7 are the six micas of order 1.
+   The ten added discs are where I told him on 18 January.
+   The line is not what sheet 3 drew. The exchange gives the current,
+   her machine stays on the line with the node, and nothing of ours
+   may stand on their pair. The program as written needs no byte for
+   it. Sheet 3 does not stand.
+   The store is the Telégrafo's, not ENTEL's. My earlier papers say
+   ENTEL and stand as written.
+
+ON PAPER ON THURSDAY
+   node/second-node-answers-2.txt   five more questions, answered, and
+                                    my own node looked at.
+   node/sheet-1-clock.txt           the note on the count, at its foot.
+   line.txt                         the line, for the minister.
+
+ASKED OF THE MINISTER
+   Which line for the gate. Which way the node is put in their loop.
+   Whether a word from the caller is wanted. That I go to the exchange
+   with the meter and their engineer sees the box. A teleconectador
+   for the bench. It is all on line.txt.
+   Which kind of 4002 came in order 2. Armando's man reads the
+   marking before one is seated.
+
+OWED
+   The pages AS BUILT, with the three trimmers measured and the arms
+   of the three bridges named. Tomorrow.
+   The pilot's program tried, in the second node, when it is built
+   and its clock is set.
+   The count of the twelve sheets.
+   The gate page brought up to date, and a week proposed.
+   Sheet 3 drawn again, when the minister has chosen.
+   The pilot's card. It is Emilia's.

@@ -1,0 +1,167 @@
+THE LINE, AFTER THE TELEGRAFO'S ANSWER. FOR THE MINISTER.
+P. Hillier, Santiago. Week 11, Thursday 27 January 1972.
+Paper. Nothing here is drawn, written or tried. He asked for one page.
+It is longer: he asked five things of it, and a table. It rests on one
+letter, letter-from-the-telegrafo.txt, read today, and on no line that
+I have seen. A correction to my earlier papers, which stand as written: the
+machines and the store are the Telégrafo's, not ENTEL's, and a number
+is typed, not dialled.
+
+WHAT THE LETTER SETTLES BEFORE ANY CHOICE
+
+   The exchange gives the current: about 5 mA when nobody calls, 40 in
+   a call. My 150 volts may not stand on their pair. The node must be
+   a contact in their loop.
+   A teleconectador, theirs, stands beside her machine and starts its
+   motor when a call comes. The exchange asks the called machine who
+   it is, and only her machine can answer. So on the line her machine
+   and the node are in the loop together. Sheet 3 has her machine or
+   the line. That is wrong as drawn.
+
+1. WHAT THE NODE HEARS WHEN A CALL ARRIVES, AND WHAT IT DOES
+
+   Before the call, 5 mA. My sensing stage wants about 13 mA to call
+   it current. The node sees one long space, as with her machine
+   switched off, and waits. Nothing held is changed.
+   Then her motor starts, the current is 40, and before the sector
+   has typed a key the node hears:
+      the time, printed on both machines     five to nine characters
+      the question, who are you              one
+      her own machine's answer-back          up to twenty, sent by her
+                                             machine into the loop
+   About thirty characters, five seconds, and none of it a turn. The
+   program as written takes none of it. A letter kills the line. In
+   09.11 the 0 is taken for an item and the 9 kills. Nothing is
+   printed and nothing held is changed.
+   That rests on two things that are not in the program:
+      the sector begins with the two line keys, as its card says.
+      Without them, what the answer-back left stands before its +?.
+      no plant's answer-back ends as a figure, a space and figures.
+      The Telégrafo sets it. To be asked.
+   The node does not know who calls. Any subscriber with the number
+   can key +? and read the day, or key a figure into it. Her paper
+   shows the time and every key of it.
+
+2. HOW THE SECTOR'S END PLACES A CALL AND KNOWS IT IS THROUGH
+
+   A person at a teleprinter with its teleconectador. The calling key.
+   The motor starts and GA is printed. The plant's number, typed. It
+   is through when the time is printed and then the plant's
+   answer-back. That is the check that it is the right plant, before
+   a figure is read. Item 0 says it a second time.
+   Then the two line keys and +?, the report, the receipt as item 7,
+   and the clearing key. The node gives the turn after the report. A
+   report with no turn after it was cut.
+   A machine at the sector's end must do the same: close a contact for
+   the key, read GA, type the number, read the time and the
+   answer-back. That is the sector machine's program, priced in its
+   own words when FOCAL's listing is here. It costs the node nothing.
+   On the four lines to CORFO there is no call. The sector's end is
+   the machine at CORFO joined to that mill: four machines.
+
+3. A FAILED CALL, AT EACH END
+
+   The sector's end reads the time and one of six signals.
+      OCC  the plant's line is in use.   NC   no circuits. Both: later.
+      DER  out of order.   ABS  absent or closed.   The plant is asked
+           by telephone. I do not know which of the two a plant gives
+           that stands on its own loop.
+      NA   not admitted.   NP   not a working line: the number.
+   The plant's end sees nothing. No motor, no print. The node hears
+   nothing and the report stands. The plant knows in the morning: +?
+   alone shows no item 7.
+   A call that breaks while the report prints. The sector has part of
+   a report and no turn after it, and calls again. The node sees a
+   long space. No receipt. Nothing held is changed.
+
+4. WHAT CHANGES ON SHEETS 3 AND 4
+
+   Sheet 3, three things.
+   a. The switch. One way: her machine and the node on our own 150 V,
+      their pair untouched. The other: both in their loop, and nothing
+      of ours on either wire. A plant on its own loop cannot be
+      called. That is Emilia's rule kept by hand: the plant puts
+      itself on the line when it has read its own report.
+   b. Q13 keys the loop to our ground through R35. Their loop has its
+      own earth. That stage cannot go on their pair as it is.
+   c. Their current is turned round in a call. What keys and what
+      feels must work either way round.
+   Sheet 4. The 150 V and RL stay, for the plant's own loop. If the
+   teleconectador gives her machine current off the line, they go:
+   one winding, four diodes, C26, R90 and three 5 watt resistors. I do
+   not know that it does.
+
+   How the node is put in their loop       design  build   parts
+   H1  The node floats on their pair. A    2 h     1 h     under $1
+       bridge of four 1N4004 round Q13,
+       and our earth taken off the box.
+   H2  Two reed relays. One keys their     4 h     2 h     no price on
+       loop. One feels 40 mA and not 5.                    my desk
+       Q13, Q14 and R35 go.
+   H3  A telegraph relay of the            4 h     2 h     found here,
+       Telégrafo's own, each way, if they                  if they
+       give one as they give the unit.                     give it
+   H1 puts the whole node, and the worker's box, at their line's
+   voltage. I would not build it, and Armando would not have it in a
+   mill. H2 adds one or two milliseconds each way to a bit of twenty,
+   to be measured. A reed relay is on no list of mine: I name it and
+   ask for a price. H3 I have not seen. Their engineer must pass the
+   box, and he will pass his own part soonest.
+
+5. WHAT IT COSTS IN BYTES, AGAINST 494 OF 512
+
+   Eighteen cells are free, in five pieces. The largest is nine.
+
+                         A  the line to    B  the switched   C  the node
+                            CORFO, always     network, the      calls
+                            joined            sector calls      the sector
+   Plants that have it   4                 not known. Most   as B
+                                           are not
+   Can have it           not known         10 in weeks,      as B
+                         for the rest      6 in months
+   Node, bytes           0                 0, on the two     80 to 120
+                                           things in 1
+   A third PROM          no                no                yes, $160
+   At the plant          nothing more      a teleconectador  as B
+   The sector's end      four machines     one machine,      one machine
+                         at CORFO          twenty calls
+   In escudos            not known         rent, and each    as B
+                                           call by length
+   One more, on B: the node answers only a caller who types a word
+   first. 14 to 20 bytes. It does not go into nine cells without
+   moving what is written, and every byte moved is charged. Or a third
+   PROM. Thomas would ask for it, or for the exchange to refuse every
+   caller to a plant but one. NA says the exchange can refuse.
+   C I do not offer. The node has no clock and would call only when
+   she told it to.
+   The six of B in months are Tomé's three, Chiguayante, Quillota and
+   Llo-Lleo: no exchange in the town.
+
+WHAT I WOULD DO
+
+   The four mills on A for the gate, with H2 or H3 and the new
+   switch, and no byte changed. B is drawn for after the gate, when I
+   have seen a call made. Sebastián has four plants of twenty a day
+   until then.
+
+WHAT I DO NOT KNOW, AND ASK THE TELEGRAFO
+
+   Whether the teleconectador gives her machine current off the line.
+   Whether the current is turned round at the called end too.
+   What my end sees when the far end clears.
+   What the node may do on their pair at 5 mA. It prints its turn when
+   the mains come back, call or no call.
+   Which signal a caller reads when the plant stands on its own loop.
+   How the time is printed, and what each plant's answer-back will be.
+   Whether a plant's line can be closed to every caller but one.
+   On a line to CORFO: who gives the current, how much, and what the
+   far machine does while my end is on its own loop.
+
+ASKED OF THE MINISTER
+
+   Which line for the gate: A for the four, as I would, or B.
+   H2 or H3, and a price for a reed relay if H2.
+   Whether the word from the caller is wanted, and a third PROM for it.
+   That I go to the Santiago exchange with the meter, as their
+   engineer offers, and that he sees the box, before sheet 3 is drawn
+   again. And a teleconectador for the bench.

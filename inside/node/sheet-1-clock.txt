@@ -141,3 +141,17 @@ PARTS, THIS SHEET
    Crystal 5.000 MHz 1. Trimmers 5 k 3. Mica 100 pF 5.
    Resistors 20, two of them 1 watt. Disc capacitors 0.01 uF, 1 and
    four for the supply pins.
+
+ADDED IN WEEK 11. Thursday 27 January 1972.
+On the minister's word. The sheet above stands as drawn.
+
+   The count of capacitors in the parts line is wrong. It says
+   "Mica 100 pF 5". The sheet draws seven of 100 pF: C2 to C8. Both
+   orders were written from the count, so order 1 brought six and
+   order 2 five.
+
+   It should read: 100 pF 7. C2, C3 and C4 mica. C5 to C8 mica, or a
+   ceramic disc.
+
+   In my own node C2 to C7 are mica and C8 is a ceramic disc, found
+   here in week 4. It was looked at today.
