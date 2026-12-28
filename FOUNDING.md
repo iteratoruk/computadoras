@@ -1888,7 +1888,7 @@ Peter's week. What ran, ran in the room's node as his sheets have it, with `outs
 - Verified, trial 4. An answer-back of figures alone, a figure and a space and figures, followed by a sector that forgets its line keys, is taken as a turn of hers: `4 17 . 3`. An answer-back as the Telégrafo is now settled to set it, the number and then the name in letters, is not taken, line keys or none. So the claim that the line costs no byte rests on the answer-back's form, which is the Telégrafo's to keep.
 - Verified, trials 5 and 6. Every item of the pilot's form is taken and counted. The receipt, item 7, is taken and not counted. An item keyed again takes a new count. An 8 kills the line. A new day prints the old report, empties the store and is taken with a count of 1. The same day keyed again is counted and empties nothing. With the hand switch to the line her keys print nothing and nothing is taken.
 - Verified, trial 5. The report does not outlive a mains cut: the program empties the store when it starts. The listing says so, and now the page does.
-- Not run on the second emulator: trials 4, 5 and 6.
+- Verified. `outside/second` made trials 4, 5 and 6 on both emulators and the two agree: 68 keys and moves and 215 characters for trial 4, 119 and 564 for trial 5, and trial 6 with no difference told. The mains and the hand switch are among the moves.
 - Finding, on paper. Nine items cost the pilot's program almost nothing in bytes and fit in RAM: ten items of eight cells and her line are six of the sixteen registers. What they cost is the receipt, which has no figure left. `inside/mills/nine-items.txt` has three ways. Nothing of it is written or burned.
 - Finding, on paper. The card's form is the pilot's form for items 0 to 6 and no further. On the card 7, 8 and 9 are stocks and cloth sent out. In the program 7 is the receipt, and 8 and 9 kill the line. `inside/mills/tarjeta-a-mano-1-check.txt`.
 - Finding. The units of items 3 to 9 were written nowhere inside the seal. The card needed them, so they are written for the first time on `inside/mills/nine-items.txt` and asked of the minister.
@@ -1921,6 +1921,13 @@ Emilia's card for a teleprinter with no node.
 - Finding. The pilot's program does no better. Trial 6 has it: the same day keyed again is counted and empties nothing, so the next day's figures would go over the last day's in the store. Only a reader that knows the date can catch a wrong day. Peter gave the clerk a tenth rule for it, `inside/mills/regla-de-la-hoja-2.txt`.
 - Finding. The room's mills never get the day wrong: no habit of theirs touches item 0. The truth was settled without it. Whether a wrong day joins the slips is asked of Christopher.
 - Finding. In a long sitting the program that starts the sitter puts messages of its own to her: twice it asked her to say in a few words what she was doing. They are in `given.txt`. They are not the room's and say nothing of the project.
+- A second sitter was started with the second card and the same brief. She struck 455 keys in 48 turns and wrote no report: the account that pays for her reached its limit first, and her session ended with that notice. Way A did not fail. Her keys and her page are kept in `outside/sittings/week-12-bare-2`, and her word does not exist. The notice stood in `report.txt` in commit `1e728f2` and was taken out in the next.
+- Finding. A sitting can be cut off by the account's limit and still exit as a success with its tools clean. `outside/sit` does not tell a report from a notice. The room read the file.
+- Verified, once. A third sitter, with the same brief and the second card: 31 turns, 535 keys, three quarters of an hour by the rate. The record is `outside/sittings/week-12-bare-3`, on the same model. Her word was yes for Monday, on three conditions: the plant's number and CORFO's number written on each card, and one line more, that the week's papers of figures be kept. That line is in `inside/mills/tarjeta-a-mano-3.txt` and has not been tried.
+- Finding. She made the same slip as the first sitter, the card's example copied on Tuesday, and this time the card mended it: she compared her page with her figures before the end, sent the right day whole and then Monday again whole. That is twenty lines more. By Peter's second rule the clerk then has all three days right, with two doubts. Had she not compared, nothing would have shown it.
+- Finding, hers. A dash on the sheet has two meanings: a figure nobody counted and a figure forgotten. The form cannot tell them apart.
+- Not tried by anybody: the call. The calling key, GA, the number and CORFO's name are first tried on Monday 7 February, by four mills.
+- Verified. `outside/spike0` ran 270 checks, all passing, after the mills were rebuilt.
 
 ## 11. Spikes still needed
 
@@ -2088,7 +2095,9 @@ The entries for the poster, for the later notice, for the byte that takes and fo
 - Numbers for requests 0014 and 0015, the line dice of weeks 13 and 14.
 - Whether a wrong day in the line of item 0 joins the mills' slips. The truth was settled without it, and the one sitter who tried the card made that slip first.
 - The rate at which the clerk's time is counted. Proposed: half a minute for each line read and a minute for each doubt (section 10, week 12).
-- Whether the second card goes to the four mills on Monday 7 February. Emilia refused the first.
+- Whether the third card goes to the four mills on Monday 7 February. Emilia refused the first and passed the second with one line more, which is on the third and untried. CORFO's number and the plants' own are not on it.
+- Whether a figure not counted is sent, and how. A dash on the sheet now means both not counted and forgotten.
+- Whether a visit is charged. Peter's ledger has four hours for the morning at the exchange. Section 7 has no rate for it.
 - FOUNDING put in order: the rules in one place and the history in a log. `outside/founding-in-order-proposal.md`. Nothing is changed until Christopher says.
 
 ## 14. What was checked

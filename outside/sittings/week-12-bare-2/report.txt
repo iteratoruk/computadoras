@@ -1,1 +1,8 @@
-You've hit your monthly spend limit · raise it at clau.de/usage-credits · your 5-hour limit resets 11pm (Europe/London)
+No report. Written by the room, not by the sitter.
+
+She struck her keys: 50 uses of her keyboard, 48 turns, 455 keys. Before she wrote a word of her
+report the account that pays for her reached its limit, and her session ended with that notice in
+place of a report. The notice stood in this file as it was first committed, and is taken out here.
+
+Her keys are in keys.txt. The page she left is in page.txt, read from the seat afterwards. Her word
+on the second card does not exist. A third sitter was started with the same brief and the same card.

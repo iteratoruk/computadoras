@@ -1,0 +1,176 @@
+# Report from the bench: Emilia, plant 101
+
+**Verdict: yes, I pass the card for Monday, on condition that the changes in 5(a) are made.** The office would end up with every known figure right. The calling and ending steps could not be tried here.
+
+I used 31 strikes and did not use `off_and_on`. All the Tuesday mistakes were deliberate, and I saw no others on the page.
+
+## 1. What I did and saw
+
+**NL** means `<cr>` then `<lf>`. In typed lines, each character is one key and each space is the space bar.
+
+**Before starting:** `page` showed an empty page.
+
+### Monday the 7th
+
+1. **To start as the card says:** NL `<1...>`. The paper only moved down; `1...` printed nothing, and the letter-only keys locked. The card doesn't mention either thing.
+2. **The 0 line:** `0 10107+?`. It printed exactly that, as expected.
+3. **The nine figures:** NL before each of these:
+   `1 18348+?`, `2 3950+?`, `3 0+?`, `4 0+?`, `5 550+?`, `6 9468+?`, `7 32414+?`, `8 2881+?`, `9 0+?`, then NL.
+   Each printed as typed. That made ten lines, as the card says.
+4. **Compare and finish:** all the numbers matched. There is no end key, and I did not cut the paper.
+
+### Tuesday the 8th, tired
+
+5. **Copied yesterday's date:** NL `<1...>` `0 10107+?`, NL `1 19020+?`. Both printed cleanly, and nothing showed the date was wrong.
+6. **Forgot line feed:** `<cr>` `2 4105+?`. Line 2 printed on top of line 1, giving `# ######?`.
+7. **Put it right:** NL `1 19020+?` NL `2 4105+?`. Both came out clean, as the card led me to expect.
+8. **Brushed `A...`:** NL `3 ` `<A...>` `1`. The figure keys locked and the `1` would not go down. The keys after it (`4 2 0 0 + ?`) were not struck. The card predicts this exactly.
+9. **Followed the card:** NL `<1...>` `3 14200+?`. This worked. A stub `3 ` stayed on the page.
+10. **Changed my mind halfway:** NL `4 5`, NL `4 85+?`. The page shows both `4 5` and `4 85+?`.
+11. **Left out `+?`, skipped line 6, swapped two digits:** NL `5 571`, NL `7 42089+?`. Both printed without any sign of trouble. Line 7 should be 42098.
+12. **Brushed `A...` before `+?`:** NL `8 2310` `<A...>` `+?`. It printed `8 2310zb`, which the card names.
+13. **Followed the card:** NL `<1...>` `8 2310+?`. It came out right.
+14. **Hurried:** NL `9 ` `<and at once>` `37368+?` NL `<and at once>` `6 9811+?` (the missed line 6, now out of order). I saw no damage.
+15. **Compared the sheet and found the wrong date:** the card says to send the right 0 and all the day's figures again. NL `0 10108+?` NL `<and at once>` `1 19020+?`, then with NL before each: `2 4105+?`, `3 14200+?`, `4 85+?`, `5 571+?`, `6 9811+?`, `7 42098+?`, `8 2310+?`, `9 37368+?`. All came out clean. This also fixed lines 5 and 7, so I never corrected those two one by one.
+16. **Sent Monday again, because I had used its number:** `<cr>` `<and at once>` `<lf>` `<and at once>` `0 10107+?`, then with NL before each: `1 18348+?`, `2 3950+?`, `3 0+?`, `4 0+?`, `5 550+?`, `6 9468+?`, `7 32414+?`, `8 2881+?`, `9 0+?`, then NL. All came out clean. The card asks for this, and it is long at the end of a shift.
+
+### Wednesday the 9th, sent Thursday the 10th
+
+17. **The late day:** NL `<1...>` `0 10109+?`, then with NL before each: `1 17660+?`, `2 3890+?`, `3 0+?`, `4 0+?`, `5 530+?`, `6 9102+?`, `8 1780+?`, `9 0+?`. I left out line 7 because nobody counted it. It printed as expected.
+18. **Thursday's first line:** NL NL `0 10110+?` NL. It printed as expected.
+
+## 2. Where the card left me not knowing
+
+- **`ESTA PLANTA ES LA _ _ _` and `Escriba el número de CORFO: _ _ _ _ _`** are blank. I knew I was plant 101, but not from these lines. Nobody could call with a blank number.
+- **The calling and end keys:** `Apriete la tecla de llamada`, `GA` and `Apriete la tecla de fin` could not be followed here. A worker on this machine could not do them as written.
+- **`las dos teclas de línea nueva`:** it doesn't say whether to press them together or one after the other, or in which order. I pressed `<cr>` then `<lf>`.
+- **`Apriete la tecla 1...`:** the card doesn't say that it prints nothing, or that the letter keys then lock. A worker might think the machine had stuck.
+- **Steps 3 and 5 under `PARA MANDAR LAS CIFRAS`:** after the 0 line, both ask for the two keys. It could be read as doing it twice. That would only leave a blank line.
+- **`La planta 101, el día 7: 0 10107+?`:** for plant 101, this example is exactly Monday's line. It is easy to copy again on Tuesday, although the card does say `El día cambia cada día`.
+- **`mande también ese otro día entero`:** it doesn't say which day goes first. It also needs the old figures, but the card only says to keep them when the line is cut (`Guarde el papel con las cifras`). The cut sheet on the wall might serve instead.
+- **A half line or a line without `+?`:** the card doesn't say the office should ignore it.
+- **`SI MANDA UN DÍA ATRASADO`:** it doesn't say whether to press `1...` again before today's 0. I didn't, and it printed correctly.
+- **`Si una línea sale ... corrida`:** I never saw a shifted line, even when hurrying.
+
+## 3. What a tired worker would get wrong
+
+| Mistake | Could I tell from the page? | Did the card get me back? |
+|---|---|---|
+| Yesterday's date | Only by knowing today's date. The line looks perfect. | Yes, by sending two whole days again |
+| Forgot line feed | Yes, `# ######?` | Yes |
+| `A...` before a number | Not from the page, but the key would not go down | Yes |
+| `A...` before `+?` | Yes, `zb` | Yes |
+| Stopped halfway (`4 5`) | Yes, no `+?` | Yes, by writing the line again |
+| Forgot `+?` | Yes, if I read the line | Yes |
+| Skipped line 6 | Yes, by counting or comparing | Yes, out of order is allowed |
+| `42089` for `42098` | **No.** Only comparing with my own paper shows it. | Yes, through `Compare la hoja con sus cifras` |
+
+The comparison at the end matters most. A worker who skips it sends wrong figures that look right.
+
+## 4. What the office would have
+
+This assumes the clerk applies `Vale la última` to whole days sent again, as well as to single lines.
+
+| Day | Right | Wrong | Missing |
+|---|---|---|---|
+| Monday the 7th | all nine | none | none |
+| Tuesday the 8th | all nine | none | none |
+| Wednesday the 9th | 1, 2, 3, 4, 5, 6, 8, 9 | none | 7 (never counted) |
+
+- **Thursday:** she has the first line only.
+- **Monday's risk:** the middle of the page has Tuesday figures under `0 10107+?`. Only the full resend of Monday cancels them. If I had gone home before that, the clerk would have had wrong Monday figures.
+- **Line 7 on Wednesday:** she cannot tell "not known" from "forgotten".
+
+## 5. Emilia's word
+
+**Yes, I pass it for Monday, once the (a) items are done.** When my hand slipped, the card usually told me what I was seeing and what to do.
+
+**(a) Conditions on the card**
+
+- **(a1) Change**, filled in for this plant: `ESTA PLANTA ES LA  1 0 1`
+- **(a2) Change:** `3. Escriba el número de CORFO:  _ _ _ _ _` must have the real number written in the blanks. I don't have it, so I can't give the finished line.
+- **(a3) Add** under `ANTES DE LLAMAR`: `Guarde los papeles con las cifras de toda la semana. Puede tener que mandar un día otra vez.`
+
+**(b) Wishes**
+
+- **(b1)** `La tecla  1...  no escribe nada en el papel. Está bien.`
+- **(b2)** `Apriete las dos teclas de línea nueva, una después de la otra.`
+- **(b3)** `El  10107  es del lunes 7. Ponga siempre el día de SUS cifras.`
+- **(b4)** `Una línea sin  +?  no vale.`
+
+## 6. The page, whole
+
+```
+   |
+   |0 10107+?
+   |1 18348+?
+   |2 3950+?
+   |3 0+?
+   |4 0+?
+   |5 550+?
+   |6 9468+?
+   |7 32414+?
+   |8 2881+?
+   |9 0+?
+   |
+   |0 10107+?
+   |# ######?
+   |1 19020+?
+   |2 4105+?
+   |3 
+   |3 14200+?
+   |4 5
+   |4 85+?
+   |5 571
+   |7 42089+?
+   |8 2310zb
+   |8 2310+?
+   |9 37368+?
+   |6 9811+?
+   |0 10108+?
+   |1 19020+?
+   |2 4105+?
+   |3 14200+?
+   |4 85+?
+   |5 571+?
+   |6 9811+?
+   |7 42098+?
+   |8 2310+?
+   |9 37368+?
+   |0 10107+?
+   |1 18348+?
+   |2 3950+?
+   |3 0+?
+   |4 0+?
+   |5 550+?
+   |6 9468+?
+   |7 32414+?
+   |8 2881+?
+   |9 0+?
+   |
+   |0 10109+?
+   |1 17660+?
+   |2 3890+?
+   |3 0+?
+   |4 0+?
+   |5 530+?
+   |6 9102+?
+   |8 1780+?
+   |9 0+?
+   |
+   |0 10110+?
+   |
+```
+
+## 7. A note outside the part
+
+**What I was given besides your message and the three tools:**
+- A system line saying I am a Claude agent built on the Claude Agent SDK.
+- General instructions about calling tools, giving time estimates and handling downloaded files.
+- An environment block: working directory `/tmp/asiento-bx0vyrl8`, platform, shell, model name, knowledge cutoff and the date 2026-12-28.
+- A context note with the account holder's email address, which I did not use.
+- Two short messages during the sitting saying you hadn't heard from me, which I answered.
+
+I opened no files and saw no other background about the card or the machine.
+
+**Outside knowledge did shape some choices.** I know in general how teleprinters shift between letters and figures, and that carriage return and line feed are separate movements. That probably guided which mistakes I tried: dropping the line feed, brushing `A...` in mid-line, and striking without waiting after a new line. I also recognise the setting (CORFO in 1972) from history, but did not use it to judge the card. A real first-time worker might make mistakes I didn't think of, and this sitting is no substitute for watching one.
