@@ -1,0 +1,23 @@
+# The mills that send by hand from Monday 7 February 1972. Outside the seal. Peter never reads this.
+#
+# The four are the mills the Telégrafo's letter names as joined to CORFO by a line of their own.
+# The numbers are the room's own, and stand only until the plants are numbered inside the seal:
+# nobody has numbered them yet. A mill's levels and habits are not here. They come from the seed.
+
+first = 1972-02-07
+
+[[mill]]
+number = 101
+name = "Fabrilana"
+
+[[mill]]
+number = 102
+name = "Textil Progreso"
+
+[[mill]]
+number = 103
+name = "Rayón Said, Maipú"
+
+[[mill]]
+number = 104
+name = "Algodones Hirmas, first plant"

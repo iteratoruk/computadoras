@@ -1,0 +1,64 @@
+#!/usr/bin/env python3
+"""What the mills send by hand on one day. Outside the seal.
+
+    outside/mills <the seed> <a day, as 1972-02-07>
+    outside/mills --account <the seed> <a day>
+
+The first prints what comes over the four lines to CORFO on that day, mill by mill, as the
+teleprinters there print it: the day's own sending, and before it any that is a day late. It
+shows nothing else. That paper is all that the clerk, the sheet and the bench may have.
+
+The second prints the truth for that day and what each mill did to its paper. It is for a gate,
+when a sheet is scored, and for nothing before one.
+
+The mills are in outside/economy/mills.toml. Their levels and habits come from the seed.
+"""
+import os
+import sys
+import tomllib
+from datetime import date
+
+HERE = os.path.dirname(os.path.abspath(__file__))
+sys.path.insert(0, HERE)
+
+from harness.mills import ITEMS, Economy, drawn  # noqa: E402
+
+
+def main(words):
+    account = words[:1] == ["--account"]
+    words = words[1:] if account else words
+    if len(words) != 2:
+        sys.exit(__doc__)
+    seed, day = words[0], date.fromisoformat(words[1])
+    with open(os.path.join(HERE, "economy", "mills.toml"), "rb") as paper:
+        record = tomllib.load(paper)
+    first = record["first"]
+    if day < first:
+        sys.exit(f"mills: the mills send from {first.day} {first:%B %Y}. Nothing is on the lines before it.")
+    names = {mill["number"]: mill["name"] for mill in record["mill"]}
+    economy = Economy(seed, drawn(seed, list(names.items())), first=first)
+    if account:
+        print(f"The account of {day:%A} {day.day} {day:%B %Y}: for a gate, and for nothing before one.")
+        for number, name in names.items():
+            told = economy.account(number, day)
+            print(f"{number} {name}")
+            if told.truth is None:
+                print("   the mill did not work")
+                continue
+            print("   truth    " + "  ".join(f"{item}: {told.truth[item]}" for item in ITEMS))
+            print("   it       " + (", ".join(told.did) or "sent it as it was"))
+        return
+    came = economy.sendings(day)
+    print(f"On the lines to CORFO, {day:%A} {day.day} {day:%B %Y}.")
+    for number, name in names.items():
+        print(f"{number} {name}")
+        pages = [sending for sending in came if sending.mill == number]
+        if not pages:
+            print("   no paper")
+        for sending in pages:
+            for line in sending.lines:
+                print(f"   |{line}")
+
+
+if __name__ == "__main__":
+    main(sys.argv[1:])
