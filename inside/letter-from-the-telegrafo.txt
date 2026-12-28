@@ -1,8 +1,8 @@
 CARTA DEL TELEGRAFO DEL ESTADO A P. HILLIER.
-Brought by Marcela. On the bench's desk at the start of week 11, Monday
-24 January 1972, and not read before. It answers the page of 10
-January, line-questions.txt, which she took to the telephone company
-and was sent on with. The letter first, as it was written. A
+Brought by Marcela. Dated Monday 24 January 1972. The desk was closed
+until Thursday 27 January, and it was not read before that day. It
+answers the page of 10 January, line-questions.txt, which she took to
+the telephone company and was sent on with. The letter first, as it was written. A
 translation for the English staff is under it.
 
 ------------------------------------------------------------------------
@@ -58,8 +58,8 @@ horas.
 2. Lo que va al lado de la máquina.
 
 Se llama teleconectador. Es del servicio, y la máquina se enchufa en
-él. Tiene una tecla de llamada con su lámpara, una tecla de fin con su
-lámpara, y un disco. Donde la central es una mesa manual no hay disco:
+él. Tiene una tecla de llamada y una tecla de fin. Un disco se le
+pone en algunas líneas solamente. Donde la central es una mesa manual
 la tecla llama a la operadora, que contesta en su propia máquina. El
 teleconectador pone en marcha el motor de la máquina cuando entra una
 llamada y lo detiene cuando la llamada termina. No hace falta que haya
@@ -91,8 +91,8 @@ instrumento a la central de Santiago y mídalo usted mismo.
 
 4. Una llamada, paso por paso.
 
-El abonado aprieta la tecla de llamada. Cuando se enciende en ella la
-lámpara de invitación a marcar, marca el número. Establecida la
+El abonado aprieta la tecla de llamada. La central escribe GA en su
+máquina, y él escribe el número en el teclado. Establecida la
 comunicación se enciende la lámpara de la tecla de fin. Para terminar
 aprieta la tecla de fin.
 
@@ -192,10 +192,9 @@ for hours.
 2. What stands beside the machine.
 
 It is called a teleconectador. It belongs to the service, and the
-machine plugs into it. It has a calling key with its lamp, a clearing
-key with its lamp, and a dial.
-Where the exchange is a manual table there is no dial: the key calls
-the operator, who answers on her own machine. The teleconectador
+machine plugs into it. It has a calling key and a clearing key. A dial
+is fitted on some lines only. Where the exchange is a manual table the
+key calls the operator, who answers on her own machine. The teleconectador
 starts the machine's motor when a call comes in and stops it when the
 call ends. Nobody need be at the machine.
 
@@ -225,8 +224,8 @@ Santiago exchange and measure it yourself.
 
 4. A call, step by step.
 
-The subscriber presses the calling key. When the lamp in it that
-invites him to dial lights, he dials the number. When the connection
+The subscriber presses the calling key. The exchange prints GA on his
+machine, and he types the number on the keyboard. When the connection
 is made the lamp in the clearing key lights. To end, he presses the
 clearing key.
 
