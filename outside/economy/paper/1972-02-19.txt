@@ -1,0 +1,27 @@
+On the lines to CORFO, Saturday 19 February 1972.
+101 Fabrilana
+   no paper
+102 Textil Progreso
+   |0 10219+?
+   |1 13524+?
+   |2 0+?
+   |3 0+?
+   |4 88+?
+   |5 295+?
+   |6 4222+?
+   |7 1+?
+   |8 464+?
+   |9 0+?
+103 Rayón Said, Maipú
+   |0 10319+?
+   |1 40393+?
+   |2 10569+?
+   |3 0+?
+   |4 0+?
+   |5 738+?
+   |6 13699+?
+   |7 85877+?
+   |8 8904+?
+   |9 111314+?
+104 Algodones Hirmas, first plant
+   no paper
