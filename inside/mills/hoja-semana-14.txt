@@ -1,0 +1,44 @@
+HOJA DE LA SEMANA.
+Comité textil de CORFO. Semana del lunes 14 al sábado 19 de febrero
+de 1972. Hecha el sábado 19 en la tarde, por la regla cuarta.
+Va al ministro y a ODEPLAN. Cada fila vuelve a su planta.
+La planta, el día, y las nueve cifras en el orden de la lista.
+
+HOJA
+101 14 55268 12934 34998 455 1900 22381 271452 15350 0
+101 15 56965 12642 58085 0 1959 21189 316099 13391 154076
+101 16 49572 12920 0 363 1705 19454 302365 11686 0
+101 17 - - - - - - = = -
+101 18 52948 11949 44336 458 1821 21151 377227 15162 0
+101 19 - - - - - - - - -
+102 14 6136 2918 0 0 134 2081 4990 0 0
+102 15 0 2855 0 0 0 0 1732 0 5583
+102 16 0 1517 0 0 0 0 1 0 0
+102 17 0 0 0 0 0 0 1 0 0
+102 18 13184 0 0 0 288 - 1 759 11996
+102 19 13524 0 0 88 295 4222 1 464 0
+103 14 43485 10313 0 0 794 15806 142499 9303 0
+103 15 38467 10052 0 0 703 13739 130979 8600 112275
+103 16 44120 9369 0 226 806 15513 120242 7794 40292
+103 17 40402 9329 0 271 738 14547 109551 10393 0
+103 18 41093 10089 0 0 751 14269 97989 9642 0
+103 19 40393 10569 0 0 738 13699 85877 8904 111314
+104 14 50772 9957 35220 0 1015 40552 75272 5612 0
+104 15 46737 9292 0 0 935 37182 64856 8022 97509
+104 16 52141 11143 35425 0 1043 39686 87790 9994 0
+104 17 46775 11038 0 0 936 37585 75416 9058 0
+104 18 51095 9362 0 0 1022 41864 64921 11324 0
+104 19 - - - - - - - - -
+
+DUDA 101 14 1 llegó en letras
+DUDA 101 17 - no llegó nada. Línea cortada o planta callada.
+DUDA 101 19 - no llegó nada. Línea cortada o planta callada.
+DUDA 101 19 7 sábado y no llegó la cuenta
+DUDA 101 19 8 sábado y no llegó la cuenta
+DUDA 102 18 6 no llegó
+DUDA 103 14 6 llegó sin espacio
+DUDA 104 14 9 llegó sin espacio
+DUDA 104 19 - no llegó nada. Línea cortada o planta callada.
+DUDA 104 19 7 sábado y no llegó la cuenta
+DUDA 104 19 8 sábado y no llegó la cuenta
+FIN DE LA HOJA

@@ -1,0 +1,104 @@
+THE SERIAL MACHINE COUNTED GATE BY GATE, FROM THE TWELVE SHEETS.
+P. Hillier, Santiago. Week 14, Tuesday 15 February 1972.
+Owed since week 10. The maker's maintenance manual, logic sheets
+D-BS-8S-0-9 to -20. Counted on paper. Nothing is drawn in TTL, and
+nothing here is a design.
+
+THE COUNT, SHEET BY SHEET
+
+                              flip-flops   inverters   gates
+   Memory Buffer                  16           48        15
+   Link and Skip Control           1            1        12
+   Bit Timing                      7            5         6
+   Memory Address                 13            7         9
+   Word Timing                     8           30        36
+   Adder                           2            4        18
+   Control                         5            4         9
+   Instruction Register            4           21        25
+   In-Out                          3           13        20
+   Memory Control, 4K              6            2         7
+   Program Counter                12            1         4
+   Accumulator                    13           17        10
+   In all                         90          153       171
+
+   The gates by their inputs: 125 of two, 24 of three, 13 of four,
+   one of five, seven of six and one of nine.
+   46 of the wider gates are widened through the maker's diode
+   cards, by 88 inputs in all.
+   27 places where gate outputs are tied together, 96 outputs in
+   all.
+   48 pulse amplifiers. Two clocks, at 1.33 and 2 megacycles. Four
+   delays. One decoder of three bits to eight. 68 lamp drivers.
+
+AGAINST THE SLOT CHART
+
+   The count closes against the chart for 4K. The sheets use every
+   circuit of the 21 inverter cards, the 21 cards of two-input gates,
+   the 20 wider gate cards and the 8 diode cards.
+   My count of week 10, from the chart: 92 flip-flops, 147 inverters,
+   165 gates. From the sheets: 90, 153 and 171.
+   The difference is the sheets' own. They are of mixed revision.
+   Sheets 9, 13, 15 and 17 carry additions lettered by hand in slots
+   that exist only on the chart for 8K, and sheet 18 agrees with the
+   chart for 4K against them. A machine of 4K and no more has 147
+   inverters, 105 gates of two inputs and 60 wider. Two gates are
+   drawn on two sheets each.
+
+IN PACKAGES, AS FAR AS A COUNT GOES
+
+   For a machine of 4K.
+      90 flip-flops, two to a package             45
+      147 inverters, six to a package             25
+      105 gates of two inputs, four to a package  27
+      60 wider gates                              24 to 30
+      27 tied places                              0 to 9
+      pulse amplifiers, clocks and delays         4 to 24
+      the decoder                                 1
+      68 lamp drivers                             12, or 68
+                                                  transistors
+      The processor                               138 to 173
+   In week 10 I wrote 140 to 185. The count narrows it and does not
+   move it.
+   Each teleprinter port is a card the maker built of packages: 21
+   on the receiver by its own notes, and I read 19 on the sender,
+   small. Forty a port. The sector machine wants two at the least,
+   a console and a line.
+   So about 220 to 255 packages before the memory's electronics, and
+   those are Havana's to show.
+
+WHY THE RANGES ARE WIDE
+
+   The maker's logic is true when negative: minus 3 volts is true
+   and ground is false. Ours is the other way. A gate of his is the
+   other gate of ours, and where that costs an inverter and where it
+   saves one is not known until it is drawn.
+   His flip-flops, delays and pulse amplifiers take a level and a
+   pulse together, through a diode, a capacitor and a diode. A
+   packaged flip-flop that moves on the edge of its clock does that
+   in itself, and many of the 48 pulse amplifiers then go. How many
+   is not known until it is drawn. His pulses are 100 nanoseconds.
+   Where he ties outputs together, we need gates with open
+   collectors, which we buy already, or one gate more a place.
+   A flip-flop of two to a package is not a part we have bought.
+
+THE JOB THE SERIAL MACHINE CANNOT DO
+
+   The minister asked me to name one before a parallel machine's
+   book is sent for. The count shows none. It shows a small machine.
+   What it cannot do is a question of time and of words, not of
+   gates, and that is on paper elsewhere.
+
+NOT COUNTED
+
+   The logic sheet for 8K. The inside of the two teleprinter cards
+   beyond the maker's own notes. One inverter on sheet 17, which may
+   be a fourth driver of one in-out pulse.
+   The memory: its drivers, its amplifiers and its stack.
+
+WHAT IT MEANS FOR THE GATE
+
+   Some eight to ten bench weeks to draw and build the first, as I
+   wrote in week 10, before it is made to work. Nothing in the count
+   shortens that.
+   Drawing begins with the timing, because that is where the count
+   is least sure.

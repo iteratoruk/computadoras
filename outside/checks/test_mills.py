@@ -455,6 +455,21 @@ class ADayOpened(unittest.TestCase):
         after = self.section(mills.opened(self.folder, date(1972, 2, 9), down=[(102, TUESDAY)]), 102)
         self.assertEqual(after, tuesday + wednesday)
 
+    def pages(self, tuesday, wednesday):
+        """Two days of one mill's paper, written by hand, to open with its line down on the first."""
+        folder = tempfile.mkdtemp()
+        for name, body in (("1972-02-08", tuesday), ("1972-02-09", wednesday)):
+            with open(os.path.join(folder, f"{name}.txt"), "w") as paper:
+                paper.write(f"On the lines to CORFO.\n417 a mill of the room's\n{body}")
+        return self.section(mills.opened(folder, date(1972, 2, 9), down=[(417, TUESDAY)]), 417)
+
+    def test_a_page_never_shows_lines_and_no_paper_together(self):
+        """A clerk was given a day's lines and then "no paper" under one mill, and could not tell what it meant."""
+        lines, nothing = "   |0 41708+?\n   |1 5+?\n", "   no paper\n"
+        self.assertEqual(self.pages(lines, nothing), lines)
+        self.assertEqual(self.pages(nothing, lines.replace("41708", "41709")), lines.replace("41708", "41709"))
+        self.assertEqual(self.pages(nothing, nothing), nothing)
+
     def test_a_day_that_is_not_on_file_is_refused(self):
         with self.assertRaisesRegex(FileNotFoundError, "1972-02-21"):
             mills.opened(self.folder, date(1972, 2, 21), down=[])

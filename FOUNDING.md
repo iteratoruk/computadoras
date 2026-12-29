@@ -1972,7 +1972,7 @@ Christopher answered on 29 December 2026, a second time that day. His rulings ar
 - **[settled]** By Flores. From Monday 21 February item 6 is fibre used, and electricity leaves the daily form. Until then no sum of fibre is in force. A figure that will not fit six moves the unit up for every mill, and 999999 is never sent. Sheet 3 goes to the Telégrafo's engineer this week. Peter's prices are for the gate.
 - Verified. The six days of week 13 were opened with `outside/mills --open`, with Rayón Said's line down on Wednesday 9 February. What it held came on Thursday.
 - Verified, once. The clerk sat by way A with the six pages and Peter's fourth rule. The record is `outside/sittings/week-13-clerk`, made with `SITTER_MODEL=claude-sonnet-5-6`. She used no tool and no word of the project stood outside her message. Her sheet is `inside/mills/hoja-semana-13.txt`: twenty-four rows and two doubts. The room took the fences of her answer off and changed no figure.
-- The clerk's time by the settled rate: 229 lines read and two doubts, an hour and fifty-six minutes. Her own estimate was thirty minutes.
+- The clerk's time by the settled rate: 229 lines read and two doubts, 116 and a half minutes. Her own estimate was thirty minutes.
 - Finding. The score's reader takes all twenty-four rows. The room has not scored the sheet and cannot: Christopher holds the seed.
 - Finding, hers. The rule does not say that one figure missing on a weekday gets a doubt. She wrote one. The rule does not fix the order of the rows.
 - Finding. Read as the minister would read it, the sheet shows one mill with less fuel in its store on Saturday than it burns in a day. The room does not know whether it is true.
@@ -1985,6 +1985,24 @@ Christopher answered on 29 December 2026, a second time that day. His rulings ar
 - Verified. The second form is built for the next turn. Fourteen checks, thirteen seen to fail first. From Monday 21 February item 6 of the truth is the fibre the yarn took, and a stock is sent only on a day the store was counted: every Saturday, and on other days by a habit drawn from the seed, up to one day in two. The score does not count a stock that was not due among the figures owed. The paper of 7 to 19 February is held to its hash. `outside/spike0` passed after it.
 - Finding. The meter read once a month is not built. Nothing reads it, and how it travels is not ruled.
 - Finding. A mill could read the rows of the turn before. Three ways are in `outside/economy/design.md`, for the gate. The paper would then follow from the seed and from a sitter's sheet, and not from the seed alone.
+
+### Week 14: the second sheet, a mill that stopped, and what stands ready for the gate
+
+The week is 14 to 20 February 1972. The gate is Flores's to take on Sunday 20 February.
+
+- Request 0011 was drawn on 322645 when the week opened. No part died and the street is open: forty hours. Request 0015 was drawn on 365613. One line of the twenty-four fell: Algodones Hirmas's on Friday 18 February. Each log was committed and pushed alone. Requests 0013 and 0016 wait.
+- Verified. The six days of week 14 were opened. What the dead line held came on Saturday.
+- Verified, once. The clerk sat by way A with the six pages and the fourth rule. The record is `outside/sittings/week-14-clerk`, on the same model. Her sheet is `inside/mills/hoja-semana-14.txt`: twenty-four rows, three of them empty, and eleven doubts. Her time by the rate is 209 lines and eleven doubts, 115 and a half minutes. Her own estimate was thirty minutes again.
+- Finding. The score's reader takes forty-eight rows from the two sheets. The room has scored nothing.
+- Finding, hers. One page of the room's showed a mill's lines and then "no paper" under them. It was the day after a dead line: what the line held, and nothing of the day's own. She read it rightly and said that she could not be sure. The room's page was at fault. It is mended, with a check seen to fail first: a page shows lines or "no paper" and never both. Of the twelve pages the clerks were given, that one line is the only difference.
+- Finding, hers. Peter's rule said thirteen columns. A row has eleven. The error stood in every rule from the first. She followed the examples. His fifth rule has eleven.
+- Finding. The first sheet showed one mill with half a day's fuel on Saturday 12 February. The second sheet shows that mill weaving half of Monday and nothing for three days. The sheet was right, it was two days old when it was read, and nothing in the room's economy acts on a sheet: a lorry comes by the seed. The score counts figures and not days lost.
+- Finding. The room's mills count their stores without error. On the first sheet each mill's fibre used, taken from its stocks and what came, is the same multiple of its yarn to the third place on every day. A reader divides a mill's hidden norm out of one week of paper. Peter read it as books sent for counts. It is the room's truth showing through.
+- On Peter's desk in week 14, all paper but a quarter of an hour: the first sheet read, `inside/mills/first-sheet-read.txt`; the fifth rule and the fifth card, for 21 February, and his check of the card; the count of the twelve sheets, `inside/sector-count.txt`; Sebastián on electricity, `inside/mills/electricity.txt`; the gate page, `inside/gate-2.txt`, with the second sheet at its foot.
+- Finding. The count of the twelve sheets is the lookup's reading of week 10, set out by Peter. The room has still checked none of it on the page.
+- Finding. The fifth card carries three of Emilia's five conditions. The other two wait on Flores: a line with no `+?`, and a way to take a figure back. Nobody has sat with it.
+- Ready for the gate. The two sheets, for `outside/score "<the seed>" 1972-02-07 1972-02-19 inside/mills/hoja-semana-13.txt inside/mills/hoja-semana-14.txt`. Peter's gate page, his prices and his bill. The Havana report in draft. The phase 1 rules in draft, with seven weeks marked by size. The room's answer on reading rows. Requests 0013 and 0016.
+- Verified. `outside/spike0` ran 303 checks, all passing, after the page was mended.
 
 ## 11. Spikes still needed
 
@@ -2128,6 +2146,8 @@ Every rule names the departure from the period that it answers. Compromises are 
 | No mill of the twenty weaves 75,000 metres in a working day, and none holds more than about forty working days of fibre | The plan printed for one mill gives 70,800 metres. Nothing is found for a mill's store. | The first is the room's bound on its own mills. The second is invented. Sebastián's check of the units rests on both. |
 | Each mill's row goes back to it each morning, and no mill answers it | Ruled by Flores on 29 December 2026: the row goes back before anybody acts on it. | A departure for this turn, by Christopher's word of the same day. The room's mills are written once a turn and read nothing, and the clerk sits once a week. Whether a mill could read the rows of the turn before is for the gate. |
 | In the paper of 7 to 19 February the mills send both stocks every day | The ruling of 29 December 2026: a stock is sent only on a day it was counted. | The paper was made before the ruling. Christopher ruled the same day that it stands as made. From the next turn the mills count every Saturday, and on other days by a habit drawn from the seed. |
+| A mill's count of its store is the true stock, to the kilogram | Not found. A store counted by hand does not agree with its book. | The room's truth has no error of counting. A reader can divide a mill's norm out of a week of its paper. Found on the first sheet, 29 December 2026. |
+| Nothing done on a sheet reaches a mill | Flores reads the sheet to send a lorry. | A lorry comes by the seed. The paper is written once a turn, before any sheet. A mill shown short of fuel on one sheet stopped on the next. |
 | A bare teleprinter, for trying the card, is the room's node with a program of the room's own that goes nowhere | A teleprinter on a closed loop prints its own keys. | The harness has no machine without a node. There is no exchange in it: the calling key, GA, the number and the clearing key are not tried. |
 
 The entries for the poster, for the later notice, for the byte that takes and for thinking were ruled by Christopher on 20 December 2026. The entries for the line and for the far teleprinter were accepted by him on the same day. The entry for the board was ruled by him on the same day, as one umbrella over the clock, the reset, the supplies and the bus logic.
@@ -2154,6 +2174,8 @@ The entries for the poster, for the later notice, for the byte that takes and fo
 - A number for request 0016, the purse. It waits for the gate, with request 0013.
 - For the gate: whether a mill could read the rows of the turn before when Christopher writes the next turn's paper, and what that would take. The room answers in `outside/economy/design.md`.
 - For the gate, by Sebastián: what he loses with electricity out of the daily form, and how he would get it another way.
+- Whether a count of the room's mills should differ from the book, from the next turn's paper.
+- Whether an act of Flores's on a sheet, a lorry sent, should reach the room's mills in the next turn. It is the same change as a mill that reads its rows: the paper would follow from more than the seed.
 - A line with no `+?`: taken with a doubt, as Peter's rule 7 has it, or not come, as Emilia's condition has it. `inside/mills/emilia-sat-a-mano-4.txt`.
 - A way to take a figure back: a turn of an item and no figure. The same paper.
 - How the monthly reading of the meter travels.

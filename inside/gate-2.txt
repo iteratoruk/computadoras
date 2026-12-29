@@ -1,0 +1,206 @@
+THE GATE PAGE. WHAT IS TRUE AT THE END OF WEEK 14.
+P. Hillier, Santiago. Week 14, Friday 18 February 1972.
+For the minister, who takes the gate on Sunday. Against the seventeen
+points of gate.txt, of 23 December, in its order. Then what the two
+weeks by hand have shown, and what I ask. The second sheet is made
+tomorrow evening. I add it at the foot before Sunday.
+
+Phase 0 promised three things: the stack settled, the toolchain
+working, one node working on the bench.
+
+ONE NODE WORKING ON THE BENCH
+ 1. The first program accepted.              True. Week 7, on Emilia's
+                                             word and yours.
+ 2. The mains taken off with a figure held.  Tried. The figure is
+                                             gone, and the page says
+                                             so.
+ 3. The pilot's message written, burned and  True at the bench.
+    run.                                     INFORME, 494 bytes of
+                                             512, in the second node,
+                                             six trials. It has not
+                                             run on a line. Nobody
+                                             but me has keyed it.
+ 4. A second node, by other hands.           True. 36 3/4 hours and
+                                             eighteen answers. It
+                                             works.
+
+THE STACK SETTLED
+ 5. The message ruled to the end.            Ruled for the pilot. Not
+                                             beyond it.
+ 6. A turn not in form is refused.           True in INFORME. By hand
+                                             nothing refuses.
+ 7. The model of the sector machine.         Chosen in week 10: the
+                                             maker's serial machine,
+                                             its logic in TTL, a
+                                             memory of cores through
+                                             Havana.
+ 8. Its packages counted, its memory         Counted on Tuesday:
+    priced.                                  sector-count.txt. 138 to
+                                             173 for the processor,
+                                             forty a teleprinter
+                                             port. The memory is not
+                                             priced. Our man is back
+                                             from Havana and you hear
+                                             him on Sunday.
+ 9. FOCAL and the two tapes.                 Not settled. The listing
+                                             is sent for and has not
+                                             come. The console's tape
+                                             waits for it.
+10. The node's place on the line, drawn,     Drawn twice. The second
+    and tried on a live line.                drawing is with the
+                                             Telégrafo's engineer
+                                             since last Friday. Not
+                                             built, not tried. The
+                                             relays are due in week
+                                             15.
+11. Whether a node keeps its memory alive.   Ruled: sheet 6 goes on
+                                             the pilot's order. Not
+                                             built. Beside a unit
+                                             with its mains off the
+                                             loop is dead, battery or
+                                             none.
+
+THE TOOLCHAIN WORKING
+12. By hand, and the hand programmer.        Working since week 4.
+13. The assembler sized.                     Sized without the
+                                             maker's assembler:
+                                             1,150 to 1,450 words. No
+                                             line of it is written.
+
+FOR THE PILOT'S ORDER
+14. The PROMs a node carries.                Two, with 18 bytes free.
+                                             A third if the node
+                                             keeps a norm.
+15. The pilot sector, and its items.         Textiles. Nine items.
+                                             From Monday item 6 is
+                                             fibre used.
+16. The bill.                                bill-for-twenty.txt.
+                                             16,520 to 24,896 dollars
+                                             for twenty with two
+                                             PROMs, no sector
+                                             machine. 3,200 to 4,000
+                                             more for a third PROM.
+17. Emilia's wishes.                         As listed in
+                                             wishes-for-the-gate.txt.
+                                             None written. The
+                                             pilot's form answers the
+                                             first.
+
+SO, OF THE THREE PROMISES
+
+   One node working on the bench: yes, and a second.
+   The toolchain working: yes, by hand. It is slow and it has not
+   failed. Eight bytes an hour.
+   The stack settled: the node, yes. The line, on paper and in
+   another man's hands. The sector machine, chosen and counted, with
+   no memory, no listing and nothing drawn.
+
+WHAT IS NOT TRUE, AND I SAID SO ON 28 JANUARY
+
+   No node at a mill. Nothing of ours on a line. No sum done by any
+   machine of ours. No norm held at a plant. No report kept through
+   a mains failure. No worker of a mill at a node.
+
+WHAT TWO WEEKS BY HAND HAVE SHOWN
+
+   Four mills, a card, a clerk. One sheet read so far.
+   The form holds. Of 24 rows, 23 came, and of their figures one was
+   missing. Nothing came in letters or out of form that week.
+   The sheet did the minister's job on its first Saturday: it showed
+   one mill with half a day of fuel. mills/first-sheet-read.txt. It
+   showed it two days later than a sheet read on Thursday would.
+   The stocks on it are books and not stores. A subtraction sent as
+   a count cannot be told from a count, on the line or on the sheet.
+   The line of 0 is the weak place by hand, and INFORME is no
+   stronger there. Emilia made that slip at each of her three
+   sittings by hand.
+   Emilia does not pass the fourth card. A figure sent in error
+   cannot be taken back.
+   The clerk is two hours a week for four mills by the ministry's
+   count, and half an hour by her own. For twenty it is ten hours or
+   two and a half, and the sheet a day older for each.
+
+WHAT THAT SAYS ABOUT THE NODE
+
+   What I wrote on 28 January stands. For four mills the node adds
+   little to a card.
+   Two things the fortnight adds to it.
+   The sum is the thing. The office keeping the fibre's sum, set
+   against a Saturday's count, is the first figure in this system
+   that a mill does not simply assert. From Monday it is done by a
+   clerk with a pencil. Twenty mills of it is the first work I would
+   give a machine at the sector, before any balance.
+   The norm in the node is smaller than I priced it. With fibre used
+   as an item, the fibre's sum needs no norm: it is yesterday's
+   stock and two of today's items. A norm at the plant is then the
+   plant's own statement of fibre to the kilogram of yarn, which the
+   sector can also divide out of items 2 and 6. Whether the plant
+   states it, and sees it set against the division, is Emilia's
+   third rule. It is still a third PROM. It is the first step of
+   node/norm-node.txt and most of the second, and not the third.
+
+WHAT I ASK AT THE GATE
+
+   1. The pilot's allowance, and whether the order is for twenty.
+   2. The third PROM, for a norm the plant states and changes.
+   3. The memory: whatever our man and Quintana say on Sunday, a date
+      and a price for the planes, or leave to order nothing of the
+      sector machine until there is one.
+   4. A line with no +?: taken with a doubt, or not come.
+   5. A way to take a figure back.
+   6. Whether a mill is told what a figure is for, and the four
+      assemblies. mills/what-a-figure-is-for.txt.
+   7. The tenth item and the receipt.
+   8. The company's account for electricity. mills/electricity.txt.
+   9. Whether the clerk reads twice a week.
+
+WHAT PHASE 1 WOULD BEGIN WITH, IF THE GATE IS TAKEN
+
+   The relays, in week 15, and the box before the engineer.
+   One node at one mill beside its unit, on its line to CORFO, with
+   INFORME as it is. Not twenty.
+   The timing of the serial machine, drawn.
+   The sum of fibre for four mills, by hand, for four weeks, to see
+   what a count shows against it.
+
+
+THE SECOND SHEET. ADDED ON SUNDAY MORNING, 20 FEBRUARY, BEFORE THE GATE.
+
+   mills/hoja-semana-14.txt, for 14 to 19 February. Made last night.
+
+   Twenty-four rows. Three are empty: 101 on Thursday and on
+   Saturday, 104 on Saturday. Eleven doubts, against two the week
+   before.
+   Three lines came out of form and were read by the rule: one in
+   letters, two with no space. One figure was missing. 104's Friday
+   came on Saturday: its line was cut on Friday.
+   Two of the four Saturday counts did not come.
+
+   PLANT 102 STOPPED.
+   Monday the 14th: 6,136 metres, half a day, and no fuel in the
+   store that evening. Tuesday, Wednesday and Thursday: no cloth.
+   Fuel came on Friday, and it wove on Friday and Saturday.
+   Its fibre was 4,990 kilograms on Monday and one kilogram from
+   Wednesday. No yarn was spun from Thursday. It is weaving on yarn
+   already spun, and when that is gone it stops again.
+   At the rate of the week before that is three and a half days
+   lost, some 43,000 metres.
+   The first sheet showed it. It was made on Saturday the 12th and
+   read on Monday the 14th, and by Monday noon the mill had stopped.
+   I asked on Monday whether fuel should go on the sheet's word.
+   Fuel reached 102 on Friday. I do not know on whose word.
+   On Friday evening plant 101 had 377,227 kilograms of fibre in its
+   store, twenty-six days of it.
+
+   WHAT I TAKE FROM IT, FOR THE GATE
+   A sheet once a week is too slow for the one job it did well. The
+   figure was on the line on Thursday the 10th. It was on a desk on
+   Monday the 14th. The mill stopped on Monday.
+   That is the case for a reader that is a machine, and it is not a
+   case for a node. The mills sent in time, by hand. What was slow
+   was the reading.
+   And nobody acted. A sheet that shows a mill out of fuel sends no
+   lorry. Who sends it, on what figure, is not in this system at
+   all yet, by hand or by machine.
+   The clerk found three faults in my rule. They are mended in the
+   fifth, mills/regla-de-la-hoja-5.txt.

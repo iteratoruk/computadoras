@@ -1,0 +1,92 @@
+THE FIRST SHEET, READ.
+P. Hillier, Santiago. Week 14, Monday 14 February 1972.
+The clerk's sheet for 7 to 12 February came this morning, to the
+minister's desk and to Sebastián's. mills/hoja-semana-13.txt. I read
+it once for each desk. The sums below are mine, from the sheet and
+from nothing else, and nobody has checked them.
+
+WHAT CAME
+
+   Twenty-four rows: four mills, six days. Two doubts.
+   One row is empty: plant 102 on Monday the 7th. Nothing came.
+   One figure is a dash: plant 103, cloth made, on the 10th.
+   Three days came a day late, each under its own number, and stand
+   in their own rows.
+   Both stocks came from every mill every day. The card in force
+   asked for them every day. The fourth card does not.
+   No mill sent anything back on a row.
+   The clerk wrote it in one sitting on Saturday evening. By the
+   ministry's count of her time it is an hour and fifty-six minutes.
+   She puts it at half an hour.
+
+FOR THE MINISTER'S DESK: TODAY'S LORRY
+
+   Days of fuel and of fibre in each store on Saturday evening, at
+   the week's own rate of use.
+                  fuel in store   days    fibre in store   days
+      101             8,837         5        250,203        17
+      102               134        1/2         8,319         2
+      103            10,097        13        154,318        12
+      104             6,627         6         51,214         4
+   Plant 102 burns some 270 litres a day and had 134 on Saturday. It
+   does not weave past Monday noon unless fuel came. It has two days
+   of fibre.
+   Plant 101 took in 219,886 kilograms of fibre in four days and
+   used some 14,000 a day. Its store grew by 96,000 in the week.
+   Whether 101's fibre is 102's kind is Sebastián's to say.
+   That is the sheet doing the minister's job, on its first week,
+   with no machine anywhere.
+   It did it on Saturday evening for the Saturday. The same figures
+   read on Thursday would have shown 102 at two days of fuel.
+
+FOR SEBASTIAN'S DESK: THE NORMS
+
+   Over the days that came whole.
+                  yarn to the    fuel to the    current to the
+                  metre, kg      metre, l       metre, kWh
+      101           0.244          0.034           0.40
+      102           0.249          0.022           0.33
+      103           0.245          0.018           0.35
+      104           0.203          0.020           0.81
+   Plant 104 takes twice the current of the others for a metre.
+   Fibre for a kilogram of yarn, from each day's stock, the fibre
+   taken in and the yarn made: 1.063 at 101, 1.141 at 102, 1.146 at
+   103, 1.121 at 104.
+   Each of the four is the same to the third place on every one of
+   the five days.
+
+WHAT THAT LAST LINE MEANS
+
+   A store counted by walking round it does not agree with the book
+   to the kilogram, five days running, at four mills. These stocks
+   are the storekeeper's subtractions, sent as counts. The minister
+   ruled last Monday that a sum is never sent as a count. The card
+   in force did not say so, and the sheet cannot tell.
+   Fuel is the same: at every mill the store falls by exactly what
+   was burned, or rises on a day a lorry came.
+   So the first sheet's stocks are the mills' books, and not their
+   stores. For 102's fuel that is still a lorry today. For a norm it
+   means Sebastián has divided a book by a book.
+   Emilia's sitting on Friday showed the same from the other side: a
+   subtraction typed as item 7 looks like a count on the line.
+   From the 21st the office keeps its own sum and the mill sends a
+   count on Saturdays. Then the two can be set side by side for the
+   first time. Nothing before that shows a store.
+
+ONE FIGURE I WOULD ASK ABOUT
+
+   Plant 104 on the 10th: cloth sent out 48,881, the same as cloth
+   made that day. The clerk saw it and copied it. It may be true.
+   Over the week 104 sent out 300,679 metres and made 300,679.
+
+WHAT THE SHEET DOES NOT SHOW
+
+   Why 102 was silent on Monday.
+   Which of the nine a mill would have sent differently had it known
+   what the figure is for.
+
+ASKED OF THE MINISTER
+
+   Whether fuel goes to 102 today on this sheet's word.
+   Whether the clerk reads on Wednesday as well as on Saturday. It is
+   her two hours twice.

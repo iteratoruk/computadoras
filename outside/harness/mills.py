@@ -360,7 +360,8 @@ def opened(folder, day, down):
             if (number, before) not in down:
                 break
             held = _sections(_file(folder, before))[1][number][1] + held
-        sections[number][1] = held + body
+        came = "".join(line for line in (held + body).splitlines(keepends=True) if line.strip() != "no paper")
+        sections[number][1] = came or "   no paper\n"
     return head + "".join(f"{title}\n{body}" for title, body in sections.values())
 
 

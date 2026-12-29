@@ -1636,3 +1636,73 @@ OWED
    The relays' labels read, when they come in week 15.
    A way to tell a cold start from a return of the mains, drawn.
    The count of the twelve sheets.
+
+
+WEEK 14, CLOSED.  Written on Friday evening, 18 February 1972.
+
+THE CALENDAR
+   Forty hours, Monday to Friday. Nothing lost.
+
+DOLLARS
+   As at the end of week 13. Nothing paid, nothing ordered.
+   Paid to date                       5,215.43
+   Committed                             25.00   FOCAL's listing
+   Left of the allowance                 59.57
+   Left under the ceiling           494,759.57
+   Not priced: the rent of the Telégrafo's relays, two a node.
+
+NODES BUILT
+   Two. Neither stands on a line.
+
+PARTS IN STOCK
+   As at the end of week 13. Four 1702s unwritten.
+   On the bench and not mine: a teleconectador of the Telégrafo's.
+
+HOURS
+   Tuesday    Emilia's fifth card checked, one
+              answer                                15 min
+   Not charged
+      The first sheet read. The fifth rule for the sheet. The count
+      of the twelve sheets. Sebastián's page on electricity. The
+      gate page.
+   Charged in the week                           15 min of 40
+   Charged to date                          251 h 08 min
+   The clerk's hours, by the ministry's count, not in my forty:
+      the sheet of 7 to 12 February           1 h 56 min
+      the sheet of 14 to 19 February, made
+      on Saturday                             1 h 56 min
+
+WHAT HAS RUN
+   Nothing new. Nothing was written or burned in weeks 13 and 14.
+   The bench waits for the relays and for the gate.
+
+FOUND THIS WEEK
+   The first sheet showed plant 102 with half a day of fuel. It was
+   two days old when it was read.
+   The stocks on the first sheet are the mills' books and not their
+   stores.
+   The serial machine's processor is 138 to 173 packages by the
+   count, and forty a teleprinter port.
+   With fibre used as an item, the fibre's sum needs no norm.
+   My rule for the sheet said thirteen columns. There are eleven.
+
+ON PAPER THIS WEEK
+   mills/hoja-semana-13.txt          the clerk's first sheet.
+   mills/first-sheet-read.txt        read once for each desk.
+   mills/regla-de-la-hoja-5.txt      the fifth rule, from the 21st.
+   mills/tarjeta-a-mano-5.txt        Emilia's fifth card, from the
+                                     21st.
+   mills/tarjeta-a-mano-5-check.txt  my check of it.
+   sector-count.txt                  the twelve sheets counted.
+   mills/electricity.txt             what Sebastián loses.
+   gate-2.txt                        the gate page.
+
+ASKED OF THE MINISTER
+   All of it is on the gate page, in nine points.
+
+OWED
+   The second sheet, read, at the foot of the gate page before
+   Sunday.
+   The relays' labels read, when they come in week 15.
+   A way to tell a cold start from a return of the mains, drawn.
+   The fifth card tried at a machine, if the minister says.

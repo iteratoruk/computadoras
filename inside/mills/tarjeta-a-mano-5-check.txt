@@ -1,0 +1,42 @@
+THE FIFTH CARD, CHECKED.
+P. Hillier, Santiago. Week 14, Tuesday 15 February 1972.
+Emilia's fifth card, mills/tarjeta-a-mano-5.txt, against the fifth
+rule for the sheet and against INFORME. A quarter of an hour.
+
+AGAINST THE RULE
+
+   The list on the card is the list in mills/regla-de-la-hoja-5.txt,
+   item for item, with 6 as fibre used on both.
+   The card sends 7 and 8 on a day of counting and every Saturday.
+   The rule expects them then, and keeps a sum of each on the other
+   days. They agree.
+   The card says 999999 is never sent. The rule has a doubt for one
+   that comes. They agree.
+   The card gives a plant no way to say that a figure would not fit.
+   It sends nothing, and the clerk sees a dash and cannot know why.
+   The rule has nothing for it.
+   The card says nothing of how the meter's monthly reading goes to
+   CORFO. Nobody has ruled it.
+
+AGAINST INFORME
+
+   INFORME does not know what an item is. Item 6 as fibre used costs
+   the node no byte.
+   A sum of fibre in the node is now three items of the day and
+   yesterday's stock: no norm is needed for it. That changes what I
+   wrote in node/norm-node.txt for the second step. It is on the
+   gate page.
+
+THE CHANGE OF THE 21st
+
+   A mill that sends electricity in item 6 on Monday the 21st, from
+   habit, sends a figure of the right size in the right form. The
+   clerk cannot know. The office's sum of fibre then goes wrong by
+   that much, and the Saturday's count shows it five days later.
+   The only guard is that every plant has the new card on its
+   machine before Monday. The Telégrafo's man who fills in the
+   plant's number should take the old card away.
+
+NOT TRIED
+
+   Nobody has sat with this card.
