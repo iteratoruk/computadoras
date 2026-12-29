@@ -1,0 +1,10 @@
+# The days a mill's line to CORFO was down. Outside the seal. Peter never reads this.
+#
+# The room writes a row here when a week opens, from that week's draw of the lines in
+# outside/draws.md, and never before. outside/mills --open and outside/score read it.
+# A line that is down brings nothing to CORFO that day. What it held comes on the next day it is up.
+
+# Week 13, request 0014: one line of twenty-four fell.
+[[down]]
+mill = 103
+day = 1972-02-09
