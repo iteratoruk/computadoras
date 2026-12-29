@@ -44,7 +44,6 @@ The tool cannot know when Christopher gave his number. It proves that the reques
 |---|---|---|
 | `outside/draws/0011-week-14.toml` | The start of week 14, Monday 14 February 1972 | The part in two nodes and the street, for a week that is not marked. One of four for the turn of weeks 12 to 15. Asked of Christopher on 28 December 2026. It is drawn when its week opens and not before. Christopher's number, given on 28 December 2026: 322645. It is not worked out until the week opens. |
 | `outside/draws/0013-week-15.toml` | The start of week 15, Monday 21 February 1972 | The part in two nodes and the street, for a marked week. It replaces request 0012, withdrawn on 28 December 2026 when the calendar for 1972 marked the week. Asked of Christopher on 28 December 2026. It is drawn when its week opens and not before. Void if the gate is taken at the end of week 14. No number is given: Christopher gives it at the gate. |
-| `outside/draws/0014-week-13-lines.toml` | The start of week 13, Monday 7 February 1972 | The four lines to CORFO, each working day: twenty-four dice of twenty sides. Christopher is asked for a number in the report that closes week 12. |
 | `outside/draws/0015-week-14-lines.toml` | The start of week 14, Monday 14 February 1972 | The four lines to CORFO, each working day: twenty-four dice of twenty sides. Christopher is asked for a number in the report that closes week 12. |
 
 ## Draws due later, with no request yet
@@ -179,3 +178,35 @@ The tool writes each draw below this line. A request named here has been drawn a
 - which-second: not rolled. It is rolled only if part-second is dies.
 - street: 3 of 20, open
 - more: not rolled. It is rolled only if street is closed.
+
+### Week 13: the four lines to CORFO, each day
+
+- Request: `outside/draws/0014-week-13-lines.toml`
+- Commit of the request: `da3c5202ad0a877b09ce74ec37faf28ed0daad2a`
+- Commit that recorded the asking: `02ee8e5aa59a80eff10f9f5e654542dd3cd2fea1`
+- Christopher's number: 345652
+- A roll is 1 + (SHA-256 of "commit:number:die", read as a whole number, modulo the die's sides).
+- line-101-1972-02-07: 13 of 20, up
+- line-101-1972-02-08: 18 of 20, up
+- line-101-1972-02-09: 13 of 20, up
+- line-101-1972-02-10: 9 of 20, up
+- line-101-1972-02-11: 4 of 20, up
+- line-101-1972-02-12: 5 of 20, up
+- line-102-1972-02-07: 16 of 20, up
+- line-102-1972-02-08: 4 of 20, up
+- line-102-1972-02-09: 15 of 20, up
+- line-102-1972-02-10: 12 of 20, up
+- line-102-1972-02-11: 15 of 20, up
+- line-102-1972-02-12: 2 of 20, up
+- line-103-1972-02-07: 15 of 20, up
+- line-103-1972-02-08: 4 of 20, up
+- line-103-1972-02-09: 1 of 20, down
+- line-103-1972-02-10: 9 of 20, up
+- line-103-1972-02-11: 18 of 20, up
+- line-103-1972-02-12: 20 of 20, up
+- line-104-1972-02-07: 12 of 20, up
+- line-104-1972-02-08: 10 of 20, up
+- line-104-1972-02-09: 8 of 20, up
+- line-104-1972-02-10: 5 of 20, up
+- line-104-1972-02-11: 14 of 20, up
+- line-104-1972-02-12: 8 of 20, up
