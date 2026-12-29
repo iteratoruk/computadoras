@@ -45,6 +45,7 @@ The tool cannot know when Christopher gave his number. It proves that the reques
 | `outside/draws/0011-week-14.toml` | The start of week 14, Monday 14 February 1972 | The part in two nodes and the street, for a week that is not marked. One of four for the turn of weeks 12 to 15. Asked of Christopher on 28 December 2026. It is drawn when its week opens and not before. Christopher's number, given on 28 December 2026: 322645. It is not worked out until the week opens. |
 | `outside/draws/0013-week-15.toml` | The start of week 15, Monday 21 February 1972 | The part in two nodes and the street, for a marked week. It replaces request 0012, withdrawn on 28 December 2026 when the calendar for 1972 marked the week. Asked of Christopher on 28 December 2026. It is drawn when its week opens and not before. Void if the gate is taken at the end of week 14. No number is given: Christopher gives it at the gate. |
 | `outside/draws/0015-week-14-lines.toml` | The start of week 14, Monday 14 February 1972 | The four lines to CORFO, each working day: twenty-four dice of twenty sides. Christopher is asked for a number in the report that closes week 12. |
+| `outside/draws/0016-the-gate-the-purse.toml` | The gate out of phase 0, on Flores's word that it is taken | The purse: one die of six sides. Pushed in week 13 so that it waits for the gate. Christopher is asked for a number in the report that closes week 14. It is drawn when the gate is taken and not before. |
 
 ## Draws due later, with no request yet
 
@@ -54,7 +55,7 @@ The tool cannot know when Christopher gave his number. It proves that the reques
 | The part | Each node, each week | Two nodes are built, from week 12. Each week's request names the packages seated when the week opens. |
 | The street | Each week, from week 6 | The marking of the weeks is in `outside/calendar.md`. |
 | A milestone feast | The week after Flores says the first program is accepted, and after the gate is accepted | It follows his word, not the trial. He has not given it. |
-| The purse | The gate out of phase 0 | Flores means to take the gate at the end of week 14. The purse and the gate's feast have no request: they wait on his word. |
+| The purse | The gate out of phase 0 | Flores means to take the gate at the end of week 14. The purse has request 0016, which waits. The gate's feast has no request: its die goes in the request of the week after his word. |
 
 ## Draws made
 
