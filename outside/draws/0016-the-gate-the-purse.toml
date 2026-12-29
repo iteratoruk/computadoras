@@ -1,0 +1,41 @@
+# A request for a draw. Outside the seal. Peter never reads this.
+#
+# The purse, at the gate out of phase 0. FOUNDING.md section 8: cut one time in six, by a tenth.
+# A cut falls on the next phase's allowance, which Flores sets at the gate. Flores means to take
+# the gate at the end of week 14, Sunday 20 February 1972. This request is pushed in week 13 so
+# that it is waiting when he does. It is drawn when he says the gate is taken, and not before.
+# If the gate is not taken then, the request waits: it is the gate's and not a week's.
+#
+# The room commits and pushes this on its own, and makes no draw. In a second commit of its own it
+# lists the request in outside/draws.md under "Requests waiting for a number", and pushes that.
+# Only then is Christopher asked. He gives six throws of a die, in order. The room then runs
+#
+#     outside/draw outside/draws/0016-the-gate-the-purse.toml <the number>
+#
+# and commits and pushes the log on its own before Peter is told.
+#
+# A roll of a die is
+#
+#     1 + (SHA-256 of "commit:number:die", read as a whole number, modulo the die's sides)
+#
+# commit   the full hash of the commit that last changed this file
+# number   Christopher's number for this request: six figures from 1 to 6, with no spaces
+# die      the name of the die
+#
+# Not in this request. The feast for a gate accepted is taken at the start of the week after, with
+# its die for more in that week's request. Week 15's part, street and lines are at phase 1's odds,
+# which Christopher opens at the gate and the room does not hold. The die for the Telégrafo's
+# relay, due in week 15, goes in week 15's request too. Request 0013 was written for week 15 at
+# phase 0's odds and says it is void if the gate is taken at the end of week 14.
+
+draw = "The gate out of phase 0: the purse"
+applies = "The gate out of phase 0, on Flores's word that it is taken"
+node = "No node. The allowance Flores sets for phase 1."
+odds = "Phase 0. The purse is cut one time in six, by a tenth of the next phase's allowance."
+
+[[die]]
+name = "purse"
+sides = 6
+[die.faces]
+"cut by a tenth" = [1]
+whole = [2, 3, 4, 5, 6]
