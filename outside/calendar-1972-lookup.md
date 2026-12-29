@@ -359,3 +359,21 @@ Minor, seen: sports, greetings, adverts and visits naming the mills on many days
 ## 8. The name each source was asked under
 
 One source, one name: every request to archive.org (search, metadata, text, page index, search text, page images) went out as `research-reader/1.0 (automated) curl`. No other host was asked, and no other tool or name was used.
+
+## A second reading, for the numbers only: 29 December 2026
+
+Outside the seal. A second lookup read eight days of the same paper for one thing: the number of people the paper printed for four gatherings in Santiago. Its brief opened with the words in `outside/library/lookups.md`, whole. What follows is its report, shortened by the room. The room has not read the scans. Everything is from the Internet Archive's text of each item, made by machine, and from the Archive's file of word positions. No page image was read. The items are the Archive's own, named `DiarioLaNacionSantiago_` and the date, read on 29 December 2026. Nothing fetched is committed.
+
+| Gathering | What the paper printed | Whose number | Item and page |
+|---|---|---|---|
+| Thursday 23 March, the CUT in Avenida Bulnes | "Ciento ochenta mil trabajadores en la Avenida Bulnes". The same figure three times, once as "180 mil". One column alone: "en un número superior a los 10.000". | The paper's own. No source named. | 24 March, pages 1 and 10 |
+| Wednesday 12 April, the opposition's march | "ALREDEDOR DE 80 mil personas se reunieron anoche en Avenida Grecia con Salvador". | The paper's own. | 13 April, page 8 |
+| The same | "la cifra oficial entregada por Carabineros fue tajante; no reunieron los 200 mil", against "los 700 mil manifestantes" of the opposition's papers. Then: "Según el informe de Carabineros la semana pasada la Oposición reunió a 180 mil personas". | Carabineros, as the paper reports them. 700 mil is the opposition press's, as the paper reports it. | 18 April, page 5. 19 April, page 5 |
+| Tuesday 18 April, the Government's march | "Más de un millón de chilenos dijo anoche ¡adelante! al Presidente Salvador Allende". | The paper's own. | 19 April, page 1 |
+| The same | "La cifra entregada anoche por el Cuerpo de Carabineros fue de 480 mil". | Carabineros, as the paper reports them. | 19 April, page 5 |
+| Tuesday 25 July, the CUT's four columns | No number for the whole. One column: "Más de 15 mil trabajadores del agro marcharon en esa columna". Of the whole: "superó con creces la anterior concentración efectuada en la Avenida Grecia" and "Nunca antes, excepto el día del triunfo, nuestra principal arteria capitalina recibió tantas personas". | The paper's own. | 26 July, page 1 |
+
+- The machine's reading is rough. The lookup mended broken words in three of the quotations and says where. It gives each figure's confidence from the Archive's file as 94 to 96 in a hundred. The "80 mil" of 13 April is not a "180 mil" with a figure lost: the spacing is even, and the paper's 80 differs from the Carabineros' 180.
+- The days before each gathering carry the call and no number.
+- Fifteen addresses were asked, all at archive.org, each as `research-reader/1.0 (automated) curl`. All answered 200. No refusal. The Archive's robots file was read last and excludes nothing that was asked.
+
