@@ -1,0 +1,323 @@
+# A request for a draw. Outside the seal. Peter never reads this.
+#
+# Week 15, the first week of phase 1. It replaces request 0013, which was written at phase 0's odds
+# for a marked week and was withdrawn on 29 December 2026, on Christopher's word, before any number
+# was given. Flores took the gate on Sunday 20 February 1972, and Christopher opened phase 1's odds
+# the same day. They are in FOUNDING.md, section 8. Peter does not know them.
+#
+# This is week 15's one request. It names every draw of the week.
+#   The part      Two nodes. One chip dies in one node-week in fifty. Twenty-two packages are
+#                 seated in each when the week opens.
+#   The feast     The milestone feast for the gate accepted. It is taken at the start of the week
+#                 after Flores's word: Monday 21, Tuesday 22 and Wednesday 23 February. Its die for
+#                 more may make it four days, or the whole week.
+#   The street    The week is not marked by the rule of 29 December 2026: nothing of ten thousand
+#                 in the street on a working day, and no work stopped at a mill, at CORFO, at the
+#                 Telégrafo or across Santiago. The paper has two hundred Mapuche leaders before
+#                 the Senate on Tuesday 22. So one week in twenty. A closing is three days from
+#                 Monday, and the die for more may make it four or the whole week.
+#   Feast days that overlap are counted once.
+#   The relay     The Telégrafo's relay is due this week. An institution's answer in phase 1: on
+#                 1 to 3 it comes in the week it is due, on 4 a week late, on 5 a fortnight late,
+#                 on 6 a month late.
+#   The lines     The four lines to CORFO, each working day, Monday 21 to Saturday 26 February:
+#                 each down one day in thirty. No line to Punta Arenas exists.
+#   The suitcase and the purse are not due. No order is approved.
+#
+# The room commits and pushes this on its own, and makes no draw. In a second commit of its own it
+# lists the request in outside/draws.md under "Requests waiting for a number", and pushes that.
+# Only then is Christopher asked. He gives six throws of a die, in order. The room then runs
+#
+#     outside/draw outside/draws/0017-week-15.toml <the number>
+#
+# commits and pushes the log on its own before Peter is told, and writes the week and any line
+# that fell into outside/economy/lines.toml. outside/mills refuses to write a week's paper until
+# that week's lines are entered there.
+#
+# A roll of a die is
+#
+#     1 + (SHA-256 of "commit:number:die", read as a whole number, modulo the die's sides)
+#
+# commit   the full hash of the commit that last changed this file
+# number   Christopher's number for this request: six figures from 1 to 6, with no spaces
+# die      the name of the die
+
+draw = "Week 15: the part in two nodes, the gate's feast, the street, the relay's answer and the four lines"
+applies = "The start of week 15, Monday 21 February 1972"
+node = "Two nodes, each as built to sheets 1 to 5, each with twenty-two packages seated: fifteen TTL, the 4004, four 4002-1 and two 1702s. Four subscribers' lines of the Telégrafo, from plants 101 to 104 to CORFO."
+odds = "Phase 1. One chip dies in one node-week in fifty, and each package is as likely as another. The milestone feast is three days, and its die for more may make it four or the whole week. The street closes the bench one week in twenty when the week is not marked. A closing is three days, and the die for more may make it four or the whole week. An institution's answer comes on time on 1 to 3, a week late on 4, a fortnight late on 5 and a month late on 6. Each plant's line is down one day in thirty."
+
+[[die]]
+name = "part-first"
+sides = 50
+[die.faces]
+dies = [1]
+lives = [2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24, 25, 26, 27, 28, 29, 30, 31, 32, 33, 34, 35, 36, 37, 38, 39, 40, 41, 42, 43, 44, 45, 46, 47, 48, 49, 50]
+
+[[die]]
+name = "which-first"
+sides = 22
+only_if = { die = "part-first", face = "dies" }
+[die.faces]
+"U1, 7404, the oscillator" = [1]
+"U2, 7493, divide by eight" = [2]
+"U3, 74123, two one-shots" = [3]
+"U4, 74123, two one-shots" = [4]
+"U5, 7404, the bus brought to TTL" = [5]
+"U6, 7493, counts the steps" = [6]
+"U7, 7442, tells the steps apart" = [7]
+"U8, 7402, the latch strobes" = [8]
+"U9, 7475, address bits 0 to 3" = [9]
+"U10, 7475, address bits 4 to 7" = [10]
+"U11, 7475, the chip number" = [11]
+"U12, 7442, picks the PROM" = [12]
+"U13, 7400, M1 and M2" = [13]
+"U14, 7403, the high four bits" = [14]
+"U15, 7403, the low four bits" = [15]
+"U16, 4004" = [16]
+"U17, 4002-1, with the line on it" = [17]
+"U18, 4002-1" = [18]
+"U19, 4002-1" = [19]
+"U20, 4002-1" = [20]
+"the first socket, 1702, the sixth writing" = [21]
+"the second socket, 1702, mend B, the line end and the two mends" = [22]
+
+[[die]]
+name = "part-second"
+sides = 50
+[die.faces]
+dies = [1]
+lives = [2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24, 25, 26, 27, 28, 29, 30, 31, 32, 33, 34, 35, 36, 37, 38, 39, 40, 41, 42, 43, 44, 45, 46, 47, 48, 49, 50]
+
+[[die]]
+name = "which-second"
+sides = 22
+only_if = { die = "part-second", face = "dies" }
+[die.faces]
+"U1, 7404, the oscillator" = [1]
+"U2, 7493, divide by eight" = [2]
+"U3, 74123, two one-shots" = [3]
+"U4, 74123, two one-shots" = [4]
+"U5, 7404, the bus brought to TTL" = [5]
+"U6, 7493, counts the steps" = [6]
+"U7, 7442, tells the steps apart" = [7]
+"U8, 7402, the latch strobes" = [8]
+"U9, 7475, address bits 0 to 3" = [9]
+"U10, 7475, address bits 4 to 7" = [10]
+"U11, 7475, the chip number" = [11]
+"U12, 7442, picks the PROM" = [12]
+"U13, 7400, M1 and M2" = [13]
+"U14, 7403, the high four bits" = [14]
+"U15, 7403, the low four bits" = [15]
+"U16, 4004" = [16]
+"U17, 4002-1, with the line on it" = [17]
+"U18, 4002-1" = [18]
+"U19, 4002-1" = [19]
+"U20, 4002-1" = [20]
+"the first socket, 1702, the pilot's program" = [21]
+"the second socket, 1702, the pilot's program" = [22]
+
+# The milestone feast. Flores took the gate on Sunday 20 February 1972.
+# The feast is three days from Monday 21 February. This is its die for more.
+[[die]]
+name = "feast"
+sides = 6
+[die.faces]
+"three days" = [1, 2, 3]
+"four days" = [4, 5]
+"the whole week" = [6]
+
+[[die]]
+name = "street"
+sides = 20
+[die.faces]
+closed = [1]
+open = [2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20]
+
+[[die]]
+name = "more"
+sides = 6
+only_if = { die = "street", face = "closed" }
+[die.faces]
+"three days" = [1, 2, 3]
+"four days" = [4, 5]
+"the whole week" = [6]
+
+# The Telégrafo's relay, due in week 15.
+[[die]]
+name = "relay"
+sides = 6
+[die.faces]
+"this week" = [1, 2, 3]
+"a week late" = [4]
+"a fortnight late" = [5]
+"a month late" = [6]
+
+# Twenty-four dice of thirty sides: four lines, six working days.
+[[die]]
+name = "line-101-1972-02-21"
+sides = 30
+[die.faces]
+down = [1]
+up = [2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24, 25, 26, 27, 28, 29, 30]
+
+[[die]]
+name = "line-101-1972-02-22"
+sides = 30
+[die.faces]
+down = [1]
+up = [2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24, 25, 26, 27, 28, 29, 30]
+
+[[die]]
+name = "line-101-1972-02-23"
+sides = 30
+[die.faces]
+down = [1]
+up = [2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24, 25, 26, 27, 28, 29, 30]
+
+[[die]]
+name = "line-101-1972-02-24"
+sides = 30
+[die.faces]
+down = [1]
+up = [2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24, 25, 26, 27, 28, 29, 30]
+
+[[die]]
+name = "line-101-1972-02-25"
+sides = 30
+[die.faces]
+down = [1]
+up = [2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24, 25, 26, 27, 28, 29, 30]
+
+[[die]]
+name = "line-101-1972-02-26"
+sides = 30
+[die.faces]
+down = [1]
+up = [2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24, 25, 26, 27, 28, 29, 30]
+
+[[die]]
+name = "line-102-1972-02-21"
+sides = 30
+[die.faces]
+down = [1]
+up = [2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24, 25, 26, 27, 28, 29, 30]
+
+[[die]]
+name = "line-102-1972-02-22"
+sides = 30
+[die.faces]
+down = [1]
+up = [2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24, 25, 26, 27, 28, 29, 30]
+
+[[die]]
+name = "line-102-1972-02-23"
+sides = 30
+[die.faces]
+down = [1]
+up = [2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24, 25, 26, 27, 28, 29, 30]
+
+[[die]]
+name = "line-102-1972-02-24"
+sides = 30
+[die.faces]
+down = [1]
+up = [2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24, 25, 26, 27, 28, 29, 30]
+
+[[die]]
+name = "line-102-1972-02-25"
+sides = 30
+[die.faces]
+down = [1]
+up = [2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24, 25, 26, 27, 28, 29, 30]
+
+[[die]]
+name = "line-102-1972-02-26"
+sides = 30
+[die.faces]
+down = [1]
+up = [2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24, 25, 26, 27, 28, 29, 30]
+
+[[die]]
+name = "line-103-1972-02-21"
+sides = 30
+[die.faces]
+down = [1]
+up = [2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24, 25, 26, 27, 28, 29, 30]
+
+[[die]]
+name = "line-103-1972-02-22"
+sides = 30
+[die.faces]
+down = [1]
+up = [2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24, 25, 26, 27, 28, 29, 30]
+
+[[die]]
+name = "line-103-1972-02-23"
+sides = 30
+[die.faces]
+down = [1]
+up = [2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24, 25, 26, 27, 28, 29, 30]
+
+[[die]]
+name = "line-103-1972-02-24"
+sides = 30
+[die.faces]
+down = [1]
+up = [2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24, 25, 26, 27, 28, 29, 30]
+
+[[die]]
+name = "line-103-1972-02-25"
+sides = 30
+[die.faces]
+down = [1]
+up = [2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24, 25, 26, 27, 28, 29, 30]
+
+[[die]]
+name = "line-103-1972-02-26"
+sides = 30
+[die.faces]
+down = [1]
+up = [2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24, 25, 26, 27, 28, 29, 30]
+
+[[die]]
+name = "line-104-1972-02-21"
+sides = 30
+[die.faces]
+down = [1]
+up = [2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24, 25, 26, 27, 28, 29, 30]
+
+[[die]]
+name = "line-104-1972-02-22"
+sides = 30
+[die.faces]
+down = [1]
+up = [2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24, 25, 26, 27, 28, 29, 30]
+
+[[die]]
+name = "line-104-1972-02-23"
+sides = 30
+[die.faces]
+down = [1]
+up = [2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24, 25, 26, 27, 28, 29, 30]
+
+[[die]]
+name = "line-104-1972-02-24"
+sides = 30
+[die.faces]
+down = [1]
+up = [2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24, 25, 26, 27, 28, 29, 30]
+
+[[die]]
+name = "line-104-1972-02-25"
+sides = 30
+[die.faces]
+down = [1]
+up = [2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24, 25, 26, 27, 28, 29, 30]
+
+[[die]]
+name = "line-104-1972-02-26"
+sides = 30
+[die.faces]
+down = [1]
+up = [2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24, 25, 26, 27, 28, 29, 30]
