@@ -1549,3 +1549,17 @@ Peter's desk after the gate, Sunday 20 February 1972.
 - Finding. The sixth rule gives the clerk a second sum to make, the line for ODEPLAN, and a table to hold each row against. No clerk has sat with it.
 - An hour is charged for the sitting, on a Sunday and outside the forty. Charged to date: 252 hours 8 minutes.
 <!-- section 10 as it stood ends -->
+
+### 27. FOUNDING put in order, and the tag that waits for its name
+
+Written by the room on 29 December 2026, after the gate's entry above.
+
+- Verified. Section 10 of `FOUNDING.md` moved here in one commit, `ed4e9b5`. `FOUNDING.md` went from 2,395 lines to 1,060 and from 373,558 characters to 162,227. Everything before section 10 and everything from section 11 on is the same to the byte. The file had 326 marked lines before and has 326 after.
+- Verified. The twenty-six blocks are entries 1 to 26 here. With the numbers taken off their headings they hash as the section did at commit `e06d5d9`. A check holds that, and a second holds that every marked line of them is still in `FOUNDING.md` in its own words.
+- What stayed in section 10: the opening sentence on which spikes have run, 103 marked lines under fourteen of the entries, each with the sentence that led in to it and the lines that hang from it, and three paragraphs that say what was done. Twelve entries had no marked line and are known to `FOUNDING.md` only through this log.
+- What was not done. No line was reworded, merged, moved to the section it belongs to, or struck where a later line overtakes it. That is the proposal's second step. It is a rewrite of the frame, and it waits for Christopher to read it as a diff. Until then a line of section 10 may be overtaken by a later one, as it could be when both stood in the diary.
+- `CLAUDE.md` changed in three places: the last four entries here are read after `FOUNDING.md`; a spike's findings are written here; and a finding goes here in a new entry, with a ruling's marked line going into section 10 as well.
+- Verified. `outside/spike0` ran 350 checks from the root, all passing. Five are new and were seen to fail first.
+- Finding. The tag for phase 0 is not cut. Christopher gave his word for it. Its name is not settled: section 3 has `phase-0` as proposed and section 13 lists the release tags as open, and a tag is a seal. "Dated at the gate" also reads two ways: the gate's date written in the tag's message, or the tag's own date set to Sunday 20 February 1972. The room asks, and cuts it on the answer.
+- Request 0017 waits for Christopher's number. The mills' paper for 21 to 26 February is not written: the command refuses a week until its lines are drawn and entered.
+

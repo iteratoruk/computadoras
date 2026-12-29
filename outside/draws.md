@@ -51,7 +51,7 @@ The tool cannot know when Christopher gave his number. It proves that the reques
 | The line | Each plant, each day | Not before the pilot. The bench node is not a plant. Ruled by Christopher on 21 December 2026. |
 | The part | Each node, each week | Two nodes are built, from week 12. Each week's request names the packages seated when the week opens. |
 | The street | Each week, from week 6 | The marking of the weeks is in `outside/calendar.md`. |
-| A milestone feast | The week after Flores says the first program is accepted, and after the gate is accepted | It follows his word, not the trial. He has not given it. |
+| A milestone feast | The week after Flores says the first program is accepted, and after the gate is accepted | It follows his word, not the trial. The first was taken in week 8. The gate's is taken at the start of week 15, and its die for more is in request 0017. |
 | The purse | The gate out of phase 1 | Drawn at the gate out of phase 0 on request 0016: cut by a tenth. At the next gate it is cut one time in three, by a fifth. No request yet. |
 
 ## Draws made
