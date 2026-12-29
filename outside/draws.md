@@ -42,7 +42,6 @@ The tool cannot know when Christopher gave his number. It proves that the reques
 
 | Request | Applies | Note |
 |---|---|---|
-| `outside/draws/0013-week-15.toml` | The start of week 15, Monday 21 February 1972 | The part in two nodes and the street, for a marked week. It replaces request 0012, withdrawn on 28 December 2026 when the calendar for 1972 marked the week. Asked of Christopher on 28 December 2026. It is drawn when its week opens and not before. Void if the gate is taken at the end of week 14. No number is given: Christopher gives it at the gate. |
 
 ## Draws due later, with no request yet
 
