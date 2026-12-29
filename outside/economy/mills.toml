@@ -1,10 +1,14 @@
-# The mills that send by hand from Monday 7 February 1972. Outside the seal. Peter never reads this.
+# The mills that send by hand. Outside the seal. Peter never reads this.
 #
 # The four are the mills the Telégrafo's letter names as joined to CORFO by a line of their own.
 # The numbers were the room's own. Since 29 December 2026 they are Sebastián's numbering inside the
-# seal, by Christopher's word. A mill's levels and habits are not here. They come from the seed.
+# seal, by Christopher's word.
+#
+# The mills sent from Monday 7 February 1972 under a seed that Christopher lost. The paper of 7 to
+# 19 February stands as it was made, and is never scored. From Monday 21 February the mills send
+# under a new seed, and this is the first day of it. Ruled by Christopher on 29 December 2026.
 
-first = 1972-02-07
+first = 1972-02-21
 
 # From this day a worker may key the line of item 0 with the wrong day: the working day before.
 # Christopher ruled on 29 December 2026 that it joins the slips from the next turn's paper, and that
@@ -17,18 +21,73 @@ wrong_day_from = 1972-02-21
 # drawn from the seed. Ruled by Christopher the same day. The paper of 7 to 19 February stands.
 second_form_from = 1972-02-21
 
+# The days from the evening a figure comes over the line to the morning it is on the sheet. From
+# Monday 21 February the clerk makes the sheet every morning, by Flores's word at the gate: one day.
+# outside/mills writes it into each week's record, so a change here moves no week already written.
+[reading]
+days = 1
+
+# A mill's levels are fixed here and no longer drawn. The room worked each from the mill's own paper
+# of 7 to 19 February, as CORFO has it, and from nothing else:
+#   capacity          the largest day's cloth on the paper, in metres
+#   yarn_per_metre    the middle day's yarn over that capacity
+#   fibre_per_kilo    fibre in stock on two days running, with what was taken in and the yarn made
+#   fuel_per_metre    fuel burned over cloth made, the middle day
+#   power_per_metre   electricity over cloth made, the middle day. Not on the form since 21 February
+#   fibre, fuel       the last figure of items 7 and 8 on the paper: the stock the mill opens with
+#   cloth             cloth made on the paper since the last day cloth was sent out
+#   yarn              not on the paper. Three days' yarn, as every mill was opened before
+# A mill's habits are not here. They are drawn from the seed. What is wrong with fixing the levels
+# so is in outside/economy/design.md.
+
 [[mill]]
 number = 101
 name = "Fabrilana"
+capacity = 56965
+yarn_per_metre = 0.225
+fibre_per_kilo = 1.063
+fuel_per_metre = 0.0344
+power_per_metre = 0.40
+fibre = 377227
+yarn = 38451
+fuel = 15162
+cloth = 102520
 
 [[mill]]
 number = 102
 name = "Textil Progreso"
+capacity = 13524
+yarn_per_metre = 0.222
+fibre_per_kilo = 1.141
+fuel_per_metre = 0.0218
+power_per_metre = 0.33
+fibre = 1
+yarn = 9007
+fuel = 464
+cloth = 13524
 
 [[mill]]
 number = 103
 name = "Rayón Said, Maipú"
+capacity = 44835
+yarn_per_metre = 0.228
+fibre_per_kilo = 1.146
+fuel_per_metre = 0.0183
+power_per_metre = 0.35
+fibre = 85877
+yarn = 30667
+fuel = 8904
+cloth = 0
 
 [[mill]]
 number = 104
 name = "Algodones Hirmas, first plant"
+capacity = 53615
+yarn_per_metre = 0.186
+fibre_per_kilo = 1.121
+fuel_per_metre = 0.02
+power_per_metre = 0.80
+fibre = 64921
+yarn = 29917
+fuel = 11324
+cloth = 150011

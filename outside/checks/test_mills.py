@@ -11,9 +11,10 @@ Every seed here is the checks' own, fixed so that a failure can be replayed.
 import hashlib
 import os
 import re
-import tomllib
+import shutil
 import subprocess
 import tempfile
+import tomllib
 import unittest
 from datetime import date, timedelta
 
@@ -244,11 +245,16 @@ class TheDayKeyedWrong(unittest.TestCase):
             self.assertEqual(tomllib.load(paper)["wrong_day_from"], self.NEXT_TURN)
 
     def test_the_paper_of_7_to_19_february_stands_as_it_was_made(self):
-        """The hash was taken from the command before the wrong day was written, with the checks' own seed."""
+        """The hash was taken from the command before the wrong day was written, with the checks' own seed.
+
+        The command no longer writes that fortnight: its seed is lost and the record begins on 21 February. So the
+        same paper is asked of the harness, with the record's four names and the fortnight's own first day.
+        """
         folder = tempfile.mkdtemp()
-        told = subprocess.run([os.path.join(OUTSIDE, "mills"), "a fixed seed", "1972-02-07", "1972-02-19", "--to", folder],
-                              capture_output=True, text=True)
-        self.assertEqual(told.returncode, 0, told.stderr)
+        with open(os.path.join(OUTSIDE, "economy", "mills.toml"), "rb") as paper:
+            names = [(told["number"], told["name"]) for told in tomllib.load(paper)["mill"]]
+        mills.write_paper("a fixed seed", names, MONDAY, MONDAY, date(1972, 2, 19), folder,
+                          wrong_day_from=self.NEXT_TURN, second_form_from=self.NEXT_TURN)
         whole = b""
         for name in sorted(os.listdir(folder)):
             with open(os.path.join(folder, name), "rb") as paper:
@@ -609,34 +615,32 @@ class TheScore(unittest.TestCase):
 
 
 class TheCommands(unittest.TestCase):
+    """The weekly command and the score are proved in test_weeks.py. Here: what the command refuses of the old turn."""
+
     def run_it(self, command, *words):
-        return subprocess.run([os.path.join(OUTSIDE, command), *words], capture_output=True, text=True)
+        economy = tempfile.mkdtemp()
+        shutil.copy(os.path.join(OUTSIDE, "economy", "mills.toml"), economy)
+        return subprocess.run([os.path.join(OUTSIDE, command), *words], capture_output=True, text=True,
+                              env={**os.environ, "ECONOMY": economy})
 
-    def test_mills_writes_a_turns_paper_to_a_folder_and_says_only_which_days(self):
-        folder = tempfile.mkdtemp()
-        told = self.run_it("mills", "a fixed seed", "1972-02-07", "1972-02-09", "--to", folder)
-        self.assertEqual(told.returncode, 0, told.stderr)
-        self.assertEqual(sorted(os.listdir(folder)), ["1972-02-07.txt", "1972-02-08.txt", "1972-02-09.txt"])
-        self.assertNotIn("+?", told.stdout)
-
-    def test_mills_refuses_a_day_before_the_seventh_of_february(self):
-        told = self.run_it("mills", "a fixed seed", "1972-02-05", "1972-02-09", "--to", tempfile.mkdtemp())
+    def test_mills_refuses_a_day_before_the_new_seeds_first(self):
+        told = self.run_it("mills", "a fixed seed", "1972-02-07", "1972-02-12", "--acts", os.devnull)
         self.assertNotEqual(told.returncode, 0)
-        self.assertIn("7 February 1972", told.stderr)
+        self.assertIn("21 February 1972", told.stderr)
+        self.assertIn("lost", told.stderr)
 
     def test_mills_has_no_way_to_show_the_account(self):
-        told = self.run_it("mills", "--account", "a fixed seed", "1972-02-08")
+        told = self.run_it("mills", "--account", "a fixed seed", "1972-02-22")
         self.assertNotEqual(told.returncode, 0)
 
-    def test_score_prints_counts_and_the_floor(self):
+    def test_score_scores_nothing_of_the_fortnight_whose_seed_is_lost(self):
         folder = tempfile.mkdtemp()
         sheet = os.path.join(folder, "sheet.txt")
         with open(sheet, "w") as written:
             written.write("101 07 - - - - - - - - -\n")
         told = self.run_it("score", "a fixed seed", "1972-02-07", "1972-02-12", sheet)
-        self.assertEqual(told.returncode, 0, told.stderr)
-        self.assertIn("floor", told.stdout)
-        self.assertNotIn("Fabrilana", told.stdout)
+        self.assertNotEqual(told.returncode, 0)
+        self.assertIn("lost", told.stderr)
 
 
 if __name__ == "__main__":

@@ -1,63 +1,131 @@
 #!/usr/bin/env python3
 """What the mills send by hand. Outside the seal.
 
-    outside/mills <the seed> <the first day> <the last day>      Christopher runs this, once a turn
+    outside/mills <the seed> <the Monday> <the Saturday> --acts <Flores's standing orders> [--rows <a sheet> ...]
+                                                                 Christopher runs this, once a week
     outside/mills --open <a day>                                 the room runs this, when the day comes
 
-The first writes each working day's paper, from the first day to the last, to its own file under
-outside/economy/paper/, as the teleprinters at CORFO print it. It prints the days it wrote and
-nothing of what is in them. A day already on file is not written again. The stock of each mill
-runs on from the first day of all, which is in outside/economy/mills.toml, so a later turn needs
-the same seed. Christopher holds the seed, and commits the files. Days are written as 1972-02-07.
+The first writes one week's paper, each working day to its own file under outside/economy/paper/,
+as the teleprinters at CORFO print it. It prints the days it wrote and nothing of what is in them.
+A day already on file is not written again. Days are written as 1972-02-21.
 
-The second prints one day's paper as CORFO has it. A mill whose line is down that day, by
-outside/economy/lines.toml, shows no paper, and what its line held comes on the next day it is up.
+It takes three things beside the seed. The week. Flores's standing orders, a paper inside the seal:
+the mills' truth obeys one on the morning the sheet would show its condition, after the day the
+figures came over the line and the days the reading took. And the rows that went back to the mills
+the week before, as the clerk's sheets have them: a mill that answers sets each row against its
+own paper and sends again what differs, on the Monday. The first week takes no rows, and every
+later week wants them.
+
+The seed is Christopher's and is not kept. On its first use this command writes a mark of it,
+outside/economy/seed-mark.toml, and after that a seed whose mark differs is refused. Each week it
+writes is added to outside/economy/weeks.toml with what it was given, so that a later week and
+outside/score make the same truth again. Christopher commits the paper, the record and the mark.
+
+A week is refused until the room has entered that week's lines in outside/economy/lines.toml from
+the week's draw: a line that is down holds a figure back from the desk, and so holds back a lorry.
+
+The second prints one day's paper as CORFO has it. A mill whose line is down that day shows no
+paper, and what its line held comes on the next day it is up.
 
 Nothing here shows the truth or what a mill did to its paper. outside/score counts that, at a gate.
 """
+import hashlib
 import os
 import sys
 import tomllib
-from datetime import date
+from datetime import date, timedelta
 
 HERE = os.path.dirname(os.path.abspath(__file__))
 sys.path.insert(0, HERE)
 
 from harness import mills  # noqa: E402
 
-PAPER = os.path.join(HERE, "economy", "paper")
-LINES = os.path.join(HERE, "economy", "lines.toml")
+ECONOMY = os.environ.get("ECONOMY") or os.path.join(HERE, "economy")  # the checks give a folder of their own
+PAPER = os.path.join(ECONOMY, "paper")
+LINES = os.path.join(ECONOMY, "lines.toml")
+WEEKS = os.path.join(ECONOMY, "weeks.toml")
 
 
-def record():
-    with open(os.path.join(HERE, "economy", "mills.toml"), "rb") as paper:
-        told = tomllib.load(paper)
-    return told["first"], [(mill["number"], mill["name"]) for mill in told["mill"]], told.get("wrong_day_from"), told.get("second_form_from")
+def named(day):
+    return f"{day.day} {day:%B %Y}"
+
+
+def read(path):
+    with open(path, "rb") as paper:
+        return paper.read()
+
+
+def taken(words, flag):
+    """The words after a flag, up to the next flag, and the words that are left."""
+    if flag not in words:
+        return None, words
+    at = words.index(flag)
+    end = next((n for n in range(at + 1, len(words)) if words[n].startswith("--")), len(words))
+    return words[at + 1:end], words[:at] + words[end:]
 
 
 def main(words):
-    folder = PAPER
-    if "--to" in words:
-        folder, words = words[words.index("--to") + 1], words[:words.index("--to")]
+    if words[:1] == ["--open"] and len(words) == 2:
+        try:
+            print(mills.opened(PAPER, date.fromisoformat(words[1]), mills.lines_down(LINES)), end="")
+        except ValueError:
+            sys.exit(__doc__)
+        return
+    acts, words = taken(words, "--acts")
+    sheets, words = taken(words, "--rows")
     try:
-        if words[:1] == ["--open"] and len(words) == 2:
-            print(mills.opened(folder, date.fromisoformat(words[1]), mills.lines_down(LINES)), end="")
-            return
         seed, first, last = words[0], date.fromisoformat(words[1]), date.fromisoformat(words[2])
     except (IndexError, ValueError):
         sys.exit(__doc__)
-    if len(words) != 3:
+    if len(words) != 3 or acts is None or len(acts) != 1:
         sys.exit(__doc__)
-    first_of_all, names, wrong_day_from, second_form_from = record()
-    if first < first_of_all:
-        sys.exit(f"mills: the mills send from {first_of_all.day} {first_of_all:%B %Y}. Nothing is on the lines before it.")
-    os.makedirs(folder, exist_ok=True)
-    for path in mills.write_paper(seed, names, first_of_all, first, last, folder, wrong_day_from, second_form_from):
+    with open(os.path.join(ECONOMY, "mills.toml"), "rb") as paper:
+        told = tomllib.load(paper)
+    marked = os.path.exists(os.path.join(ECONOMY, "seed-mark.toml"))
+    if marked:
+        mills.guard(ECONOMY, seed)
+    if first < told["first"]:
+        raise mills.Refused(f"the mills send under this seed from {named(told['first'])}. The paper before it stands as it was made, "
+                            "and the seed that made it is lost.")
+    if first.weekday() != 0 or last != first + timedelta(days=5):
+        raise mills.Refused("the mills are run a week at a time: from a Monday to the Saturday after it.")
+    weeks = mills.recorded(WEEKS)
+    if any(week["first"] == first for week in weeks):
+        raise mills.Refused(f"the week of {named(first)} is already written. A week's paper is written once.")
+    before = first - timedelta(days=7)
+    if first == told["first"]:
+        if sheets is not None:
+            raise mills.Refused("the first week takes no rows: no row has gone back to a mill under this seed.")
+        rows = []
+    else:
+        if not any(week["first"] == before for week in weeks):
+            raise mills.Refused(f"the week of {named(before)} is not written yet. The weeks are written in order.")
+        if not sheets:
+            raise mills.Refused(f"this week wants the rows that went back to the mills in the week of {named(before)}: --rows and the sheets.")
+        rows = [row for sheet in sheets for row in mills.rows_of(read(sheet).decode(), before)]
+        if not rows:
+            raise mills.Refused(f"no rows of the week of {named(before)} are on those sheets.")
+    if first not in mills.lines_drawn(LINES):
+        raise mills.Refused(f"the lines of the week of {named(first)} are not drawn. The room enters them in lines.toml from "
+                            "the week's draw, and then the week is written.")
+    orders = mills.orders(read(acts[0]).decode())
+    mills.guard(ECONOMY, seed, write=True)
+    week = mills.a_week(first, told["reading"]["days"], orders, hashlib.sha256(read(acts[0])).hexdigest(),
+                        [hashlib.sha256(read(sheet)).hexdigest() for sheet in sheets or []], rows)
+    economy = mills.economy_of(seed, told, weeks + [week], mills.lines_down(LINES))
+    os.makedirs(PAPER, exist_ok=True)
+    names = [(mill["number"], mill["name"]) for mill in told["mill"]]
+    written = mills.write_days(economy, names, first, last, PAPER)
+    mills.record_week(WEEKS, week)
+    for path in written:
         print(f"written: {os.path.relpath(path)}")
+    print(f"recorded: {os.path.relpath(WEEKS)}")
+    if not marked:
+        print(f"marked: {os.path.relpath(os.path.join(ECONOMY, 'seed-mark.toml'))}")
 
 
 if __name__ == "__main__":
     try:
         main(sys.argv[1:])
-    except (FileExistsError, FileNotFoundError) as refused:
+    except (FileExistsError, FileNotFoundError, mills.Refused) as refused:
         sys.exit(f"mills: {refused}")

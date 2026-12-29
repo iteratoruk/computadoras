@@ -19,6 +19,21 @@ A day's yarn is bounded by the fibre in stock, and a day's cloth by the yarn and
 Everything hidden is a function of the seed: one roll for each question, taken as the dice are,
 from a hash of the seed and the question's own name. Christopher holds the seed.
 
+From Monday 21 February 1972 the seed is a new one: the seed of the first fortnight was lost. So
+four more things are kept.
+
+    the mark       a short salted hash of the seed, on file. A seed whose mark differs is refused.
+    the levels     a mill's capacity, its norms and its opening stock are on file, worked from its
+                   paper of the first fortnight. Only its habits come from the seed.
+    the store      what is in the store is not what the book says. A store loses a little of what it
+                   handles, and a count is a record of the store made by a hand: it is off by a
+                   small error. The figure a mill owes is its count.
+    the orders     Flores's standing orders are a paper inside the seal. The truth obeys one on the
+                   morning the sheet would show its condition: after the day the figures came over
+                   the line, and the days the reading took from the line to the desk.
+    the rows       the rows that went back to a mill. A mill that answers sets each against its own
+                   paper, and sends again what differs, on the first working day of the next week.
+
 The figures are the room's own. One printed figure bounds them: no mill is larger than Sumar's
 cotton plant was planned to be in 1973, at 21,600,000 metres of cloth in the year. That is one
 plant, one year, three kinds of cloth together, and a plan and not an output: La Nación, January
@@ -29,7 +44,7 @@ import os
 import re
 import tomllib
 from dataclasses import dataclass
-from datetime import timedelta
+from datetime import date, timedelta
 
 ITEMS = (1, 2, 3, 4, 5, 6, 7, 8, 9)
 # 1 cloth made, 2 yarn made, 3 fibre taken in, 4 dyes taken in, 5 fuel burned, 6 electricity,
@@ -55,6 +70,9 @@ class Habits:
     slips: float = 0.0
     wrong_day: float = 0.0   # the line of item 0 keyed with the working day before. Only from the day the economy is told
     counts: float = 0.0      # the store counted on a day that is not a Saturday. Only in the second form
+    loses: float = 0.0       # the share of what the store handles that it loses. Only in the second form
+    miscounts: float = 0.0   # the most a count is off by, as a share of the store. Only in the second form
+    answers: float = 0.0     # the chance, for a week, that the mill sets its rows against its paper and sends again
 
 
 @dataclass(frozen=True)
@@ -67,6 +85,20 @@ class Mill:
     fuel_per_metre: float    # litres
     power_per_metre: float   # kilowatt-hours
     habits: Habits = Habits()
+    opens: object = None     # the stock the mill opens with, if it is on file: fibre, yarn, fuel and cloth not sent
+
+
+@dataclass(frozen=True)
+class Order:
+    """One condition of a standing order of Flores's: under so many days of fuel or of fibre, a lorry is asked for."""
+    number: int
+    since: object
+    what: str
+    days: float
+
+
+class Refused(Exception):
+    pass
 
 
 @dataclass(frozen=True)
@@ -100,6 +132,7 @@ class Score:
     never_sent: int
     invented_by_the_sheet: int    # never sent, and the sheet shows a figure
     not_yet_come: int             # sent late or held by a dead line past the last day
+    sent_again: int = 0           # of the figures that came, those a mill sent again when it had read its row
 
     @property
     def floor(self):
@@ -117,26 +150,94 @@ def _between(low, high, roll):
     return low + (high - low) * roll
 
 
+def _a(seed, number, what, low, high, places):
+    return round(_between(low, high, _roll(seed, number, what)), places)
+
+
+def _habits(seed, number):
+    def a(what, low, high):
+        return _a(seed, number, what, low, high, 3)
+
+    return Habits(
+        shades=0.0 if _roll(seed, number, "honest") < 0.5 else a("shades", 0.02, 0.15),
+        forgets=a("forgets", 0, 0.15), late=a("late", 0, 0.25), nothing=a("nothing", 0, 0.10), slips=a("slips", 0, 0.30),
+        wrong_day=a("wrong day", 0, 0.10), counts=a("counts", 0, 0.5),
+        loses=a("loses", 0, 0.03), miscounts=a("miscounts", 0.001, 0.01), answers=a("answers", 0.5, 1.0),
+    )
+
+
 def drawn(seed, names):
     """Mills whose size, norms and habits come from the seed, so that nobody chooses which one shades."""
-    def a(number, what, low, high, places):
-        return round(_between(low, high, _roll(seed, number, what)), places)
-
     return [
         Mill(
             number, name,
-            capacity=int(a(number, "capacity", 10000, LARGEST, 0)),
-            yarn_per_metre=a(number, "yarn", 0.15, 0.25, 3), fibre_per_kilo=a(number, "fibre", 1.05, 1.20, 3),
-            fuel_per_metre=a(number, "fuel", 0.02, 0.05, 3), power_per_metre=a(number, "power", 0.3, 0.8, 2),
-            habits=Habits(
-                shades=0.0 if _roll(seed, number, "honest") < 0.5 else a(number, "shades", 0.02, 0.15, 3),
-                forgets=a(number, "forgets", 0, 0.15, 3), late=a(number, "late", 0, 0.25, 3),
-                nothing=a(number, "nothing", 0, 0.10, 3), slips=a(number, "slips", 0, 0.30, 3),
-                wrong_day=a(number, "wrong day", 0, 0.10, 3), counts=a(number, "counts", 0, 0.5, 3),
-            ),
+            capacity=int(_a(seed, number, "capacity", 10000, LARGEST, 0)),
+            yarn_per_metre=_a(seed, number, "yarn", 0.15, 0.25, 3), fibre_per_kilo=_a(seed, number, "fibre", 1.05, 1.20, 3),
+            fuel_per_metre=_a(seed, number, "fuel", 0.02, 0.05, 3), power_per_metre=_a(seed, number, "power", 0.3, 0.8, 2),
+            habits=_habits(seed, number),
         )
         for number, name in names
     ]
+
+
+LEVELS = ("capacity", "yarn_per_metre", "fibre_per_kilo", "fuel_per_metre", "power_per_metre")
+STORES = ("fibre", "yarn", "fuel", "cloth")
+
+
+def fixed(seed, told):
+    """The mills of the record. One whose levels are on file keeps them, and only its habits come from the seed."""
+    mills = []
+    for mill in told:
+        if "capacity" not in mill:
+            mills += drawn(seed, [(mill["number"], mill["name"])])
+            continue
+        mills.append(Mill(mill["number"], mill["name"], **{level: mill[level] for level in LEVELS},
+                          habits=_habits(seed, mill["number"]), opens={what: mill[what] for what in STORES}))
+    return mills
+
+
+def guard(folder, seed, write=False):
+    """Refuse a seed whose mark differs from the mark on file. The first use of outside/mills writes the mark."""
+    path = os.path.join(folder, "seed-mark.toml")
+    if not os.path.exists(path):
+        if not write:
+            raise Refused("there is no mark of the seed on file. outside/mills writes it on its first use.")
+        salt = os.urandom(8).hex()
+        with open(path, "w") as paper:
+            paper.write("# A mark of the seed that makes the mills' paper. Outside the seal. Peter never reads this.\n"
+                        "#\n# outside/mills wrote this on its first use: the first four figures of the SHA-256 of the salt, a colon\n"
+                        "# and the seed. outside/mills and outside/score refuse a seed whose mark differs. The mark is short: it\n"
+                        "# catches a slip of the hand, and one wrong seed in 65,536 passes it. It is committed with the paper.\n\n"
+                        f'salt = "{salt}"\nmark = "{_mark(salt, seed)}"\n')
+        return
+    with open(path, "rb") as paper:
+        told = tomllib.load(paper)
+    if _mark(told["salt"], seed) != told["mark"]:
+        raise Refused("this seed's mark differs from the mark on file. It is not the seed that made the paper. Nothing is written.")
+
+
+def _mark(salt, seed):
+    return hashlib.sha256(f"{salt}:{seed}".encode()).hexdigest()[:4]
+
+
+MONTHS = ("January", "February", "March", "April", "May", "June", "July", "August", "September", "October", "November", "December")
+STOCK_OF = {"fuel": 8, "fibre": 7}
+
+
+def orders(text):
+    """Flores's standing orders, read from his paper. An order the mills' truth cannot obey is refused by its number."""
+    found, parts = [], re.split(r"(?m)^ORDER (\d+)\.\s+FROM \w+ (\d{1,2}) (\w+) (\d{4})\.", text)
+    for number, day, month, year, body in zip(parts[1::5], parts[2::5], parts[3::5], parts[4::5], parts[5::5]):
+        body = " ".join(body.split())
+        conditions = re.findall(r"UNDER (\d+(?:\.\d+)?) DAYS OF (FUEL|FIBRE)", body)
+        if not conditions or "A LORRY IS ASKED FOR" not in body or month.capitalize() not in MONTHS:
+            raise Refused(f"order {number} is not one the mills' truth can obey. It obeys: UNDER <so many> DAYS OF FUEL, or OF "
+                          "FIBRE, with A LORRY IS ASKED FOR. Say what the order does to a mill, and the room builds it.")
+        since = date(int(year), MONTHS.index(month.capitalize()) + 1, int(day))
+        found += [Order(int(number), since, what.lower(), float(days)) for days, what in conditions]
+    if not found and re.search(r"(?m)^ORDER\b", text):
+        raise Refused("an order is on the paper that is not headed: ORDER <its number>. FROM <the weekday> <the day> <the month> <the year>.")
+    return found
 
 
 def _most(wanted, stock, norm):
@@ -148,8 +249,14 @@ def _most(wanted, stock, norm):
 
 
 class Economy:
-    def __init__(self, seed, mills, first, works=WORKS, lorries=0.3, wrong_day_from=None, second_form_from=None):
+    def __init__(self, seed, mills, first, works=WORKS, lorries=0.3, wrong_day_from=None, second_form_from=None,
+                 orders=None, reading_days=1, down=()):
         """first is the day the mills begin to send, and the day their stock is opened. lorries is the chance one comes.
+
+        orders is Flores's standing orders in force in each week, by the week's Monday. reading_days is the working
+        days from the evening a figure comes over the line to the morning it is on the sheet: one number, or one for
+        each week by its Monday. down is the days a mill's line was down. All three move the truth, and only through
+        a lorry that is asked for.
 
         wrong_day_from is the first day on which a worker may key the line of item 0 with the wrong day. With none
         given no day is ever keyed wrong: the paper of 7 to 19 February 1972 was written so, and stands.
@@ -162,6 +269,11 @@ class Economy:
         self.mills = {mill.number: mill for mill in mills}
         self._days = {number: {} for number in self.mills}
         self._stock = {}
+        self.orders, self.reading_days, self.down = orders or {}, reading_days, set(down)
+        self.asked = []       # every lorry asked for under an order: the mill, the morning, what, and the day it comes
+        self._coming = {}     # what a lorry that was asked for brings: by mill, day and what
+        self._waits = {}      # the day the last lorry asked for comes: by mill and what
+        self._answers = {}    # what a mill sends again about a day of the week before: by the day it sends
 
     def _worked(self, day):
         return day.weekday() in self.works
@@ -183,29 +295,47 @@ class Economy:
             return None
         mill, days = self.mills[number], self._days[number]
         if number not in self._stock:
-            opened = {what: _between(3, 10, _roll(self.seed, number, "opening", what)) for what in ("fibre", "fuel")}
             need = mill.capacity * mill.yarn_per_metre
-            self._stock[number] = [self.first, round(opened["fibre"] * need * mill.fibre_per_kilo), round(3 * need),
-                                   round(opened["fuel"] * mill.capacity * mill.fuel_per_metre), 0]
-        at, fibre, yarn, fuel, cloth = self._stock[number]
-        while at <= day:
+            if mill.opens:
+                self._stock[number] = [self.first] + [mill.opens[what] for what in STORES]
+            else:
+                opened = {what: _between(3, 10, _roll(self.seed, number, "opening", what)) for what in ("fibre", "fuel")}
+                self._stock[number] = [self.first, round(opened["fibre"] * need * mill.fibre_per_kilo), round(3 * need),
+                                       round(opened["fuel"] * mill.capacity * mill.fuel_per_metre), 0]
+        while self._stock[number][0] <= day:
+            at, fibre, yarn, fuel, cloth = self._stock[number]
             if self._worked(at):
                 def roll(what):
                     return _roll(self.seed, number, at, "truth", what)
 
+                def lost(handled, what):
+                    """What the store loses of what it handles that day. Nothing before the second form."""
+                    if not self._second(at) or not mill.habits.loses:
+                        return 0
+                    return round(handled * mill.habits.loses * _between(0.5, 1.5, roll(f"{what} lost")))
+
+                def counted(store, what):
+                    """A count of the store: a record made by a hand. The store itself before the second form."""
+                    if not self._second(at) or not mill.habits.miscounts:
+                        return min(MOST, store)
+                    return min(MOST, max(0, round(store * (1 + mill.habits.miscounts * _between(-1, 1, roll(f"{what} miscounted"))))))
+
+                self._morning(number, at)
                 need = mill.capacity * mill.yarn_per_metre
-                fibre_in = self._lorry(number, at, "fibre", need * mill.fibre_per_kilo)
-                fuel += self._lorry(number, at, "fuel", mill.capacity * mill.fuel_per_metre)
+                fibre_in = min(MOST, self._lorry(number, at, "fibre", need * mill.fibre_per_kilo) + self._coming.get((number, at, "fibre"), 0))
+                fuel += self._lorry(number, at, "fuel", mill.capacity * mill.fuel_per_metre) + self._coming.get((number, at, "fuel"), 0)
                 fibre += fibre_in
                 spun = _most(round(need * _between(0.9, 1.1, roll("yarn"))), fibre, mill.fibre_per_kilo)
                 used = round(spun * mill.fibre_per_kilo)
                 fibre -= used
+                fibre -= min(fibre, lost(used, "fibre"))
                 yarn += spun
                 wanted = round(mill.capacity * _between(0.85, 1.0, roll("cloth")))
                 woven = min(_most(wanted, yarn, mill.yarn_per_metre), _most(wanted, fuel, mill.fuel_per_metre))
                 yarn -= min(yarn, round(woven * mill.yarn_per_metre))
                 burned = round(woven * mill.fuel_per_metre)
                 fuel -= burned
+                fuel -= min(fuel, lost(burned, "fuel"))
                 cloth += woven
                 out = min(MOST, cloth) if roll("lorry out") < 0.5 else 0
                 cloth -= out
@@ -213,11 +343,108 @@ class Economy:
                     1: woven, 2: spun, 3: fibre_in, 4: self._lorry(number, at, "dyes", mill.capacity * 0.002), 5: burned,
                     6: used if self._second(at) else
                     min(MOST, round(woven * mill.power_per_metre * _between(0.95, 1.05, roll("power")))),
-                    7: min(MOST, fibre), 8: min(MOST, fuel), 9: out,
+                    7: counted(fibre, "fibre"), 8: counted(fuel, "fuel"), 9: out,
                 }
-            at += timedelta(days=1)
-        self._stock[number] = [at, fibre, yarn, fuel, cloth]
+            self._stock[number] = [at + timedelta(days=1), fibre, yarn, fuel, cloth]
         return days[day]
+
+    def _monday(self, day):
+        return day - timedelta(days=day.weekday())
+
+    def _reading(self, day):
+        days = self.reading_days
+        return days.get(self._monday(day), 1) if isinstance(days, dict) else days
+
+    def _arrives(self, number, sent):
+        """The day a paper sent on a day reaches CORFO: that day, or the next day the mill's line is up."""
+        while (number, sent) in self.down:
+            sent = self._step(sent, 1)
+        return sent
+
+    def reads(self, number, day):
+        """What a faithful copy of the day's paper shows: the figure of every line that came whole in form."""
+        return {item: figure for item, (figure, whole) in self._paper(number, day)[3].items() if whole}
+
+    def _shown(self, number, morning, what):
+        """What the sheet of a morning shows of a mill's store: the figure, the day it is about, and whether it is a count.
+
+        The last count that has reached the desk, and after it the office's own sum by the clerk's rule: for fibre
+        yesterday's figure and what was taken in less what was used, for fuel yesterday's less what was burned. A day
+        whose figures for the sum have not reached the desk breaks the sum until the next count, and a Saturday has
+        no sum. The form has no item for fuel taken in, so the office's sum of fuel does not see a lorry. Before any
+        count the figure is the stock on file, the mill's last on paper.
+        """
+        mill, item = self.mills[number], STOCK_OF[what]
+        figure, about, count = (mill.opens[what], self._step(self.first, -1), True) if mill.opens else (None, None, False)
+        rows, day = [], self.first
+        while day < morning:
+            lines, sent, _, _ = self._paper(number, day)
+            on_the_desk = lines and self._step(self._arrives(number, sent), self._reading(day)) <= morning
+            rows.append((day, self.reads(number, day) if on_the_desk else None))
+            day = self._step(day, 1)
+        while rows and rows[-1][1] is None:
+            rows.pop()   # the sheet has no row yet for the last days: that is not a gap in it
+        for day, came in rows:
+            came = came or {}
+            if item in came:
+                figure, about, count = came[item], day, True
+            elif figure is not None and day.weekday() != SATURDAY and all(part in came for part in ((3, 6) if what == "fibre" else (5,))):
+                figure = max(0, figure + came[3] - came[6] if what == "fibre" else figure - came[5])
+                about, count = day, False
+            else:
+                figure = None
+        return None if figure is None else (figure, about, count)
+
+    def _morning(self, number, at):
+        """The morning's sheet is set against the orders in force, and a lorry asked for under one comes that day or the next."""
+        mill = self.mills[number]
+        for order in self.orders.get(self._monday(at), ()):
+            shown = self._shown(number, at, order.what) if order.since <= at else None
+            if shown is None:
+                continue
+            figure, about, count = shown
+            daily = mill.capacity * (mill.fuel_per_metre if order.what == "fuel" else mill.yarn_per_metre * mill.fibre_per_kilo)
+            if figure >= order.days * daily:
+                continue
+            # No second lorry until the sheet has a figure that could show what the first one brought.
+            waits = self._waits.get((number, order.what))
+            if waits is not None and (about < waits or (order.what == "fuel" and not count)):
+                continue
+            comes = at if _roll(self.seed, number, at, "asked", order.what) < 0.5 else self._step(at, 1)
+            load = round(daily * _between(4, 6, _roll(self.seed, number, at, "asked load", order.what)))
+            self._coming[(number, comes, order.what)] = self._coming.get((number, comes, order.what), 0) + load
+            self._waits[(number, order.what)] = comes
+            self.asked.append((number, at, order.what, comes))
+
+    def read_rows(self, on, days, rows):
+        """The rows of a week go back to the mills. A mill that answers sends again, on a day, what differs from its paper.
+
+        Its paper holds what it meant to send: a mill that shades stands by its shaded figure. A figure that was not
+        due is not set against the row, so the office's sum is not answered. Nothing of the truth moves.
+        """
+        for number, mill in self.mills.items():
+            if _roll(self.seed, number, on, "answers") >= mill.habits.answers:
+                continue
+            for day in days:
+                truth = self.truth(number, day)
+                if truth is None:
+                    continue
+                meant = {item: truth[item] for item in self.due(number, day)}
+                if mill.habits.shades:
+                    meant[1] = min(MOST, round(truth[1] * (1 + mill.habits.shades)))
+                row = rows.get((number, day), [None] * len(ITEMS))
+                again = {item: figure for item, figure in meant.items() if row[item - 1] != figure}
+                if again:
+                    lines = [f"0 {number:03d}{day.day:02d}+?"] + [f"{item} {figure}+?" for item, figure in again.items()]
+                    self._answers.setdefault(on, []).append((Sending(number, day, on, lines), again))
+
+    def answered(self, number, day):
+        """What a mill sent again about a day, and the day it reached CORFO: for the score."""
+        for on, answers in self._answers.items():
+            for sending, again in answers:
+                if (sending.mill, sending.about) == (number, day):
+                    return again, self._arrives(number, on)
+        return {}, None
 
     def _second(self, day):
         return self.second_form_from is not None and day >= self.second_form_from
@@ -291,6 +518,7 @@ class Economy:
             return []
         came = []
         for number in self.mills:
+            came += [sending for sending, _ in self._answers.get(on, ()) if sending.mill == number]
             for about in (self._step(on, -1), on):
                 lines, sent, _, _ = self._paper(number, about)
                 if lines and sent == on:
@@ -314,11 +542,86 @@ def write_paper(seed, names, first_of_all, first, last, folder, wrong_day_from=N
     """Write each working day's paper from first to last to its own file. The stock runs on from the first day of all."""
     economy = Economy(seed, drawn(seed, names), first=first_of_all, wrong_day_from=wrong_day_from,
                       second_form_from=second_form_from)
+    return write_days(economy, names, first, last, folder)
+
+
+def recorded(path):
+    """The weeks already written, oldest first: each with its orders, the days its reading took and the rows that went back."""
+    if not os.path.exists(path):
+        return []
+    with open(path, "rb") as paper:
+        return sorted(tomllib.load(paper).get("week", []), key=lambda week: week["first"])
+
+
+def a_week(first, reading_days, orders, acts, sheets, rows):
+    """One week as the record keeps it. rows is the sheet of the week before as it went back, a row a line."""
+    return {"first": first, "reading_days": reading_days, "acts": acts, "sheets": sheets, "rows": rows,
+            "order": [{"number": order.number, "since": order.since, "what": order.what, "days": order.days} for order in orders]}
+
+
+def record_week(path, week):
+    """Add a week to the record. The record holds no seed and nothing of the truth: only what the command was given."""
+    if not os.path.exists(path):
+        with open(path, "w") as paper:
+            paper.write("# The weeks of the mills' paper, as outside/mills wrote them. Outside the seal. Peter never reads this.\n"
+                        "#\n# Each week keeps what the command was given beside the seed: the standing orders in force, the days the\n"
+                        "# reading took from the line to the desk, and the rows of the week before as they went back to the mills.\n"
+                        "# A later week and outside/score read them here, so that the same seed makes the same truth again.\n"
+                        "# It is committed with the paper. Nothing here is the truth, and nothing here is the seed.\n")
+    def quoted(words):
+        return "[" + ", ".join(f'"{word}"' for word in words) + "]"
+
+    text = (f"\n[[week]]\nfirst = {week['first'].isoformat()}\nreading_days = {week['reading_days']}\n"
+            f"acts = \"{week['acts']}\"\nsheets = {quoted(week['sheets'])}\nrows = [\n"
+            + "".join(f'    "{row}",\n' for row in week["rows"]) + "]\n")
+    for order in week["order"]:
+        text += (f"\n[[week.order]]\nnumber = {order['number']}\nsince = {order['since'].isoformat()}\n"
+                 f"what = \"{order['what']}\"\ndays = {order['days']}\n")
+    with open(path, "a") as paper:
+        paper.write(text)
+
+
+def rows_of(text, first):
+    """The rows of one week of a sheet, as they went back: the plant, the day and nine fields, a row a line."""
+    kept = []
+    for row in text.splitlines():
+        seen = re.match(r"^\s*(\d{3})\s+(\d{1,2})\s+(\S+(?:\s+\S+){8})\s*$", row)
+        if seen and any(day.day == int(seen[2]) for day in _days(first, first + timedelta(days=5))):
+            kept.append(" ".join(row.split()))
+    return kept
+
+
+def economy_of(seed, told, weeks, down):
+    """The economy of the record: its mills, and every week's orders, reading and rows, so that the truth is the same again."""
+    economy = Economy(
+        seed, fixed(seed, told["mill"]), first=told["first"], wrong_day_from=told.get("wrong_day_from"),
+        second_form_from=told.get("second_form_from"), down=down,
+        orders={week["first"]: [Order(order["number"], order["since"], order["what"], order["days"]) for order in week.get("order", [])]
+                for week in weeks},
+        reading_days={week["first"]: week["reading_days"] for week in weeks})
+    for week in weeks:
+        if week["rows"]:
+            before = week["first"] - timedelta(days=7)
+            economy.read_rows(week["first"], list(_days(before, before + timedelta(days=5))),
+                              _sheet("\n".join(week["rows"]), before, before + timedelta(days=5)))
+    return economy
+
+
+def lines_drawn(path):
+    """The weeks whose lines the room has entered from the week's draw, each by its Monday."""
+    if not os.path.exists(path):
+        return []
+    with open(path, "rb") as paper:
+        return [week["first"] for week in tomllib.load(paper).get("week", [])]
+
+
+def write_days(economy, names, first, last, folder):
+    """Write each working day's paper from first to last to its own file, as the teleprinters at CORFO print it."""
     paths = {day: os.path.join(folder, f"{day.isoformat()}.txt") for day in _days(first, last)}
     for day, path in paths.items():
         if os.path.exists(path):
             raise FileExistsError(f"{day.isoformat()} is already on file. A day's paper is written once.")
-    for day in _days(first_of_all, first - timedelta(days=1)):
+    for day in _days(economy.first, first - timedelta(days=1)):
         economy.sendings(day)
     for day, path in paths.items():
         came, page = economy.sendings(day), [f"On the lines to CORFO, {day:%A} {day.day} {day:%B %Y}."]
@@ -408,10 +711,22 @@ def score(economy, first, last, sheets, down):
             shown = rows.get((number, day), [None] * 9)
             while lines and (number, sent) in down:
                 sent = economy._step(sent, 1)
+            again, arrived = economy.answered(number, day)
+            if arrived is None or arrived > last:
+                again = {}
             for item in economy.due(number, day):
                 count["figures"] += 1
                 on_sheet = shown[item - 1]
-                if lines and sent > last:
+                if item in again:
+                    # The mill read its row and sent the figure again, whole, under the day's own number.
+                    count["sent_again"] += 1
+                    if again[item] != truth[item]:
+                        count["came_shaded"] += 1
+                        count["shaded_as_sent"] += on_sheet == again[item]
+                    else:
+                        count["came_true"] += 1
+                        count["came_true_and_right" if on_sheet == truth[item] else "lost_by_the_sheet"] += 1
+                elif lines and sent > last:
                     count["not_yet_come"] += 1
                 elif item in taken.get(day, ()):
                     count["taken_by_another_day"] += 1
@@ -447,5 +762,6 @@ def told(score):
         f"In a row that another day's figures were sent into: {score.taken_by_another_day}. Right all the same {score.taken_and_right}.",
         f"Never sent: {score.never_sent}. Shown as a figure all the same {score.invented_by_the_sheet}.",
         f"Not yet come by the last day: {score.not_yet_come}.",
+        f"Of the figures that came, sent again by a mill that had read its row: {score.sent_again}.",
         f"The system's own loss is {score.lost_by_the_sheet + score.invented_by_the_sheet}: figures lost by the sheet and figures it made up.",
     ])

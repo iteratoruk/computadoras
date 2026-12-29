@@ -9,6 +9,15 @@ shaded, was never sent, or had not come by the last day. It prints the counts an
 a faithful copy of every whole line would get right. It names no mill and no day, so the room can
 be told the counts and still not know which mill shades.
 
+It builds the truth again from the seed and from outside/economy/weeks.toml: every week's standing
+orders, the days its reading took and the rows that went back. A figure a mill sent again when it
+had read its row is counted as come, from the day it came. It prints how many lorries were asked
+for under a standing order, and names no mill.
+
+A seed whose mark differs from outside/economy/seed-mark.toml is refused. No day before the first
+day in outside/economy/mills.toml is scored: the seed that made the paper of 7 to 19 February 1972
+is lost, and that fortnight is never scored.
+
 A sheet is in Peter's layout: a row is the plant, the day of the month and nine figures, with a
 dash for a figure not come. Sheets are given oldest first, and a later row for the same plant and
 day takes the place of an earlier. A line that was down, by outside/economy/lines.toml, is counted.
@@ -23,21 +32,29 @@ sys.path.insert(0, HERE)
 
 from harness import mills  # noqa: E402
 
+ECONOMY = os.environ.get("ECONOMY") or os.path.join(HERE, "economy")  # the checks give a folder of their own
+
 try:
     seed, first, last, sheets = sys.argv[1], date.fromisoformat(sys.argv[2]), date.fromisoformat(sys.argv[3]), sys.argv[4:]
 except (IndexError, ValueError):
     sys.exit(__doc__)
 if not sheets:
     sys.exit(__doc__)
-with open(os.path.join(HERE, "economy", "mills.toml"), "rb") as paper:
+with open(os.path.join(ECONOMY, "mills.toml"), "rb") as paper:
     told = tomllib.load(paper)
-names = [(mill["number"], mill["name"]) for mill in told["mill"]]
-economy = mills.Economy(seed, mills.drawn(seed, names), first=told["first"], wrong_day_from=told.get("wrong_day_from"),
-                        second_form_from=told.get("second_form_from"))
+if first < told["first"]:
+    sys.exit(f"score: nothing before {told['first'].day} {told['first']:%B %Y} is scored. The seed that made the earlier paper is lost.")
+try:
+    mills.guard(ECONOMY, seed)
+except mills.Refused as refused:
+    sys.exit(f"score: {refused}")
+down = mills.lines_down(os.path.join(ECONOMY, "lines.toml"))
+economy = mills.economy_of(seed, told, mills.recorded(os.path.join(ECONOMY, "weeks.toml")), down)
 rows = ""
 for sheet in sheets:
     with open(sheet) as paper:
         rows += paper.read() + "\n"
-down = mills.lines_down(os.path.join(HERE, "economy", "lines.toml"))
 print(f"From {first.day} {first:%B} to {last.day} {last:%B %Y}, {len(sheets)} sheets.")
 print(mills.told(mills.score(economy, first, last, rows, down)))
+asked = [what for _, day, what, _ in economy.asked if first <= day <= last]
+print(f"Lorries asked for under a standing order: {len(asked)}. For fuel {asked.count('fuel')}, for fibre {asked.count('fibre')}.")
