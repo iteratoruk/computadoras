@@ -1560,3 +1560,79 @@ OWED
    The relays' labels read, when they come in week 15.
    A way to tell a cold start from a return of the mains, drawn.
    The count of the twelve sheets.
+
+
+WEEK 13, CLOSED.  Written on Friday evening, 11 February 1972.
+
+THE CALENDAR
+   Forty hours, Monday to Friday. Nothing lost.
+
+DOLLARS
+   As on Thursday. Nothing paid, nothing ordered.
+   Paid to date                       5,215.43
+   Committed                             25.00   FOCAL's listing
+   Left of the allowance                 59.57
+   Left under the ceiling           494,759.57
+
+NODES BUILT
+   Two. Neither stands on a line.
+
+PARTS IN STOCK
+   As on Thursday. Four 1702s unwritten.
+   On the bench and not mine: a teleconectador of the Telégrafo's.
+
+HOURS
+   To Thursday                                    4 h 45
+   Friday     Emilia at the bare machine, fourth
+              card                                  45 min
+   Not charged
+      The fourth rule for the sheet.
+   Charged in the week                        5 h 30 min of 40
+   Charged to date                          250 h 53 min
+
+RULED BY THE MINISTER, HEARD ON THURSDAY
+   From Monday 21 February item 6 is fibre used, as the store issues
+   it to the floor, in kilograms. Electricity leaves the daily form:
+   a mill reads its meter once a month. The sector then keeps the
+   fibre's sum from fibre taken in and fibre used. Sebastián says
+   before the gate what he loses with electricity.
+   Until the 21st no sum of fibre, and the sheet shows a stock with
+   the day it was counted.
+   A figure that will not fit six: the unit goes up a step for every
+   mill alike. 999999 is never sent. If one comes, the clerk writes
+   a doubt.
+   Sheet 3 as drawn goes to the Telégrafo's engineer this week. It
+   went on Friday.
+   The fourth card is tried at a machine before it goes to a mill.
+   He has my prices for the norm and for twenty. For the gate.
+
+WHAT HAS RUN
+   Nothing new. Nothing was written or burned.
+
+FOUND ON FRIDAY
+   Emilia does not pass the fourth card. Five conditions.
+   Nothing on the card takes back a figure sent in error, and a
+   subtraction sent as a count looks like a count.
+   Her line with no +? counts for nothing, and my rule 7 takes it.
+   Both cannot stand.
+   The row that goes back was read rightly, and slowly.
+
+ON PAPER ON FRIDAY
+   mills/regla-de-la-hoja-4.txt     the fourth rule: 999999.
+   mills/emilia-sat-a-mano-4.txt    her sitting with the fourth
+                                    card.
+
+ASKED OF THE MINISTER
+   A line with no +?: taken with a doubt, or not come.
+   A way to take a figure back: an item and no figure.
+   How the meter's reading travels, once a month.
+   At the gate, as on Thursday.
+
+OWED
+   The week's sheet. The clerk makes it tomorrow evening.
+   The fifth card and the fifth rule, for Monday the 21st.
+   Sebastián's page on electricity.
+   The gate page, for the end of week 14.
+   The relays' labels read, when they come in week 15.
+   A way to tell a cold start from a return of the mains, drawn.
+   The count of the twelve sheets.

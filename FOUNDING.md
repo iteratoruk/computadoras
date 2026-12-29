@@ -246,6 +246,7 @@ Nothing inside the system may know more economics than the team could.
 - **[settled]** Way c shows her the report emptied: the old report is printed whole, and then the answer to the new day. Nothing leaves the machine without first being on her paper. If the program does not fit in two PROMs, Flores hears it before a byte is burned. Ruled the same day.
 - **[settled]** The pilot sector is textiles: twenty plants in nineteen firms, under CORFO's committee for textiles and clothing. Phase 1 was settled at twenty to thirty plants, so twenty is the pilot. No branch has thirty. Ruled the same day.
 - **[settled]** Six items a plant: cloth in metres, yarn in kilograms, fibre taken in, dyes and chemicals taken in, fuel, electricity. Sebastián fixes the units so that each fits six figures. Ruled the same day.
+- **[settled]** From Monday 21 February 1972 item 6 of the form by hand is fibre used, as the store issues it to the floor, in kilograms. Electricity leaves the daily form: a mill reads its meter once a month. The sector keeps the fibre's sum between counts from fibre taken in and fibre used. A figure that will not fit six moves the unit up a step for every mill alike, and 999999 is never sent. Ruled by Flores on 29 December 2026.
 - **[settled]** The lines of sections 3 and 5 marked as under review stay so until Flores chooses the model in week 9. Ruled by Christopher on 27 December 2026.
 - They are settled. Flores chose on Peter's page of week 9, and Christopher settled the three lines on that choice on 27 December 2026.
 - **[settled]** Item 0 of the pilot's message keeps the one space, so plant and day run together: `0 41728`. The form is one rule and the bytes are short. The card says how to read it, three figures of the plant and two of the day. Emilia says at her sitting whether a worker reads it. Ruled by Flores on 27 December 2026. In the campaign it is Monday 3 January 1972.
@@ -487,6 +488,7 @@ The project is played under fragile political and economic conditions. Part of t
 - **[settled]** Institutions outside the cast are the country, as the plants are. The Telégrafo, Havana, Sweden, ODEPLAN's office, the mills' managers and the parties may answer late, in part, or ask for something first. When an answer arrives may be drawn. What it says is settled by Christopher. Ruled by him on 28 December 2026.
 - **[settled]** The die for when an institution's answer arrives, in phase 0. One die of six sides. On 1 to 4 the answer comes in the week it is due. On 5 it comes a week late. On 6 it comes two weeks late. It is rolled in the request of the week the answer is due. Settled by Christopher on 29 December 2026. The Telégrafo's relay is due in week 15 and Sweden's answer in week 18: his word of the same day. As first proposed the die stood in the request of the week after a letter was sent, one die for a week's letters. What the room said was wrong with that: the room says what counts as a question sent, a week's letters arrive together, and an answer that comes "in part" is not on the die. That last is what an answer says, and is Christopher's.
 - **[settled]** A wrong day in the line of item 0 joins the mills' slips, from the next turn's paper. The paper of 7 to 19 February stands as made. Ruled by Christopher on 29 December 2026.
+- **[settled]** From the next turn's paper the mills count their stocks every Saturday, and on other days by a habit drawn from the seed. A stock is sent only on a day it was counted. The paper of 7 to 19 February stands as made, with stocks every day. Ruled by Christopher on 29 December 2026.
 - **[settled]** The line die falls on the four lines to CORFO from Monday 7 February 1972, at phase 0's odds: each plant, each day, down one day in twenty. Ruled by Christopher on 28 December 2026. The line that reads "no line draw before the pilot" below is overtaken by it: sending by hand is the pilot's beginning.
 - **[settled]** The campaign began on Christopher's word on 20 December 2026. Its first event will be the first suitcase. No draw has been made, and none is made until Flores approves an order.
 - **[settled]** A purse cut falls on the next phase's allowance. Ruled by Flores on 20 December 2026.
@@ -1961,6 +1963,29 @@ Christopher answered the report that closed week 12 on 29 December 2026. His rul
 - Verified, by a lookup. The paper's numbers for four gatherings were read, as owed for the marking rule by size. They are in `outside/calendar-1972-lookup.md`. By size the count of marked weeks is seven as read. The paper gives the opposition's march 80,000 and its own side's a million. Carabineros, in the same paper, give 180,000 and 480,000. Read from the Archive's machine text and not from the page.
 - Verified. `outside/spike0` ran 288 checks, all passing, after the wrong day was built. The checks are run from the repository's root: run from `outside/`, nine fail on a path and prove nothing.
 
+### Week 13 closed: the paper found, the first sheet, the fourth card refused, and the second form
+
+Christopher answered on 29 December 2026, a second time that day. His rulings are entered here and in sections 5, 8, 12 and 13.
+
+- **[settled]** The mills' paper for 7 to 19 February is committed. The command had not been run before. The room fetched and found twelve days.
+- **[settled]** The row goes back and the mills do not answer it: a departure for this turn. From the next turn the mills count their stocks every Saturday, and on other days by a habit drawn from the seed. One sitter tries the fourth card. The crowd lookup was right to send, and its seven weeks go to the gate. Request 0016 waits for the gate with request 0013.
+- **[settled]** By Flores. From Monday 21 February item 6 is fibre used, and electricity leaves the daily form. Until then no sum of fibre is in force. A figure that will not fit six moves the unit up for every mill, and 999999 is never sent. Sheet 3 goes to the Telégrafo's engineer this week. Peter's prices are for the gate.
+- Verified. The six days of week 13 were opened with `outside/mills --open`, with Rayón Said's line down on Wednesday 9 February. What it held came on Thursday.
+- Verified, once. The clerk sat by way A with the six pages and Peter's fourth rule. The record is `outside/sittings/week-13-clerk`, made with `SITTER_MODEL=claude-sonnet-5-6`. She used no tool and no word of the project stood outside her message. Her sheet is `inside/mills/hoja-semana-13.txt`: twenty-four rows and two doubts. The room took the fences of her answer off and changed no figure.
+- The clerk's time by the settled rate: 229 lines read and two doubts, an hour and fifty-six minutes. Her own estimate was thirty minutes.
+- Finding. The score's reader takes all twenty-four rows. The room has not scored the sheet and cannot: Christopher holds the seed.
+- Finding, hers. The rule does not say that one figure missing on a weekday gets a doubt. She wrote one. The rule does not fix the order of the rows.
+- Finding. Read as the minister would read it, the sheet shows one mill with less fuel in its store on Saturday than it burns in a day. The room does not know whether it is true.
+- Verified, once. A sitter by way A sat at the bare machine with the fourth card: 38 turns, 418 keys, three quarters of an hour by the rate. The record is `outside/sittings/week-13-bare-4`, on the same model. Her brief gave her three days, a storekeeper's notebook with two subtractions, and a row typed back as the office would send it.
+- Her word was no. Five conditions. They are in `inside/mills/emilia-sat-a-mano-4.txt`, in her words.
+- Finding. Nothing on the card takes back a figure sent in error. She sent a subtraction as a count, against the card, and it stands on the page as a count. She proposes a turn of an item with no figure. The pilot's program refuses that turn.
+- Finding. A line left with no `+?` is taken by Peter's rule 7, with a doubt. She left one because it was wrong. The room's mills only ever leave the end off a true figure, so the score counts such a line as read right. Her slip is one the mills do not make.
+- Finding. She read the row that came back rightly, and had to count nine places to do it.
+- Finding. The room ran `outside/seat --count` once while she sat. It struck no key. Her count of 38 turns agrees with her own report.
+- Verified. The second form is built for the next turn. Fourteen checks, thirteen seen to fail first. From Monday 21 February item 6 of the truth is the fibre the yarn took, and a stock is sent only on a day the store was counted: every Saturday, and on other days by a habit drawn from the seed, up to one day in two. The score does not count a stock that was not due among the figures owed. The paper of 7 to 19 February is held to its hash. `outside/spike0` passed after it.
+- Finding. The meter read once a month is not built. Nothing reads it, and how it travels is not ruled.
+- Finding. A mill could read the rows of the turn before. Three ways are in `outside/economy/design.md`, for the gate. The paper would then follow from the seed and from a sitter's sheet, and not from the seed alone.
+
 ## 11. Spikes still needed
 
 A spike is a short experiment that proves one thing before anything is built on it. These are in order. Each ends in findings written into this document.
@@ -2101,8 +2126,8 @@ Every rule names the departure from the period that it answers. Compromises are 
 | Plants 101 to 104 are Sebastián's numbering | Nobody inside the seal had numbered a plant. The numbers were the room's, in `outside/economy/mills.toml`. | Taken inside the seal as his, by Christopher's word of 29 December 2026: 101 Fabrilana, 102 Textil Progreso, 103 Rayón Said at Maipú, 104 Algodones Hirmas, the first plant. |
 | The Telégrafo's relay is due in week 15 and Sweden's answer in week 18 | Not found. | Christopher's word of 29 December 2026. Each is rolled for lateness in the request of the week it is due. What each says is his. |
 | No mill of the twenty weaves 75,000 metres in a working day, and none holds more than about forty working days of fibre | The plan printed for one mill gives 70,800 metres. Nothing is found for a mill's store. | The first is the room's bound on its own mills. The second is invented. Sebastián's check of the units rests on both. |
-| Each mill's row goes back to it each morning, and no mill reads it | Ruled by Flores on 29 December 2026. | The room's mills are written once a turn and read nothing, and the clerk sits once a week. The ruling is on the card and in the rule, and is not played. |
-| In the paper of 7 to 19 February the mills send both stocks every day | The ruling of 29 December 2026: a stock is sent only on a day it was counted. | The paper was made before the ruling and stands. |
+| Each mill's row goes back to it each morning, and no mill answers it | Ruled by Flores on 29 December 2026: the row goes back before anybody acts on it. | A departure for this turn, by Christopher's word of the same day. The room's mills are written once a turn and read nothing, and the clerk sits once a week. Whether a mill could read the rows of the turn before is for the gate. |
+| In the paper of 7 to 19 February the mills send both stocks every day | The ruling of 29 December 2026: a stock is sent only on a day it was counted. | The paper was made before the ruling. Christopher ruled the same day that it stands as made. From the next turn the mills count every Saturday, and on other days by a habit drawn from the seed. |
 | A bare teleprinter, for trying the card, is the room's node with a program of the room's own that goes nowhere | A teleprinter on a closed loop prints its own keys. | The harness has no machine without a node. There is no exchange in it: the calling key, GA, the number and the clearing key are not tried. |
 
 The entries for the poster, for the later notice, for the byte that takes and for thinking were ruled by Christopher on 20 December 2026. The entries for the line and for the far teleprinter were accepted by him on the same day. The entry for the board was ruled by him on the same day, as one umbrella over the clock, the reset, the supplies and the bus logic.
@@ -2124,15 +2149,15 @@ The entries for the poster, for the later notice, for the byte that takes and fo
 - Four rules for phase 1, and two narrower rules for a marked week. `outside/phase-1-rules-draft.md`. For the gate.
 - Week 15 of the turn, if the gate is taken at the end of week 14 (section 10).
 - The receipt's place once ten figures are items: none, a turn begun with +, or eight items and the receipt on 9. `inside/mills/nine-items.txt`. For the gate.
-- Where the mills' paper for 7 to 19 February is. It is not in the repository (section 10, week 13). Weeks 13 and 14 cannot close without it.
-- The fibre's sum between counts: the sector is given each mill's norm, or a tenth item carries fibre used, or there is no sum. `inside/mills/units-and-sums.txt`. The third is in force.
-- What is done with a figure that will not fit six: 999999 and a doubt, or the unit up a step for every mill. The same paper.
-- Whether a sitter tries the fourth card before it goes to a mill.
-- Whether the room's mills send a stock only on some days, from the next turn's paper, as the ruling on counts has it.
-- Whether a mill's row that goes back is ever answered: the mills are written once a turn.
 - For the gate, by Flores: whether a mill is told what a figure is for; the four assemblies and ODEPLAN; the tenth item; the third PROM for a norm; the pilot's allowance. `inside/mills/what-a-figure-is-for.txt`, `inside/node/norm-node.txt`, `inside/bill-for-twenty.txt`.
 - For the gate, by Christopher: the engineer's report from Havana, line by line. `outside/letters/havana-report-draft.md`.
-- A number for request 0016, the purse.
+- A number for request 0016, the purse. It waits for the gate, with request 0013.
+- For the gate: whether a mill could read the rows of the turn before when Christopher writes the next turn's paper, and what that would take. The room answers in `outside/economy/design.md`.
+- For the gate, by Sebastián: what he loses with electricity out of the daily form, and how he would get it another way.
+- A line with no `+?`: taken with a doubt, as Peter's rule 7 has it, or not come, as Emilia's condition has it. `inside/mills/emilia-sat-a-mano-4.txt`.
+- A way to take a figure back: a turn of an item and no figure. The same paper.
+- How the monthly reading of the meter travels.
+- Whether a sitter tries the fifth card before 21 February.
 - FOUNDING put in order: the rules in one place and the history in a log. `outside/founding-in-order-proposal.md`. Nothing is changed until Christopher says.
 
 ## 14. What was checked

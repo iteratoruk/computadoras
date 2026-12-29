@@ -1,0 +1,102 @@
+EMILIA AT A TELEPRINTER WITH NO NODE, WITH THE FOURTH CARD.
+P. Hillier, Santiago. Week 13, Friday 11 February 1972.
+The minister asked that the fourth card be tried at a machine before
+it goes to a mill. The bench machine, no line, no unit beside it.
+Figures for plant 101 for three days, the store counted on the
+Saturday only, and a storekeeper's notebook with two subtractions.
+I typed her a row as the office would send it back, with one doubt.
+Three quarters of an hour, 38 turns, 418 keys. What follows is hers,
+set down by me.
+
+WHAT SHE DID
+
+   Thursday by the card: the line of 0 and seven figures, no 7 and
+   no 8. Whole and right.
+   Friday as a tired worker. Thursday's day copied. A... brushed.
+   One line key for two. Item 5 missed. 9881 for 9811. The
+   notebook's fibre sent as item 7, against the card. The notebook's
+   fuel begun as "8 17" and left there.
+   Then the card. She found the day and sent the right line of 0.
+   She mended the lines, put item 5 in at the end, and sent
+   Thursday again whole. Every repair the card has worked the first
+   time.
+   The two it has not: nothing takes back the 7 she should not have
+   sent, and nothing says what a line left without +? is worth.
+   Saturday morning, the row that came back:
+      101 11 19020 4105 14200 85 571 - = =1739 37368
+      DUDA 101 11 6 no llegó
+   She counted nine places to find that the dash was electricity,
+   sent the 0 of Friday and item 6 again, and left the office's sum
+   alone. Her own paper had a 7 for Friday and the row had =. The
+   card told her nothing for that.
+   Saturday evening: ten lines, the store counted. Whole and right.
+
+WHAT THE OFFICE WOULD HAVE
+
+   By my fourth rule for the sheet.
+   Thursday: seven figures right, = and = for the store, and a doubt
+   for a day come twice.
+   Friday: seven figures right. Item 7 is 41800 as a count, and it
+   is no count. Item 8 is 17 with a doubt: rule 7 takes a line with
+   no +? when the next line begins well. Both are wrong, and both
+   are on the sheet as the plant's own.
+   Saturday: all nine right, and the store a true count.
+
+HER WORD
+
+   No, not yet. Five conditions, each a line in her words.
+   1. The plant's number filled in on each card.
+   2. Under SI SE EQUIVOCA, a way to take a figure back:
+         Si mandó una cifra que no debía (un 7 o un 8 sin cuenta),
+         escriba su número, un espacio y  +?  sin cifra:  7 +?
+         Quiere decir: bórrenla.
+      She says herself that the offices must agree to read it, and
+      that she did not try it.
+   3. Under NADIE CONTESTA:
+         Una línea sin  +?  al final no vale.
+   4. Under SI SE EQUIVOCA, after "ese otro día entero otra vez":
+         Hágalo cuando haya terminado el día de hoy, empezando por
+         el 0 de ese día.
+   5. Under ANTES DE TERMINAR:
+         Mire también que no sobre ninguna: el 7 y el 8 van sólo si
+         alguien contó.
+
+HER WISHES, not on the card
+   That the card say some letter keys will not go down after 1...,
+   and that this is right.
+   That the row that comes back carry the numbers of the list, or
+   that the card print the order beside it.
+   That a sum of the office's that differs from the notebook is not
+   to be corrected.
+   What "DUDA 101 11 6" means: that the 6 is the number in the list.
+   That + and ? are on two of the letter keys.
+
+WHAT I TAKE FROM IT
+
+   Her third condition and my rule 7 cannot both stand. The rule
+   takes a line with no +? because a hand forgets the end of a good
+   line. She left a line because it was wrong. The clerk cannot tell
+   the two apart, and neither could a node: INFORME takes nothing
+   until +? comes. Two ways.
+      a. Rule 7 stays. A good line with its end forgotten is saved,
+         and a line left halfway goes on the sheet with a doubt.
+      b. A line with no +? did not come. The clerk writes a dash and
+         a doubt that says what stood there. The hand form and
+         INFORME are then one form here, which is what Thomas asks.
+   Her second condition is a new turn: an item and no figure. By hand
+   it costs the clerk one rule. INFORME refuses that turn today: its
+   form wants one figure at least. To take it would be bytes I have
+   not counted, of the 18 free.
+   A count and a subtraction look the same on the line. The ruling
+   that a sum is never sent as a count rests on the worker and on
+   nothing else. With item 6 as fibre used, from the 21st, the
+   office's own sum stands beside a false count on the next row and
+   shows it.
+   The row that goes back was read rightly, slowly. She had to
+   count places.
+   Conditions 1, 3, 4 and 5 go on the fifth card, which is owed for
+   the 21st in any case. 3 goes on only if the minister takes way b.
+
+CHARGED
+   Her sitting                                   three quarters of
+                                                 an hour

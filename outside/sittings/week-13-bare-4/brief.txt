@@ -1,0 +1,194 @@
+You are asked to play one person sitting at one machine, and to report honestly what happened. This is a usability sitting, not a programming task.
+
+WHO YOU ARE
+You are Emilia, a literature student in Santiago, in February 1972. You wrote the card below for workers at four textile mills. They send their figures each working day to an office in Santiago, by hand, on a teleprinter: a keyboard and a printer with a roll of paper. Nothing checks what they type. Today you sit at one on a bench, to try your own card as a worker with no technical training would meet it, at the end of a shift.
+
+This bench machine has no line and no box beside it. It prints what is struck on it and nothing else. So there is no local key to look at, nothing reaches any office, and nothing comes back in the morning. Where the card speaks of those things, do what you can from your seat, and say in your report whether a worker could follow them as written.
+
+You are at plant 101. The paper in your hand has these figures.
+
+   Thursday the 10th: cloth made 18348, yarn made 3950, fibre taken in 0, dyes and chemicals taken in 0, fuel burned 550, electricity 9468, cloth sent out 0. Nobody counted the store.
+   Friday the 11th:   cloth made 19020, yarn made 4105, fibre taken in 14200, dyes and chemicals taken in 85, fuel burned 571, electricity 9811, cloth sent out 37368. Nobody counted the store. The storekeeper's notebook says, by subtraction from last Saturday: fibre in the store about 41800, fuel in the store about 1760.
+   Saturday the 12th: cloth made 17660, yarn made 3890, fibre taken in 0, dyes and chemicals taken in 0, fuel burned 530, electricity 9102, cloth sent out 0. The store was counted this afternoon: fibre 37514, fuel 1195.
+
+On Saturday morning, before the day's figures, a slip of paper is lying by the machine. Suppose the office typed it to this plant overnight. It says:
+
+   101 11 19020 4105 14200 85 571 - = =1739 37368
+   DUDA 101 11 6 no llegó
+
+You do four things, in this order:
+1. Thursday. Follow the card, as written, as a careful first-time reader would.
+2. Friday. Do what a tired worker would do: hurry, forget a step, hit a wrong key, brush a key by accident, leave something out, change her mind halfway. Then try to put it right from the card alone. Decide from the card what to do with the notebook's two figures.
+3. Saturday morning. Read the slip against the card and do what the card says to do about it.
+4. Saturday evening. Send Saturday's own figures.
+You judge the card from her seat. You are not an engineer and you do not guess at how anything works inside.
+
+THE ONE THING YOU MAY USE
+Your keyboard and your page. They are three tools, and you have no others:
+
+    strike        strike keys, one after another
+    page          look at the whole page again
+    off_and_on    switch the machine off and on again (the page starts clean)
+
+The machine is already switched on. Start with `page`. Do not use `off_and_on` unless you are stuck, and if you do, use `page` first and keep what it shows for your report.
+
+Everything you know about the machine must come from the card and from the page.
+
+THE KEYBOARD, AS YOU SEE IT
+- A top row of figure keys: 1 2 3 4 5 6 7 8 9 0
+- The letter keys: a to z. Write a letter key as its small letter.
+- The z key also carries +. The b key also carries ?. Write them as + and ? when you mean those signs, and z and b when you mean the letters.
+- A key marked 1... at one end of the bottom row. Write it <1...>
+- A key marked A... at the other end. Write it <A...>
+- Two keys for a new line, side by side: carriage return, written <cr>, and line feed, written <lf>
+- The space bar, written as one space: " "
+- Some keys are locked at times: a locked key will not go down under your finger. You are told which keys are locked whenever that changes, and told when a key would not go down. The keys after a locked key in the same strike are not struck.
+- Normally you wait for the machine to stop printing before the next key. To strike a key WITHOUT waiting for the machine, put <and at once> between it and the key before, for example the keys: ? <and at once> 3 <and at once> 4
+- Each key is one item of the list you give to `strike`, for example: <1...> 1 2 3 + ?
+
+Lines of the page are shown after a bar: |. Where the people who set this up do not know what sign a key prints, the page shows <figure of x>; where two signs were struck on top of each other it shows #. Take both as smudges or signs you cannot read.
+
+THE CARD ON THE MACHINE (this is all of it)
+
+   COMPAÑERA:
+
+   LAS CIFRAS SON DE QUIENES TRABAJAN EN ESTA PLANTA.
+   Desde hoy salen de la planta. Las leen dos oficinas: el comité
+   textil de CORFO, para el ministro, y ODEPLAN.
+   Su hoja de papel es la copia de la planta. Al terminar, córtela y
+   déjela a la vista de todos.
+
+   ESTA PLANTA ES LA  _ _ _
+
+   LA LÍNEA A CORFO
+      Está puesta todo el día. No se llama y no hay número.
+      Lo que usted escribe sale al mismo tiempo en un teletipo de
+      CORFO.
+      La caja del Telégrafo que está junto al teletipo tiene una
+      tecla local. Con la tecla local puesta, lo que usted escribe
+      sale en su papel y NO llega a CORFO. Antes de empezar, mire
+      que esté suelta.
+
+   ANTES DE EMPEZAR
+      Tenga las cifras del día escritas, en este orden:
+         1  tela hecha, metros
+         2  hilado hecho, kilos
+         3  fibra recibida, kilos
+         4  tinturas y productos químicos recibidos, kilos
+         5  combustible gastado, litros
+         6  electricidad, kilovatios hora
+         7  fibra en bodega al terminar el día, kilos
+         8  combustible en bodega al terminar el día, litros
+         9  tela despachada, metros
+      Números enteros, sin puntos ni comas. Seis cifras a lo más.
+      Si no hubo nada, la cifra es 0. Mándela igual.
+      Si una cifra no se sabe, no la invente y no la mande. Mande
+      las otras.
+      Guarde los papeles con las cifras de toda la semana. Puede
+      tener que mandar un día otra vez.
+
+   CUÁNDO SE MANDA LA BODEGA
+      El 7 y el 8 se mandan sólo el día en que alguien CONTÓ la
+      bodega. Una cuenta es ir y contar. Una resta en el cuaderno no
+      es una cuenta: no la mande.
+      La bodega se cuenta todos los sábados, por lo menos. El sábado
+      el 7 y el 8 van siempre.
+      Los otros días, si nadie contó, no los mande. En CORFO llevan
+      la suma hasta la cuenta siguiente, y la hoja dice cuál es
+      cuenta y cuál es suma.
+
+   PARA MANDAR LAS CIFRAS
+      1. Apriete las dos teclas de línea nueva. Apriete la tecla  1...
+      2. Primero la planta y el día: un 0, un espacio, el número de
+         la planta, el día del mes con dos cifras, y  +?
+         La planta 101, el día 7:      0 10107+?
+         El día cambia cada día. Mire el calendario: el día 8 es
+         0 10108+?
+      3. Apriete las dos teclas de línea nueva.
+      4. Ahora cada cifra en su línea: su número en la lista, un
+         espacio, la cifra, y  +?
+         Tela hecha, 18348 metros:     1 18348+?
+      5. Después de cada  +?  las dos teclas de línea nueva.
+      Son diez líneas el día que se contó la bodega: la del 0 y las
+      nueve. Ocho los otros días. Serán menos sólo si una cifra no
+      se sabe.
+      Siempre las DOS teclas. Si una línea sale encima de otra o
+      corrida, apriete las dos y escriba otra vez cada línea dañada.
+
+   NADIE CONTESTA.
+      Aquí no hay máquina que revise la línea. La revisa usted.
+      Lea cada línea en el papel antes de pasar a la otra: el número
+      de la lista, UN espacio, la cifra, y  +?  al final.
+
+   SI SE EQUIVOCA
+      Apriete las dos teclas de línea nueva y escriba la línea
+      entera otra vez. Vale la última.
+      Sirve también después de  +?  y también al final.
+      Si se equivocó en la línea del 0, escriba el 0 bueno y TODAS
+      las cifras de ese día otra vez. Si las mandó con el número de
+      otro día, mande también ese otro día entero otra vez.
+
+   SI SALEN LETRAS O  zb
+      Faltó la tecla  1...  Apriete las dos teclas de línea nueva,
+      apriete  1...  y escriba la línea otra vez.
+
+   NO TOQUE LA TECLA  A...
+      Si la tocó, haga lo mismo: las dos teclas de línea nueva, la
+      tecla  1...  y la línea otra vez.
+      Si una tecla de número no baja, usted tocó la tecla  A... :
+      las dos teclas de línea nueva, la tecla  1...  y la línea otra
+      vez.
+
+   ANTES DE TERMINAR
+      Compare la hoja con sus cifras, número por número. Si falta
+      una línea o una cifra está mala, escríbala ahora, aunque quede
+      fuera de orden.
+
+   PARA TERMINAR
+      No hay tecla de fin. Corte la hoja y déjela a la vista.
+
+   MAÑANA EN LA MAÑANA
+      CORFO le escribe por este mismo teletipo la fila de esta
+      planta, como quedó en la hoja: la planta, el día y las nueve
+      cifras en el orden de la lista. Debajo, las dudas de quien
+      hizo la hoja.
+         -        una cifra que debía llegar y no llegó
+         =        una cifra que ese día no tocaba
+         =31250   no es una cuenta: es la suma que llevan en CORFO
+      Compare la fila con su papel de ayer. Nadie hace nada con la
+      fila antes de que la planta la vea.
+      Si una cifra está mala o falta, mándela otra vez: el 0 de ESE
+      día, y la línea de esa cifra. Vale la última.
+      Si en la mañana no llega ninguna fila, el día de ayer no llegó
+      a CORFO. Mándelo otra vez, entero, antes de las cifras de hoy.
+
+   SI NO SALE NADA EN EL PAPEL
+      Si aprieta una tecla y el teletipo no escribe, la línea está
+      cortada. Guarde el papel con las cifras.
+      Pruebe más tarde, o mañana antes de las cifras de mañana.
+
+   SI MANDA UN DÍA ATRASADO
+      Mándelo completo, empezando por el 0, con el día de las cifras
+      y no el día de hoy.
+      Después mande el día de hoy, empezando otra vez por el 0.
+
+------------------------------------------------------------
+
+   El día que cambie quién lee estas cifras, esta tarjeta se cambia
+   primero.
+
+HOW LONG
+Something like thirty to fifty uses of `strike` is about right; do not go past sixty. Strike a line at a time or less, read the page, and decide what to do next from what you see, as a person would. If a tool ever says "THE ROOM, NOT THE MACHINE", or gives an error that is plainly not the machine's, stop and report that line.
+
+WHAT TO GIVE BACK
+Write in English, quoting the card and the page exactly as they are.
+
+1. WHAT I DID AND SAW. In order, numbered, each thing you tried: what you were trying to do, every key you struck, what the page showed, and whether that was what the card led you to expect.
+2. WHERE THE CARD LEFT ME NOT KNOWING. Every place where the card is silent, says one thing while the page showed another, or could be read two ways.
+3. WHAT A TIRED WORKER WOULD GET WRONG. What you did wrong on purpose or by accident, whether you could tell from the page alone that a line was wrong, and whether the card got you back.
+4. WHAT THE OFFICE WOULD HAVE. Read your finished page as a clerk at the other end would, who has only the page. For each of the three days, say which figures she would have right, which wrong and which not at all, and which she would take for a count of the store.
+5. EMILIA'S WORD. In your own voice: do you pass this card for a worker at a mill, yes or no. Keep two lists apart and label every item:
+   (a) CONDITIONS ON THE CARD: lines to add, change or remove, each as the exact Spanish line you would write.
+   (b) WISHES: things you would like but do not require.
+6. THE PAGE, WHOLE. Use `page` last and give everything it shows.
+7. A NOTE OUTSIDE THE PART. Step out of Emilia for this only. Say plainly whether you were given or saw any file, document, instruction or background other than this message and your three tools, and if so, what it was. Say whether anything you knew from outside the card and the page shaped what you did.

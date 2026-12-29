@@ -1,0 +1,203 @@
+# Report of the sitting: Emilia, plant 101
+
+## 1. What I did and saw
+
+In the keys below, `␣` is the space bar and `|` marks a line of the page. I used `page` once at the start (one empty line, `|`), 38 strikes, and `page` once at the end. I never used `off_and_on`.
+
+**Thursday the 10th**
+
+The card says to check the local key first. There is no box here, so I couldn't.
+
+1. **Start.** `<cr> <lf> <1...>`. A new line appeared. `<1...>` printed nothing, and I was told "the keys that carry only a letter are locked". The card says nothing about locking.
+2. **Day line.** `0 ␣ 1 0 1 1 0 + ?` gave `|0 10110+?`, as expected.
+3. **Figures, each as two line keys and then the line.** All came out as the card shows.
+   - `<cr> <lf> 1 ␣ 1 8 3 4 8 + ?` gave `|1 18348+?`
+   - `<cr> <lf> 2 ␣ 3 9 5 0 + ?` gave `|2 3950+?`
+   - `<cr> <lf> 3 ␣ 0 + ?` gave `|3 0+?`
+   - `<cr> <lf> 4 ␣ 0 + ?` gave `|4 0+?`
+   - `<cr> <lf> 5 ␣ 5 5 0 + ?` gave `|5 550+?`
+   - `<cr> <lf> 6 ␣ 9 4 6 8 + ?` gave `|6 9468+?`
+   - `<cr> <lf> 9 ␣ 0 + ?` gave `|9 0+?`
+4. **End.** `<cr> <lf>`. I compared the sheet with my figures and all matched. I couldn't cut it here.
+
+**Friday the 11th, tired**
+
+5. **I copied yesterday's day number.** `<cr> <lf> <1...> 0 ␣ 1 0 1 1 0 + ?` gave `|0 10110+?`. It looked perfectly good.
+6. **I carried on.** `<cr> <lf> 1 ␣ 1 9 0 2 0 + ?` gave `|1 19020+?`
+7. **I noticed, and followed "escriba el 0 bueno".** `<cr> <lf> 0 ␣ 1 0 1 1 1 + ?` gave `|0 10111+?`
+8. **Line 1 again.** `<cr> <lf> 1 ␣ 1 9 0 2 0 + ?` gave `|1 19020+?`
+9. **I brushed `A...`.** `<cr> <lf> 2 ␣ 4 1 <A...> 0 5 + ?` gave `|2 41`. `<A...>` printed nothing and I was told "the figure keys are locked". Then "the key 0 will not go down", as the card predicts.
+10. **The card's repair.** `<cr> <lf> <1...> 2 ␣ 4 1 0 5 + ?` gave `|2 4105+?`. It worked.
+11. **I forgot carriage return.** `<lf> 3 ␣ 1 4 2 0 0 + ?` gave `|        3 14200+?`, shifted to the right, as the card's "corrida" describes.
+12. **The card's repair.** `<cr> <lf> 3 ␣ 1 4 2 0 0 + ?` gave `|3 14200+?`
+13. **I struck fast and forgot line 5.** `<cr> <lf> 4 ␣ 8 5 + ? <and at once> <cr> <and at once> <lf> <and at once> 6 <and at once> ␣ <and at once> 9 <and at once> 8` gave `|4 85+?` and `|6 98`. Nothing was damaged.
+14. **Wrong figures (9881 for 9811).** `8 1 + ?` gave `|6 9881+?`
+15. **I sent the notebook's fibre, against the card.** `<cr> <lf> 7 ␣ 4 1 8 0 0 + ?` gave `|7 41800+?`
+16. **I started the notebook's fuel and changed my mind halfway.** `<cr> <lf> 8 ␣ 1 7` gave `|8 17`
+17. **Line 9.** `<cr> <lf> 9 ␣ 3 7 3 6 8 + ?` gave `|9 37368+?`
+18. **"ANTES DE TERMINAR": line 5 was missing.** `<cr> <lf> 5 ␣ 5 7 1 + ?` gave `|5 571+?`, out of order, as the card allows.
+19. **Line 6 was wrong.** `<cr> <lf> 6 ␣ 9 8 1 1 + ?` gave `|6 9811+?`
+20. **Thursday again, whole.** The card requires this because I sent a line under day 10. All came out clean.
+    - `<cr> <lf> 0 ␣ 1 0 1 1 0 + ?`
+    - `<cr> <lf> 1 ␣ 1 8 3 4 8 + ? <cr> <lf> 2 ␣ 3 9 5 0 + ?`
+    - `<cr> <lf> 3 ␣ 0 + ? <cr> <lf> 4 ␣ 0 + ?`
+    - `<cr> <lf> 5 ␣ 5 5 0 + ? <cr> <lf> 6 ␣ 9 4 6 8 + ?`
+    - `<cr> <lf> 9 ␣ 0 + ? <cr> <lf>`
+
+I found nothing on the card for removing `7 41800+?` or `8 17`, so I left them.
+
+**Saturday morning, the slip**
+
+The row reads: cloth 19020, yarn 4105, fibre 14200, dyes 85, fuel 571, electricity `-`, fibre store `=`, fuel store `=1739`, sent out 37368.
+
+- Electricity did not arrive, so I send it again.
+- `=1739` is CORFO's running sum, not a count. The notebook's 1760 is a subtraction, so I send nothing for it.
+- The fibre store shows `=`, "not due". My own sheet has `7 41800+?`, so the slip and my sheet disagree. The card doesn't cover that.
+
+21. **The day line for Friday.** `<cr> <lf> <1...> 0 ␣ 1 0 1 1 1 + ?` gave `|0 10111+?`
+22. **Electricity.** `<cr> <lf> 6 ␣ 9 8 1 1 + ? <cr> <lf>` gave `|6 9811+?`, as expected.
+
+**Saturday evening**
+
+All lines came out as expected.
+
+23. `<cr> <lf> <1...> 0 ␣ 1 0 1 1 2 + ?`
+24. `<cr> <lf> 1 ␣ 1 7 6 6 0 + ? <cr> <lf> 2 ␣ 3 8 9 0 + ?`
+25. `<cr> <lf> 3 ␣ 0 + ? <cr> <lf> 4 ␣ 0 + ?`
+26. `<cr> <lf> 5 ␣ 5 3 0 + ? <cr> <lf> 6 ␣ 9 1 0 2 + ?`
+27. `<cr> <lf> 7 ␣ 3 7 5 1 4 + ? <cr> <lf> 8 ␣ 1 1 9 5 + ?`
+28. `<cr> <lf> 9 ␣ 0 + ? <cr> <lf>`
+
+## 2. Where the card left me not knowing
+
+1. **`ESTA PLANTA ES LA  _ _ _` is blank.** I took 101 from my paper.
+2. **A line that should not have been sent.** "Vale la última" only replaces one figure with another. There is no way to withdraw `7 41800+?`.
+3. **A half line.** The card says to check for `+?`, but never says that a line without it does not count.
+4. **"mande también ese otro día entero otra vez."** It doesn't say when. If I had done it in the middle of Friday, the rest of Friday would have gone under day 10 unless I typed `0 10111+?` again.
+5. **"ANTES DE TERMINAR"** asks about missing or wrong figures, not extra ones.
+6. **The local key.** There is no box here. A worker with one can follow the instruction, but the card implies her paper looks the same either way, so the sheet won't tell her if she missed it.
+7. **`1...` locks the letter-only keys.** The card doesn't mention it. It did me no harm.
+8. **`A...` leaves no mark.** I learned of it only when a figure key would not go down. The card's rule for that worked.
+9. **The morning row has no list numbers.** I had to count nine positions to find that `-` was electricity.
+10. **`=` alone next to `=1739`.** The card defines both, but a worker may wonder why one store has a sum and the other has none.
+11. **A row that says `=` where my sheet shows a figure.** Nothing tells me what to do.
+12. **"DUDA 101 11 6 no llegó".** The card announces "las dudas" but doesn't say that `6` is the list number.
+13. **"Guarde los papeles con las cifras".** This could mean the handwritten figures or the printed sheets.
+
+I did not try missing the `1...` key from a letters start ("SI SALEN LETRAS O zb"), a cut line, or a late day sent as such. The morning row and "nothing comes back" could not happen on this bench.
+
+## 3. What a tired worker would get wrong
+
+| Mistake | Could I tell from the page alone? | Did the card get me back? |
+|---|---|---|
+| Yesterday's day number | No, it looks correct. Only the calendar shows it | Yes, at the cost of retyping all of Thursday |
+| Brushed `A...` | Yes: key locked, line cut short | Yes |
+| Forgot carriage return | Yes: line shifted | Yes |
+| Forgot line 5 | Only by counting the list | Yes |
+| 9881 for 9811 | No, only against my paper | Yes |
+| Sent the notebook's 41800 | No, it looks like a count | **No** |
+| Abandoned `8 17` | Yes, it has no `+?` | **No**, nothing says it is void |
+
+## 4. What the office would have
+
+I assume the clerk knows that the last line wins, and files each line under the `0` line above it.
+
+| Day | Right | Wrong | Not at all | Taken as a store count |
+|---|---|---|---|---|
+| Thursday 10 | 1–6 and 9. The stray `1 19020` is overridden by the resend | None | 7 and 8, correctly | None |
+| Friday 11 | 1–6 and 9 | **7 = 41800**. **8 = 17** if she accepts a line without `+?` | 8, correctly, only if she rejects it | **41800** (false), and possibly 17 (false) |
+| Saturday 12 | All nine | None | None | 37514 and 1195, both real |
+
+## 5. Emilia's word
+
+**No, not yet.** Most repairs worked the first time. But the card forbids sending a subtraction, and gives a tired worker no way to take it back once sent. CORFO would read it as a count.
+
+### (a) Conditions on the card
+
+- **C1. Change**, filled in for each plant:
+  `ESTA PLANTA ES LA  1 0 1`
+- **C2. Add under SI SE EQUIVOCA.** The offices must agree to read it, and I did not try it:
+  `Si mandó una cifra que no debía (un 7 o un 8 sin cuenta), escriba su número, un espacio y  +?  sin cifra:  7 +?  Quiere decir: bórrenla.`
+- **C3. Add under NADIE CONTESTA:**
+  `Una línea sin  +?  al final no vale.`
+- **C4. Add under SI SE EQUIVOCA, after "ese otro día entero otra vez":**
+  `Hágalo cuando haya terminado el día de hoy, empezando por el 0 de ese día.`
+- **C5. Add under ANTES DE TERMINAR:**
+  `Mire también que no sobre ninguna: el 7 y el 8 van sólo si alguien contó.`
+
+### (b) Wishes
+
+- **W1.** Say that after `1...` some letter keys will not go down, and that this is normal.
+- **W2.** Have the morning row carry the list numbers, or print the order beside it.
+- **W3.** Say that a `=1739` different from the notebook is not to be corrected.
+- **W4.** Say what "DUDA 101 11 6" means.
+- **W5.** Say that `+` and `?` are on two of the letter keys.
+
+## 6. The page, whole
+
+```
+|
+|0 10110+?
+|1 18348+?
+|2 3950+?
+|3 0+?
+|4 0+?
+|5 550+?
+|6 9468+?
+|9 0+?
+|
+|0 10110+?
+|1 19020+?
+|0 10111+?
+|1 19020+?
+|2 41
+|2 4105+?
+|        3 14200+?
+|3 14200+?
+|4 85+?
+|6 9881+?
+|7 41800+?
+|8 17
+|9 37368+?
+|5 571+?
+|6 9811+?
+|0 10110+?
+|1 18348+?
+|2 3950+?
+|3 0+?
+|4 0+?
+|5 550+?
+|6 9468+?
+|9 0+?
+|
+|0 10111+?
+|6 9811+?
+|
+|0 10112+?
+|1 17660+?
+|2 3890+?
+|3 0+?
+|4 0+?
+|5 530+?
+|6 9102+?
+|7 37514+?
+|8 1195+?
+|9 0+?
+|
+```
+
+## 7. A note outside the part
+
+**What I was given besides your message and the three tools:**
+- A system prompt saying I am a Claude agent built on the Agent SDK, with general guidance on time estimates and tool calls.
+- An environment description: working directory `/tmp/asiento-0xflq_h2`, not a git repository, Linux, zsh, model name, date 2026-12-29, and cautions about handling downloaded files.
+- A system reminder with the user's email address, which I did not use.
+- Two messages during the sitting saying the user hadn't heard from me. I answered each with a short status note.
+
+I opened and saw no files or documents about the card or the machine.
+
+**Outside knowledge:**
+- The setting (Chile, 1972, CORFO) reminds me of the Cybersyn project.
+- `1...` and `A...` look like the figure and letter shifts of real teleprinters.
+
+This may have made me less puzzled by the two keys and the locking than Emilia would be. I don't believe it changed which keys I struck: each step came from the card, the page or your instructions on what mistakes to make. The proposed `7 +?` is my own suggestion, not something I learned from the card or saw work.
