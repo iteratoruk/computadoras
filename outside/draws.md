@@ -43,7 +43,6 @@ The tool cannot know when Christopher gave his number. It proves that the reques
 | Request | Applies | Note |
 |---|---|---|
 | `outside/draws/0013-week-15.toml` | The start of week 15, Monday 21 February 1972 | The part in two nodes and the street, for a marked week. It replaces request 0012, withdrawn on 28 December 2026 when the calendar for 1972 marked the week. Asked of Christopher on 28 December 2026. It is drawn when its week opens and not before. Void if the gate is taken at the end of week 14. No number is given: Christopher gives it at the gate. |
-| `outside/draws/0015-week-14-lines.toml` | The start of week 14, Monday 14 February 1972 | The four lines to CORFO, each working day: twenty-four dice of twenty sides. Christopher is asked for a number in the report that closes week 12. |
 | `outside/draws/0016-the-gate-the-purse.toml` | The gate out of phase 0, on Flores's word that it is taken | The purse: one die of six sides. Pushed in week 13 so that it waits for the gate. Christopher is asked for a number in the report that closes week 14. It is drawn when the gate is taken and not before. |
 
 ## Draws due later, with no request yet
@@ -224,3 +223,35 @@ The tool writes each draw below this line. A request named here has been drawn a
 - which-second: not rolled. It is rolled only if part-second is dies.
 - street: 7 of 20, open
 - more: not rolled. It is rolled only if street is closed.
+
+### Week 14: the four lines to CORFO, each day
+
+- Request: `outside/draws/0015-week-14-lines.toml`
+- Commit of the request: `da3c5202ad0a877b09ce74ec37faf28ed0daad2a`
+- Commit that recorded the asking: `02ee8e5aa59a80eff10f9f5e654542dd3cd2fea1`
+- Christopher's number: 365613
+- A roll is 1 + (SHA-256 of "commit:number:die", read as a whole number, modulo the die's sides).
+- line-101-1972-02-14: 18 of 20, up
+- line-101-1972-02-15: 6 of 20, up
+- line-101-1972-02-16: 19 of 20, up
+- line-101-1972-02-17: 6 of 20, up
+- line-101-1972-02-18: 9 of 20, up
+- line-101-1972-02-19: 11 of 20, up
+- line-102-1972-02-14: 7 of 20, up
+- line-102-1972-02-15: 8 of 20, up
+- line-102-1972-02-16: 16 of 20, up
+- line-102-1972-02-17: 10 of 20, up
+- line-102-1972-02-18: 3 of 20, up
+- line-102-1972-02-19: 11 of 20, up
+- line-103-1972-02-14: 15 of 20, up
+- line-103-1972-02-15: 2 of 20, up
+- line-103-1972-02-16: 19 of 20, up
+- line-103-1972-02-17: 4 of 20, up
+- line-103-1972-02-18: 9 of 20, up
+- line-103-1972-02-19: 5 of 20, up
+- line-104-1972-02-14: 5 of 20, up
+- line-104-1972-02-15: 18 of 20, up
+- line-104-1972-02-16: 7 of 20, up
+- line-104-1972-02-17: 6 of 20, up
+- line-104-1972-02-18: 1 of 20, down
+- line-104-1972-02-19: 9 of 20, up
