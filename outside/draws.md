@@ -42,6 +42,7 @@ The tool cannot know when Christopher gave his number. It proves that the reques
 
 | Request | Applies | Note |
 |---|---|---|
+| `outside/draws/0017-week-15.toml` | The start of week 15, Monday 21 February 1972 | The first week of phase 1, at phase 1's odds: the part in two nodes, the gate's feast, the street in a week that is not marked, the Telégrafo's relay, and the four lines each day. It replaces request 0013, withdrawn on 29 December 2026. Asked of Christopher on 29 December 2026. The mills' paper for the week is not written until its lines are drawn. |
 
 ## Draws due later, with no request yet
 
@@ -51,7 +52,7 @@ The tool cannot know when Christopher gave his number. It proves that the reques
 | The part | Each node, each week | Two nodes are built, from week 12. Each week's request names the packages seated when the week opens. |
 | The street | Each week, from week 6 | The marking of the weeks is in `outside/calendar.md`. |
 | A milestone feast | The week after Flores says the first program is accepted, and after the gate is accepted | It follows his word, not the trial. He has not given it. |
-| The purse | The gate out of phase 0 | Flores means to take the gate at the end of week 14. The purse has request 0016, which waits. The gate's feast has no request: its die goes in the request of the week after his word. |
+| The purse | The gate out of phase 1 | Drawn at the gate out of phase 0 on request 0016: cut by a tenth. At the next gate it is cut one time in three, by a fifth. No request yet. |
 
 ## Draws made
 
