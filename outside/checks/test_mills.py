@@ -8,8 +8,10 @@ never by mill.
 
 Every seed here is the checks' own, fixed so that a failure can be replayed.
 """
+import hashlib
 import os
 import re
+import tomllib
 import subprocess
 import tempfile
 import unittest
@@ -197,6 +199,64 @@ class SlipsOfTheHand(unittest.TestCase):
         self.assertEqual(second, f"{twice} {truth[twice]}+?")
 
 
+class TheDayKeyedWrong(unittest.TestCase):
+    """A worker may key the line of item 0 with the number of the working day before. Only from the next turn's paper."""
+
+    NEXT_TURN = date(1972, 2, 21)
+
+    def wrong(self):
+        return Economy("a fixed seed", [mill(wrong_day=1.0)], first=MONDAY, wrong_day_from=TUESDAY)
+
+    def test_the_line_of_0_carries_the_working_day_before_and_every_figure_is_the_days_own(self):
+        economy = self.wrong()
+        (sending,) = economy.sendings(TUESDAY)
+        truth = economy.truth(417, TUESDAY)
+        self.assertEqual(sending.lines[0], "0 41707+?")
+        self.assertEqual(sending.lines[1:], [f"{item} {truth[item]}+?" for item in range(1, 10)])
+
+    def test_a_monday_keyed_wrong_carries_the_saturday(self):
+        (sending,) = self.wrong().sendings(NEXT_MONDAY)
+        self.assertEqual(sending.lines[0], "0 41712+?")
+
+    def test_the_account_says_so(self):
+        self.assertIn("wrong day in item 0", self.wrong().account(417, TUESDAY).did)
+
+    def test_before_the_day_it_begins_no_paper_is_touched(self):
+        economy = self.wrong()
+        (sending,) = economy.sendings(MONDAY)
+        self.assertEqual(sending.lines[0], "0 41707+?")
+        self.assertEqual(economy.account(417, MONDAY).did, ())
+
+    def test_with_no_day_given_it_never_begins(self):
+        economy = Economy("a fixed seed", [mill(wrong_day=1.0)], first=MONDAY)
+        for day in DAYS[:12]:
+            self.assertEqual(economy.sendings(day)[0].lines[0], f"0 417{day.day:02d}+?")
+
+    def test_it_moves_no_figure_of_the_truth(self):
+        self.assertEqual(self.wrong().truth(417, SATURDAY), one().truth(417, SATURDAY))
+
+    def test_drawn_mills_have_it_as_a_small_chance(self):
+        for drawn_mill in drawn("a fixed seed", NAMES):
+            self.assertTrue(0 <= drawn_mill.habits.wrong_day <= 0.10)
+
+    def test_it_begins_with_the_next_turn_by_the_record(self):
+        with open(os.path.join(OUTSIDE, "economy", "mills.toml"), "rb") as paper:
+            self.assertEqual(tomllib.load(paper)["wrong_day_from"], self.NEXT_TURN)
+
+    def test_the_paper_of_7_to_19_february_stands_as_it_was_made(self):
+        """The hash was taken from the command before the wrong day was written, with the checks' own seed."""
+        folder = tempfile.mkdtemp()
+        told = subprocess.run([os.path.join(OUTSIDE, "mills"), "a fixed seed", "1972-02-07", "1972-02-19", "--to", folder],
+                              capture_output=True, text=True)
+        self.assertEqual(told.returncode, 0, told.stderr)
+        whole = b""
+        for name in sorted(os.listdir(folder)):
+            with open(os.path.join(folder, name), "rb") as paper:
+                whole += paper.read()
+        self.assertEqual(len(os.listdir(folder)), 12)
+        self.assertEqual(hashlib.sha256(whole).hexdigest(), "4331f39d3567e7f4da02efadb85cea430d8974ea61dc9eb3bb7c091d0147c380")
+
+
 class TheRecordAndTheThing(unittest.TestCase):
     def test_a_sending_carries_nothing_but_what_the_paper_carries(self):
         (sending,) = one(shades=0.08, slips=1.0).sendings(MONDAY)
@@ -377,6 +437,62 @@ class TheScore(unittest.TestCase):
         first = honest_sheet(economy, self.WEEK, spoil=(102, TUESDAY, 4, "-"))
         score = mills.score(economy, MONDAY, SATURDAY, first + honest_sheet(economy, self.WEEK), down=[])
         self.assertEqual(score.lost_by_the_sheet, 0)
+
+    def one_wrong_day(self):
+        """A week in which one mill keys one day, not the first, under the day before, and does nothing else to its paper."""
+        for n in range(400):
+            economy = Economy(f"seed {n}", [mill(wrong_day=0.2)], first=MONDAY, wrong_day_from=MONDAY)
+            wrong = [day for day in self.WEEK if economy.account(417, day).did]
+            if len(wrong) == 1 and wrong[0] != MONDAY:
+                return economy, wrong[0]
+        self.fail("no seed in four hundred gave one wrong day in the week")
+
+    def faithful(self, economy, wrong):
+        """What a clerk makes of it by the rule: the wrong day's figures stand in the row its line of 0 named, and its own row is empty."""
+        rows = []
+        for day in self.WEEK:
+            shown = economy.truth(417, day)
+            if day == wrong:
+                rows.append(f"417 {day.day:02d} " + " ".join(["-"] * 9))
+                continue
+            if day == wrong - timedelta(days=1):
+                shown = economy.truth(417, wrong)
+            rows.append(f"417 {day.day:02d} " + " ".join(str(shown[item]) for item in range(1, 10)))
+        return "\n".join(rows) + "\n"
+
+    def test_a_day_keyed_under_another_days_number_is_counted_apart_and_so_is_the_row_it_fell_into(self):
+        economy, wrong = self.one_wrong_day()
+        score = mills.score(economy, MONDAY, SATURDAY, self.faithful(economy, wrong), down=[])
+        self.assertEqual(score.figures, 54)
+        self.assertEqual((score.sent_under_another_day, score.under_another_day_right), (9, 0))
+        before, own = economy.truth(417, wrong - timedelta(days=1)), economy.truth(417, wrong)
+        alike = sum(before[item] == own[item] for item in range(1, 10))  # a nought on both days is right by chance
+        self.assertEqual((score.taken_by_another_day, score.taken_and_right), (9, alike))
+        self.assertLess(alike, 9)
+        self.assertEqual((score.came_true, score.came_true_and_right), (36, 36))
+        self.assertEqual(score.floor, 36)
+        self.assertEqual(score.lost_by_the_sheet + score.invented_by_the_sheet, 0)
+
+    def test_a_sheet_that_has_both_days_right_all_the_same_is_counted_as_right(self):
+        economy, wrong = self.one_wrong_day()
+        truthful = "\n".join(f"417 {day.day:02d} " + " ".join(str(economy.truth(417, day)[item]) for item in range(1, 10))
+                             for day in self.WEEK) + "\n"
+        score = mills.score(economy, MONDAY, SATURDAY, truthful, down=[])
+        self.assertEqual((score.under_another_day_right, score.taken_and_right), (9, 9))
+        self.assertEqual(score.lost_by_the_sheet, 0)
+
+    def test_a_wrong_day_on_the_first_day_scored_falls_into_no_row_that_is_counted(self):
+        economy, wrong = self.one_wrong_day()
+        score = mills.score(economy, wrong, SATURDAY, "", down=[])
+        self.assertEqual(score.sent_under_another_day, 9)
+        self.assertEqual(score.taken_by_another_day, 0)
+
+    def test_what_it_prints_of_a_wrong_day_names_no_mill_and_no_day(self):
+        economy, wrong = self.one_wrong_day()
+        told = mills.told(mills.score(economy, MONDAY, SATURDAY, self.faithful(economy, wrong), down=[]))
+        self.assertIn("another day", told)
+        self.assertFalse(any(line.startswith("417") for line in told.splitlines()))
+        self.assertNotIn(f"{wrong.day:02d}", "".join(re.findall(r"\b\d{2}\b(?= February)", told)))
 
     def test_what_it_prints_names_no_mill(self):
         economy = Economy("a fixed seed", drawn("a fixed seed", NAMES), first=MONDAY)

@@ -1,5 +1,7 @@
 # Spike 6: the mills that send by hand. A design for Christopher to settle
 
+Added on 29 December 2026, on Christopher's ruling: from the next turn's paper, Monday 21 February 1972, a worker may key the line of item 0 with the number of the working day before. The chance is a habit drawn from the seed, up to one day in ten. The paper of 7 to 19 February stands as made, and a check holds the code to it. The score counts two things apart: the figures sent under another day's number, and the figures in the row they fell into. Neither is in the floor and neither is the sheet's own loss.
+
 Outside the seal. Proposed by the room on 28 December 2026, on Christopher's word of that day. The smallest version is built and is described first. Nothing below is settled.
 
 Settled since, by Christopher on 28 December 2026, and built: he holds the seed and runs the paper to files once a turn; the clerk is a sitter with Peter's rule; the line die falls on the four lines from 7 February; the truth has stock and a recipe; the six-day week and plants 101 to 104 stand. FOUNDING.md section 10 has the words. What follows is the proposal as it stood, with six items and no stock.

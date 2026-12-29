@@ -49,6 +49,7 @@ class Habits:
     late: float = 0.0
     nothing: float = 0.0
     slips: float = 0.0
+    wrong_day: float = 0.0   # the line of item 0 keyed with the working day before. Only from the day the economy is told
 
 
 @dataclass(frozen=True)
@@ -87,6 +88,10 @@ class Score:
     shaded_as_sent: int           # and the sheet shows what the mill sent
     came_spoiled: int             # on a line not whole in form
     spoiled_read_right: int       # and the clerk read the true figure all the same
+    sent_under_another_day: int   # the mill keyed the line of item 0 with another day's number
+    under_another_day_right: int  # and the sheet has the figure in its own day's row all the same
+    taken_by_another_day: int     # the figure's place on the sheet is where another day's figures were sent
+    taken_and_right: int          # and the sheet has the day's own figure there all the same
     never_sent: int
     invented_by_the_sheet: int    # never sent, and the sheet shows a figure
     not_yet_come: int             # sent late or held by a dead line past the last day
@@ -122,6 +127,7 @@ def drawn(seed, names):
                 shades=0.0 if _roll(seed, number, "honest") < 0.5 else a(number, "shades", 0.02, 0.15, 3),
                 forgets=a(number, "forgets", 0, 0.15, 3), late=a(number, "late", 0, 0.25, 3),
                 nothing=a(number, "nothing", 0, 0.10, 3), slips=a(number, "slips", 0, 0.30, 3),
+                wrong_day=a(number, "wrong day", 0, 0.10, 3),
             ),
         )
         for number, name in names
@@ -137,9 +143,14 @@ def _most(wanted, stock, norm):
 
 
 class Economy:
-    def __init__(self, seed, mills, first, works=WORKS, lorries=0.3):
-        """first is the day the mills begin to send, and the day their stock is opened. lorries is the chance one comes."""
+    def __init__(self, seed, mills, first, works=WORKS, lorries=0.3, wrong_day_from=None):
+        """first is the day the mills begin to send, and the day their stock is opened. lorries is the chance one comes.
+
+        wrong_day_from is the first day on which a worker may key the line of item 0 with the wrong day. With none
+        given no day is ever keyed wrong: the paper of 7 to 19 February 1972 was written so, and stands.
+        """
         self.seed, self.first, self.works, self.lorries = seed, first, works, lorries
+        self.wrong_day_from = wrong_day_from
         self.mills = {mill.number: mill for mill in mills}
         self._days = {number: {} for number in self.mills}
         self._stock = {}
@@ -198,6 +209,14 @@ class Economy:
         self._stock[number] = [at, fibre, yarn, fuel, cloth]
         return days[day]
 
+    def says(self, number, day):
+        """The day the line of item 0 names in the paper about a day: the day itself, or by a slip the working day before."""
+        if self.wrong_day_from is None or day < self.wrong_day_from:
+            return day
+        if _roll(self.seed, number, day, "wrong day") < self.mills[number].habits.wrong_day:
+            return self._step(day, -1)
+        return day
+
     def _paper(self, number, day):
         """What the mill types about a day: the lines, the day it types them, what it did, and what each item's line carries."""
         truth = self.truth(number, day)
@@ -218,7 +237,10 @@ class Economy:
             forgotten = ITEMS[int(_roll(self.seed, number, day, "which forgotten") * len(ITEMS))]
             del figures[forgotten]
             did.append(f"forgot item {forgotten}")
-        lines = [f"0 {number:03d}{day.day:02d}+?"] + [f"{item} {figure}+?" for item, figure in figures.items()]
+        named = self.says(number, day)
+        if named != day:
+            did.append("wrong day in item 0")
+        lines = [f"0 {number:03d}{named.day:02d}+?"] + [f"{item} {figure}+?" for item, figure in figures.items()]
         carried = {item: (figure, True) for item, figure in figures.items()}
         if chance("slips"):
             at = 1 + int(_roll(self.seed, number, day, "which line") * (len(lines) - 1))
@@ -263,9 +285,9 @@ def _days(first, last):
         day += timedelta(days=1)
 
 
-def write_paper(seed, names, first_of_all, first, last, folder):
+def write_paper(seed, names, first_of_all, first, last, folder, wrong_day_from=None):
     """Write each working day's paper from first to last to its own file. The stock runs on from the first day of all."""
-    economy = Economy(seed, drawn(seed, names), first=first_of_all)
+    economy = Economy(seed, drawn(seed, names), first=first_of_all, wrong_day_from=wrong_day_from)
     paths = {day: os.path.join(folder, f"{day.isoformat()}.txt") for day in _days(first, last)}
     for day, path in paths.items():
         if os.path.exists(path):
@@ -338,7 +360,21 @@ def _sheet(text, first, last):
 def score(economy, first, last, sheets, down):
     """Count every figure of every mill from first to last by what became of it. sheets is the clerk's rows, oldest first."""
     rows, down, count = _sheet(sheets, first, last), set(down), dict.fromkeys(Score.__dataclass_fields__, 0)
+
+    def came(number, day):
+        """A day's paper: what each item's line carries, and the day it reached CORFO. None if it has not by the last day."""
+        lines, sent, _, carried = economy._paper(number, day)
+        while lines and (number, sent) in down:
+            sent = economy._step(sent, 1)
+        return (carried, sent) if lines and sent <= last else None
+
     for number in economy.mills:
+        # The rows that another day's figures were sent into: a day's paper whose line of item 0 names the day before.
+        taken = {}
+        for day in _days(first, last):
+            named, paper = economy.says(number, day), came(number, day)
+            if named != day and paper:
+                taken[named] = {item for item, (_, whole) in paper[0].items() if whole}
         for day in _days(first, last):
             truth = economy.truth(number, day)
             lines, sent, _, carried = economy._paper(number, day)
@@ -350,6 +386,12 @@ def score(economy, first, last, sheets, down):
                 on_sheet = shown[item - 1]
                 if lines and sent > last:
                     count["not_yet_come"] += 1
+                elif item in taken.get(day, ()):
+                    count["taken_by_another_day"] += 1
+                    count["taken_and_right"] += on_sheet == truth[item]
+                elif item in carried and economy.says(number, day) != day:
+                    count["sent_under_another_day"] += 1
+                    count["under_another_day_right"] += on_sheet == truth[item]
                 elif item not in carried:
                     count["never_sent"] += 1
                     count["invented_by_the_sheet"] += on_sheet is not None
@@ -367,13 +409,15 @@ def score(economy, first, last, sheets, down):
 
 def told(score):
     """The score by cause, with its floor. It names no mill and no day."""
-    right = score.came_true_and_right + score.spoiled_read_right
+    right = score.came_true_and_right + score.spoiled_read_right + score.under_another_day_right + score.taken_and_right
     return "\n".join([
         f"Figures the mills owed: {score.figures}.",
         f"Right on the sheet: {right}. The floor is {score.floor}: what a faithful copy of every whole line gets right.",
         f"Came true and whole: {score.came_true}. Right on the sheet {score.came_true_and_right}, lost by the sheet {score.lost_by_the_sheet}.",
         f"Came on a spoiled line: {score.came_spoiled}. Read right all the same {score.spoiled_read_right}.",
         f"Came whole and not true: {score.came_shaded}. Shown as the mill sent it {score.shaded_as_sent}.",
+        f"Sent under another day's number: {score.sent_under_another_day}. In their own day's row all the same {score.under_another_day_right}.",
+        f"In a row that another day's figures were sent into: {score.taken_by_another_day}. Right all the same {score.taken_and_right}.",
         f"Never sent: {score.never_sent}. Shown as a figure all the same {score.invented_by_the_sheet}.",
         f"Not yet come by the last day: {score.not_yet_come}.",
         f"The system's own loss is {score.lost_by_the_sheet + score.invented_by_the_sheet}: figures lost by the sheet and figures it made up.",

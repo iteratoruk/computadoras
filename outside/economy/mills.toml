@@ -1,10 +1,15 @@
 # The mills that send by hand from Monday 7 February 1972. Outside the seal. Peter never reads this.
 #
 # The four are the mills the Telégrafo's letter names as joined to CORFO by a line of their own.
-# The numbers are the room's own, and stand only until the plants are numbered inside the seal:
-# nobody has numbered them yet. A mill's levels and habits are not here. They come from the seed.
+# The numbers were the room's own. Since 29 December 2026 they are Sebastián's numbering inside the
+# seal, by Christopher's word. A mill's levels and habits are not here. They come from the seed.
 
 first = 1972-02-07
+
+# From this day a worker may key the line of item 0 with the wrong day: the working day before.
+# Christopher ruled on 29 December 2026 that it joins the slips from the next turn's paper, and that
+# the paper of 7 to 19 February stands as made. The next turn opens on Monday 21 February 1972.
+wrong_day_from = 1972-02-21
 
 [[mill]]
 number = 101
