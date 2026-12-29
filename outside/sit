@@ -17,8 +17,10 @@ with outside/seat and SEAT set to the seat's folder. Then this command
 
 In the record folder it leaves: brief.txt, given.txt, keys.txt, report.txt,
 and two files that are never committed, wire and said.jsonl. It exits
-non-zero if a word of the project was found outside the brief, or if she
-used anything but her keyboard.
+non-zero if a word of the project was found outside the brief, if she used
+anything but her keyboard, or if she wrote no report. A session that was cut
+off ends with a notice, and a notice is not her report: report.txt is then
+left empty and the notice is printed.
 
 The model is the one named in SITTER_MODEL, or the session's own default.
 
@@ -28,8 +30,8 @@ A sitter who builds from papers, and has no machine. She is started the same
 way, in an empty folder, with no tool at all and no keyboard. Her one message
 is the brief and then each paper, whole, under its file's name. The record
 lists the papers by name and hash. Her report is what she wrote. It exits
-non-zero if a word of the project stands anywhere but in that message, or if
-she used any tool.
+non-zero if a word of the project stands anywhere but in that message, if
+she used any tool, or if she wrote no report.
 """
 import hashlib
 import json
@@ -113,21 +115,21 @@ def main(arguments):
         between.kill()
         between.wait()
 
-    report, used = "", []
+    used = []
     with open(os.path.join(record, "said.jsonl"), encoding="utf-8") as said:
-        for line in said:
-            try:
-                event = json.loads(line)
-            except ValueError:
-                continue
-            if event.get("type") == "assistant":
-                for block in event["message"]["content"]:
-                    if block.get("type") == "tool_use":
-                        used.append((block["name"], block.get("input") or {}))
-            if event.get("type") == "result":
-                report = event.get("result") or ""
+        lines = said.readlines()
+    for line in lines:
+        try:
+            event = json.loads(line)
+        except ValueError:
+            continue
+        if event.get("type") == "assistant":
+            for block in event["message"]["content"]:
+                if block.get("type") == "tool_use":
+                    used.append((block["name"], block.get("input") or {}))
+    report, no_report = sitter.report(lines)
     with open(os.path.join(record, "report.txt"), "w", encoding="utf-8") as paper:
-        paper.write(report + "\n")
+        paper.write(report + "\n" if report else "")
     with open(os.path.join(record, "keys.txt"), "w", encoding="utf-8") as paper:
         for name, asked in used:
             paper.write(f"{name.rsplit('__', 1)[-1]} {json.dumps(asked.get('keys', []), ensure_ascii=False) if asked else ''}\n".rstrip() + "\n")
@@ -155,7 +157,9 @@ def main(arguments):
     print(f"sit: {len(used)} uses of her keyboard, {len(bodies)} requests. The record is in {record}.")
     print(f"sit: words of the project outside the brief: {found or 'none'}")
     print(f"sit: tools used that are not her keyboard: {other_tools or 'none'}")
-    sys.exit(1 if found or other_tools or not report else 0)
+    if no_report:
+        print(f"sit: she wrote no report: {no_report}")
+    sys.exit(1 if found or other_tools or no_report else 0)
 
 
 if __name__ == "__main__":

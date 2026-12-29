@@ -8,6 +8,7 @@ brief and nothing of the project.
 
 No session is started here. These checks read requests the room made up.
 """
+import json
 import unittest
 
 from harness import sitter
@@ -91,3 +92,43 @@ class WhatASitterWithPapersIsGiven(unittest.TestCase):
 
 if __name__ == "__main__":
     unittest.main()
+
+
+class WhatCountsAsHerReport(unittest.TestCase):
+    """A session that is cut off still ends with a last word, and it is not hers."""
+
+    def said(self, *events):
+        return [json.dumps(event) for event in events]
+
+    def test_the_last_word_of_a_session_that_ended_well_is_her_report(self):
+        report, why = sitter.report(self.said(
+            {"type": "assistant", "message": {"content": [{"type": "text", "text": "I begin."}]}},
+            {"type": "result", "is_error": False, "terminal_reason": "completed", "result": "Yes, on two conditions."},
+        ))
+        self.assertEqual(report, "Yes, on two conditions.")
+        self.assertEqual(why, "")
+
+    def test_the_notice_that_cut_a_session_off_is_not_a_report(self):
+        report, why = sitter.report(self.said(
+            {"type": "result", "is_error": True, "terminal_reason": "api_error", "api_error": "usage_limit_reached",
+             "result": "You've hit your monthly spend limit"},
+        ))
+        self.assertEqual(report, "")
+        self.assertIn("usage_limit_reached", why)
+        self.assertIn("You've hit your monthly spend limit", why)
+
+    def test_a_session_that_ended_with_no_last_word_has_no_report(self):
+        report, why = sitter.report(self.said(
+            {"type": "assistant", "message": {"content": [{"type": "text", "text": "I begin."}]}},
+        ))
+        self.assertEqual(report, "")
+        self.assertTrue(why)
+
+    def test_a_last_word_of_nothing_is_no_report(self):
+        report, why = sitter.report(self.said({"type": "result", "is_error": False, "result": "  \n"}))
+        self.assertEqual(report, "")
+        self.assertTrue(why)
+
+    def test_a_line_that_is_not_an_event_is_passed_over(self):
+        report, _ = sitter.report(["not an event", *self.said({"type": "result", "is_error": False, "result": "Yes."})])
+        self.assertEqual(report, "Yes.")

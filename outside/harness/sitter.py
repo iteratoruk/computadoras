@@ -73,3 +73,28 @@ def of_the_project(listed, brief):
         (where, word) for where, text in listed if text.strip() != brief.strip()
         for word in OF_THE_PROJECT if word.lower() in text.lower()
     ]
+
+
+def report(said):
+    """Her report and, if there is none, why: from the lines the session wrote, one event a line.
+
+    A session's last word is its report only if the session ended well. One that was cut off, by the
+    account's limit or anything else, also ends with a last word, and that word is the notice and not hers.
+    """
+    last = None
+    for line in said:
+        try:
+            event = json.loads(line)
+        except ValueError:
+            continue
+        if isinstance(event, dict) and event.get("type") == "result":
+            last = event
+    if last is None:
+        return "", "the session ended with no last word"
+    word = (last.get("result") or "").strip()
+    if last.get("is_error"):
+        named = [str(last[key]) for key in ("terminal_reason", "api_error") if last.get(key)]
+        return "", f"the session was cut off ({', '.join(named) or 'an error'}): {word}"
+    if not word:
+        return "", "the session's last word was empty"
+    return word, ""
