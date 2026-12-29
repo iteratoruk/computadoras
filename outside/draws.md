@@ -17,6 +17,12 @@ The odds in force are those of phase 0.
 | 5 | 13 to 19 December 1971 | The part was drawn on Christopher's number: no part died. Peter's echo, his first program and mend B ran. He waited from the Wednesday. |
 | 6 | 20 to 26 December 1971 | The part and the street were drawn on Christopher's number: no part died, and the street stayed open. The week is marked. The bench is closed on Friday 24 December on Christopher's word, with no draw. Peter's fourth writing ran. Emilia sat at it. The mend was burned on the Thursday and ran. Emilia sat at the mended machine: yes on one condition on the machine. The bench stopped for Flores, and his word was not given. Closed on Christopher's word of 27 December 2026. |
 | 7 | 27 December 1971 to 2 January 1972 | The part and the street were drawn on Christopher's number: no part died, and the street stayed open. The week is marked. No milestone feast. The number was given before the request was written: the request says so. |
+| 8 | 3 to 9 January 1972 | The milestone feast closed the whole week, on its die for more. No part died and the street was open. |
+| 9 | 10 to 16 January 1972 | No part died and the street was open. |
+| 10 | 17 to 23 January 1972 | The suitcase of order 2 was whole. No part died. The street closed the bench from Thursday 20 January, and its die for more gave six. |
+| 11 | 24 to 30 January 1972 | Opened on Thursday 27 January. No part died and the street was open. |
+| 12 | 31 January to 6 February 1972 | No part died in either node and the street was open. |
+| 13 | 7 to 13 February 1972 | Drawn on the number Christopher gave on 28 December 2026, when the week opened and not before: no part died in either node and the street is open. The four lines to CORFO have a request of their own, 0014. |
 
 ## How a draw is made
 
@@ -36,7 +42,6 @@ The tool cannot know when Christopher gave his number. It proves that the reques
 
 | Request | Applies | Note |
 |---|---|---|
-| `outside/draws/0010-week-13.toml` | The start of week 13, Monday 7 February 1972 | The part in two nodes and the street, for a week that is not marked. One of four for the turn of weeks 12 to 15. Asked of Christopher on 28 December 2026. It is drawn when its week opens and not before. Christopher's number, given on 28 December 2026: 141155. It is not worked out until the week opens. |
 | `outside/draws/0011-week-14.toml` | The start of week 14, Monday 14 February 1972 | The part in two nodes and the street, for a week that is not marked. One of four for the turn of weeks 12 to 15. Asked of Christopher on 28 December 2026. It is drawn when its week opens and not before. Christopher's number, given on 28 December 2026: 322645. It is not worked out until the week opens. |
 | `outside/draws/0013-week-15.toml` | The start of week 15, Monday 21 February 1972 | The part in two nodes and the street, for a marked week. It replaces request 0012, withdrawn on 28 December 2026 when the calendar for 1972 marked the week. Asked of Christopher on 28 December 2026. It is drawn when its week opens and not before. Void if the gate is taken at the end of week 14. No number is given: Christopher gives it at the gate. |
 | `outside/draws/0014-week-13-lines.toml` | The start of week 13, Monday 7 February 1972 | The four lines to CORFO, each working day: twenty-four dice of twenty sides. Christopher is asked for a number in the report that closes week 12. |
@@ -159,4 +164,18 @@ The tool writes each draw below this line. A request named here has been drawn a
 - part-second: 40 of 100, lives
 - which-second: not rolled. It is rolled only if part-second is dies.
 - street: 14 of 20, open
+- more: not rolled. It is rolled only if street is closed.
+
+### Week 13: the part in two nodes, and the street
+
+- Request: `outside/draws/0010-week-13.toml`
+- Commit of the request: `5ec8476c3bd0363d1002302e0ee06dc5cbca591b`
+- Commit that recorded the asking: `1100eee82c6adf09a437dfca8ba37e672bceb20b`
+- Christopher's number: 141155
+- A roll is 1 + (SHA-256 of "commit:number:die", read as a whole number, modulo the die's sides).
+- part-first: 99 of 100, lives
+- which-first: not rolled. It is rolled only if part-first is dies.
+- part-second: 62 of 100, lives
+- which-second: not rolled. It is rolled only if part-second is dies.
+- street: 3 of 20, open
 - more: not rolled. It is rolled only if street is closed.
