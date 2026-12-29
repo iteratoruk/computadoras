@@ -1457,3 +1457,106 @@ OWED
    What a node that keeps a norm costs. For the gate.
    The gate page, for the end of week 14.
    The count of the twelve sheets.
+
+
+WEEK 13, OPEN.  Written on Thursday evening, 10 February 1972.
+The week is not closed. The clerk reads the week's sendings at its
+end, and no sheet has come to my desk.
+
+THE CALENDAR
+   Forty hours, Monday to Friday. Nothing lost so far.
+
+DOLLARS
+   As at the end of week 12. Nothing paid, nothing ordered.
+   Paid to date                       5,215.43
+   Committed                             25.00   FOCAL's listing
+   Left of the allowance                 59.57
+   Left under the ceiling           494,759.57
+   Not priced: the rent of the Telégrafo's relays, now two a node.
+
+NODES BUILT
+   Two. Neither stands on a line.
+
+PARTS IN STOCK
+   As at the end of week 12. Four 1702s unwritten.
+   On the bench and not mine: a teleconectador of the Telégrafo's.
+
+HOURS, TO THURSDAY
+   Monday     the unit's own loop measured, as a
+              trial                                 30 min
+              Emilia's fourth card checked, one
+              answer                                15 min
+              sheet 3 drawn again: four stages    4 h 00
+   Not charged
+      The third rule for the sheet. Sebastián's check of the units.
+      The node that keeps a norm. The bill for twenty. The page on
+      what a figure is for.
+   Charged so far in the week                 4 h 45 min of 40
+   Charged to date                          250 h 08 min
+
+RULED BY THE MINISTER, HEARD THIS WEEK
+   The units stand, and Sebastián checks each against the largest
+   mill.
+   A stock is sent only on a day it was counted. A sum is never sent
+   as a count. Fibre and fuel are counted at least every Saturday.
+   Between counts the sector keeps the sum, and the sheet shows
+   which is which.
+   The sheet has two marks: not due, and due and did not come.
+   Each mill's row goes back to it each morning.
+   The card names the two offices.
+   Plants 101 to 104 are Sebastián's numbers.
+   Held for the gate: what a figure is for and whether a mill is
+   told, the assemblies and ODEPLAN, the tenth item and the receipt.
+   Sheet 3 again, with the node in the unit's loop. Done on Monday.
+   The Telégrafo's relay is due in week 15, and Sweden's answer in
+   week 18.
+   The gate stands at the end of week 14.
+
+WHAT HAS RUN
+   Nothing new. Nothing was written or burned.
+   The unit's loop was measured with its local key down: 40
+   milliamperes, and 120 volts across it open. It is the unit's own,
+   from the mains.
+
+FOUND SO FAR
+   I was wrong about the call. The four lines are joined all day and
+   there is nothing to call. The fourth card has none.
+   The node goes in the unit's loop, behind two of the Telégrafo's
+   relays. The 150 volts come off each node. Beside a unit with its
+   mains off the loop is dead, and the node with it.
+   The sector cannot keep the fibre's sum. Fibre used is not an
+   item.
+   A row that goes back each morning is a better receipt than the
+   one in INFORME.
+   A figure mended the next morning under its own day is a second
+   place where the hand form and INFORME part.
+   A norm in the node is a third PROM.
+
+ON PAPER SO FAR
+   mills/tarjeta-a-mano-4.txt        the fourth card, with no call.
+   mills/tarjeta-a-mano-4-check.txt  my check of it.
+   mills/regla-de-la-hoja-3.txt      the third rule: two marks, and
+                                     the office's sum.
+   mills/units-and-sums.txt          Sebastián's check, and the
+                                     fibre's sum.
+   node/sheet-3-second-drawing.txt   sheet 3 again.
+   node/norm-node.txt                a node that keeps a norm.
+   bill-for-twenty.txt               the bill, for the gate.
+   mills/what-a-figure-is-for.txt    the three things held for the
+                                     gate.
+
+ASKED OF THE MINISTER
+   The fibre's sum: the sector given each mill's norm, a tenth item
+   for fibre used, or no sum.
+   A figure that will not fit six: 999999 and a doubt, or the unit
+   up a step for every mill.
+   Whether the fourth card is tried at a machine before it goes out.
+   At the gate: told or not told; the assemblies; the tenth item;
+   the third PROM; the pilot's allowance; twenty or sixteen.
+
+OWED
+   The week's sheet, from the clerk.
+   The gate page, for the end of week 14.
+   The relays' labels read, when they come in week 15.
+   A way to tell a cold start from a return of the mains, drawn.
+   The count of the twelve sheets.
