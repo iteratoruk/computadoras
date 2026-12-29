@@ -1,0 +1,124 @@
+WHAT A NODE THAT KEEPS A NORM COSTS. FOR THE GATE.
+P. Hillier, Santiago. Week 13, Tuesday 8 and Wednesday 9 February
+1972.
+Paper. Nothing here is written, burned or tried. Every count of bytes
+is a guess from what INFORME's routines cost, and I say where a guess
+is weak. The minister took my answer of week 11: the node gives
+little for four mills, until the reader is a machine and a plant
+keeps a norm. He asked what the second costs.
+
+WHAT "KEEPS A NORM" MEANS, IN THREE STEPS
+
+   A norm is a number the plant holds about itself: yarn for a metre
+   of cloth, fibre for a kilogram of yarn. Emilia's third rule says
+   whose it is. It is changed at the plant, and the change is seen
+   above.
+   Step 1. The node HOLDS it. She keys it, the node keeps it, the
+           report prints it with the count of its keyings. The count
+           is how the change is seen above: it is already printed
+           with every figure.
+   Step 2. The node USES it on her own figures, at her keyboard. One
+           use is enough to price: the fibre's sum. Yesterday's
+           fibre, plus what came in, less the yarn made times the
+           norm. Printed to her first, sent as a sum and marked as
+           one. It is the sum the sector cannot keep by hand
+           (mills/units-and-sums.txt).
+   Step 3. The node ANSWERS with it. The sector asks, can you weave
+           so many metres, and the node answers what that takes in
+           yarn, by the plant's norm, with nobody at the keyboard.
+           That is a round of phase 2.
+
+THE COST
+
+                       Step 1          Step 2           Step 3
+                       holds           and uses         and answers
+   Program, bytes      30 to 40        140 to 205       220 to 315
+   more than the 494                   in all           in all
+   PROMs               two. It does    three            three, full,
+                       not fit: 18                      or four
+                       cells are free
+                       So three.
+   RAM registers       7 of 16         9 of 16          14 of 16
+   Writing, hours      4 to 5          18 to 26         28 to 40
+   Burning, hours      2 1/2           3 1/4            3 1/2 to 3 3/4
+   Trials, hours       1               2                4, and a
+                                                        second
+                                                        machine to
+                                                        ask
+   A sitting           one             one              one
+   Dollars a node      160 to 200      160 to 200       160 to 400
+   Dollars for twenty  3,200 to 4,000  the same         3,200 to 8,000
+
+   Where the bytes go.
+      A turn of another form for a norm, begun with a sign and not a
+      figure: 12 to 16, as I priced the receipt's way B.
+      The report prints the norms after the items: 10 to 15.
+      EMPTY must not clear a norm with the day: 5 to 10.
+      A decimal multiplication, six figures by four: 60 to 90. The
+      4004 does not multiply. It adds, a figure at a time, with a
+      correction for tens. This is the weakest guess on the page. I
+      have written none.
+      A decimal add and subtract of six figures: 30 to 40.
+      The fibre's sum put together and printed with its mark: 25 to
+      35.
+      The sector's question read and the answer printed: 80 to 110.
+      Nothing like it is in INFORME.
+   Burning is every PROM again, because the first two change: 530 to
+   810 bytes at 240 an hour, and five minutes a PROM.
+   The third PROM is a PROM for a stated reason. The reason is the
+   norm. The fourth is on his word.
+
+WHAT IT NEEDS THAT IS NOT BYTES
+
+   The mains. A day's figures lost at a cut are keyed again from her
+   page. A norm lost at a cut is keyed again from the plant's card,
+   and its count begins again at 1, so the sector sees a norm that
+   looks new. That is honest and it is noise. With the accumulators
+   of sheet 6 the norm outlives the cut. The start of the program
+   must then tell a cold start from a return of the mains, which it
+   cannot do today: INFORME empties the store whenever it starts. I
+   do not know how to tell the two apart without a part. To be drawn.
+   A form for a norm on the card, passed by Emilia, and tried by her
+   sitting at it.
+   For step 3, the plant on the line at night with nobody there. The
+   Telégrafo's local key is up or down by a hand. And a machine at
+   the sector that asks. Neither exists.
+
+WHAT EACH STEP GIVES
+
+   Step 1 gives the sector the plant's norm as the plant states it,
+   and every change of it, without a letter. It gives the plant
+   nothing it could not write on a card.
+   Step 2 is the first thing the node does that a teleprinter and a
+   card cannot. The plant sees its own fibre run down day by day
+   between counts, on its own paper, before the sector does. The
+   minister's question, which mill runs out of fibre first, is then
+   answered every day and not on Saturdays.
+   Step 3 is the plan. No sector machine holds a mill's norm, and the
+   round is answered where the norm is kept.
+
+WHO WOULD OBJECT, AND WHY
+
+   Emilia, to step 3 as it stands. Her first rule is that the plant
+   sees its figures before they go up the line. An answer given at
+   night is on the paper in the morning, after it went. She might
+   take it if the answer is arithmetic on a norm the plant set in
+   daylight, and the paper shows question and answer whole. She
+   would refuse any norm set from above.
+   Sebastián, to step 1 alone. A norm the mill sets is the mill's
+   claim on next quarter's fibre. He wants the count of changes, and
+   he wants the stock counts to test the norm against.
+   Thomas would have step 3 or nothing. A norm that is held and not
+   used proves nothing about the network.
+   Armando would ask what the plant does on the morning after a cut,
+   and who has the card.
+   The minister's rule asks what job the third PROM does that two
+   cannot. Step 2 is that job.
+
+WHAT I WOULD BRING TO THE GATE
+
+   Step 2, for the pilot, in three PROMs, written in phase 1 when the
+   assembler is on the sector machine or by hand if it is not. About
+   a bench week by hand. Step 3 is phase 2's and waits for a machine
+   that asks.
+   I would not write step 1 alone.

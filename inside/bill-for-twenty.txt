@@ -1,0 +1,89 @@
+THE BILL FOR TWENTY, FOR THE GATE.
+P. Hillier, Santiago. Week 13, Wednesday 9 February 1972.
+Paper. Nothing here is ordered. It is the bill of twenty-plants.txt,
+of 28 December, brought up to what has happened since. That page
+stands as written.
+
+WHAT HAS CHANGED SINCE 28 DECEMBER
+
+   Two nodes are built, and the second by other hands.
+   The pilot's program is written and runs, in two PROMs, 494 bytes
+   of 512.
+   The spares are ruled into the bill at my figure: 20 PROMs and 24
+   RAM chips, with four processors at one in five.
+   The battery of sheet 6 goes on the order.
+   The node stands in the Telégrafo's unit's loop, by the second
+   drawing of sheet 3. The 150 volts and the keying stage come off
+   each node, and two relays of the Telégrafo's go on, on rent.
+   A norm in the node is a third PROM (node/norm-node.txt).
+
+THE BILL
+
+   Prices as the ledger carries them: in hundreds where a notice
+   gives it, in ones as order 2 was paid. Twenty processors and forty
+   PROMs fall between the two.
+
+                                        In hundreds      In ones
+   Twenty nodes, two PROMs each         10,200           16,656
+   Spares: 4 processors, 24 RAM
+   chips, 20 PROMs                       3,680            5,600
+   The battery's small parts, sheet 6      140              140
+   Two trips                             2,500            2,500
+   In all, without a sector machine     16,520           24,896
+
+   A third PROM on each, for the norm    3,200            4,000
+   In all with it                       19,720           28,896
+
+   One sector machine                    about 2,000. It rests on a
+                                         count of cards and on
+                                         nothing drawn, and it has no
+                                         memory in it. The memory is
+                                         Havana's to price.
+
+   Off each node by the second drawing of sheet 3: one 2N3440, one
+   2N2222, one 2N2907, four 1N4004, a 250 volt capacitor, three
+   5 watt resistors, the switch and one winding. Under five dollars a
+   node. I have not taken it off the figures above.
+   Two nodes exist. If the second goes to a mill, eighteen or
+   nineteen are bought, and the first line is less by 1,020 to 1,666.
+
+NOT IN DOLLARS, IF THE MINISTER SAYS THEY ARE FOUND HERE
+
+   Forty accumulators. Twenty mains transformers, each with one
+   winding fewer than sheet 4 has. Boxes.
+   The Telégrafo's: forty relays on rent, a unit beside each machine,
+   and the lines. No figure for any rent is on my desk.
+
+NOT PRICED AT ALL
+
+   An etched board. Every node so far is wired by hand.
+   The line beyond the four mills.
+
+HOURS
+
+   Burning. Forty PROMs, two hours and a quarter a node on the one
+   programmer: 45 hours. Sixty PROMs: 70 hours.
+   Building. A node by the second drawing is 48 packages and stages:
+   the 49 of the first less the 150 volts. Sheet 3 has five stages
+   on either drawing. The relays are fitted by the Telégrafo's man.
+   By Armando's man at three quarters of an hour each it is 36 hours
+   a node, and 720 for twenty. Three men are six weeks. One is
+   eighteen.
+   The second node took one man 36 3/4 hours and eighteen answers
+   from me. The pages as built are there to make the answers fewer.
+   That has not been tried on a third node.
+
+WHAT THE BILL DOES NOT BUY
+
+   A node at a mill before the Telégrafo's engineer has passed the
+   box. He comes again no sooner than week 14, and the relays are
+   due in week 15.
+   A reader at the sector that is a machine.
+
+ASKED OF THE MINISTER, AT THE GATE
+
+   The pilot's allowance. Phase 0 has 59.57 left, with 25.00
+   committed.
+   Whether the order is for twenty, or for the sixteen mills that
+   have no line yet and may not have one for months.
+   The third PROM.

@@ -1,0 +1,103 @@
+WHAT A FIGURE IS FOR, WHO AGREED THAT IT IS READ, AND THE TENTH ITEM.
+P. Hillier, Santiago. Week 13, Thursday 10 February 1972.
+Three things the minister holds for the gate. He asked for a
+paragraph each from Sebastián and from Emilia on the first. I set
+down what each holds, as they gave it to me, and not as talk.
+
+1. SHOULD A MILL BE TOLD WHAT EACH FIGURE IS FOR
+
+   The two uses are today's lorry, at the minister's office, and next
+   quarter's share, at ODEPLAN. minister-week-12.txt has where they
+   cross.
+
+   Sebastián. Told of the lorry, and not of the share. A mill that
+   knows its stock sends a lorry will say so when it is short, and
+   that is the use working. A mill that knows its yarn and its fibre
+   over thirteen weeks set its share will send figures toward the
+   share, and the norm he divides out of them stops being how the
+   mill works and becomes what the mill asks for. He would tell the
+   mills the second use on the day the norm rests on something a mill
+   cannot move alone: a count of the store set against what CORFO's
+   own lorries delivered. What the mill would do if told now: use
+   more on paper, every day, by a little.
+
+   Emilia. Told all of it, on the card, before the first figure. A
+   figure whose use is kept from the people who send it is taken and
+   not given, and the first mill that finds out tells the other
+   nineteen. What the mill would do if told: argue its norm in its
+   own assembly and send it as its own, and ask for fibre in the
+   open, with its reason. She grants that mills will lean. She holds
+   that a lean made in the open, by a number the plant puts its name
+   to, can be read, and a shading made in the dark cannot.
+
+   From the bench. No form can tell an honest figure from a leaned
+   one. What a form can do is choose where the lean goes. Told
+   nothing, a mill leans in the daily figures, where nobody sees it.
+   Given a norm of its own to state, it leans in the norm, which is
+   one number, with its changes counted, set against the counts of
+   the store on Saturdays. That is the case for a node that keeps a
+   norm, and it is Emilia's third rule seen from Sebastián's desk.
+   Thomas would add that the sum must come out the same whichever
+   office reads it.
+
+2. NO ASSEMBLY AGREED THAT ODEPLAN READS
+
+   Marcela's point, taken by the minister. The card has named both
+   offices since the first, and the fourth says what each is. Naming
+   is not asking.
+   Whose interest it crosses.
+      Inside the coalition. The workers of the four mills, who were
+      told of CORFO's line and of nothing else. The textile committee
+      at CORFO, whose sheet is now read in another office that sets
+      shares. ODEPLAN itself, which wants the figures and would
+      rather not have asked.
+      Outside it. Nobody yet. A mill's assembly that refuses to send
+      would be news for the papers that oppose the government.
+   What they would be likely to do. An assembly that learns it from
+   the card, and was not asked, does not write to the minister. It
+   tells its worker what to send. The sheet cannot show that.
+   Three ways, for the gate.
+      a. The four assemblies are asked before week 15, by Marcela, in
+         the minister's name. It costs a week and may bring a no.
+      b. Until they are asked, ODEPLAN has the four mills' sums and
+         not their rows. Sebastián loses the norms of each mill,
+         which is what he wanted the sheet for.
+      c. As it is. The card tells them, and nobody asks.
+
+3. THE TENTH ITEM AND THE RECEIPT
+
+   Sebastián's tenth is yarn in stock. With it he can tell a mill
+   short of fibre from a mill whose spinning is behind.
+   What has changed since mills/nine-items.txt. The minister ruled
+   that each mill's row goes back to it each morning. On a
+   teleprinter that row is printed on the plant's own paper as it
+   comes. It is the receipt, and it is better than the one in
+   INFORME, which says only that something was read. So the receipt
+   needs no item of its own, in the node or by hand. That is way A of
+   my three, and I now think it right.
+   The form has ten places, 0 to 9. 0 is the plant and the day. With
+   the receipt gone the nine are the nine items, and the hand form
+   and the node's form are one again, for 4 bytes out and about 8 in.
+   A tenth item has no place left. Three ways.
+      a. An item of two figures. The check of form takes one figure
+         or two: 10 to 15 bytes of the 18 free, and every card and
+         the clerk's rule change.
+      b. Yarn in stock takes the place of an item that is counted
+         seldom. Dyes and chemicals taken in is nought on most days.
+         Sebastián says which.
+      c. No tenth. A mill whose spinning is behind shows in items 2
+         and 3 over a week, to a reader who divides.
+   A stock is sent only when counted, so a tenth that is a stock
+   costs the worker one line more on a Saturday.
+   The second place where the two forms part is new: a figure sent
+   again the next morning under the 0 of its own day. By hand nothing
+   is emptied. INFORME prints the old report and empties the store
+   when the day in item 0 changes. If rows go back and are mended,
+   the node must hold two days or mend only today. Two days is RAM
+   that the board has, and bytes I have not counted.
+
+ASKED OF THE MINISTER, AT THE GATE
+
+   Told or not told, and by whom.
+   a, b or c on the assemblies.
+   The receipt's way, and the tenth item.
