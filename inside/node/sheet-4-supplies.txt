@@ -151,3 +151,10 @@ settled and the sheet does not say.
    RL is set with the meter for 40 mA with her machine in the loop.
    Two of the ten added discs are here, from +5 to GND where the
    supply comes on to the board. See sheet 5.
+
+AFTER THE SECOND DRAWING OF SHEET 3. Monday 7 February 1972.
+Stage I, the 150 V and RL, is not built in a node that stands beside
+a unit of the Telégrafo's. The unit gives her machine its 40 mA from
+the mains. I measured it today. The stage stays on this sheet, and in
+both nodes, which have no unit in their loop yet. Nothing here is
+drawn again.

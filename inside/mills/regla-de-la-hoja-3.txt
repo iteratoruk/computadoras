@@ -1,0 +1,100 @@
+REGLA PARA LA HOJA. TERCERA.
+P. Hillier, Santiago. Semana 13, lunes 7 de febrero de 1972.
+Es la segunda con tres cambios, del ministro, oídos hoy: dos marcas
+en vez de una raya, la cuenta y la suma de la bodega, y la fila que
+vuelve a la planta. Las reglas 11, 12 y 13 son nuevas. La regla 2 y
+LA HOJA cambian. Las demás quedan como estaban.
+Para quien hace la hoja en el comité textil. La hoja va al ministro
+y a ODEPLAN, y cada fila vuelve a su planta.
+
+LO QUE LLEGA
+   Cada planta manda cada día la línea del 0 y sus cifras. La línea
+   del 0 es la planta y el día:   0 10107+?   es la planta 101, el
+   día 7.
+   Las otras son:  número de la lista, espacio, cifra,  +?
+      1 tela hecha            4 tinturas recibidas    7 fibra en bodega
+      2 hilado hecho          5 combustible gastado   8 combustible en bodega
+      3 fibra recibida        6 electricidad          9 tela despachada
+   Las plantas:  101 Fabrilana.  102 Textil Progreso.  103 Rayón
+   Said, Maipú.  104 Algodones Hirmas, primera planta.
+
+LO QUE TOCA CADA DÍA
+   El 1, 2, 3, 4, 5, 6 y 9 tocan todos los días de trabajo, de lunes
+   a sábado.
+   El 7 y el 8 son la bodega. La planta los manda sólo el día en que
+   la contó. Tocan todos los sábados. Los otros días no tocan, pero
+   si llegan, son una cuenta y se copian.
+
+LA HOJA
+   Una fila por planta y por día. Trece columnas, separadas por
+   espacios: la planta, el día del mes, y las nueve cifras en el
+   orden de la lista.
+      101 07 18348 3950 0 0 550 9468 32414 2881 0
+   Dos marcas, y no una:
+      -     tocaba y no llegó
+      =     ese día no tocaba
+   Y una cifra con  =  delante no es una cuenta de la planta. Es la
+   suma que lleva esta oficina (regla 11):
+      102 08 21050 4310 0 0 610 11200 = =2490 21050
+   Una planta de la que no llegó nada tiene su fila: una raya en lo
+   que tocaba, y  =  en lo que no tocaba.
+
+REGLAS
+ 1. Copie. No calcule, salvo la suma de la regla 11. Ninguna otra
+    cifra de la hoja es suya.
+ 2. Nunca ponga una cifra que no llegó. Ni la de ayer, ni un
+    promedio, ni un cero. Un cero es una cifra: se pone sólo si la
+    planta mandó 0. Una suma nunca se pone como cuenta: lleva
+    siempre su  =  delante.
+ 3. El día de la fila es el día que dice la línea del 0, no el día
+    en que llegó. Un día atrasado va en su propia fila.
+ 4. Si una cifra llega dos veces para la misma planta y el mismo
+    día, vale la última.
+ 5. Una línea con letras donde van cifras se escribió sin la tecla de
+    cifras. Las letras están en las mismas teclas:
+       q w e r t y u i o p   son   1 2 3 4 5 6 7 8 9 0
+       z es +    b es ?
+    Si TODA la línea se lee así, léala y anótela en DUDAS.
+    Si queda una sola letra que no es de ésas, la cifra no llegó.
+ 6. Una línea sin espacio: la primera cifra es el número de la
+    lista y el resto es la cifra. Anótela en DUDAS.
+ 7. Una línea sin  +?  al final: si la línea siguiente empieza
+    bien, tómela. Anótela en DUDAS.
+ 8. Lo que no se pueda leer con estas reglas no llegó. No adivine.
+ 9. Una fila que cambió después de entregada se escribe otra vez,
+    entera, en la hoja siguiente. Vale la última.
+10. Usted sabe en qué día llegó cada página. La planta puede
+    equivocarse en el día de la línea del 0.
+    Si llega un día entero para una planta y ese día ya tiene cifras
+    en la hoja, vale lo último, como en la regla 4. Pero anote:
+       DUDA 101 07 - día repetido
+    Si además no llegó nada de esa planta con el día de la página,
+    anote otra:
+       DUDA 101 08 - no llegó. Puede estar en el día 07.
+    No mueva cifras de un día a otro. El ministerio pregunta a la
+    planta.
+11. La bodega entre dos cuentas. Sólo para el 7 y el 8, y sólo en un
+    día en que no tocaban y no llegaron.
+    Combustible, el 8: tome el 8 de la fila de ayer de esa planta,
+    sea cuenta o suma, y réstele el 5 de hoy. Escriba el resultado
+    con  =  delante. Si ayer no hay 8, o si el 5 de hoy no llegó,
+    escriba  =  solo.
+    Fibra, el 7: escriba  =  solo. Esta oficina no puede llevar esa
+    suma: sabe la fibra que entró y no la que se gastó.
+    Un sábado no hay suma: si el 7 o el 8 no llegó, es una raya, y
+    una DUDA.
+12. Si una cuenta llega y es mayor que la suma que usted habría
+    escrito, no es un error: entró combustible. Copie la cuenta.
+13. Cada mañana, antes de que la hoja salga de esta oficina, escriba
+    a cada planta su fila de ayer por su línea, tal como quedó, y
+    debajo sus dudas. Lo que la planta mande de vuelta se trata
+    como cualquier línea: vale lo último, por la regla 4 y la 9.
+
+DUDAS
+   Debajo de las filas, una línea por cada duda: la planta, el día,
+   el número de la lista, y qué pasó. Empiece cada una con la
+   palabra DUDA. Ejemplos:
+      DUDA 103 08 4 llegó en letras
+      DUDA 101 09 - no llegó nada. Línea cortada o planta callada.
+      DUDA 104 12 7 sábado y no llegó la cuenta
+   La cuenta de las dudas es parte de la hoja. El ministro la lee.

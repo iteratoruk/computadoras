@@ -1,0 +1,173 @@
+NODE, SHEET 3, SECOND DRAWING. RESET, AND THE NODE IN THE UNIT'S LOOP.
+P. Hillier, Santiago. Week 13, Monday 7 February 1972.
+Drawn on paper. Not built. Nothing on this sheet has been tried, and
+it cannot be built until the Telégrafo's two relays are here and
+their labels are read.
+The first drawing stands as written, and both nodes are built to it.
+This one is drawn at the minister's word, on what I measured at the
+exchange and on my bench. It is also the drawing the Telégrafo's
+engineer asked for before he comes again. The questions for him are
+at the foot.
+
+MEASURED TODAY, THE UNIT ON MY BENCH
+
+   The teleconectador, its mains plug in, its local key down, her
+   machine in its loop, my meter in the loop.
+      The loop closed                      40 mA
+      The loop opened, across the gap      120 volts
+      The unit's mains plug pulled         nothing. The loop is dead
+                                           and her machine prints
+                                           nothing.
+   So the unit makes the current for her machine itself, from the
+   mains. It is the machine's own figure, forty at a hundred and
+   twenty.
+   Not measured: either side of that loop to earth, and which way
+   round the current stands at the unit's two terminals in a call.
+   Charged as a trial, half an hour.
+
+WHERE THE NODE STANDS
+
+   Between the unit and her machine, in the unit's own loop. Nothing
+   of ours is on the Telégrafo's pair. Nothing of ours is joined to
+   the unit's loop by a wire: two relays of the Telégrafo's stand
+   between, a contact of one and the coil of the other.
+
+      THE UNIT            THE NODE'S BOX              HER MACHINE
+      terminal a ----- A ----[ RB, contact ]---- C ----- pin 1
+                                                         keyboard
+                                                         2 joined to 3
+                                                         printer
+      terminal b ----- B ----[ RA, coil    ]---- D ----- pin 4
+
+   A, B, C and D are four terminals on the box. In the loop are RB's
+   contact, RA's coil and her machine, and the unit's 40 mA through
+   all three.
+   The node's ground and the box are not in the loop.
+
+STAGES
+
+RESET
+    As on the first drawing. Not drawn again.
+
+Q12 2N2222. Turns the RAM output over. Drawn again.
+    base       from O0, pin 16 of the first 4002, through R32 10 k.
+               CR7 1N914, cathode to base, anode to GND.
+    emitter    GND.
+    collector  R33 1 k to +5, and to the base of Q13 through R34 4.7 k.
+    On the first drawing it followed O0. Here it turns it over, so
+    that the relay is pulled for a space and let go for a mark.
+
+Q13 2N2222. Pulls the sending relay, RB. Drawn again.
+    base       from Q12 through R34.
+    emitter    GND.
+    collector  to one end of RB's coil.
+    The other end of RB's coil to VR through RR.
+    CR8 1N4004 across the coil, cathode to the VR end.
+    VR and RR are not given. They are on the relay's label. The node
+    has +5 regulated and about 11 volts raw from the 9 V winding.
+    The 2N3440 of the first drawing is not wanted. Nothing of ours
+    stands at the loop's voltage.
+
+RB, the Telégrafo's. Keys the loop.
+    A contact that is closed when the coil is let go, between A and C.
+    O0 at 0, after reset. Q12 on, Q13 off, RB let go, the contact
+    closed. Current flows. Mark.
+    O0 at 1. Q12 off, Q13 on, RB pulled, the contact open. Space.
+    The node switched off, or dead. RB let go, the contact closed.
+    Her machine works with the unit as if the node were not there.
+
+RA, the Telégrafo's. Feels the loop. One stage, with the network on
+TEST.
+    Its coil between B and D, in the loop.
+    A contact that is closed while the coil has its current, from +5
+    to TEST, pin 10 of the 4004.
+    R39 10 k from TEST to -10, as before.
+    C11 0.1 uF from TEST to GND.
+    Current in the loop. The contact is closed and TEST is at +5, a 0.
+    No current. R39 takes TEST to -10 V, a 1.
+    C11 with R39 holds TEST above -0.5 V for about four tenths of a
+    millisecond after the contact opens. A bounce shorter than that
+    is not seen. A bit is twenty.
+    Q14, Q15 and R35 to R38 of the first drawing are not wanted.
+
+THE LOOP AND ITS TERMINALS. One stage.
+    The four terminals, as drawn above. S2, the hand switch, is not
+    wanted. The unit's local key does its work.
+       Local key down    the plant by itself: her machine and the
+                         node on the unit's current. The line is held
+                         by the unit and CORFO sees nothing.
+       Local key up      her machine and the node are both on the
+                         line. What either sends, CORFO has. What
+                         CORFO sends, both have.
+    So whoever moves the local key decides when the plant is on the
+    line. It is a key on the Telégrafo's box and not a switch on
+    ours.
+
+HOW IT GOES
+
+   As on the first drawing, from the program's side. A 1 on O0 is a
+   space on the loop. A space on the loop is a 1 on TEST. Reset
+   leaves the line at mark. The node hears its own sending, and the
+   program is deaf while it prints.
+   When she types, her keyboard opens the loop, RA lets go, and the
+   node sees it on TEST. Her printer is in the loop and prints it.
+   Her machine switched off or unplugged, or the unit's mains off:
+   the loop is open or dead, and the node sees one long space.
+   Each relay adds its own time to an edge, coming and going. I do
+   not know either time. If the two differ by more than two or three
+   milliseconds the bit delay in the program is trimmed, and that is
+   bytes changed. To be measured on the oscilloscope when they come.
+
+WHAT THIS DOES TO SHEET 4
+
+   Stage I, the 150 volts with RL, is not built in a node that stands
+   beside a unit: one winding, four 1N4004, C26, R90 and three
+   5 watt resistors. It stays on the sheet for a node with no unit
+   beside it, if there is ever one. Every one of the twenty has a
+   machine of the Telégrafo's, and I am told a unit comes with it.
+   Nothing on sheet 4 is drawn again today.
+
+WHAT IT DOES TO SHEET 6
+
+   The accumulators keep the node. They do not keep her machine or
+   the unit, which are on the mains. With the mains off the loop is
+   dead, the node sees a long space, and it holds what it held.
+
+PARTS, THIS DRAWING AGAINST THE FIRST
+
+   Off     Q13 2N3440, Q14 2N2222, Q15 2N2907. R35 to R38. S2.
+   On      Q13 2N2222. Two terminals more. RR, value not known.
+   Not ours: RA and RB. The Telégrafo's, on rent, fitted by its man.
+
+NOT SETTLED BY DRAWING
+
+   The two relays. I have seen neither. If the Telégrafo gives one
+   and not two, one of the two jobs is done some other way, and this
+   sheet is drawn again.
+   Whether RA lets go at 5 mA. On the four lines to CORFO it does not
+   matter: the current stands all day. On the dialled network it is
+   the difference between a line at rest and a call.
+   Whether a relay that minds the direction of the current can stand
+   in a loop whose current is turned round in a call.
+
+FOR THE TELEGRAFO'S ENGINEER
+
+   1. Which way round does the current stand at the unit's two
+      terminals to the machine: with the local key down, and on a
+      line to CORFO with it up? Is it ever turned round there?
+   2. RA, in your loop. Its coil's resistance, the current at which
+      it pulls and the current at which it lets go. Do the 40 mA
+      still stand with its coil and RB's contact in the loop?
+   3. RB, driven by us. What its coil wants, in volts and in
+      milliamperes. We have 5 volts steady and about 11 volts
+      unsteady.
+   4. Does your man fit the two inside our box, or in a box of his
+      own between the unit and ours?
+   5. Is either side of the unit's loop at earth? No wire of ours is
+      joined to it. It bears on the insulation between a coil and a
+      contact, which is yours.
+
+DRAWN TODAY
+
+   Four stages: Q12 again, Q13 again, RA with the network on TEST,
+   and the loop with its terminals. Four hours.

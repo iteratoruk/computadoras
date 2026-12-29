@@ -1,0 +1,67 @@
+EMILIA'S FOURTH CARD FOR THE TELEPRINTER WITH NO NODE, CHECKED.
+P. Hillier, Santiago. Week 13, Monday 7 February 1972, in the morning,
+before the cards go to the four mills.
+I read mills/tarjeta-a-mano-4.txt against the Telégrafo's letter,
+against Monday at the exchange, and against INFORME. Charged as one
+answer, a quarter of an hour.
+
+A CORRECTION TO MY OWN CHECK OF 1 FEBRUARY, WHICH STANDS AS WRITTEN
+
+   The first three cards told her to press the calling key, wait for
+   GA, type CORFO's number and end with the clearing key. I wrote
+   that I had not checked those lines, and asked the minister for
+   CORFO's number.
+   There is no number. The Telégrafo's letter, head 6: "The four at
+   CORFO are such. A permanent circuit has no calling and no
+   clearing. The current stands on it all day." My own page of 27
+   January says it too: on the four lines to CORFO there is no call.
+   I checked the form and passed over the call. Three sittings at a
+   machine with no line could not show it either.
+   No card went to a mill with those lines on it. The fourth is the
+   first that goes.
+
+TRUE OF THE LINE, AS FAR AS I HAVE IT
+
+   No call, no GA, no number, no clearing key. From the letter.
+   What she types is printed at CORFO as she types it. From the
+   letter: each mill is joined directly to a machine at CORFO.
+   The local key. With it down her machine works by itself and CORFO
+   sees nothing. From their engineer, on Monday 31 January. I have
+   worked that key on the unit on my bench. I have not seen one of
+   the four lines.
+   If no key prints, the line has no current. True of her machine:
+   with no current in the loop it prints nothing.
+
+NOT TRUE IN EVERY CASE, AND SHE SHOULD KNOW
+
+   A line can be cut where her own machine still has current. Then
+   every key prints on her page and nothing reaches CORFO, and
+   nothing at her end shows it. Nobody answers on this line.
+   The same with the local key left down.
+   What tells the plant is the row that comes back the next morning.
+   A morning with no row is a day that did not arrive. I told Emilia
+   this morning, and the card now says so in her words, under MAÑANA
+   EN LA MAÑANA.
+
+THE SAME AS INFORME, AND NOT
+
+   As on 1 February for items 0 to 6, and for 7, 8 and 9.
+   New: the card sends 7 and 8 only on a day the store was counted.
+   INFORME holds whatever item is keyed and prints only what was
+   keyed, so a day with eight lines is in its form.
+   New: a figure sent again the next morning under the 0 of its own
+   day. With INFORME a 0 with another day prints the old report and
+   empties the store. By hand nothing is emptied. This is the second
+   place where the two forms part, and it goes on the list for the
+   gate with the receipt.
+
+NOT CHECKED BY ME
+
+   What CORFO's machine does when two mills' rows are typed back in
+   one morning: there are four machines, one to a mill, so I expect
+   nothing. I have not seen them.
+   Whether the marks - and = print on the mills' machines. They are
+   the figures of A and of V on Siemens' chart of December 1964,
+   which leaves only the figures of F, G and H to each country. I
+   have printed neither on the bench machine.
+   The card is untried. Nobody has sat at it.

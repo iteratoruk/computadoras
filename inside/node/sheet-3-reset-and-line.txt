@@ -121,3 +121,10 @@ again after I have been to the exchange. See line.txt.
    marked.
    RL, on sheet 4, is set with the meter for 40 mA with her machine in
    the loop.
+
+DRAWN AGAIN. Monday 7 February 1972.
+The loop is drawn again on sheet-3-second-drawing.txt: the node
+between the Telégrafo's unit and her machine, in the unit's loop,
+with two of the Telégrafo's relays. Q13, Q14, Q15, R35 to R38 and S2
+of this sheet are not on it. RESET stands. Both nodes are still built
+to this sheet, and stay so until the relays are here.

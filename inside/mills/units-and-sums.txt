@@ -1,0 +1,86 @@
+THE UNITS, THE COUNT AND THE SUM. FOR THE MINISTER.
+P. Hillier, Santiago. Week 13, Monday 7 February 1972.
+Paper. Nothing here is written, burned or tried. It answers three of
+his rulings heard this morning, and says where I could not do as he
+ruled.
+
+1. THE UNITS STAND, AND NONE GOES UP
+
+   Sebastián set each unit against the largest of the twenty mills.
+   His page came this morning. By his office's papers that mill
+   weaves under 75,000 metres on a working day.
+      1  cloth made, metres            five figures
+      2  yarn made, kilograms          five. A quarter of a kilogram
+                                       to the metre at the most.
+      3  fibre taken in, kilograms     five, or six on a day when a
+                                       week's fibre comes at once.
+      4  dyes and chemicals, kg        four at the most
+      5  fuel burned, litres           four
+      6  electricity, kWh              five
+      7  fibre in stock, kilograms     six. See below.
+      8  fuel in stock, litres         five
+      9  cloth sent out, metres        five, or six when several
+                                       days go on one day's lorries.
+   No figure passes six. Two come near.
+   Fibre in stock at the largest mill passes six figures with more
+   than about forty working days of fibre in its store. Sebastián
+   says no mill holds a month's today, and leaves kilograms.
+   Cloth sent out passes six only if thirteen days and more of the
+   largest mill's cloth leave on one day.
+   So no card changes. If either ever comes, the figure will not fit
+   the line, and the worker has no way to say so. The rule for the
+   sheet has nothing for it. I would have her send 999999, and the
+   clerk write a doubt. Not on the card. Asked below.
+
+2. THE COUNT AND THE SUM
+
+   As ruled. The card sends 7 and 8 only on a day the store was
+   counted, and every Saturday. The sheet has a count as a plain
+   figure and a sum with = before it. mills/tarjeta-a-mano-4.txt and
+   mills/regla-de-la-hoja-3.txt.
+
+   Where I could not do as ruled. The sector cannot keep a sum of
+   fibre from the nine items.
+      Fuel.   Yesterday's stock less today's item 5. The sector has
+              both. What came in is not an item, so the sum can only
+              fall, and the next count shows what a lorry brought.
+      Fibre.  Yesterday's stock, plus item 3, less the fibre that
+              spinning took. That last is not an item. The sector
+              has the yarn made, item 2, and not the fibre it cost.
+   Three ways to have the fibre's sum.
+      a. The sector is given each mill's norm, fibre for a kilogram
+         of yarn, and takes item 2 times the norm. It is the first
+         norm the sector would hold. Emilia's third rule says whose
+         it is: the plant's, changed there, and the change seen
+         above. By hand that is a line on the plant's card and a
+         copy at CORFO.
+      b. A tenth item, fibre used. Sebastián already asks for a
+         tenth, and it is another one.
+      c. No sum of fibre. The sheet shows = between counts, and a
+         mill that fears for its fibre counts more often.
+   The rule for the sheet has c, because it needs nothing that is
+   not ruled. With c the minister's own question, which mill runs
+   out of fibre first, is answered on Saturdays and on any day a mill
+   chooses to count.
+   Who would object. Sebastián to c: a week is too long for the one
+   figure that sends a lorry. Emilia to a, unless the norm is the
+   plant's own and on its card. Thomas would say that a is the plan
+   already: a norm held where the sum is done.
+
+3. THE TWO MARKS, AND THE ROW THAT GOES BACK
+
+   As ruled.  -  was due and did not come.  =  was not due that day.
+   Both are on the keyboard, so the row can be typed back to the
+   mill as it stands on the sheet.
+   A row is about fifty characters and its doubts as many again. Four
+   mills are two or three minutes of the clerk's typing a morning.
+   What a mill sends back is treated as any line: the last one
+   stands, and the row is written again on the next sheet.
+   It is the only answer a mill gets. A morning with no row tells
+   the plant that yesterday did not arrive.
+
+ASKED OF THE MINISTER
+
+   The fibre's sum: a, b or c. Until he says, c.
+   A figure that will not fit in six: 999999 and a doubt, or the unit
+   goes up for every mill on the day it first happens.
