@@ -73,6 +73,7 @@ A seal is a line that nothing inside the system may cross: no part, no document 
 - **[proposed]** Release tags are `phase-0`, `phase-1` and `phase-2`.
 - **[settled]** The story opens in the week of 12 to 15 November 1971.
 - **[settled]** A release is dated at its gate. Phase 0's gate is March 1972. The catalogue is fixed when a phase opens, with the gate as its horizon. The tag is cut on acceptance. Ruled by Christopher on 20 December 2026.
+- **[settled]** Flores took the gate out of phase 0 on Sunday 20 February 1972, at the end of week 14. Phase 0's release is dated that day. Phase 1 runs to the end of week 46, Sunday 1 October 1972, and its library runs to that gate. Ruled by Flores and by Christopher on 29 December 2026. The tag for phase 0 is cut on Christopher's word of the same day, after this document is put in order.
 - **[settled]** The exercise ends when phase 2 is accepted, nominally March 1973. What happens to the country afterwards is outside the build.
 - **[settled]** Two shelves. The library is what Peter may read: documents dated on or before the release. Witnesses are later documents that the room may use as evidence of what was true earlier. Peter never cites a witness. Ruled by Christopher on 20 December 2026.
 - **[settled]** A later document may speak for what a person in the room would have known that week from his own office. Peter may not cite it. On that footing Sebastián knows which firms are in the social area at the end of 1971. Proposed by Christopher on 27 December 2026. Sebastián's page went to Peter's desk on it, on Christopher's word of the same day. Settled by him on 27 December 2026.
@@ -316,6 +317,8 @@ Ruled by Flores on 20 December 2026:
 - **[settled]** The ledger carries prices from the library in force. A PROM is $160.
 - **[proposed]** Programmer hours are in the ledger. An hour a PROM at the hand programmer is a scarce thing.
 - **[settled]** Each phase has an allowance. Phase 0 has $4,000. The pilot's allowance is set at the gate. A purse cut falls on the next phase's allowance. The $500,000 stays as the ceiling on the whole. Ruled by Flores on 20 December 2026.
+- **[settled]** The pilot has $12,000 and no more. Ruled by Flores at the gate, on 29 December 2026. The $2,000 that goes to Havana for the planes falls on it.
+- The purse at the gate was cut by a tenth: request 0016, in section 10. By the line above the cut falls on the pilot's allowance, and Peter's ledger carries $10,800. That is the room's reading. Whether Flores's $12,000 was meant before the purse or after it is in section 13.
 - **[settled]** Phase 0 carries one spare of each MOS part. Ruled by Flores on the same day.
 - **[settled]** Test gear is borrowed, not bought. Armando finds it in Santiago. If no oscilloscope can be had, Peter goes back to Flores. Ruled by Flores on the same day.
 
@@ -475,6 +478,25 @@ The project is played under fragile political and economic conditions. Part of t
 | The purse | At the gate out of phase 0 | Cut one time in six, by a tenth. | Re-pricing the next phase. |
 
 - **[settled]** Odds start good and worsen by phase. Each phase's odds are opened at its gate. Christopher holds the rest. Peter does not know the odds at all. Ruled by Christopher on 20 December 2026. The flat odds that stood here before are struck.
+
+**[settled]** The odds for phase 1, opened by Christopher at the gate on 29 December 2026. Peter does not know them.
+
+| Draw | When | Odds in phase 1 |
+|---|---|---|
+| The suitcase | Each courier trip | Whole four times in six. Short once. Held a fortnight once. |
+| The line | Each plant, each day | Down one day in thirty. Punta Arenas, one day in ten. |
+| The part | Each node, each week | One chip dies in one node-week in fifty. |
+| The street | Each week | Closed one week in four when the week is marked, and one in twenty otherwise. |
+| An institution's answer | In the request of the week it is due | On 1 to 3 on time. On 4 a week late. On 5 a fortnight. On 6 a month. |
+| The purse | At the gate out of phase 1 | Cut one time in three, by a fifth. |
+| Dollars | When Flores asks | They exist one time in three. An asking refused is not made again that quarter. |
+
+- **[settled]** From week 15 a week is marked by size or by nearness: ten thousand or more in the street in Santiago on a working day, or work stopped at one of the twenty mills, at CORFO, at the Telégrafo or across Santiago. Ruled by Christopher on 29 December 2026. The words of 22 December 2026 stand for the weeks to the gate out of phase 0. By the room's reading of `outside/calendar-1972-lookup.md` this marks eight weeks of phase 1: 16, 17, 18, 19, 22, 23, 37 and 43. Week 15 is not marked.
+- **[settled]** Four rules for phase 1, as they stand under "The rules as they go to the gate" in `outside/phase-1-rules-draft.md`. Settled by Christopher on 29 December 2026.
+  - The weekly question. It is the first item in Monday's La Nación that names one of the twenty mills, the textile committee or cloth, taken by page and then by column. An advertisement is not an item. With no such item, or no paper, there is no question that week. The system answers from what it holds on that Monday, and the answer is kept beside what the paper later showed.
+  - The score. The sheets since the last gate are scored against the mills' truth with `outside/score`, by Christopher, who holds the seed. The room is told the counts.
+  - One fixed sum, and the country's die. Flores sets one sum in dollars for the pilot at the gate. A die may grant more: it says whether the dollars exist that quarter. Flores chooses whether to ask, and an asking refused is not made again in the same quarter.
+  - Whose interest it crosses. Every proposal put to Flores says whose interest it crosses, inside the coalition or outside it, and what they would be likely to do. Each such line says whether it is named from La Nación of that month, with its date, or reasoned out.
 
 - Tests are seeded. History is not. A check uses a fixed seed so that it can be replayed. A campaign draw is made once, logged in the room's draw log, and never re-rolled.
 - **[settled]** Each draw is committed and pushed on its own before Peter is told the outcome. Peter's ledger names no draw. Ruled by Christopher on 20 December 2026.
@@ -2004,6 +2026,77 @@ The week is 14 to 20 February 1972. The gate is Flores's to take on Sunday 20 Fe
 - Ready for the gate. The two sheets, for `outside/score "<the seed>" 1972-02-07 1972-02-19 inside/mills/hoja-semana-13.txt inside/mills/hoja-semana-14.txt`. Peter's gate page, his prices and his bill. The Havana report in draft. The phase 1 rules in draft, with seven weeks marked by size. The room's answer on reading rows. Requests 0013 and 0016.
 - Verified. `outside/spike0` ran 303 checks, all passing, after the page was mended.
 
+### The gate out of phase 0: Sunday 20 February 1972
+
+Christopher's message of 29 December 2026 took the gate as Flores and ruled thirty-one points. This block has them in his order. What was built for them is in `outside/economy/design.md`, with what is wrong with each.
+
+The seed.
+
+- **[settled]** Christopher lost the seed that made the mills' paper of 7 to 19 February. The paper and the two sheets stand. That fortnight is never scored, and the gate was taken without a score. Ruled by Christopher on 29 December 2026. The departure is in section 12.
+- **[settled]** The guard. On its first use `outside/mills` writes a mark of the seed to the repository, a short salted hash. After that `outside/mills` and `outside/score` refuse a seed whose mark differs, and say so. Ruled the same day.
+- Verified, with checks seen to fail first. The mark is `outside/economy/seed-mark.toml`: a salt, and four figures of the SHA-256 of the salt and the seed. The same seed passes. Another is refused with "mark differs" and nothing is written. Finding. The mark is four figures and not eight. The salt and the mark are public, and a longer mark would let anyone test a guess at the seed. One wrong seed in 65,536 passes. The mark keeps whatever was typed on the first use, a slip included.
+- **[settled]** A new seed from Monday 21 February. Each mill's levels are fixed in `mills.toml` from what its paper of the fortnight shows, and each stock opens from its last figure on paper. Habits are drawn from the new seed. Ruled the same day.
+- Verified. The record holds each mill's capacity, its three norms and its four stocks, with the working beside them. Only habits follow the seed. Finding. A level worked from paper carries whatever the mill did to its paper: a shade in the fortnight is now in the mill's capacity as truth. The habits are drawn afresh, so nothing the two sheets seemed to show of a mill's character carries. Yarn in stock was never on paper and is the room's figure. Mill 102 opens with one kilogram of fibre and a day and a half of fuel. The room wrote the levels down, and so knows them.
+- **[settled]** Christopher runs the mills once a week. The command takes the week, the rows that went back to the mills the week before, and Flores's acts of that week. Ruled the same day. It overtakes the turn of four weeks for the mills' paper.
+- Verified. `outside/mills` writes one week, Monday to Saturday, in order, and keeps what it was given in `outside/economy/weeks.toml`. A mill that answers sets each row against its own paper and sends again what differs, on the Monday. The first week takes no rows. Finding. Every answer is up to a week late, because the paper is written once a week and the card says the row goes back each morning. The record of weeks is as much needed as the seed, and no mark guards it.
+- **[settled]** Flores's standing orders are a file inside the seal. The mills' truth obeys them within the week, after the days the reading took that week, from the line to the desk. Ruled the same day.
+- Verified. The file is `inside/standing-orders.txt`, and the command reads its words in capitals. Under an order a lorry is asked for on the morning a faithful copy of the paper on the desk would show the mill under the order's days. A line that was down holds the asking back a day. An order the command cannot read is refused by its number. Finding. It is not broken, and it does not close the loop. The week's paper is written before the clerk reads it, so the truth obeys what a faithful copy would show and not what her sheet showed. A figure she loses stops no lorry. The days the reading took are for the same reason a standing figure in the record, one day. A lorry asked for always comes, the day or the next, with four to six days' load: nobody ruled that.
+- Finding. The form has no item for fuel taken in. The office's sum of fuel sees what was burned and never a lorry, so after a lorry it reads low until the next count. Peter's paper says the committee asks once and waits for a count. That is his reading and the room built it.
+- **[settled]** A count differs from the book, by a small error and by a loss drawn from the seed. Ruled the same day.
+- Verified. From the second form a store loses up to three parts in a hundred of the day's use, and a count is off by up to one part in a hundred of the store. The figure a mill owes is its count. Finding. In a large store the error swamps the loss. Mill 101's fibre is some twenty-eight days' use: one part in a hundred of it is more than a quarter of a day.
+- Verified. `outside/spike0` ran 345 checks from the root, all passing. Forty-three are new, in `outside/checks/test_weeks.py`, and each was seen to fail first. Two checks of the old command were taken out and one changed, because the command no longer writes or scores the lost fortnight: the same paper is now asked of the harness, and the twelve committed files are held to their hash.
+- Finding, the room's own fault. One new check ran the old command before it knew its new folder, and wrote six pages for 21 to 26 February into the real paper folder under the checks' own seed. They were never committed. The room removed them unread. Every check of a command now gives it a folder of its own.
+- Verified, as a rehearsal. Two weeks of the real record ran in a scratch folder under a seed of the room's own: both lorries for mill 102 were asked for on the first morning, and mills answered their rows on the second Monday. Nothing of it is kept.
+
+The draw.
+
+- Request 0016, the purse, was drawn on 131343: cut by a tenth. The log was committed and pushed alone.
+- Request 0013 was withdrawn before any number was given, in a commit of its own. Request 0017 replaces it, at phase 1's odds: the part in two nodes, the gate's feast and its die for more, the street in a week that is not marked, the Telégrafo's relay, and the four lines on six days. It is pushed, the asking is recorded, and it waits for Christopher's number.
+- The odds for phase 1, the marking of a week and the four rules are in section 8.
+
+The Havana report.
+
+- **[settled]** Every line of the draft that was found or settled stands, and Christopher ruled the invented lines one by one on 29 December 2026. The report is `inside/report-from-havana.txt`, as the engineer's own. Each invented line is in section 12.
+- Finding. Six invented lines of the draft were not among those ruled, and the report leaves them out: that he worked beside two of the four who built the drivers; what they said of a part they could not get; that he had two days of the amplifier's designer; how the level for a one is set, by a trimmer for each plane; how the sense wire is ended and run; and that he saw the four machines for printed circuits and has no drawing of them. The draft stays as it was.
+- The report puts no figure on the timing drawing, names no type number and no maker, and says nothing of what three wires do to the amplifier. That last is Peter's to read.
+
+Flores at the gate, Sunday 20 February 1972. Each line is **[settled]**, ruled by Flores on 29 December 2026.
+
+- **[settled]** He takes the gate. Peter's page, `inside/gate-2.txt`, is the account of phase 0, and he accepts what it says is not true.
+- **[settled]** Phase 1 runs to the end of week 46, Sunday 1 October 1972.
+- **[settled]** The weight goes on the sector machine. Its first work is the reader: the sheet each morning and the fibre's sum, before any balance.
+- **[settled]** Twenty mills come onto the sheet by teleprinter and card, as lines can be had. Nodes go to the four mills only, where they show what they add.
+- **[settled]** The pilot has $12,000 and no more. Peter proposes order 3 inside it, priced: two more nodes, a third PROM for each of four, sheet 6, and what the sector machine's first drawings need.
+- **[settled]** From Monday 21 February the clerk makes the sheet every morning.
+- **[settled]** A standing order. When a sheet shows a mill with under two days of fuel or of fibre, the textile committee telephones that mill the same morning and a lorry is asked for.
+- **[settled]** Marcela asks the four assemblies this week whether ODEPLAN may read their rows. Until they answer, ODEPLAN has the four mills' sums and not their rows.
+- **[settled]** When they have answered, each mill is told what every figure is for, on the card.
+- **[settled]** The third PROM: yes, for a norm the plant states and changes, with each change shown upward.
+- **[settled]** A line with no `+?` has not come. A figure is taken back by its item with no figure. Both by hand from Monday, and in INFORME at its next writing.
+- **[settled]** The row sent back is the receipt. There is no tenth item. Electricity comes from the company's account each month.
+- **[settled]** Quintana, in the room. Havana's order goes in April. Thirteen planes are ordered for Santiago with it if $2,000 reaches Havana by 31 March. They are in Santiago no sooner than August. A wound set of transformers comes with them, and an assembler and the amplifier's designer come for a fortnight.
+- **[settled]** The $2,000 is approved and falls on the pilot's sum.
+- **[settled]** Peter says what Quintana and Beer each refuse in this plan. Flores rules on a refusal when he has read it.
+
+The sixth card.
+
+- **[settled]** A sitter tries the card before 21 February. Christopher's word of 29 December 2026. The room's reading of Flores's item 8 was right.
+- The fifth card never went out. The room, as Emilia, wrote the sixth on the gate's rulings: `inside/mills/tarjeta-a-mano-6.txt`. It is the fifth with six changes. A line with no `+?` does not count. A figure sent by mistake is taken back by its number and `+?` with no figure. The row that comes back is the receipt. Electricity comes from the company's account. ODEPLAN has sums and not rows until the assemblies answer. Under two days of fuel or of fibre the committee telephones.
+- Verified, once. One sitter tried the sixth card by way A at the bare machine, on the model of the earlier sittings. The record is `outside/sittings/week-14-bare-6`. The tool found no word of the project outside the brief and no tool but her keyboard. Forty-nine turns, 506 keys, an hour with the seating.
+- Her word is no, with four conditions and six wishes: `inside/mills/emilia-sat-a-mano-6.txt`. Finding, hers. A day sent under another day's number is mended by sending that other day again, and that leaves behind the stocks that were not its own. The rule for taking a figure back is elsewhere on the card and nothing joined the two. Followed to the letter the card leaves CORFO a count nobody made. The card also says a key that writes nothing means the line is cut, and four keys never write. The plant's number went out blank.
+- Finding. She sent the meter as a line 10 and took it back as `10 +?`. Peter's sixth rule has no item of two figures, and by its rule 8 reads neither line. The room's mills never take a figure back and never send a line 10.
+- The room, as Emilia, wrote the seventh card with her four conditions and three of her wishes: `inside/mills/tarjeta-a-mano-7.txt`. Nobody has sat with it. Whether it goes out untried is in section 13.
+- Finding. The room looked at her page once while she sat, with `outside/seat page`. It struck no key and her count is unmoved, but the room had said it would not touch her seat during a sitting.
+
+Peter's desk after the gate, Sunday 20 February 1972.
+
+- On paper: the minister's standing orders; the sixth rule for the sheet, `inside/mills/regla-de-la-hoja-6.txt`, with the sheet each morning, the line with no `+?`, the figure taken back, an AVISO under two days, and a line of sums for ODEPLAN; the ledger's block after the gate; and the page the minister asked for, `inside/minister-after-the-gate.txt`.
+- The page prices order 3 at $3,994 to $4,394 with its trip, of the $8,800 left after the purse and Havana. It says what Quintana and Beer each refuse. Flores rules on each when he has read it.
+- Finding, Peter's. The planes are in Santiago no sooner than August and the phase ends on 1 October. The sector machine's first work, the reader, is done by the clerk for most of the phase.
+- Finding, Peter's. The sector machine wants four kinds of TTL that are in no catalogue record here: a dual flip-flop and gates of three, four and eight inputs. He asks for them by Texas Instruments' numbers. Admission is Christopher's.
+- Finding. The sixth rule gives the clerk a second sum to make, the line for ODEPLAN, and a table to hold each row against. No clerk has sat with it.
+- An hour is charged for the sitting, on a Sunday and outside the forty. Charged to date: 252 hours 8 minutes.
+
 ## 11. Spikes still needed
 
 A spike is a short experiment that proves one thing before anything is built on it. These are in order. Each ends in findings written into this document.
@@ -2149,6 +2242,26 @@ Every rule names the departure from the period that it answers. Compromises are 
 | A mill's count of its store is the true stock, to the kilogram | Not found. A store counted by hand does not agree with its book. | The room's truth has no error of counting. A reader can divide a mill's norm out of a week of its paper. Found on the first sheet, 29 December 2026. |
 | Nothing done on a sheet reaches a mill | Flores reads the sheet to send a lorry. | A lorry comes by the seed. The paper is written once a turn, before any sheet. A mill shown short of fuel on one sheet stopped on the next. |
 | A bare teleprinter, for trying the card, is the room's node with a program of the room's own that goes nowhere | A teleprinter on a closed loop prints its own keys. | The harness has no machine without a node. There is no exchange in it: the calling key, GA, the number and the clearing key are not tried. |
+| The seed that made the mills' paper of 7 to 19 February is lost, and that fortnight is never scored | The rule of the score: the sheets since the last gate are scored against the mills' truth. | Christopher lost the seed. The paper and the two sheets stand, and the gate out of phase 0 was taken without a score. Ruled by him on 29 December 2026. |
+| From 21 February a mill's levels are worked from its own paper and written down by the room | The mills were drawn whole from a seed, so that nobody chose which one shades. | The old seed is lost. A shade in the fortnight's paper is now in the mill's level as truth. Only habits are drawn. Ruled by Christopher on 29 December 2026. |
+| The mills answer their rows on the Monday after, all at once | The card: the row goes back each morning. | Christopher runs the mills once a week. A mill that answers catches every difference and never slips in its answer. |
+| The truth obeys a standing order by what a faithful copy of the paper would show | Flores's order: when a sheet shows a mill under two days. | The week's paper is written before the clerk reads it. A figure she loses stops no lorry, and one she makes up calls none. |
+| A lorry asked for under a standing order always comes, that day or the next, with four to six days' load | Not found. | Invented by the room. Nobody ruled it. Phase 1's odds have nothing for a lorry that cannot be had. |
+| A store loses up to three parts in a hundred of what it handles, and a count is off by up to one part in a hundred of the store | Not found. | Invented ranges, for Christopher's ruling of 29 December 2026 that a count differs from the book. |
+| The engineer was let take no photograph in Havana, and drew | Not found. | Invented. Ruled by Christopher on 29 December 2026, as are the eleven rows below. |
+| He copied the drivers' selection whole but for the transformers, which are wound at the centre to a sheet he was not shown | Not found. | Invented. |
+| Every part of the memory's electronics carries a Japanese number, and he wrote its ratings beside it | The parts were bought in Japan: found, in witnesses. No source names a part. | Invented, a step from the witnesses. No type number is given. |
+| He brought a timing drawing of the currents | No source has a waveform. | Invented. No figure is put on it. |
+| The drivers' current is not corrected for heat, and the room is cooled | Not found. | Invented. |
+| The sense amplifier is of transistors, and he copied it whole with values | One man designed it and the signal is fifty millivolts: found, in a witness. | Invented. |
+| Havana's planes have three wires, with sense and inhibit on one | Not found. No source says three or four. | Invented. |
+| The amplifier's setting-up is in writing, two pages in the designer's hand | Not found. | Invented. |
+| A plane's frame carries a type mark and no maker's name, and the centre has the plane's sheet, of which he copied the English whole | Not found. The room names no maker. | Invented. |
+| He carried home one dead plane | Not found. | Invented. |
+| A block is stacked in four days by two assemblers, with soldered joints edge to edge and a meter on each plane. A broken plane is not mended. A new memory is run for days on patterns. Havana's mains are not Santiago's | Eighteen machines had been built by early 1972: found. No source describes the stacking, the patterns or the supply. | Invented. The lines stand as drafted. |
+| Havana's memories have given less trouble than the teleprinters | Not found. | Invented. |
+| The engineer's answers to Armando's test: the drivers yes, once each part is matched. The amplifier not yet. The stack no | Not found. | Invented. |
+| Havana's order goes in April. Thirteen planes come to Santiago no sooner than August, for $2,000 in Havana by 31 March, with a wound set of transformers, an assembler and the amplifier's designer for a fortnight | Not found. | Invented. Said by Flores for Quintana at the gate, 29 December 2026. |
 
 The entries for the poster, for the later notice, for the byte that takes and for thinking were ruled by Christopher on 20 December 2026. The entries for the line and for the far teleprinter were accepted by him on the same day. The entry for the board was ruled by him on the same day, as one umbrella over the clock, the reset, the supplies and the bus logic.
 
@@ -2162,25 +2275,24 @@ The entries for the poster, for the later notice, for the byte that takes and fo
 - Programmer hours in the ledger (section 7).
 - The message format beyond the first program (section 5).
 - Whether the turn in figures comes back for the pilot, behind a check of form. Flores has asked and not ruled (section 5).
-- The date of the phase 0 gate (section 5).
 - The sector machine for thirty plants. `inside/sector-machine.txt`. The memory waits for Quintana.
 - Whether Jones's emulator stands beside Open SIMH as a second core. A copy is kept. Nothing runs it (section 10).
 - The family of goods for phase 2.
-- Four rules for phase 1, and two narrower rules for a marked week. `outside/phase-1-rules-draft.md`. For the gate.
-- Week 15 of the turn, if the gate is taken at the end of week 14 (section 10).
-- The receipt's place once ten figures are items: none, a turn begun with +, or eight items and the receipt on 9. `inside/mills/nine-items.txt`. For the gate.
-- For the gate, by Flores: whether a mill is told what a figure is for; the four assemblies and ODEPLAN; the tenth item; the third PROM for a norm; the pilot's allowance. `inside/mills/what-a-figure-is-for.txt`, `inside/node/norm-node.txt`, `inside/bill-for-twenty.txt`.
-- For the gate, by Christopher: the engineer's report from Havana, line by line. `outside/letters/havana-report-draft.md`.
-- A number for request 0016, the purse. It waits for the gate, with request 0013.
-- For the gate: whether a mill could read the rows of the turn before when Christopher writes the next turn's paper, and what that would take. The room answers in `outside/economy/design.md`.
-- For the gate, by Sebastián: what he loses with electricity out of the daily form, and how he would get it another way.
-- Whether a count of the room's mills should differ from the book, from the next turn's paper.
-- Whether an act of Flores's on a sheet, a lorry sent, should reach the room's mills in the next turn. It is the same change as a mill that reads its rows: the paper would follow from more than the seed.
-- A line with no `+?`: taken with a doubt, as Peter's rule 7 has it, or not come, as Emilia's condition has it. `inside/mills/emilia-sat-a-mano-4.txt`.
-- A way to take a figure back: a turn of an item and no figure. The same paper.
-- How the monthly reading of the meter travels.
-- Whether a sitter tries the fifth card before 21 February.
-- FOUNDING put in order: the rules in one place and the history in a log. `outside/founding-in-order-proposal.md`. Nothing is changed until Christopher says.
+- The name of the tag for phase 0. Christopher gave his word for the tag on 29 December 2026. The names in section 3 are still proposed, and the room cuts no tag under a name that is not settled.
+- A number for request 0017, week 15.
+- Whether Flores's $12,000 for the pilot is before the purse's tenth or after it. The ledger carries $10,800.
+- Whether the $59.57 left of phase 0's allowance carries into the pilot's sum.
+- Whether a price printed in a document dated inside phase 1 holds before the document's date. The room takes it as a part's first week is taken: from the document's date and not before. The 1702 at $58 is dated 13 April 1972.
+- Whether the gate's feast closes the clerk's desk and the committee's telephone, or only Peter's bench and desk. The room's mills and the standing order work every Monday to Saturday.
+- When the four assemblies' answer to Marcela is due, so that its die goes into that week's request.
+- Whether Emilia's seventh card goes to the mills on Monday 21 February untried, or a sitter tries it first.
+- Flores's rulings on Peter's page: lot (a) or lot (b) for the sector machine, the four blanks as third PROMs, and each refusal of Quintana's and Beer's. `inside/minister-after-the-gate.txt`.
+- Admission of the 7474 or 7476, the 7410, the 7420 and the 7430, on Peter's asking. No price for any has been read.
+- Her wishes W4 to W6: a row printed with its item numbers, a wrong plant number, and whether a mended day gets a new row.
+- Six invented lines of the Havana draft that were not ruled (section 10).
+- Whether a lorry asked for under a standing order always comes, and what it carries.
+- Whether the mills are run each morning with that morning's sheet. Run once a week, the sheet has no consequence in the truth inside the week (`outside/economy/design.md`).
+- The second step of FOUNDING put in order: each settled line stated once, in the section it belongs to, with a later line taking the place of the one it overtakes. It is a rewrite, and Christopher reads it as a diff.
 
 ## 14. What was checked
 

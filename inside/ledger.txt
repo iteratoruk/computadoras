@@ -1706,3 +1706,101 @@ OWED
    The relays' labels read, when they come in week 15.
    A way to tell a cold start from a return of the mains, drawn.
    The fifth card tried at a machine, if the minister says.
+
+
+AFTER THE GATE.  Written on Sunday evening, 20 February 1972.
+
+THE GATE
+   The minister took the gate today. The gate page is the account of
+   phase 0, and he accepts what it says is not true.
+   The gate was taken without a score. The first fortnight's sheets
+   are not scored and will not be.
+   Phase 1 runs to the end of week 46, Sunday 1 October 1972.
+
+PHASE 0, CLOSED
+   Allowance                          5,300.00
+   Paid                               5,215.43
+   Committed                             25.00   FOCAL's listing
+   Left                                  59.57   not carried until
+                                                 the minister says
+
+PHASE 1, THE PILOT
+   The minister's sum                12,000.00   and no more
+   Cut by a tenth before it
+   reached this ledger                1,200.00
+   Allowance                         10,800.00
+   Committed: to Havana by 31
+   March, for thirteen planes         2,000.00
+   Left of the allowance              8,800.00
+   Paid in phase 1                        0.00
+   Left under the ceiling           494,759.57
+   Not priced: the rent of the Telégrafo's relays, two a node.
+
+NODES BUILT
+   Two. Neither stands on a line.
+
+PARTS IN STOCK
+   As at the end of week 14. Four 1702s unwritten.
+   On the bench and not mine: a teleconectador of the Telégrafo's.
+   From Havana, with Armando's engineer: one dead plane, and his
+   notebook.
+
+HOURS
+   Sunday     Emilia at the bare teleprinter with
+              the sixth card, 49 turns, 506 keys,
+              the seating included                 1 h 00
+              It is a Sunday and outside the forty.
+   Not charged
+      The standing orders set down. The sixth rule for the sheet.
+      Her sitting set down. The page for the minister.
+   Charged to date                          252 h 08 min
+
+WHAT HAS RUN
+   Nothing new on a node. The sixth card was tried at the keyboard
+   and she did not pass it. Her seventh is untried.
+
+HEARD AT THE GATE
+   The weight goes on the sector machine. Its first work is the
+   reader: the sheet each morning and the fibre's sum.
+   Twenty mills come onto the sheet by teleprinter and card. Nodes
+   go to the four mills only.
+   The third PROM: yes, for a norm the plant states and changes.
+   From Monday the clerk makes the sheet every morning.
+   Standing order 1: under two days of fuel or of fibre, the
+   committee telephones and a lorry is asked for.
+   A line with no +? has not come. A figure is taken back by its
+   item with no figure. By hand from Monday, and in INFORME at its
+   next writing.
+   The row sent back is the receipt. No tenth item. Electricity from
+   the company's account each month.
+   ODEPLAN has the four mills' sums and not their rows until the
+   assemblies answer Marcela.
+   Quintana: Havana's order goes in April. Thirteen planes for
+   Santiago with it, no sooner than August, with a wound set of
+   transformers, and an assembler and the amplifier's designer for a
+   fortnight.
+   The engineer's report from Havana.
+
+ON PAPER TODAY
+   report-from-havana.txt            the engineer's report.
+   standing-orders.txt               the minister's orders, kept.
+   mills/regla-de-la-hoja-6.txt      the sixth rule, from the 21st.
+   mills/tarjeta-a-mano-6.txt        Emilia's sixth card. Not passed.
+   mills/emilia-sat-a-mano-6.txt     her sitting.
+   mills/tarjeta-a-mano-7.txt        her seventh card. Untried.
+   minister-after-the-gate.txt       order 3 proposed, and what
+                                     Quintana and Beer refuse.
+
+ASKED OF THE MINISTER
+   All of it is at the foot of minister-after-the-gate.txt.
+   Whether her seventh card goes to the mills on Monday untried.
+
+OWED
+   INFORME written again: a line with no +? refused, a figure taken
+   back, and the norm in a third PROM.
+   The Japanese parts matched, weeks 15 and 16.
+   The sector machine's timing, drawn.
+   The relays' labels read, when they come.
+   A way to tell a cold start from a return of the mains, drawn.
+   The sixth rule tried by whoever makes the sheet.
+

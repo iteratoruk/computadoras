@@ -1,0 +1,114 @@
+REPORT FROM HAVANA. THE MEMORY.
+From Armando's engineer, who left in week 11 and was back on Monday 14
+February 1972. Heard at the gate, Sunday 20 February, with Quintana in
+the room. It follows the order of the errand's page: what he was to
+bring back, one to six, and Armando's test at the end.
+The notebook is in Santiago. This page says what is in it and what is
+not.
+
+0. WHAT I WAS LET DO
+
+   I was at the centre a little under three weeks.
+   I copied the memory's circuits by hand into my notebook, the drivers
+   and the amplifier, and carried it home. The drawings of the
+   machine's logic stayed at the centre. I did not ask for them.
+   No photograph. I drew.
+
+1. THE DRIVERS
+
+   The memory is twelve planes of 64 by 64. No parity.
+   Its cycle is a microsecond and a half.
+   The current in a chosen wire is a quarter of an ampere.
+   Four people built the drivers.
+
+   The selection is copied whole, with every value: how one line of 64
+   is chosen on X and on Y, for read and for write. But for one thing.
+   The transformers are wound at the centre, to a sheet I was not
+   shown.
+
+   Every transistor and every diode in the drivers carries a Japanese
+   number. None is a 2N or a 1N. Beside each I wrote its ratings from
+   the Japanese makers' books at the centre: volts, amperes, and the
+   time to switch.
+
+   I brought a timing drawing of the currents, taken at their bench.
+
+   The current is set by one resistor in each source. It is not
+   corrected as the room warms. The room is cooled.
+
+2. THE SENSE AMPLIFIER
+
+   One man designed it.
+   The signal for a one is fifty millivolts.
+   The hard part is keeping the switching of the drivers out of the
+   amplifier.
+
+   It is made of transistors, and not of a packaged amplifier. I copied
+   it whole, with values. Every transistor is a Japanese number again,
+   with its ratings beside it.
+
+   The planes have three wires through a core: X, Y, and one wire that
+   is both sense and inhibit.
+
+   The setting-up is in writing: two pages in the designer's hand. I
+   have them.
+
+3. THE PLANES
+
+   The planes are bought with their 4,096 cores already threaded.
+   Havana's assemblers stack twelve into a block.
+   They came from Japan.
+
+   I held one. Its frame carries a type mark and no maker's name. I
+   copied the mark.
+
+   The centre has the sheet for the plane, in Japanese and in English.
+   I copied the English whole: the full current and the half, how close
+   each must be held, the signal for a one and for a disturbed nought,
+   the time to switch, and how each moves with heat.
+
+   I carried home one dead plane.
+
+   When the order goes, what Santiago's set costs and what comes with
+   it were Quintana's to answer, and he answered in the room.
+
+4. THE STACK
+
+   I saw one block stacked, over four days, by two assemblers.
+   The planes are joined edge to edge by soldered wires, some hundreds
+   of joints to a pair, with a frame to hold them square. Each plane is
+   tested for a broken wire with a meter before the next goes on.
+   What breaks is a wire at the frame, when a plane is pressed. A
+   broken plane is put aside and not mended.
+
+5. HOW THEY KNOW IT WORKS
+
+   A new memory is run for some days on patterns that write every core
+   against its neighbours, with the room warm. I have the patterns
+   written down.
+   In the machines in service the memory has given less trouble than
+   the teleprinters.
+
+6. AFTER THAT
+
+   Their mains are not Santiago's. I copied the supply's circuit. It
+   must be drawn again for ours.
+   The teleprinter and the tape reader are from the German Democratic
+   Republic, of five units, seven characters a second.
+   Four machines for making printed circuits came from Japan with the
+   parts.
+   I did not look at their logic, their instructions or their
+   language. The page said not to.
+
+7. ARMANDO'S TEST
+
+   Could a third person build the memory's electronics in Santiago
+   from this notebook, without writing to Havana?
+
+   The drivers: yes, once each Japanese part is matched with a part we
+   can buy.
+
+   The amplifier: not yet. I can build it. I do not believe a third
+   person could set it up from two pages.
+
+   The stack: no. It has to be seen.

@@ -1,0 +1,249 @@
+# Report: Emilia's sitting at plant 101
+
+I used `strike` 49 times and never used `off_and_on`. All three days ended up right on the page, but only because I did one thing on Friday that the card does not tell a worker to do (item 16).
+
+## 1. What I did and saw
+
+`␣` is the space bar. Every key is listed in the order I struck it.
+
+**Start.** `page` showed one empty line.
+
+### Thursday, following the card
+
+1. **Open and send the 0 line.** `<cr> <lf> <1...> 0 ␣ 1 0 1 2 4 + ?`
+   - The page showed `0 10124+?`. I was told "the keys that carry only a letter are locked".
+   - This was as expected, except that `<cr>` and `<1...>` put nothing on the page.
+2. **Line 1.** `<cr> <lf> 1 ␣ 1 8 3 4 8 + ?` showed `1 18348+?`, as expected.
+3. **Line 2.** `<cr> <lf> 2 ␣ 3 9 5 0 + ?` showed `2 3950+?`, as expected.
+4. **Line 3.** `<cr> <lf> 3 ␣ 0 + ?` showed `3 0+?`, as expected.
+5. **Line 4.** `<cr> <lf> 4 ␣ 0 + ?` showed `4 0+?`, as expected.
+6. **Line 5.** `<cr> <lf> 5 ␣ 5 5 0 + ?` showed `5 550+?`, as expected.
+7. **Line 6.** `<cr> <lf> 6 ␣ 4 3 4 5 + ?` showed `6 4345+?`, as expected.
+8. **Line 9, and two new lines.** `<cr> <lf> 9 ␣ 0 + ? <cr> <lf>` showed `9 0+?`. That made eight lines, as the card says. I compared them with my paper; all matched.
+
+### Friday, tired (the mistakes are deliberate)
+
+9. **Forgot `1...` and used yesterday's date.** `<cr> <lf> 0 ␣ 1 0 1 2 4 + ?` showed `0 10124+?`. It looked perfect. The card led me to expect letters without `1...`, but figures printed.
+10. **Pressed only one line key.** `<cr> 1 ␣ 1 9 0 2 0 + ?` printed over the 0 line, giving `# #######`.
+11. **Rewrote both damaged lines, still with the wrong date.**
+    - `<cr> <lf> 0 ␣ 1 0 1 2 4 + ?` showed `0 10124+?`.
+    - `<cr> <lf> 1 ␣ 1 9 0 2 0 + ?` showed `1 19020+?`.
+12. **Wrong figure, line left unfinished.** `<cr> <lf> 2 ␣ 4 1 5 0` showed `2 4150`.
+13. **Brushed `A...`.**
+    - `<cr> <lf> <A...> 3` : "the figure keys are locked", and `3` would not go down.
+    - Following the card: `<cr> <lf> <1...> 3 ␣ 1 4 2 0 0 + ?` showed `3 14200+?`. The card got me back exactly.
+14. **Brushed `A...` in mid-line and carried on.**
+    - `<cr> <lf> 4 ␣ <A...> z b` showed `4 zb`.
+    - Following "SI SALEN LETRAS O zb": `<cr> <lf> <1...> 4 ␣ 8 5 + ?` showed `4 85+?`. Recovered.
+15. **Hurried, skipped line 5, and sent things I should not.**
+    - `<cr> <lf> 6 ␣ 4 5 1 6 +`, then without waiting `? <cr> <lf> 7 ␣ 4 1 8 0 0 + ?`, showed `6 4516+?` and `7 41800+?`. Nothing was lost by not waiting. Line 7 is from the notebook, not a count.
+    - `<cr> <lf> 8 ␣ 1 7 6 0 + ?` showed `8 1760+?`, also from the notebook.
+    - `<cr> <lf> 9 ␣ 3 7 3 8 6 + ?` showed `9 37386+?`, with two figures swapped.
+    - `<cr> <lf> 1 0 ␣ 9 8 1 1 + ? <cr> <lf>` showed `10 9811+?`, the electricity meter.
+16. **"ANTES DE TERMINAR": compared, found the wrong date, resent Friday and then Thursday.**
+    - Friday, one strike per line:
+      - `<cr> <lf> 0 ␣ 1 0 1 2 5 + ?` showed `0 10125+?`
+      - `<cr> <lf> 1 ␣ 1 9 0 2 0 + ?` showed `1 19020+?`
+      - `<cr> <lf> 2 ␣ 4 1 0 5 + ?` showed `2 4105+?`
+      - `<cr> <lf> 3 ␣ 1 4 2 0 0 + ?` showed `3 14200+?`
+      - `<cr> <lf> 4 ␣ 8 5 + ?` showed `4 85+?`
+      - `<cr> <lf> 5 ␣ 5 7 1 + ?` showed `5 571+?`
+      - `<cr> <lf> 6 ␣ 4 5 1 6 + ?` showed `6 4516+?`
+      - `<cr> <lf> 9 ␣ 3 7 3 6 8 + ?` showed `9 37368+?`
+    - Then Thursday again:
+      - `<cr> <lf> 0 ␣ 1 0 1 2 4 + ?` showed `0 10124+?`
+      - `<cr> <lf> 1 ␣ 1 8 3 4 8 + ?` showed `1 18348+?`
+      - `<cr> <lf> 2 ␣ 3 9 5 0 + ?` showed `2 3950+?`
+      - `<cr> <lf> 3 ␣ 0 + ?` showed `3 0+?`
+      - `<cr> <lf> 4 ␣ 0 + ?` showed `4 0+?`
+      - `<cr> <lf> 5 ␣ 5 5 0 + ?` showed `5 550+?`
+      - `<cr> <lf> 6 ␣ 4 3 4 5 + ?` showed `6 4345+?`
+      - `<cr> <lf> 9 ␣ 0 + ?` showed `9 0+?`
+    - **Then, going beyond the card:** `<cr> <lf> 7 ␣ + ? <cr> <lf> 8 ␣ + ? <cr> <lf> 1 0 ␣ + ? <cr> <lf>` showed `7 +?`, `8 +?` and `10 +?`.
+
+### Saturday morning, the slip
+
+17. **Read the row against my paper.**
+    - Figures 1–5 and 9 matched.
+    - Figure 6 was `-`, confirmed by `DUDA 101 25 6 no llegó`, although my page shows `6 4516+?`.
+    - `=41830` and `=1739` are CORFO's sums, not counts, so I did nothing about them. They do not match the notebook's 41800 and 1760.
+    - By my own division they are about 9 days of fibre and 3 of fuel, so no phone call would be due.
+18. **Resent the missing figure.**
+    - `<cr> <lf> <1...> 0 ␣ 1 0 1 2 5 + ?` showed `0 10125+?`.
+    - `<cr> <lf> 6 ␣ 4 5 1 6 + ? <cr> <lf>` showed `6 4516+?`.
+    - This was as expected. I could not see whether it arrived.
+
+### Saturday evening
+
+19. **Sent Saturday's ten lines.**
+    - `<cr> <lf> <1...> 0 ␣ 1 0 1 2 6 + ?` showed `0 10126+?`
+    - `<cr> <lf> 1 ␣ 1 7 6 6 0 + ?` showed `1 17660+?`
+    - `<cr> <lf> 2 ␣ 3 8 9 0 + ?` showed `2 3890+?`
+    - `<cr> <lf> 3 ␣ 0 + ? <cr> <lf> 4 ␣ 0 + ?` showed `3 0+?` and `4 0+?`
+    - `<cr> <lf> 5 ␣ 5 3 0 + ?` showed `5 530+?`
+    - `<cr> <lf> 6 ␣ 4 2 7 9 + ?` showed `6 4279+?`
+    - `<cr> <lf> 7 ␣ 3 7 5 1 4 + ?` showed `7 37514+?`
+    - `<cr> <lf> 8 ␣ 1 1 9 5 + ?` showed `8 1195+?`
+    - `<cr> <lf> 9 ␣ 0 + ? <cr> <lf>` showed `9 0+?`
+
+    All were as expected.
+
+## 2. Where the card left me not knowing
+
+**Serious**
+- **Wrong date.** The card says "mande también ese otro día entero otra vez". Resending Thursday whole only replaces the lines Thursday has. The 7 and 8 sent under Thursday's number stay there. The rule for deleting is elsewhere ("Si mandó una cifra que no debía…"), and nothing connects the two.
+- **"Si aprieta una tecla y el teletipo no escribe, la línea está cortada."** `<cr>`, `<1...>` and `<A...>` write nothing. The very first key the card asks for could make a careful reader think the line is cut.
+- **"ESTA PLANTA ES LA  _ _ _"** is blank. I used 101 from the paper in my hand.
+
+**Smaller**
+- "Hágalo cuando haya terminado el día de hoy": it takes a second reading to see that "Hágalo" means resending the other day.
+- The card does not say what to do if the wrong date is a day with nothing to resend, or if the plant number is wrong.
+- The morning row has no figure numbers, so you must count places along it.
+- The form `DUDA 101 25 6 no llegó` is not explained.
+- The card does not say what to do when your paper shows a line that CORFO says did not arrive. I resent it.
+- It does not say whether a new row comes after you correct an old day, such as my resent Thursday.
+- "Compare la hoja con sus cifras" does not mention checking the date on the 0 line.
+
+**What I could not follow from this seat**
+
+| Card instruction | Could a worker follow it as written? |
+|---|---|
+| Check that the local key is released | Probably, if the box is labelled. The card does not say what the key looks like or how to release it. |
+| Line to CORFO, no number to dial | Nothing for her to do. |
+| Compare the morning row | Yes, but slowly, by counting places. |
+| Committee telephones about low stock | Nothing for her to do. |
+| No row in the morning, so resend the day | Yes, if she kept the figures. |
+| Nothing prints, so the line is cut | Only after she knows that some keys never print. |
+| Cut the sheet and leave it in view | Yes. |
+
+## 3. What a tired worker would get wrong
+
+| Mistake | Could I tell from the page alone? | Did the card get me back? |
+|---|---|---|
+| Forgot `1...` | No, and it did no harm this time | Not needed |
+| Yesterday's date | No; it looks perfect | Only partly |
+| One line key | Yes, `# #######` | Yes |
+| Wrong figure and no `+?` (`2 4150`) | The missing `+?`, yes; the figure, no | Yes, by comparing |
+| `A...` before a figure | Yes, the key would not go down | Yes |
+| `A...` in mid-line | Yes, `4 zb` | Yes |
+| Skipped line 5 | Only by noticing the numbers jump | Yes, by comparing |
+| Notebook figures on 7 and 8 | No | Yes for the right day; no for the day whose number I borrowed |
+| Swapped figures (`37386`) | No | Yes, by comparing |
+| Electricity as line 10 | No | The card says it is not on the list; I applied the delete rule by analogy |
+| Typing without waiting | No fault appeared | Not needed |
+
+## 4. What the office would have
+
+This assumes the clerk applies "Vale la última" and ignores `# #######`, `2 4150` and `4 zb`.
+
+| Day | Right | Wrong | Not there | Taken as a count |
+|---|---|---|---|---|
+| Thursday 24 | 1, 2, 3, 4, 5, 6, 9 | none | 7, 8 (correctly) | none |
+| Friday 25 | 1, 2, 3, 4, 5, 6, 9 | none | 7, 8 (correctly) | none |
+| Saturday 26 | all nine | none | none | 7 = 37514, 8 = 1195 (a real count) |
+
+- **If I had followed the card literally,** Thursday would also hold `7 41800` and `8 1760`, which she would take for a count of the store. Nobody counted. She would also have `10 9811`.
+- **The middle of the page is confusing.** A second `0 10124` block carries Friday's figures before the correction overrides them. She has to read to the end before entering anything.
+
+## 5. Emilia's word
+
+**No, I do not pass it yet.** I did what it told me, and it could still leave CORFO with a count of our store that nobody made. The rest worked well: when the page showed something wrong, the card got me out.
+
+### (a) Conditions on the card
+
+- **C1. Add** under "SI SE EQUIVOCA", after "mande también ese otro día entero otra vez.":
+  > Y borre en ese otro día las líneas que no le tocaban: debajo de su 0, escriba el número, un espacio y  +?   Así:  7 +?
+- **C2. Add** as the first line of "ANTES DE TERMINAR":
+  > Mire primero cada línea del 0: la planta, y el día de las cifras.
+- **C3. Change** "Si aprieta una tecla y el teletipo no escribe, la línea está cortada." to:
+  > Las teclas de línea nueva, 1... y A... no escriben nada: eso es normal. Si una tecla de número o de letra baja y no escribe, la línea está cortada.
+- **C4. Change** the blank, filled in before the card is put on the machine:
+  > ESTA PLANTA ES LA  1 0 1
+
+### (b) Wishes
+
+- **W1.** Add: `No hay línea 10. La electricidad no se manda.`
+- **W2.** Add under the morning row: `DUDA 101 25 6 quiere decir: planta 101, día 25, cifra 6.`
+- **W3.** Add: `Si CORFO dice que una línea no llegó, mándela otra vez, aunque esté en su papel.`
+- **W4.** Have CORFO print each figure with its list number, so nobody has to count places.
+- **W5.** Say what to do if the plant number is wrong. I did not try this.
+- **W6.** Say whether a corrected old day gets a new row.
+
+## 6. The page, whole
+
+```
+   |
+   |0 10124+?
+   |1 18348+?
+   |2 3950+?
+   |3 0+?
+   |4 0+?
+   |5 550+?
+   |6 4345+?
+   |9 0+?
+   |
+   |# #######
+   |0 10124+?
+   |1 19020+?
+   |2 4150
+   |
+   |3 14200+?
+   |4 zb
+   |4 85+?
+   |6 4516+?
+   |7 41800+?
+   |8 1760+?
+   |9 37386+?
+   |10 9811+?
+   |
+   |0 10125+?
+   |1 19020+?
+   |2 4105+?
+   |3 14200+?
+   |4 85+?
+   |5 571+?
+   |6 4516+?
+   |9 37368+?
+   |0 10124+?
+   |1 18348+?
+   |2 3950+?
+   |3 0+?
+   |4 0+?
+   |5 550+?
+   |6 4345+?
+   |9 0+?
+   |7 +?
+   |8 +?
+   |10 +?
+   |
+   |0 10125+?
+   |6 4516+?
+   |
+   |0 10126+?
+   |1 17660+?
+   |2 3890+?
+   |3 0+?
+   |4 0+?
+   |5 530+?
+   |6 4279+?
+   |7 37514+?
+   |8 1195+?
+   |9 0+?
+   |
+```
+
+## 7. A note outside the part
+
+**What I was given or saw besides your message and the three tools:**
+- A system line saying I am a Claude agent, asked to play one person at one machine.
+- A general note about when to give time estimates.
+- Environment details: a working directory (`/tmp/asiento-5r4vv6m2`), not a git repository, the platform, shell and OS version, the model name, today's date (2026-12-29), and a caution about handling downloaded files.
+- An attached context block with the account holder's email address, which I did not use.
+- One message during the sitting asking me to say briefly what I was doing.
+
+I opened no files and saw no other document about the card or the machine.
+
+**Outside knowledge that shaped what I did:**
+- I know how old teleprinters behave, with shifts for letters and figures and separate return and feed keys. That helped me choose which mistakes to try, especially pressing only one line key.
+- The setting (CORFO, February 1972) reminds me of Chile's Cybersyn project. I don't believe it changed any keystroke or judgement.
+- "Vale la última" and the other reading rules in section 4 come from the card.

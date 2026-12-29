@@ -1,0 +1,196 @@
+FOR THE MINISTER, AFTER THE GATE.
+ORDER 3 PROPOSED AND PRICED. WHAT QUINTANA AND BEER EACH REFUSE.
+P. Hillier, Santiago. Sunday 20 February 1972, in the evening.
+Paper. Nothing here is ordered. The minister asked for both at the
+gate: an order inside the pilot's sum, and the two refusals, which he
+rules on when he has read them.
+
+1. THE SUM
+
+   The minister gave the pilot 12,000 dollars and no more.
+   A tenth was cut from it before it reached my ledger.   10,800.00
+   To Havana for thirteen planes, by 31 March.             2,000.00
+   Left for everything else, to Sunday 1 October.          8,800.00
+   If the 12,000 was the sum after the cut, each figure below has
+   1,200 more under it. I have taken the worse.
+   Phase 0 left 59.57. I have not counted it.
+
+2. ORDER 3, AS ASKED
+
+   Prices in ones, as order 2 was paid. A 1702 is booked at 200.
+
+   Two nodes by sheets 1 to 5, two PROMs each, 832.80   1,665.60
+   A third PROM for each of four nodes, at 200            800.00
+   Sheet 6, the battery's small parts, four at 7.00        28.00
+   For the sector machine, one of the two lots below
+      (a) the timing and one teleprinter port             250.00
+      (b) the whole processor and two ports               650.00
+   The trip                                             1,250.00
+                                                        --------
+   With (a)                                             3,993.60
+   With (b)                                             4,393.60
+   Left of 8,800 after it      with (a) 4,806.40, with (b) 4,406.40
+
+   The sector lots are estimates. No package in them has a price on
+   my desk but the kinds we already buy.
+
+3. WHAT THE SECTOR MACHINE'S FIRST DRAWINGS NEED
+
+   Drawing is paper. What a drawing needs is a proof on the bench of
+   the two things my count could not settle.
+   His logic is true when negative, and ours is the other way.
+   His flip-flops take a level and a pulse through a diode, a
+   capacitor and a diode. A packaged flip-flop that moves on the edge
+   of its clock is another thing, and nobody here has redrawn his
+   timing with one.
+   So the drawing begins with the timing, and the timing is proved
+   in packages before the rest is drawn round it.
+
+   (a) Bit Timing and Word Timing: 15 flip-flops, 35 inverters, 42
+       gates and the two clocks. Some 32 packages. One teleprinter
+       port, 40 packages. With sockets and wire, about 250.
+   (b) The whole processor by the count, 138 to 173 packages, and
+       two ports: 220 to 255. With sockets and wire, about 650.
+
+   What each does.
+   (a) buys what is sure to be used. The rest is bought when it is
+       drawn, and that is another trip: 1,250 to carry 400 dollars.
+   (b) buys before the drawing. Some packages will be the wrong kind
+       and stay on the shelf. It saves the trip, which is three
+       times the price of what might be wasted.
+   I would buy (b). The minister's own rule is the other way:
+   nothing bought that is not drawn.
+
+   Four kinds of package in either lot are not kinds we have bought:
+   a flip-flop of two to a package, and gates of three, four and
+   eight inputs. Texas Instruments' catalogue of 1971 has each: the
+   7474 or the 7476, the 7410, the 7420 and the 7430. I ask for them
+   to be allowed on an order. I have read no price for any.
+
+   Not on this order: the memory's electronics. The notebook from
+   Havana gives every part a Japanese number with its ratings. Each
+   must be matched to a part we can buy before a line is written.
+   That is desk work for weeks 15 and 16. The transformers cannot be
+   matched at all: a wound set comes with the planes.
+
+4. WHAT IS LEFT MUST STILL PAY FOR
+
+   The rest of the sector machine if lot (a) is chosen.
+   Its supplies, its panel and its frame. Not priced.
+   The memory's drivers and amplifiers. Not priced until matched.
+   One trip more at the least. 1,250.
+   A lamp to erase a 1702. No price found.
+   No spares are on this order. The shelf holds one of each MOS part
+   and four blank 1702s, for four nodes.
+
+   A saving. The four blank 1702s on the shelf could be the four
+   third PROMs. The order is then 800 less. There is then no blank
+   on the bench, and a writing spoiled waits for a suitcase.
+
+   Not in dollars: four accumulators, two transformers, two boxes.
+   Eight relays of the Telégrafo's on rent, for four nodes. No rent
+   is on my desk.
+
+5. WHAT THE ORDER DOES NOT BUY
+
+   A node at a mill before the Telégrafo's engineer has passed the
+   box.
+   A sector machine that reads before the planes are in it. They are
+   in Santiago no sooner than August. They are then stacked, with
+   Havana's assembler, and the amplifiers set up, with their
+   designer. The phase ends on 1 October. So the reader is the clerk
+   until September at the soonest, and the machine's first work is
+   done by hand for most of the phase. The logic can be drawn, built
+   and stepped before then. It cannot run a program.
+   The standing order's sum of fuel. The form has no item for fuel
+   taken in, so the office's sum of fuel is low after every lorry
+   until the store is counted. An item for fuel taken in would mend
+   it. There are nine items and the minister has said no tenth.
+
+6. WHOSE INTEREST IT CROSSES
+
+   Each of these is reasoned out. None is read in the paper.
+   The Central Bank's dollars. Some 4,000 to 4,400 leave in one
+   suitcase, and 2,000 for Havana: over half the pilot's sum inside
+   six weeks. Likely to do: ask why a pilot of four nodes buys in
+   California at all.
+   The Telégrafo. Four nodes in its loops and eight of its relays,
+   and its engineer has not passed the box. Likely to do: nothing
+   until he has, and then by his own calendar.
+   The sixteen mills with no node. They key for the centre and get a
+   row back. Likely to do: send late, or not send.
+   The assemblies of the four. A norm the plant states is shown
+   upward. Likely to do: ask who reads it, as they are being asked
+   now about their rows.
+
+7. WHAT QUINTANA REFUSES
+
+   He refuses anything that depends on a Californian supplier twice.
+
+   The two nodes and the four PROMs. The 4004, the 4002 and the 1702
+   are made by one firm and by nobody else. Order 1 was once. Order
+   2 was twice. This is the third suitcase to the same door, and he
+   refused it at the second. By his rule the node as it stands is
+   not a thing to make more of.
+   The third PROM, apart from the count. The norm is the one figure
+   the plant states for itself. This plan writes it into the part
+   that only that firm makes and only my programmer writes.
+   The shape of the sum. 2,000 dollars go to the memory that makes a
+   machine Santiago can build from a book. More than that, 2,465,
+   goes on nodes and PROMs that Santiago cannot.
+   The matching, if it ends in a suitcase. He bought the memory's
+   parts in Japan. If every Japanese number becomes a 2N number
+   carried from California, the memory's electronics hang on the
+   same courier as the nodes. He would have those parts come as the
+   planes come.
+
+   What he does not refuse. The sector machine: packages any vendor
+   sells, logic from the maker's book, planes through Havana.
+
+   What would meet him. No new node. The two that are built go to
+   two of the four mills. The other two stay on the teleprinter and
+   the card with the sixteen. The 2,465 goes to the sector machine
+   and its memory. That undoes the minister's word that nodes go to
+   the four.
+
+8. WHAT BEER REFUSES
+
+   He advises. He has no veto. He stands for viability and autonomy.
+
+   Where the weight goes. The plan builds the centre's eyes first.
+   The sector machine's first work is a reader for the minister.
+   Sixteen mills key nine figures upward each day and get a row
+   back. Nothing in the plan gives one of them a means to steer
+   itself that it did not have before. He would say a plant that
+   cannot see itself first is being watched and not helped.
+   The standing order. A mill knows it is short of fuel before
+   anyone. Under the order the fact goes up as a figure, waits a
+   night, is read in an office, and comes back as a telephone call.
+   He would have the mill raise its own alarm, and the centre act
+   only when the mill has not within a stated time. As ordered, the
+   alarm belongs to the centre.
+   The sheet itself. Twenty mills are 180 figures every morning. He
+   would say that nobody reads 180 figures, and that what a minister
+   should be handed is what has left its usual range and nothing
+   else. The AVISO line at the head of the sheet is the only part of
+   it he would keep for the minister. The rows he would leave with
+   the mills and the committee.
+
+   What he does not refuse. The row going back. The assemblies being
+   asked before ODEPLAN reads a row. A norm the plant states and
+   changes.
+
+   What would meet him. A way for a mill to say "short" in its own
+   turn, by an item with a word and no figure, before the office
+   works it out. And the minister's sheet cut down to the lines of
+   AVISO and the count of doubts. Neither costs a dollar. Both
+   change the card and the rule for the sheet.
+
+9. ASKED OF THE MINISTER
+
+   Whether the 12,000 is before the cut or after it.
+   Whether the 59.57 left of phase 0 carries.
+   Lot (a) or lot (b).
+   Whether the four blanks on the shelf become the third PROMs.
+   The four kinds of package, to be allowed on an order.
+   Each refusal above.

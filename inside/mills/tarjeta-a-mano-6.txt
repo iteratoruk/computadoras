@@ -1,0 +1,167 @@
+TARJETA PARA EL TELETIPO, SIN MÁQUINA. SEXTA.
+De Emilia Soto, para las cuatro plantas que informan a CORFO a mano.
+Domingo 20 de febrero de 1972, después de la reunión con el ministro.
+VALE DESDE EL LUNES 21 DE FEBRERO, en lugar de la quinta, que no
+llegó a salir.
+Es la quinta con seis cambios, todos del ministro, de hoy.
+   Una línea sin  +?  no vale.
+   Una cifra mandada por error se borra con su número y  +?  sin
+   cifra.
+   La fila que vuelve es el recibo.
+   La electricidad la toma el ministerio de la cuenta de la
+   compañía, cada mes.
+   ODEPLAN recibe las sumas y no las filas, hasta que las asambleas
+   contesten.
+   Menos de dos días de combustible o de fibra en la hoja: el comité
+   textil llama a la planta esa mañana y se pide un camión.
+Con eso van mis cinco condiciones del viernes 11.
+Las cuatro:  101 Fabrilana.  102 Textil Progreso.  103 Rayón Said,
+Maipú.  104 Algodones Hirmas, primera planta.
+Ésta no la ha probado nadie sentada.
+
+------------------------------------------------------------
+
+   COMPAÑERA:
+
+   LAS CIFRAS SON DE QUIENES TRABAJAN EN ESTA PLANTA.
+   Salen de la planta. Las filas de esta planta las lee el comité
+   textil de CORFO, para el ministro. ODEPLAN recibe sólo las sumas
+   de las cuatro plantas, y no las filas, hasta que la asamblea de
+   esta planta conteste si puede leerlas.
+   Su hoja de papel es la copia de la planta. Al terminar, córtela y
+   déjela a la vista de todos.
+
+   ESTA PLANTA ES LA  _ _ _
+
+   LA LÍNEA A CORFO
+      Está puesta todo el día. No se llama y no hay número.
+      Lo que usted escribe sale al mismo tiempo en un teletipo de
+      CORFO.
+      La caja del Telégrafo que está junto al teletipo tiene una
+      tecla local. Con la tecla local puesta, lo que usted escribe
+      sale en su papel y NO llega a CORFO. Antes de empezar, mire
+      que esté suelta.
+
+   ANTES DE EMPEZAR
+      Tenga las cifras del día escritas, en este orden:
+         1  tela hecha, metros
+         2  hilado hecho, kilos
+         3  fibra recibida, kilos
+         4  tinturas y productos químicos recibidos, kilos
+         5  combustible gastado, litros
+         6  fibra gastada: la que la bodega entregó a la planta,
+            kilos
+         7  fibra en bodega al terminar el día, kilos
+         8  combustible en bodega al terminar el día, litros
+         9  tela despachada, metros
+      La electricidad ya no va en esta lista. El ministerio la toma
+      cada mes de la cuenta de la compañía de electricidad.
+      Números enteros, sin puntos ni comas. Seis cifras a lo más.
+      Nunca mande 999999. Si una cifra no cabe en seis, no la mande.
+      Si no hubo nada, la cifra es 0. Mándela igual.
+      Si una cifra no se sabe, no la invente y no la mande. Mande
+      las otras.
+      Guarde los papeles con las cifras de toda la semana. Puede
+      tener que mandar un día otra vez.
+
+   CUÁNDO SE MANDA LA BODEGA
+      El 7 y el 8 se mandan sólo el día en que alguien CONTÓ la
+      bodega. Una cuenta es ir y contar. Una resta en el cuaderno no
+      es una cuenta: no la mande.
+      La bodega se cuenta todos los sábados, por lo menos. El sábado
+      el 7 y el 8 van siempre.
+      Los otros días, si nadie contó, no los mande. En CORFO llevan
+      la suma hasta la cuenta siguiente, y la hoja dice cuál es
+      cuenta y cuál es suma.
+
+   PARA MANDAR LAS CIFRAS
+      1. Apriete las dos teclas de línea nueva. Apriete la tecla  1...
+      2. Primero la planta y el día: un 0, un espacio, el número de
+         la planta, el día del mes con dos cifras, y  +?
+         La planta 101, el día 7:      0 10107+?
+         El día cambia cada día. Mire el calendario: el día 8 es
+         0 10108+?
+      3. Apriete las dos teclas de línea nueva.
+      4. Ahora cada cifra en su línea: su número en la lista, un
+         espacio, la cifra, y  +?
+         Tela hecha, 18348 metros:     1 18348+?
+      5. Después de cada  +?  las dos teclas de línea nueva.
+      Son diez líneas el día que se contó la bodega: la del 0 y las
+      nueve. Ocho los otros días. Serán menos sólo si una cifra no
+      se sabe.
+      Siempre las DOS teclas. Si una línea sale encima de otra o
+      corrida, apriete las dos y escriba otra vez cada línea dañada.
+
+   NADIE CONTESTA.
+      Aquí no hay máquina que revise la línea. La revisa usted.
+      Lea cada línea en el papel antes de pasar a la otra: el número
+      de la lista, UN espacio, la cifra, y  +?  al final.
+      Una línea sin  +?  al final no vale. En CORFO no la toman.
+
+   SI SE EQUIVOCA
+      Apriete las dos teclas de línea nueva y escriba la línea
+      entera otra vez. Vale la última.
+      Sirve también después de  +?  y también al final.
+      Si mandó una cifra que no debía (un 7 o un 8 sin cuenta),
+      escriba su número, un espacio y  +?  sin cifra:   7 +?
+      Quiere decir: bórrenla.
+      Si se equivocó en la línea del 0, escriba el 0 bueno y TODAS
+      las cifras de ese día otra vez. Si las mandó con el número de
+      otro día, mande también ese otro día entero otra vez.
+      Hágalo cuando haya terminado el día de hoy, empezando por el 0
+      de ese día.
+
+   SI SALEN LETRAS O  zb
+      Faltó la tecla  1...  Apriete las dos teclas de línea nueva,
+      apriete  1...  y escriba la línea otra vez.
+
+   NO TOQUE LA TECLA  A...
+      Si la tocó, haga lo mismo: las dos teclas de línea nueva, la
+      tecla  1...  y la línea otra vez.
+      Si una tecla de número no baja, usted tocó la tecla  A... :
+      las dos teclas de línea nueva, la tecla  1...  y la línea otra
+      vez.
+
+   ANTES DE TERMINAR
+      Compare la hoja con sus cifras, número por número. Si falta
+      una línea o una cifra está mala, escríbala ahora, aunque quede
+      fuera de orden.
+      Mire también que no sobre ninguna: el 7 y el 8 van sólo si
+      alguien contó.
+
+   PARA TERMINAR
+      No hay tecla de fin. Corte la hoja y déjela a la vista.
+
+   MAÑANA EN LA MAÑANA
+      CORFO le escribe por este mismo teletipo la fila de esta
+      planta, como quedó en la hoja: la planta, el día y las nueve
+      cifras en el orden de la lista. Debajo, las dudas de quien
+      hizo la hoja. La fila es el recibo de CORFO: no hay otro.
+         -        una cifra que debía llegar y no llegó
+         =        una cifra que ese día no tocaba
+         =31250   no es una cuenta: es la suma que llevan en CORFO,
+                  de la fibra o del combustible
+      Compare la fila con su papel de ayer. Nadie hace nada con la
+      fila antes de que la planta la vea.
+      Si la fila muestra menos de dos días de combustible o de
+      fibra, el comité textil llama por teléfono a la planta esa
+      misma mañana, y se pide un camión.
+      Si una cifra está mala o falta, mándela otra vez: el 0 de ESE
+      día, y la línea de esa cifra. Vale la última.
+      Si en la mañana no llega ninguna fila, el día de ayer no llegó
+      a CORFO. Mándelo otra vez, entero, antes de las cifras de hoy.
+
+   SI NO SALE NADA EN EL PAPEL
+      Si aprieta una tecla y el teletipo no escribe, la línea está
+      cortada. Guarde el papel con las cifras.
+      Pruebe más tarde, o mañana antes de las cifras de mañana.
+
+   SI MANDA UN DÍA ATRASADO
+      Mándelo completo, empezando por el 0, con el día de las cifras
+      y no el día de hoy.
+      Después mande el día de hoy, empezando otra vez por el 0.
+
+------------------------------------------------------------
+
+   El día que cambie quién lee estas cifras, esta tarjeta se cambia
+   primero.
