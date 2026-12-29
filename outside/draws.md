@@ -43,7 +43,6 @@ The tool cannot know when Christopher gave his number. It proves that the reques
 | Request | Applies | Note |
 |---|---|---|
 | `outside/draws/0013-week-15.toml` | The start of week 15, Monday 21 February 1972 | The part in two nodes and the street, for a marked week. It replaces request 0012, withdrawn on 28 December 2026 when the calendar for 1972 marked the week. Asked of Christopher on 28 December 2026. It is drawn when its week opens and not before. Void if the gate is taken at the end of week 14. No number is given: Christopher gives it at the gate. |
-| `outside/draws/0016-the-gate-the-purse.toml` | The gate out of phase 0, on Flores's word that it is taken | The purse: one die of six sides. Pushed in week 13 so that it waits for the gate. Christopher is asked for a number in the report that closes week 14. It is drawn when the gate is taken and not before. |
 
 ## Draws due later, with no request yet
 
@@ -255,3 +254,12 @@ The tool writes each draw below this line. A request named here has been drawn a
 - line-104-1972-02-17: 6 of 20, up
 - line-104-1972-02-18: 1 of 20, down
 - line-104-1972-02-19: 9 of 20, up
+
+### The gate out of phase 0: the purse
+
+- Request: `outside/draws/0016-the-gate-the-purse.toml`
+- Commit of the request: `2dc4bd3e2401091225e4034c90f3fd3ac710ebce`
+- Commit that recorded the asking: `e42073c1b52e5c6ba1b0da3dc57bf2dc7f6710e2`
+- Christopher's number: 131343
+- A roll is 1 + (SHA-256 of "commit:number:die", read as a whole number, modulo the die's sides).
+- purse: 1 of 6, cut by a tenth
