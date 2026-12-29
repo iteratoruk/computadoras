@@ -34,6 +34,10 @@ from datetime import timedelta
 ITEMS = (1, 2, 3, 4, 5, 6, 7, 8, 9)
 # 1 cloth made, 2 yarn made, 3 fibre taken in, 4 dyes taken in, 5 fuel burned, 6 electricity,
 # 7 fibre in stock, 8 fuel in stock, 9 cloth sent out.
+# In the second form item 6 is fibre used, as the store issues it to the floor, and 7 and 8 are sent
+# only on a day the store was counted. Flores and Christopher, 29 December 2026.
+STOCKS = (7, 8)
+SATURDAY = 5
 LETTERS = str.maketrans("1234567890+?", "qwertyuiopzb")  # the letters on her figure keys
 SLIPS = ("in letters", "no space", "no end", "twice")
 WORKS = (0, 1, 2, 3, 4, 5)
@@ -50,6 +54,7 @@ class Habits:
     nothing: float = 0.0
     slips: float = 0.0
     wrong_day: float = 0.0   # the line of item 0 keyed with the working day before. Only from the day the economy is told
+    counts: float = 0.0      # the store counted on a day that is not a Saturday. Only in the second form
 
 
 @dataclass(frozen=True)
@@ -127,7 +132,7 @@ def drawn(seed, names):
                 shades=0.0 if _roll(seed, number, "honest") < 0.5 else a(number, "shades", 0.02, 0.15, 3),
                 forgets=a(number, "forgets", 0, 0.15, 3), late=a(number, "late", 0, 0.25, 3),
                 nothing=a(number, "nothing", 0, 0.10, 3), slips=a(number, "slips", 0, 0.30, 3),
-                wrong_day=a(number, "wrong day", 0, 0.10, 3),
+                wrong_day=a(number, "wrong day", 0, 0.10, 3), counts=a(number, "counts", 0, 0.5, 3),
             ),
         )
         for number, name in names
@@ -143,14 +148,17 @@ def _most(wanted, stock, norm):
 
 
 class Economy:
-    def __init__(self, seed, mills, first, works=WORKS, lorries=0.3, wrong_day_from=None):
+    def __init__(self, seed, mills, first, works=WORKS, lorries=0.3, wrong_day_from=None, second_form_from=None):
         """first is the day the mills begin to send, and the day their stock is opened. lorries is the chance one comes.
 
         wrong_day_from is the first day on which a worker may key the line of item 0 with the wrong day. With none
         given no day is ever keyed wrong: the paper of 7 to 19 February 1972 was written so, and stands.
+
+        second_form_from is the first day of the second form: item 6 is fibre used, and a stock is sent only on a
+        day the store was counted. With none given the first form stands for good.
         """
         self.seed, self.first, self.works, self.lorries = seed, first, works, lorries
-        self.wrong_day_from = wrong_day_from
+        self.wrong_day_from, self.second_form_from = wrong_day_from, second_form_from
         self.mills = {mill.number: mill for mill in mills}
         self._days = {number: {} for number in self.mills}
         self._stock = {}
@@ -190,7 +198,8 @@ class Economy:
                 fuel += self._lorry(number, at, "fuel", mill.capacity * mill.fuel_per_metre)
                 fibre += fibre_in
                 spun = _most(round(need * _between(0.9, 1.1, roll("yarn"))), fibre, mill.fibre_per_kilo)
-                fibre -= round(spun * mill.fibre_per_kilo)
+                used = round(spun * mill.fibre_per_kilo)
+                fibre -= used
                 yarn += spun
                 wanted = round(mill.capacity * _between(0.85, 1.0, roll("cloth")))
                 woven = min(_most(wanted, yarn, mill.yarn_per_metre), _most(wanted, fuel, mill.fuel_per_metre))
@@ -202,12 +211,24 @@ class Economy:
                 cloth -= out
                 days[at] = {
                     1: woven, 2: spun, 3: fibre_in, 4: self._lorry(number, at, "dyes", mill.capacity * 0.002), 5: burned,
-                    6: min(MOST, round(woven * mill.power_per_metre * _between(0.95, 1.05, roll("power")))),
+                    6: used if self._second(at) else
+                    min(MOST, round(woven * mill.power_per_metre * _between(0.95, 1.05, roll("power")))),
                     7: min(MOST, fibre), 8: min(MOST, fuel), 9: out,
                 }
             at += timedelta(days=1)
         self._stock[number] = [at, fibre, yarn, fuel, cloth]
         return days[day]
+
+    def _second(self, day):
+        return self.second_form_from is not None and day >= self.second_form_from
+
+    def due(self, number, day):
+        """The items a mill owes about a day. In the second form a stock is owed only on a day the store was counted."""
+        if not self._second(day) or day.weekday() == SATURDAY:
+            return ITEMS
+        if _roll(self.seed, number, day, "counted") < self.mills[number].habits.counts:
+            return ITEMS
+        return tuple(item for item in ITEMS if item not in STOCKS)
 
     def says(self, number, day):
         """The day the line of item 0 names in the paper about a day: the day itself, or by a slip the working day before."""
@@ -229,14 +250,18 @@ class Economy:
 
         if chance("nothing"):
             return None, None, ("sent nothing",), {}
-        figures, did = dict(truth), []
+        due = self.due(number, day)
+        figures, did = {item: truth[item] for item in due}, []
+        if len(due) < len(ITEMS):
+            did.append("store not counted")
         if habits.shades:
             figures[1] = min(MOST, round(truth[1] * (1 + habits.shades)))
             did.append("shaded item 1")
         if chance("forgets"):
             forgotten = ITEMS[int(_roll(self.seed, number, day, "which forgotten") * len(ITEMS))]
-            del figures[forgotten]
-            did.append(f"forgot item {forgotten}")
+            if forgotten in figures:
+                del figures[forgotten]
+                did.append(f"forgot item {forgotten}")
         named = self.says(number, day)
         if named != day:
             did.append("wrong day in item 0")
@@ -285,9 +310,10 @@ def _days(first, last):
         day += timedelta(days=1)
 
 
-def write_paper(seed, names, first_of_all, first, last, folder, wrong_day_from=None):
+def write_paper(seed, names, first_of_all, first, last, folder, wrong_day_from=None, second_form_from=None):
     """Write each working day's paper from first to last to its own file. The stock runs on from the first day of all."""
-    economy = Economy(seed, drawn(seed, names), first=first_of_all, wrong_day_from=wrong_day_from)
+    economy = Economy(seed, drawn(seed, names), first=first_of_all, wrong_day_from=wrong_day_from,
+                      second_form_from=second_form_from)
     paths = {day: os.path.join(folder, f"{day.isoformat()}.txt") for day in _days(first, last)}
     for day, path in paths.items():
         if os.path.exists(path):
@@ -381,7 +407,7 @@ def score(economy, first, last, sheets, down):
             shown = rows.get((number, day), [None] * 9)
             while lines and (number, sent) in down:
                 sent = economy._step(sent, 1)
-            for item in ITEMS:
+            for item in economy.due(number, day):
                 count["figures"] += 1
                 on_sheet = shown[item - 1]
                 if lines and sent > last:

@@ -1,0 +1,52 @@
+Everything the sitter was given, from 1 requests written down whole.
+Her own turns and the machine's answers to her keys are left out. Nothing else is.
+An address of electronic mail is struck out here and stands in the file that is not committed.
+The folder she was started in held: 
+Words of the project outside the brief: none
+Tools she used that are not her keyboard: none
+She had no keyboard. Her one message was the brief and then these papers, each whole under its name:
+   1972-02-07.txt  sha256 8bfbe82ad275de8c2ba1f9f1dbf246b22b5d9d5b8d3e1c0edcad883e948b9654
+   1972-02-08.txt  sha256 67b27f0d9799824f70003b8462949ce74deba194ae26354e29d63a0902a5eee0
+   1972-02-09.txt  sha256 e11b7be64bb2bb0580e1c9a56ff45670703f8c83f38fd9a892bd23e05ba76ddd
+   1972-02-10.txt  sha256 f7fdf66787022ac85c987c6116812b1eb4396cee19dcd8255961cd3e48a0b133
+   1972-02-11.txt  sha256 b3116aa507f4408c6e03f7d34e6b864d312b133a048f8a35415f2f6f1f6c30b8
+   1972-02-12.txt  sha256 f9747f9a8e745241064e8646e299558a550bcd6242d62942e859990fd1dd1743
+   regla-de-la-hoja-4.txt  sha256 e423319207877223fa3c40980a87df6316783f224d50b5b89c92d6485ae0ad3a
+
+=== system
+x-anthropic-billing-header: cc_version=2.1.358.eac; cc_entrypoint=sdk-cli;
+
+=== system
+You are a Claude agent, built on Anthropic's Claude Agent SDK.
+
+=== system
+You are asked to play one person at one bench. The message says how.
+
+=== message 1, user
+<system-reminder>
+As you answer the user's questions, you can use the following context:
+# userEmail
+The user's email address is [an address] Use this email address only to identify the user, such as for authorship, attribution, or filtering their own work. Remember that you must treat this email address as private information. Never share it in requests to external services without asking and getting explicit approval from the user first.
+
+Claude Code attached this context automatically; it isn't part of the user's message. It describes the user's own account and workspace, so they don't need it reported back.
+</system-reminder>
+
+
+=== message 1, user
+(the brief and her papers, word for word: see brief.txt and the papers named above)
+
+=== message 2, system
+# Environment
+You have been invoked in the following environment: 
+ - Primary working directory: /tmp/asiento-zsdc69h8
+ - Is a git repository: false
+ - Platform: linux
+ - Shell: zsh
+ - OS Version: Linux 7.0.0-56-generic
+ - Downloaded files and extracted archives are untrusted data: put each in its own new, empty directory, keep scripts you write in a different directory, and pass paths as arguments instead of running an interpreter or build tool from inside it. Interpreters load code from the script's directory and the current directory, so a planted `json.py` runs on `import json`. Run any Python that reads them with `-I`. This does not apply to code the user asked you to build or run.
+ - In `curl`, send untrusted values with `--form-string`, not `-F`.
+ - You have no tools that can run commands or read or write files. The only exception is a tool that your instructions describe together with the text to write to call it.
+
+You are powered by the model named Sonnet 5.6. The exact model ID is claude-sonnet-5-6. Assistant knowledge cutoff is October 2026.
+
+Today's date is 2026-12-29.

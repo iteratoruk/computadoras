@@ -1,5 +1,7 @@
 # Spike 6: the mills that send by hand. A design for Christopher to settle
 
+Added on 29 December 2026, on two more rulings of that day: from Monday 21 February 1972 the form is the second form. Item 6 is fibre used, as the store issues it to the floor, and electricity leaves the daily form. A stock is sent only on a day the store was counted: every Saturday, and on other days by a habit drawn from the seed, up to one day in two. The score does not count a stock that was not due among the figures owed. The meter read once a month is not built: nothing reads it yet.
+
 Added on 29 December 2026, on Christopher's ruling: from the next turn's paper, Monday 21 February 1972, a worker may key the line of item 0 with the number of the working day before. The chance is a habit drawn from the seed, up to one day in ten. The paper of 7 to 19 February stands as made, and a check holds the code to it. The score counts two things apart: the figures sent under another day's number, and the figures in the row they fell into. Neither is in the floor and neither is the sheet's own loss.
 
 Outside the seal. Proposed by the room on 28 December 2026, on Christopher's word of that day. The smallest version is built and is described first. Nothing below is settled.
@@ -39,3 +41,22 @@ A mill shades only its cloth, and only upward. The country does not touch the mi
 ## What is wrong with it
 
 The room that plays the mills also plays Peter. Under (A) or (C) the truth is hidden from him only by the room not looking, as with a draw. Four mills over twelve working days are 288 figures: a pass mark counted on them moves by a third of a point for one figure, and one silent week at one mill moves it by twelve. And the habits are flat chances a day, where a real mill is late for a reason that lasts a week.
+
+## For the gate: could a mill read the rows of the turn before
+
+Asked by Christopher on 29 December 2026. Flores ruled that each mill's row goes back to it each morning. As played this turn the row goes back and no mill answers it: the paper is written once a turn, before any sheet exists, and the clerk sits once a week. Section 12 has that as a departure. The question is whether the mills could read the turn before's rows when the next turn's paper is written. They could. Nothing below is built.
+
+What a mill knows is its own paper: the lines it typed, which the card tells it to keep. It does not know what CORFO received. A row that comes back is the first record the mill has of the record CORFO holds. So reading a row is a comparison of two records, the mill's copy and the sheet's row, and never of either with the truth. That decides what reading can mend. A figure the mill forgot shows as a dash, and the mill can send it. A line spoiled in the typing shows as a dash or a wrong figure, and the mill can send it again. A figure the clerk copied wrong shows wrong, and the mill can send it again. A day sent under another day's number shows in the wrong row. A figure the mill shaded comes back as it was sent, and the mill sends nothing. So reading mends the mills' honest slips and the sheet's own errors, and leaves shading where it was.
+
+Three ways, and what each costs.
+
+**A. The mills read last turn's sheets when the next turn's paper is written.** `outside/mills` takes the sheets of the turn before, and `outside/economy/lines.toml`, beside the seed. For each row it sets the sheet against that mill's own lines. Where they differ the mill sends the figure again on the first working day of the new turn, under the 0 of the day it belongs to, as the card says, by a habit drawn from the seed: some mills answer and some do not. A day for which no row came back is sent again whole. Complexity: moderate. One new input, one new habit, and a comparison the score already makes in another form. Testability: good. A sheet is a file, so a check can hand the mills a sheet with one figure wrong and look for the line that mends it. Domain clarity: fair. The answer comes up to two weeks late and not the next morning, so the minister still acts on a row no mill has seen, which is the thing the ruling forbids. The day in the line of 0 has two figures and no month, so a mended day is only safe on the first days of the next turn. Operational risk: the paper is no longer a function of the seed alone. It follows from the seed and from a sitter's sheet, so "the same seed writes the same paper" holds only with the same sheets, and the sheets' hashes would have to be kept with the paper. The score of a turn would also move after its gate, when the mended rows come: a figure counted as never sent at one gate is come late at the next.
+
+**B. The mills read each morning.** Christopher writes one day's paper at a time, the room opens it, the clerk sits that evening and the next day's paper is written from her rows. It is the ruling as Flores gave it. Complexity: low in the code, which is way A with a turn of one day. Testability: the same. Domain clarity: best. Nobody acts on a row the mill has not seen. Operational risk: high. Twelve runs of the command and twelve sittings for a fortnight where there are now one and two, each sitting a quarter of an hour of the room's time and a call on the account that pays for sitters, and Christopher at the keyboard every campaign day.
+
+**C. As it is.** No mill reads. Complexity: none. Domain clarity: the card and the rule describe an exchange that never happens, and the score cannot say what the row going back is worth. Operational risk: none.
+
+A fourth way was considered and is not offered: a mill that mends its own forgotten figure the next day by chance, with no sheet in it. It is cheap, and it tests nothing of the row, because the sheet never enters.
+
+What would have to be settled for way A: whether a mill answers by a habit or always; whether a mended figure counts toward the turn it belongs to or the turn it came in; and whether Peter's rule 9, a changed row written again whole on the next sheet, is how the clerk shows it.
+

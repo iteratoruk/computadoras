@@ -32,7 +32,8 @@ if not sheets:
 with open(os.path.join(HERE, "economy", "mills.toml"), "rb") as paper:
     told = tomllib.load(paper)
 names = [(mill["number"], mill["name"]) for mill in told["mill"]]
-economy = mills.Economy(seed, mills.drawn(seed, names), first=told["first"], wrong_day_from=told.get("wrong_day_from"))
+economy = mills.Economy(seed, mills.drawn(seed, names), first=told["first"], wrong_day_from=told.get("wrong_day_from"),
+                        second_form_from=told.get("second_form_from"))
 rows = ""
 for sheet in sheets:
     with open(sheet) as paper:

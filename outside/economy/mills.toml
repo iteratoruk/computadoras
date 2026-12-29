@@ -11,6 +11,12 @@ first = 1972-02-07
 # the paper of 7 to 19 February stands as made. The next turn opens on Monday 21 February 1972.
 wrong_day_from = 1972-02-21
 
+# From this day the form is the second form. Item 6 is fibre used, as the store issues it to the
+# floor, in kilograms, and electricity leaves the daily form: ruled by Flores on 29 December 2026.
+# A stock is sent only on a day the store was counted: every Saturday, and on other days by a habit
+# drawn from the seed. Ruled by Christopher the same day. The paper of 7 to 19 February stands.
+second_form_from = 1972-02-21
+
 [[mill]]
 number = 101
 name = "Fabrilana"

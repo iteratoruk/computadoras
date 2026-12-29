@@ -32,7 +32,7 @@ LINES = os.path.join(HERE, "economy", "lines.toml")
 def record():
     with open(os.path.join(HERE, "economy", "mills.toml"), "rb") as paper:
         told = tomllib.load(paper)
-    return told["first"], [(mill["number"], mill["name"]) for mill in told["mill"]], told.get("wrong_day_from")
+    return told["first"], [(mill["number"], mill["name"]) for mill in told["mill"]], told.get("wrong_day_from"), told.get("second_form_from")
 
 
 def main(words):
@@ -48,11 +48,11 @@ def main(words):
         sys.exit(__doc__)
     if len(words) != 3:
         sys.exit(__doc__)
-    first_of_all, names, wrong_day_from = record()
+    first_of_all, names, wrong_day_from, second_form_from = record()
     if first < first_of_all:
         sys.exit(f"mills: the mills send from {first_of_all.day} {first_of_all:%B %Y}. Nothing is on the lines before it.")
     os.makedirs(folder, exist_ok=True)
-    for path in mills.write_paper(seed, names, first_of_all, first, last, folder, wrong_day_from):
+    for path in mills.write_paper(seed, names, first_of_all, first, last, folder, wrong_day_from, second_form_from):
         print(f"written: {os.path.relpath(path)}")
 
 

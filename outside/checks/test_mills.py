@@ -257,6 +257,96 @@ class TheDayKeyedWrong(unittest.TestCase):
         self.assertEqual(hashlib.sha256(whole).hexdigest(), "4331f39d3567e7f4da02efadb85cea430d8974ea61dc9eb3bb7c091d0147c380")
 
 
+class TheSecondForm(unittest.TestCase):
+    """From the next turn: item 6 is fibre used and not electricity, and a stock is sent only on a day it was counted."""
+
+    NEXT_TURN = date(1972, 2, 21)
+
+    def second(self, **habits):
+        return Economy("a fixed seed", [mill(**habits)], first=MONDAY, second_form_from=TUESDAY)
+
+    def test_item_6_is_the_fibre_the_yarn_took(self):
+        truth = self.second().truth(417, TUESDAY)
+        self.assertEqual(truth[6], round(truth[2] * 1.1))
+
+    def test_before_the_day_item_6_is_electricity_still(self):
+        self.assertEqual(self.second().truth(417, MONDAY), one().truth(417, MONDAY))
+
+    def test_nothing_else_of_the_truth_moves(self):
+        first, second = one().truth(417, SATURDAY), self.second().truth(417, SATURDAY)
+        self.assertEqual({item: first[item] for item in first if item != 6}, {item: second[item] for item in second if item != 6})
+
+    def test_the_sector_can_keep_the_fibres_sum_from_what_came_and_what_was_used(self):
+        economy = self.second()
+        for before, day in zip(DAYS[1:11], DAYS[2:12]):
+            yesterday, today = economy.truth(417, before), economy.truth(417, day)
+            self.assertEqual(today[7], yesterday[7] + today[3] - today[6])
+
+    def test_a_mill_that_counts_only_on_saturdays_sends_no_stock_on_a_tuesday(self):
+        (sending,) = self.second().sendings(TUESDAY)
+        self.assertEqual([int(line[0]) for line in sending.lines], [0, 1, 2, 3, 4, 5, 6, 9])
+        self.assertIn("store not counted", self.second().account(417, TUESDAY).did)
+
+    def test_every_saturday_the_store_is_counted_and_sent(self):
+        economy = self.second()
+        for saturday in (SATURDAY, SATURDAY + timedelta(days=7)):
+            (sending,) = economy.sendings(saturday)
+            truth = economy.truth(417, saturday)
+            self.assertIn(f"7 {truth[7]}+?", sending.lines)
+            self.assertIn(f"8 {truth[8]}+?", sending.lines)
+            self.assertEqual(economy.account(417, saturday).did, ())
+
+    def test_a_mill_that_counts_every_day_sends_the_stock_every_day(self):
+        (sending,) = self.second(counts=1.0).sendings(TUESDAY)
+        self.assertEqual(len(sending.lines), 10)
+
+    def test_before_the_day_the_stock_is_sent_every_day_as_it_was(self):
+        (sending,) = self.second().sendings(MONDAY)
+        self.assertEqual(len(sending.lines), 10)
+
+    def test_with_no_day_given_the_first_form_stands(self):
+        economy = one()
+        for day in DAYS[:12]:
+            self.assertEqual(len(economy.sendings(day)[0].lines), 10)
+
+    def test_a_stock_not_counted_cannot_be_forgotten(self):
+        economy = self.second(forgets=1.0)
+        for day in DAYS[1:12]:
+            (sending,) = economy.sendings(day)
+            did = economy.account(417, day).did
+            self.assertFalse(day.weekday() != 5 and ("forgot item 7" in did or "forgot item 8" in did))
+            self.assertIn(len(sending.lines), (7, 8, 9))
+
+    def test_drawn_mills_count_on_other_days_by_a_habit(self):
+        for drawn_mill in drawn("a fixed seed", NAMES):
+            self.assertTrue(0 <= drawn_mill.habits.counts <= 0.5)
+
+    def test_it_begins_with_the_next_turn_by_the_record(self):
+        with open(os.path.join(OUTSIDE, "economy", "mills.toml"), "rb") as paper:
+            self.assertEqual(tomllib.load(paper)["second_form_from"], self.NEXT_TURN)
+
+    def test_a_stock_that_was_not_due_is_not_counted_among_the_figures_owed(self):
+        economy = Economy("a fixed seed", [Mill(n, name, 20000, 0.2, 1.1, 0.03, 0.5) for n, name in NAMES],
+                          first=MONDAY, second_form_from=MONDAY)
+        rows = []
+        for number in economy.mills:
+            for day in DAYS[:6]:
+                truth = economy.truth(number, day)
+                shown = [str(truth[item]) if item not in (7, 8) or day == SATURDAY else "=" for item in range(1, 10)]
+                rows.append(f"{number} {day.day:02d} " + " ".join(shown))
+        score = mills.score(economy, MONDAY, SATURDAY, "\n".join(rows) + "\n", down=[])
+        self.assertEqual(score.figures, 4 * (6 * 7 + 2))
+        self.assertEqual((score.came_true, score.came_true_and_right), (176, 176))
+        self.assertEqual(score.never_sent + score.invented_by_the_sheet + score.lost_by_the_sheet, 0)
+
+    def test_a_sum_the_office_keeps_where_no_count_was_due_is_not_an_invention(self):
+        economy = Economy("a fixed seed", [mill()], first=MONDAY, second_form_from=MONDAY)
+        truth = economy.truth(417, TUESDAY)
+        row = f"417 08 " + " ".join(str(truth[item]) if item not in (7, 8) else "=12345" for item in range(1, 10)) + "\n"
+        score = mills.score(economy, TUESDAY, TUESDAY, row, down=[])
+        self.assertEqual((score.figures, score.came_true_and_right, score.invented_by_the_sheet), (7, 7, 0))
+
+
 class TheRecordAndTheThing(unittest.TestCase):
     def test_a_sending_carries_nothing_but_what_the_paper_carries(self):
         (sending,) = one(shades=0.08, slips=1.0).sendings(MONDAY)
